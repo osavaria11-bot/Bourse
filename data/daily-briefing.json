@@ -3,100 +3,87 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-11-28",
-  "generated_at": "2026-11-28T10:11:17.417227Z",
-  "editorial_note": "Édition de fin de semaine préparée à 5 h à Montréal après les clôtures du 27 novembre. Les mouvements cités sont des clôtures; la réunion de l’OPEP+ de dimanche et les données américaines de la semaine prochaine restent à venir.",
+  "edition_date": "2026-11-29",
+  "generated_at": "2026-11-29T10:01:03.905773Z",
+  "editorial_note": "Édition de fin de semaine préparée vers 5 h à Montréal. Les dernières clôtures complètes sont celles du 27 novembre; la décision de l’OPEP+ de dimanche, le PIB canadien de lundi et l’emploi américain de vendredi restent à venir.",
   "stories": [
     {
-      "topic": "Actions et coût du capital",
-      "title": "Le rebond efface la semaine de panique, mais pas la correction technologique",
-      "summary": "Wall Street a terminé la séance écourtée de vendredi en forte hausse : le S&P 500 a gagné 1,60 %, le Nasdaq 2,31 % et le Dow 1,18 %. Sur la semaine, les gains atteignent respectivement 5,6 %, 6,68 % et 5,46 %, le meilleur résultat hebdomadaire du S&P 500 depuis avril 2025. Les semi-conducteurs ont mené le rattrapage, avec l’indice sectoriel en hausse de 4,7 %, après le désendettement rapide des positions liées à l’intelligence artificielle. Le mouvement reste toutefois un rebond à l’intérieur d’un mois difficile : le S&P 500 et le Nasdaq se dirigent encore vers leur pire novembre depuis 2008. Le dix ans américain a clôturé la semaine à 4,94 %, soit neuf points de base de plus que mercredi, et les marchés intègrent presque entièrement une hausse de la Fed en décembre.",
-      "impact": "Ma lecture : la remontée très large montre que le risque de liquidation forcée a diminué à court terme, mais elle ne résout ni le coût du financement ni le doute sur le rendement des investissements en IA. Un taux réel à dix ans de 2,79 % continue d’exiger une croissance élevée des flux de trésorerie pour justifier les multiples. Les entreprises capables d’autofinancer leurs centres de données devraient mieux résister que celles qui dépendent du crédit. Un resserrement durable des écarts de crédit, des contrats confirmés et une conversion visible des dépenses en revenus valideraient le rebond; une nouvelle hausse des taux ou des révisions de bénéfices l’affaiblirait.",
+      "topic": "Énergie",
+      "title": "L’OPEP+ s’oriente vers un statu quo malgré le risque physique sur le pétrole",
+      "summary": "Avant sa réunion de dimanche, l’OPEP+ a conclu un accord de principe pour maintenir ses objectifs de production au premier trimestre de 2027, selon des sources de Reuters. Cette prudence reflète deux forces contraires: la guerre avec l’Iran perturbe les exportations du Golfe, tandis que la reprise des flux et la croissance de l’offre américaine pourraient recréer un surplus en 2027. La première revue des capacités du groupe n’a pas réglé les quotas: l’Irak et le Kazakhstan contestent des évaluations jugées trop faibles. La décision formelle reste à venir. Vendredi, le Brent a clôturé à 95,44 $ US, en hausse d’environ 3 % sur la semaine, après de nouvelles attaques contre des infrastructures et des navires de la région.",
+      "impact": "Ma lecture: un statu quo évite d’ajouter volontairement des barils dans un marché déjà exposé aux interruptions, mais il ne garantit pas un pétrole durablement au-dessus de 100 $ US. À court terme, les flux réellement livrables par le détroit d’Ormuz comptent davantage que les quotas affichés; cela soutient les producteurs et renchérit les coûts de transport et d’intrants. À moyen terme, une normalisation des exportations combinée au surplus prévu ferait l’inverse. Cette lecture serait invalidée par une réduction coordonnée inattendue ou par une nouvelle interruption majeure des exportations.",
       "source_label": "Reuters",
-      "source_url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/",
-      "published_date": "2026-11-27"
+      "source_url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+      "published_date": "2026-11-29"
     },
     {
-      "topic": "Commerce et investissement américain",
-      "title": "Le déficit commercial américain bondit à 149,5 G$ sous l’effet des importations liées à l’IA",
-      "summary": "Le déficit américain du commerce de biens a augmenté de 14,4 G$ US en octobre pour atteindre 149,5 G$, son plus haut niveau depuis mars 2025 et bien au-dessus des 133 G$ attendus dans le sondage Reuters. Les importations ont progressé de 6,1 % à un record de 365,3 G$, tandis que les exportations ont augmenté de 3,2 % à 215,8 G$. Les biens d’équipement ont mené la hausse des importations avec une progression mensuelle de 8,5 % et annuelle de 80 %, en grande partie associée aux infrastructures d’intelligence artificielle. Les stocks de gros et de détail ont aussi augmenté de 0,9 % et 0,8 %. Goldman Sachs a réduit de 0,2 point son estimation de croissance annualisée du quatrième trimestre, à 2,2 %, après avoir intégré le commerce et les stocks.",
-      "impact": "Ma lecture : la dépense en IA demeure forte, mais une part importante de la valeur des équipements est produite à l’étranger. Cela soutient les fournisseurs mondiaux de puces, d’équipements électriques et de serveurs, tout en réduisant la contribution comptable du cycle d’investissement au PIB américain. La demande intérieure reste robuste, ce qui entretient simultanément le risque d’inflation et de taux élevés. Les tarifs proposés cette semaine peuvent déplacer les chaînes d’approvisionnement ou relever les coûts sans réduire rapidement le déficit. Une accélération des exportations américaines ou une production domestique plus élevée invaliderait une partie de ce diagnostic; un ralentissement des commandes d’équipement signalerait plutôt que le cycle d’investissement atteint sa limite.",
-      "source_label": "Reuters; U.S. Census Bureau",
-      "source_url": "https://www.reuters.com/business/us-goods-trade-deficit-widens-sharply-october-2026-11-27/",
-      "published_date": "2026-11-27"
-    },
-    {
-      "topic": "Énergie et OPEP+",
-      "title": "Le Brent gagne 3 % sur la semaine avant une réunion de l’OPEP+ dominée par le risque d’Ormuz",
-      "summary": "Le Brent a reculé de 1,2 % vendredi pour terminer à 95,44 $ US le baril, mais il a gagné environ 3 % sur la semaine et interrompu trois semaines de baisse. Le WTI a clos à 83,08 $, en recul de 0,7 % par rapport à mercredi. Les attaques contre des pétroliers dans le détroit d’Ormuz et contre des installations saoudiennes ont ravivé le risque physique : la raffinerie de Jazan a temporairement interrompu une partie de ses opérations après avoir été frappée. L’OPEP+ se réunit dimanche; les sources de Reuters s’attendent au maintien des objectifs de production du premier trimestre 2027, mais l’Irak cherche à relever son plafond et la capacité réellement livrable demeure incertaine.",
-      "impact": "Ma lecture : le prix reflète deux forces opposées, soit une offre globale encore abondante et un risque de rupture concentré sur des infrastructures essentielles. Pour les producteurs canadiens, 95 $ le Brent soutient les flux de trésorerie, tandis que les raffineurs et transporteurs restent exposés aux coûts d’assurance et aux détours. Le maintien des quotas dimanche serait moins important que la preuve des volumes effectivement exportés. Une réouverture durable d’Ormuz et une baisse des attaques réduiraient la prime; des dommages persistants ou une baisse de la capacité saoudienne pourraient pousser le Brent au-dessus de 100 $ et compliquer la trajectoire d’inflation.",
+      "topic": "Taux et actions",
+      "title": "L’emploi américain devient le prochain test du rebond et de la hausse de la Fed",
+      "summary": "Après la correction du S&P 500 et un rebond marqué pendant la semaine écourtée, le rapport sur l’emploi de novembre sera publié vendredi 4 décembre à 8 h 30, heure de l’Est. Le consensus LSEG cité par Reuters prévoit 90 000 emplois, contre 165 000 en octobre, et un chômage stable à 4,1 %. La Réserve fédérale est largement attendue avec une hausse de 25 points de base les 8 et 9 décembre, mais la vigueur du rapport déterminera surtout le ton sur la suite. Le marché demeure fragile: depuis son sommet du 6 octobre, le S&P 500 restait en recul d’environ 7 % et le Nasdaq d’environ 13 %, malgré le soulagement provoqué par le retour de Jensen Huang à la tête de Nvidia.",
+      "impact": "Ma lecture: une création d’emplois nettement supérieure au consensus et des salaires fermes renforceraient le risque d’un cycle plus rapide en 2027, ce qui ferait pression sur les taux longs, les multiples technologiques et les emprunteurs sensibles au crédit. Une surprise modérément faible pourrait détendre les rendements et aider les actifs de durée, à condition qu’elle ne signale pas une chute brutale de la demande. Le point d’invalidation serait un rapport où l’emploi ralentit, mais où les salaires ou la participation maintiennent une pression inflationniste élevée: le simple chiffre des emplois ne suffirait alors pas à rassurer.",
       "source_label": "Reuters",
-      "source_url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/",
-      "published_date": "2026-11-27"
+      "source_url": "https://www.reuters.com/business/wall-st-week-ahead-sliding-stock-market-confronts-jobs-data-rate-view-next-tests-2026-11-27/",
+      "published_date": "2026-11-28"
     },
     {
-      "topic": "Canada, capitaux et dollar",
-      "title": "Le surplus courant canadien recule à 4,5 G$ malgré des entrées d’investissement direct",
-      "summary": "Le surplus du compte courant canadien, désaisonnalisé, est passé de 6,1 G$ au deuxième trimestre à 4,5 G$ au troisième. Le surplus des biens est resté stable à 10,7 G$, mais les déficits des services et des revenus de placement se sont creusés. Les importations d’équipements électroniques et électriques ont progressé de 7,9 %, notamment en raison des centres de données. Les paiements d’intérêts plus élevés sur les obligations canadiennes détenues à l’étranger ont porté le déficit des revenus de placement à 1,8 G$. En parallèle, l’investissement direct étranger au Canada a atteint 33,7 G$, dont 20,7 G$ dans l’énergie et les mines, et les investissements directs ont produit une entrée nette de 2,1 G$.",
-      "impact": "Ma lecture : deux surplus consécutifs soutiennent la position extérieure du Canada, mais la qualité du troisième trimestre est moins forte que le chiffre principal. Les coûts de financement versés aux détenteurs étrangers et le déficit des services absorbent une partie du surplus des ressources. Les entrées directes dans l’énergie et les mines peuvent financer de nouvelles capacités et ont accompagné le rebond du TSX, mais elles restent sensibles aux prix des matières premières. Une progression des exportations hors énergie et des revenus de services rendrait le surplus plus durable; une baisse du pétrole ou une nouvelle hausse des paiements d’intérêts pourrait peser sur le dollar canadien, qui valait environ 1,4245 $ CA par dollar américain à la clôture du 27 novembre.",
-      "source_label": "Statistique Canada",
-      "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
-      "published_date": "2026-11-27"
+      "topic": "Canada",
+      "title": "Le PIB du troisième trimestre doit départager croissance molle et nouvelle hausse de la Banque du Canada",
+      "summary": "Statistique Canada publiera lundi le PIB réel du troisième trimestre et le PIB mensuel de septembre. Son estimation avancée indiquait une contraction de 0,1 % en septembre et une progression de 0,3 % du PIB par industrie sur l’ensemble du trimestre; la mesure trimestrielle par les dépenses peut toutefois diverger. Des économistes interrogés par Reuters s’attendent à un ralentissement après la croissance annualisée de 3,3 % du deuxième trimestre. Avant la publication, les swaps attribuaient environ 80 % de probabilité à une hausse de la Banque du Canada en décembre, même si l’inflation tronquée à 1,8 % et trois baisses mensuelles consécutives de l’emploi nourrissent le doute.",
+      "impact": "Ma lecture: une croissance faible accompagnée d’une demande intérieure molle réduirait la nécessité d’une hausse en décembre et pourrait peser sur le dollar canadien, mais un chiffre faible causé surtout par les stocks ou le commerce serait moins décisif. À l’inverse, une demande intérieure résiliente, combinée au risque de transmission du pétrole aux prix, conforterait la Banque dans son resserrement. La composition du PIB, les révisions et les données d’emploi de vendredi comptent donc davantage qu’un seul taux annualisé; une forte révision des trimestres précédents invaliderait une lecture fondée uniquement sur le troisième trimestre.",
+      "source_label": "Reuters via MarketScreener",
+      "source_url": "https://www.marketscreener.com/news/canadian-dollar-edges-lower-as-investors-await-key-gdp-data-ce7851d9d889f623",
+      "published_date": "2026-11-26"
     }
   ],
   "fred_watch": [
     {
       "series_id": "DGS10",
-      "title": "Le dix ans américain remonte à 4,94 %",
-      "explanation": "Au 27 novembre, le rendement nominal à dix ans atteint 4,94 %, contre 4,85 % le 25 novembre. La hausse de neuf points de base accompagne le retour vers les actions, mais elle maintient un coût du capital élevé et limite l’expansion des multiples.",
+      "title": "Le 10 ans américain remonte à 4,94 %",
+      "explanation": "Au 27 novembre, le rendement nominal à 10 ans gagne 0,09 point et atteint 4,94 %. Ce niveau resserre les conditions financières et exige davantage de croissance bénéficiaire pour justifier les multiples élevés; il peut refléter à la fois l’inflation, la croissance et la prime de terme.",
       "observation_date": "2026-11-27",
       "source_url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
       "series_id": "DFII10",
-      "title": "Le taux réel à dix ans atteint 2,79 %",
-      "explanation": "Au 27 novembre, le rendement réel des TIPS à dix ans monte à 2,79 %, contre 2,73 % le 25 novembre. Ce niveau augmente le taux d’actualisation réel appliqué aux bénéfices futurs, particulièrement pour les actions de croissance.",
+      "title": "Le taux réel à 10 ans atteint 2,79 %",
+      "explanation": "Au 27 novembre, le rendement réel des TIPS à 10 ans progresse de 0,06 point à 2,79 %. C’est une pression directe sur l’actualisation des flux futurs, particulièrement pour la technologie et les actifs de longue durée; un repli durable demanderait une détente de la croissance ou du ton de la Fed.",
       "observation_date": "2026-11-27",
       "source_url": "https://fred.stlouisfed.org/series/DFII10"
     },
     {
       "series_id": "BAMLH0A0HYM2",
-      "title": "Le crédit à haut rendement reste écarté à 3,77 %",
-      "explanation": "Au 26 novembre, l’écart ajusté pour les options des obligations américaines à haut rendement est stable à 3,77 %. Il demeure plus exigeant qu’avant la correction et indique que le rebond boursier n’a pas encore effacé la prudence des prêteurs.",
+      "title": "Le crédit à haut rendement demeure sélectif à 3,77 %",
+      "explanation": "Au 26 novembre, l’écart ajusté pour options du haut rendement américain est de 3,77 %, inchangé sur la dernière observation. Il ne signale pas une rupture du financement, mais reste assez élevé pour distinguer les bilans solides des emprunteurs dépendants du refinancement.",
       "observation_date": "2026-11-26",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     {
-      "series_id": "ICSA",
-      "title": "Les demandes initiales reculent à 189 000",
-      "explanation": "Pour la semaine terminée le 21 novembre, les demandes initiales d’assurance-chômage baissent de 13 000 à 189 000. Le signal reste compatible avec peu de licenciements; une semaine isolée doit toutefois être confirmée par la moyenne mobile et le rapport d’emploi de novembre.",
-      "observation_date": "2026-11-21",
-      "source_url": "https://fred.stlouisfed.org/series/ICSA"
+      "series_id": "VIXCLS",
+      "title": "La volatilité reste élevée malgré le rebond",
+      "explanation": "Au 26 novembre, le VIX recule de 1,49 point à 26,80. La protection coûte moins cher qu’au pic récent, mais son niveau reste supérieur à une zone calme; le rebond des actions n’a donc pas éliminé le risque lié aux taux, à l’IA et au pétrole.",
+      "observation_date": "2026-11-26",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-11-28",
-    "source_generated_at": "2026-11-28T10:11:17.417227Z",
-    "intro": "Bonjour. Voici le briefing SAVY du samedi 28 novembre, préparé à cinq heures à Montréal après les clôtures de vendredi. Le rebond des actions est maintenant confirmé en clôture, mais les taux réels, le commerce et l’énergie montrent pourquoi le risque n’a pas disparu.",
+    "edition_date": "2026-11-29",
+    "source_generated_at": "2026-11-29T10:01:03.905773Z",
+    "intro": "Bonjour. Voici les nouvelles qui comptent pour ce dimanche 29 novembre, préparées vers cinq heures à Montréal. Les marchés sont fermés et les dernières clôtures complètes datent de vendredi. Trois événements restent à venir: la décision de l’OPEP plus aujourd’hui, le produit intérieur brut canadien lundi et l’emploi américain vendredi. Je les présente donc comme des scénarios, pas comme des résultats déjà connus.",
     "stories": [
       {
-        "title": "Le rebond efface la semaine de panique, mais pas la correction technologique",
-        "text": "On commence avec le rebond des marchés. Vendredi, dans une séance écourtée après l’Action de grâce américaine, le S&P 500 a gagné un virgule six pour cent et le Nasdaq un peu plus de deux virgule trois pour cent. Sur la semaine, le Nasdaq reprend près de six virgule sept pour cent. Les semi-conducteurs ont mené le mouvement après une liquidation très rapide des positions liées à l’intelligence artificielle. C’est un vrai soulagement, mais il faut garder la perspective : novembre demeure l’un des pires mois depuis 2008 pour les grands indices américains. Et le coût du capital n’a pas baissé. Le rendement des obligations américaines à dix ans termine à quatre virgule quatre-vingt-quatorze pour cent, tandis que le taux réel approche deux virgule huit pour cent. Ma lecture, c’est que le risque de ventes forcées diminue, mais que le test fondamental reste entier. Les entreprises doivent maintenant montrer que les dépenses massives en centres de données deviennent des revenus et des flux de trésorerie. Si le crédit se détend et que les contrats restent fermes, le rebond peut durer. Si les taux remontent encore ou que les bénéfices sont révisés à la baisse, la volatilité risque de revenir."
+        "title": "L’OPEP+ s’oriente vers un statu quo malgré le risque physique sur le pétrole",
+        "text": "On commence avec le pétrole. Avant sa réunion de dimanche, l’OPEP plus s’oriente vers un maintien de ses objectifs de production au premier trimestre de deux mille vingt-sept. C’est un accord de principe rapporté par Reuters; la décision officielle n’est pas encore publiée. Le groupe fait face à deux réalités opposées. D’un côté, la guerre avec l’Iran et les attaques contre les infrastructures et les navires limitent les exportations réellement disponibles. De l’autre, une reprise des flux et la croissance de l’offre américaine pourraient créer un surplus l’an prochain. Les désaccords internes restent importants, surtout sur la capacité reconnue à l’Irak et au Kazakhstan. Vendredi, le Brent a terminé à quatre-vingt-quinze dollars et quarante-quatre cents, environ trois pour cent plus haut sur la semaine. Ma lecture: les flux physiques par le détroit d’Ormuz compteront plus que les quotas annoncés. Le statu quo soutient les producteurs à court terme, mais une normalisation rapide des exportations ramènerait le risque de surplus et ferait pression sur le prix. Une réduction surprise ou une nouvelle interruption majeure changerait ce scénario."
       },
       {
-        "title": "Le déficit commercial américain bondit à 149,5 G$ sous l’effet des importations liées à l’IA",
-        "text": "Le deuxième sujet donne justement une mesure de l’ampleur des investissements. Le déficit américain du commerce de biens a atteint près de cent cinquante milliards de dollars en octobre, beaucoup plus que prévu. Les importations ont bondi à un record. Les biens d’équipement progressent particulièrement vite, en grande partie pour construire l’infrastructure d’intelligence artificielle. Cela confirme que les entreprises investissent encore fortement. Mais une bonne partie de la valeur vient de l’étranger. En comptabilité nationale, les importations retirent de la croissance américaine, même lorsque les machines servent à augmenter la capacité future. Ma lecture : le cycle reste positif pour les fournisseurs mondiaux de puces, de serveurs et d’équipement électrique, mais il contribue moins au produit intérieur brut que les montants dépensés pourraient le laisser croire. Les nouveaux tarifs peuvent aussi augmenter les coûts ou déplacer les fournisseurs sans réduire rapidement le déficit. La prochaine preuve utile sera la conversion de ces équipements en production et en revenus, pas seulement la croissance des commandes."
+        "title": "L’emploi américain devient le prochain test du rebond et de la hausse de la Fed",
+        "text": "Le deuxième sujet est le test de l’emploi américain. Le rapport de novembre sort vendredi matin. Le consensus prévoit quatre-vingt-dix mille emplois, contre cent soixante-cinq mille en octobre, avec un chômage stable à quatre virgule un pour cent. La Réserve fédérale devrait augmenter son taux d’un quart de point les huit et neuf décembre. Le rapport dira surtout si elle doit rester plus agressive en deux mille vingt-sept. Ce test arrive après des mouvements violents. Le S et P cinq cents est encore environ sept pour cent sous son sommet d’octobre, et le Nasdaq environ treize pour cent plus bas, malgré le rebond lié au retour de Jensen Huang chez Nvidia. Ma lecture: un rapport très fort, surtout avec des salaires fermes, pousserait les rendements à la hausse et pèserait sur les valorisations technologiques. Un rapport modérément faible pourrait aider les obligations et les actions de croissance. Mais une faiblesse trop large ferait craindre les profits. Il faudra donc lire ensemble les emplois, les salaires et la participation."
       },
       {
-        "title": "Le Brent gagne 3 % sur la semaine avant une réunion de l’OPEP+ dominée par le risque d’Ormuz",
-        "text": "Troisième dossier : l’énergie. Le Brent termine vendredi autour de quatre-vingt-quinze dollars le baril. Il recule sur la séance, mais gagne environ trois pour cent sur la semaine. Les attaques contre des navires dans le détroit d’Ormuz et contre des installations saoudiennes ramènent le risque physique au premier plan. Une partie de la raffinerie de Jazan a temporairement interrompu ses opérations après une frappe. L’Organisation des pays exportateurs de pétrole et ses partenaires se réunissent dimanche. Le scénario attendu est un maintien des quotas du premier trimestre, mais l’Irak veut relever son plafond et le vrai enjeu demeure la quantité de pétrole qui peut effectivement sortir de la région. Ma lecture : l’offre mondiale semble encore suffisante, mais elle dépend de quelques routes et installations critiques. Pour les producteurs canadiens, le niveau actuel soutient les flux de trésorerie. Pour les consommateurs et les transporteurs, une nouvelle interruption ferait remonter l’inflation. Une réouverture durable d’Ormuz ferait baisser la prime; de nouveaux dommages pourraient au contraire pousser le Brent au-dessus de cent dollars."
-      },
-      {
-        "title": "Le surplus courant canadien recule à 4,5 G$ malgré des entrées d’investissement direct",
-        "text": "Enfin, le Canada conserve un surplus de son compte courant, mais celui-ci diminue. Il passe de six virgule un à quatre virgule cinq milliards de dollars au troisième trimestre. Le surplus du commerce des biens reste solide. Par contre, les déficits des services et des revenus de placement se creusent. Le Canada verse davantage d’intérêts aux détenteurs étrangers d’obligations, ce qui montre le coût concret des rendements plus élevés. En même temps, les investissements directs étrangers atteignent près de trente-quatre milliards, avec une forte concentration dans l’énergie et les mines. Les importations d’équipements électroniques montent aussi avec les centres de données. Ma lecture : la position extérieure reste favorable, mais elle dépend encore beaucoup des ressources et du financement. Des exportations hors énergie et des revenus de services plus forts rendraient le surplus plus durable. Une baisse du pétrole ou une nouvelle hausse des paiements d’intérêts pourrait peser sur le dollar canadien, qui termine vendredi autour de un dollar quarante-deux cents canadiens pour un dollar américain."
+        "title": "Le PIB du troisième trimestre doit départager croissance molle et nouvelle hausse de la Banque du Canada",
+        "text": "Au Canada, le produit intérieur brut du troisième trimestre sera publié lundi. L’estimation avancée indiquait une baisse de zéro virgule un pour cent en septembre et une croissance de zéro virgule trois pour cent du PIB par industrie sur le trimestre. La mesure officielle par les dépenses peut être différente. Des économistes s’attendent à un ralentissement après la croissance annualisée de trois virgule trois pour cent du deuxième trimestre. Avant la publication, les swaps donnaient environ quatre chances sur cinq à une hausse de taux en décembre. Ce prix de marché est toutefois contesté par une inflation tronquée à un virgule huit pour cent et trois reculs mensuels de l’emploi. Ma lecture: une demande intérieure faible réduirait la nécessité de relever le taux et pourrait peser sur le dollar canadien. Une demande solide, combinée au risque que l’énergie se transmette aux prix, appuierait une hausse. La composition, les révisions et l’emploi de vendredi seront plus utiles qu’un seul chiffre annualisé."
       }
     ],
-    "watch": "Dans les graphiques, le dix ans américain remonte à quatre virgule quatre-vingt-quatorze pour cent au 27 novembre et le taux réel à dix ans atteint deux virgule soixante-dix-neuf pour cent. L’écart du crédit à haut rendement reste à trois virgule soixante-dix-sept pour cent au 26 novembre. Enfin, les demandes initiales d’assurance-chômage reculent à cent quatre-vingt-neuf mille pour la semaine terminée le 21 novembre. Ensemble, ces données décrivent une économie encore ferme, avec un financement coûteux et un crédit qui reste prudent.",
-    "outro": "C’est tout pour cette édition de fin de semaine. La réunion de l’OPEP+ dimanche et le rapport d’emploi américain de vendredi prochain seront les prochains tests. Les sources et les graphiques datés sont disponibles dans le briefing écrit."
+    "watch": "Du côté des graphiques, le taux nominal américain à dix ans est monté à quatre virgule quatre-vingt-quatorze pour cent le 27 novembre. Le taux réel à dix ans atteint deux virgule soixante-dix-neuf pour cent. Ces deux niveaux augmentent le taux d’actualisation des bénéfices futurs. L’écart du crédit à haut rendement reste à trois virgule soixante-dix-sept pour cent au 26 novembre: le financement demeure ouvert, mais sélectif. Enfin, le VIX a baissé à vingt-six virgule huit, ce qui indique moins de tension qu’au pic récent, tout en restant loin d’un marché calme.",
+    "outro": "C’est tout pour ce dimanche. La prochaine vérification importante sera la décision officielle de l’OPEP plus, puis le PIB canadien lundi matin. Les sources et les graphiques datés se trouvent dans le briefing écrit."
   }
 }
