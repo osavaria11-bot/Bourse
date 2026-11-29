@@ -2,11 +2,11 @@
   "schema_version": 1,
   "kind": "polymarket_events",
   "provider": "polymarket",
-  "generated_at": "2026-11-28T19:16:23.545681Z",
+  "generated_at": "2026-11-29T19:41:26.052360Z",
   "groups": {
     "finance": {
       "fetch_status": "fresh",
-      "fetched_at": "2026-11-28T19:16:23.545681Z",
+      "fetched_at": "2026-11-29T19:41:26.052360Z",
       "ranking": "volume",
       "events": [
         {
@@ -14,8 +14,8 @@
           "slug": "fed-decision-in-december-20260729232808632",
           "title": "Fed Decision in December?",
           "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
-          "volume": 69329998.49857399,
-          "volume_24h": 2594003.050208,
+          "volume": 70622461.030771,
+          "volume_24h": 1209540.862605,
           "ends_at": "2026-12-10T04:59:00Z",
           "outcomes": [
             {
@@ -37,13 +37,13 @@
           "slug": "how-many-fed-rate-cuts-in-2026",
           "title": "How many Fed rate cuts in 2026?",
           "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
-          "volume": 56565822.258935995,
-          "volume_24h": 26924.22983,
+          "volume": 56587182.628159,
+          "volume_24h": 21374.889223000002,
           "ends_at": "2027-01-01T04:59:00Z",
           "outcomes": [
             {
               "label": "0 (0 bps)",
-              "probability": 0.989,
+              "probability": 0.988,
               "market_id": "616902",
               "ends_at": "2027-01-01T04:59:00Z"
             },
@@ -60,8 +60,8 @@
           "slug": "which-companies-will-be-acquired-before-2027",
           "title": "Which companies will be acquired before 2027?",
           "url": "https://polymarket.com/event/which-companies-will-be-acquired-before-2027",
-          "volume": 18454869.530381,
-          "volume_24h": 176.11,
+          "volume": 18456488.251321,
+          "volume_24h": 1618.7209400000002,
           "ends_at": "2027-01-01T04:59:00Z",
           "outcomes": [
             {
@@ -82,7 +82,7 @@
     },
     "popular": {
       "fetch_status": "fresh",
-      "fetched_at": "2026-11-28T19:16:23.545681Z",
+      "fetched_at": "2026-11-29T19:41:26.052360Z",
       "ranking": "volume24hr",
       "events": [
         {
@@ -90,20 +90,43 @@
           "slug": "next-prime-minister-of-spain-20260625005215443",
           "title": "Next Prime Minister of Spain?",
           "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443",
-          "volume": 7458814.622921,
-          "volume_24h": 1229244.2834370001,
+          "volume": 9612028.258918,
+          "volume_24h": 2223193.94038,
           "ends_at": "2026-11-30T04:59:00Z",
           "outcomes": [
             {
               "label": "Alberto Núñez Feijóo",
-              "probability": 0.875,
+              "probability": 0.845,
               "market_id": "2695686",
               "ends_at": "2026-11-30T04:59:00Z"
             },
             {
               "label": "Pedro Sánchez",
-              "probability": 0.1265,
+              "probability": 0.1455,
               "market_id": "2695678",
+              "ends_at": "2026-11-30T04:59:00Z"
+            }
+          ]
+        },
+        {
+          "id": "1138701",
+          "slug": "spain-general-election-winner",
+          "title": "Spain General Election Winner",
+          "url": "https://polymarket.com/event/spain-general-election-winner",
+          "volume": 2945657.039589,
+          "volume_24h": 1151728.58806,
+          "ends_at": "2026-11-30T04:59:00Z",
+          "outcomes": [
+            {
+              "label": "PP",
+              "probability": 0.765,
+              "market_id": "5336561",
+              "ends_at": "2026-11-30T04:59:00Z"
+            },
+            {
+              "label": "PSOE",
+              "probability": 0.225,
+              "market_id": "5336560",
               "ends_at": "2026-11-30T04:59:00Z"
             }
           ]
@@ -113,90 +136,67 @@
           "slug": "next-french-presidential-election",
           "title": "Next French Presidential Election",
           "url": "https://polymarket.com/event/next-french-presidential-election",
-          "volume": 187134140.34770802,
-          "volume_24h": 1095520.301505,
+          "volume": 188055121.22914502,
+          "volume_24h": 922356.829322,
           "ends_at": "2027-04-19T03:59:00Z",
           "outcomes": [
             {
               "label": "Marine Le Pen",
-              "probability": 0.4415,
+              "probability": 0.444,
               "market_id": "679018",
               "ends_at": "2027-04-19T03:59:00Z"
             },
             {
               "label": "David Lisnard",
-              "probability": 0.2595,
+              "probability": 0.2185,
               "market_id": "679022",
               "ends_at": "2027-04-19T03:59:00Z"
             }
           ]
         },
         {
-          "id": "31552",
-          "slug": "presidential-election-winner-2028",
-          "title": "Presidential Election Winner 2028",
-          "url": "https://polymarket.com/event/presidential-election-winner-2028",
-          "volume": 747748440.2643051,
-          "volume_24h": 450065.2923449999,
-          "ends_at": "2028-11-08T04:59:00Z",
+          "id": "1435244",
+          "slug": "elon-musk-of-tweets-november-24-december-1-2026",
+          "title": "Elon Musk # tweets November 24 - December 1, 2026?",
+          "url": "https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026",
+          "volume": 1503188.25762,
+          "volume_24h": 539701.223561,
+          "ends_at": "2026-12-01T17:00:00Z",
           "outcomes": [
             {
-              "label": "Jon Ossoff",
-              "probability": 0.1595,
-              "market_id": "561261",
-              "ends_at": "2028-11-08T04:59:00Z"
+              "label": "320-339",
+              "probability": 0.265,
+              "market_id": "7217540",
+              "ends_at": "2026-12-01T17:00:00Z"
             },
             {
-              "label": "Alexandria Ocasio-Cortez",
-              "probability": 0.1065,
-              "market_id": "561231",
-              "ends_at": "2028-11-08T04:59:00Z"
+              "label": "300-319",
+              "probability": 0.2475,
+              "market_id": "7217539",
+              "ends_at": "2026-12-01T17:00:00Z"
             }
           ]
         },
         {
-          "id": "1138701",
-          "slug": "spain-general-election-winner",
-          "title": "Spain General Election Winner",
-          "url": "https://polymarket.com/event/spain-general-election-winner",
-          "volume": 1756746.015609,
-          "volume_24h": 439418.49442299997,
-          "ends_at": "2026-11-30T04:59:00Z",
+          "id": "166435",
+          "slug": "next-prime-minister-of-sweden",
+          "title": "Next Prime Minister of Sweden",
+          "url": "https://polymarket.com/event/next-prime-minister-of-sweden",
+          "volume": 14451212.074140001,
+          "volume_24h": 370116.65937500005,
+          "ends_at": "2027-07-01T03:59:00Z",
           "outcomes": [
             {
-              "label": "PP",
-              "probability": 0.735,
-              "market_id": "5336561",
-              "ends_at": "2026-11-30T04:59:00Z"
+              "label": "Ulf Kristersson",
+              "probability": 0.9775,
+              "market_id": "1193093",
+              "ends_at": "2027-07-01T03:59:00Z"
             },
             {
-              "label": "PSOE",
-              "probability": 0.275,
-              "market_id": "5336560",
-              "ends_at": "2026-11-30T04:59:00Z"
-            }
-          ]
-        },
-        {
-          "id": "96786",
-          "slug": "2026-taiwanese-local-elections-party-winner",
-          "title": "2026 Taiwanese Local Elections: Party Winner",
-          "url": "https://polymarket.com/event/2026-taiwanese-local-elections-party-winner",
-          "volume": 1301171.6955840003,
-          "volume_24h": 381217.791821,
-          "ends_at": "2026-11-29T04:59:00Z",
-          "outcomes": [
-            {
-              "label": "Kuomintang (KMT)",
-              "probability": 0.9855,
-              "market_id": "814612",
-              "ends_at": "2026-11-29T04:59:00Z"
-            },
-            {
-              "label": "Democratic Progressive Party (DPP)",
-              "probability": 0.006,
-              "market_id": "814613",
-              "ends_at": "2026-11-29T04:59:00Z"
+              "label": "Magdalena Andersson",
+              "probability": 0.014,
+              "market_id": "1193094",
+              "ends_at": "2027-07-01T03:59:00Z"
             }
           ]
         }
@@ -204,52 +204,52 @@
     },
     "trending": {
       "fetch_status": "fresh",
-      "fetched_at": "2026-11-28T19:16:23.545681Z",
+      "fetched_at": "2026-11-29T19:41:26.052360Z",
       "ranking": "volume24hr",
       "events": [
         {
-          "id": "214405",
-          "slug": "predictfun-fdv-above-one-day-after-launch",
-          "title": "Predict.fun FDV above ___ one day after launch?",
-          "url": "https://polymarket.com/event/predictfun-fdv-above-one-day-after-launch",
-          "volume": 10820107.201183,
-          "volume_24h": 594531.822365,
-          "ends_at": "2028-01-01T05:00:00Z",
+          "id": "1348810",
+          "slug": "nfl-ten-jax-2026-11-29",
+          "title": "Titans vs. Jaguars",
+          "url": "https://polymarket.com/event/nfl-ten-jax-2026-11-29",
+          "volume": 965801.7762,
+          "volume_24h": 933319.5688220001,
+          "ends_at": "2026-11-29T21:05:00Z",
           "outcomes": [
             {
-              "label": "$50M",
-              "probability": 0.9325,
-              "market_id": "1393316",
-              "ends_at": "2028-01-01T05:00:00Z"
+              "label": "Both Teams to Score Points - 1Q",
+              "probability": 0.9995,
+              "market_id": "7058592",
+              "ends_at": "2026-11-29T21:05:00Z"
             },
             {
-              "label": "$100M",
-              "probability": 0.9225,
-              "market_id": "1393317",
-              "ends_at": "2028-01-01T05:00:00Z"
+              "label": "Both Teams to Score Points - 2Q",
+              "probability": 0.9995,
+              "market_id": "7058593",
+              "ends_at": "2026-11-29T21:05:00Z"
             }
           ]
         },
         {
-          "id": "1292829",
-          "slug": "what-price-will-bitcoin-hit-in-november-2026",
-          "title": "What price will Bitcoin hit in November?",
-          "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-november-2026",
-          "volume": 18914276.607088,
-          "volume_24h": 511045.62055600004,
-          "ends_at": "2026-12-01T05:00:00Z",
+          "id": "1476865",
+          "slug": "what-price-will-bitcoin-hit-on-november-29-2026",
+          "title": "What price will Bitcoin hit on November 29?",
+          "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-on-november-29-2026",
+          "volume": 755596.343155,
+          "volume_24h": 770547.59925,
+          "ends_at": "2026-11-30T05:00:00Z",
           "outcomes": [
             {
-              "label": "↑ 60,000",
-              "probability": 0.76,
-              "market_id": "7425669",
-              "ends_at": "2026-12-01T05:00:00Z"
+              "label": "↑ 62,000",
+              "probability": 0.1235,
+              "market_id": "7441288",
+              "ends_at": "2026-11-30T05:00:00Z"
             },
             {
-              "label": "↓ 57,500",
-              "probability": 0.415,
-              "market_id": "7350617",
-              "ends_at": "2026-12-01T05:00:00Z"
+              "label": "↓ 58,000",
+              "probability": 0.065,
+              "market_id": "7441292",
+              "ends_at": "2026-11-30T05:00:00Z"
             }
           ]
         }
