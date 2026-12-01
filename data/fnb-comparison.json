@@ -4,8 +4,8 @@
   "currency": "CAD",
   "capital": 10000.0,
   "inception": "2026-10-19",
-  "as_of": "2026-11-27",
-  "updated_at": "2026-11-27T16:36:01-05:00",
+  "as_of": "2026-11-30",
+  "updated_at": "2026-12-01T05:02:57-05:00",
   "benchmarks": [
     "FEQT",
     "VEQT",
@@ -157,6 +157,10 @@
         {
           "date": "2026-11-27",
           "value": 9632.047583971422
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9716.351830299896
         }
       ],
       "initial_positions": [
@@ -342,6 +346,10 @@
         {
           "date": "2026-11-27",
           "value": 9940.932371545483
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9975.195944150046
         }
       ],
       "initial_positions": [
@@ -540,6 +548,10 @@
         {
           "date": "2026-11-27",
           "value": 10063.130819705126
+        },
+        {
+          "date": "2026-11-30",
+          "value": 10060.764528795613
         }
       ],
       "initial_positions": [
@@ -734,6 +746,10 @@
         {
           "date": "2026-11-27",
           "value": 9908.858898531964
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9932.363728854569
         }
       ],
       "initial_positions": [
@@ -949,6 +965,10 @@
         {
           "date": "2026-11-27",
           "value": 9787.122436533504
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9833.50754487218
         }
       ],
       "initial_positions": [
@@ -1163,6 +1183,10 @@
         {
           "date": "2026-11-27",
           "value": 9753.883879287927
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9781.988836244413
         }
       ],
       "initial_positions": [
@@ -1370,6 +1394,10 @@
         {
           "date": "2026-11-27",
           "value": 9713.916908611027
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9746.458151458239
         }
       ],
       "initial_positions": [
@@ -1575,6 +1603,10 @@
         {
           "date": "2026-11-27",
           "value": 9514.849488556192
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9596.744490655066
         }
       ],
       "initial_positions": [
@@ -1766,6 +1798,10 @@
         {
           "date": "2026-11-27",
           "value": 9403.460776090385
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9502.115603524106
         }
       ],
       "initial_positions": [
@@ -1956,6 +1992,10 @@
         {
           "date": "2026-11-27",
           "value": 9693.13340699962
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9739.343745189335
         }
       ],
       "initial_positions": [
@@ -2139,6 +2179,10 @@
         {
           "date": "2026-11-27",
           "value": 9706.33503374997
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9758.898829543712
         }
       ],
       "initial_positions": [
@@ -2318,6 +2362,10 @@
         {
           "date": "2026-11-27",
           "value": 9681.794431994662
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9760.041693029103
         }
       ],
       "initial_positions": [
@@ -2469,6 +2517,10 @@
         {
           "date": "2026-11-27",
           "value": 9671.945287822542
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9725.274606723398
         }
       ],
       "initial_positions": [
@@ -2620,6 +2672,10 @@
         {
           "date": "2026-11-27",
           "value": 9765.872049372692
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9808.057403429462
         }
       ],
       "initial_positions": [
@@ -2771,6 +2827,10 @@
         {
           "date": "2026-11-27",
           "value": 9865.242163915778
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9898.296082568939
         }
       ],
       "initial_positions": [
@@ -2929,6 +2989,10 @@
         {
           "date": "2026-11-27",
           "value": 9996.096052997289
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9992.926926025348
         }
       ],
       "initial_positions": [
@@ -3135,6 +3199,10 @@
         {
           "date": "2026-11-27",
           "value": 9705.319117246197
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9776.149349756794
         }
       ],
       "initial_positions": [
@@ -3338,6 +3406,10 @@
         {
           "date": "2026-11-27",
           "value": 9685.371455410372
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9747.264692996421
         }
       ],
       "initial_positions": [
@@ -3569,6 +3641,10 @@
         {
           "date": "2026-11-27",
           "value": 9672.073014186488
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9728.008255156174
         }
       ],
       "initial_positions": [
@@ -3795,6 +3871,10 @@
         {
           "date": "2026-11-27",
           "value": 9555.971974983146
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9633.283749283186
         }
       ],
       "initial_positions": [
@@ -3988,6 +4068,10 @@
         {
           "date": "2026-11-27",
           "value": 9555.168069885769
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9631.476514874383
         }
       ],
       "initial_positions": [
@@ -4195,6 +4279,10 @@
         {
           "date": "2026-11-27",
           "value": 9512.357842756552
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9599.274712200728
         }
       ],
       "initial_positions": [
@@ -4395,6 +4483,10 @@
         {
           "date": "2026-11-27",
           "value": 9630.130123782468
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9672.727114194398
         }
       ],
       "initial_positions": [
@@ -4553,6 +4645,10 @@
         {
           "date": "2026-11-27",
           "value": 9538.045283507987
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9614.993470379033
         }
       ],
       "initial_positions": [
@@ -4761,6 +4857,10 @@
         {
           "date": "2026-11-27",
           "value": 9653.83308822902
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9698.092407621682
         }
       ],
       "initial_positions": [
@@ -4978,6 +5078,10 @@
         {
           "date": "2026-11-27",
           "value": 9621.829826730485
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9696.848217737866
         }
       ],
       "initial_positions": [
@@ -5205,6 +5309,10 @@
         {
           "date": "2026-11-27",
           "value": 9749.41889745736
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9804.872897025729
         }
       ],
       "initial_positions": [
@@ -5407,6 +5515,10 @@
         {
           "date": "2026-11-27",
           "value": 9228.598419389222
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9372.42362169482
         }
       ],
       "initial_positions": [
@@ -5630,6 +5742,10 @@
         {
           "date": "2026-11-27",
           "value": 9184.330225808668
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9348.112421812995
         }
       ],
       "initial_positions": [
@@ -5706,7 +5822,7 @@
       ]
     }
   ],
-  "source_ledger_sha256": "31e61882399e6b9be3752e8311d8605c60be1741569143ade8db8f40f238fbc2",
+  "source_ledger_sha256": "24c10d22be36a196562bc634275c87305581d6cbf4f85ebfc52f54b41d9139e3",
   "source_registry_sha256": "aaf162ca44e1258d08415d91c63d7d92a3b4706a627c6d954346fe20a81ac10b",
   "supplemental_sha256": "9108b0216c33e90bf8b5a229a5dce790d7dcb9f5c7d910e5e4ad8e0b59f319e8",
   "price_revisions": [
@@ -6009,6 +6125,131 @@
         }
       ],
       "revised_close": 26.68,
+      "yahoo_next_close_available": true,
+      "confirmation": "Revised historical close confirmed by Yahoo and TMX; adjacent closes taken together from TMX."
+    },
+    {
+      "ticker": "FBAL",
+      "recorded_on": "2026-11-30",
+      "date": "2026-11-27",
+      "accepted_close": 15.4,
+      "next_date": "2026-11-30",
+      "next_close": 15.44,
+      "evidence": [
+        {
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/quote/FBAL.NE/history/",
+          "close": 15.489999771118164,
+          "next_close": 15.4399995803833
+        },
+        {
+          "source": "TMX Money",
+          "source_url": "https://money.tmx.com/en/quote/FBAL%3ACC",
+          "close": 15.49,
+          "next_close": 15.44
+        }
+      ],
+      "revised_close": 15.49,
+      "yahoo_next_close_available": true,
+      "confirmation": "Revised historical close confirmed by Yahoo and TMX; adjacent closes taken together from TMX."
+    },
+    {
+      "ticker": "FCMO",
+      "recorded_on": "2026-11-30",
+      "date": "2026-11-27",
+      "accepted_close": 21.5,
+      "next_date": "2026-11-30",
+      "next_close": 21.97,
+      "evidence": [
+        {
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/quote/FCMO.NE/history/",
+          "close": 22.030000686645508,
+          "next_close": 21.969999313354492
+        },
+        {
+          "source": "TMX Money",
+          "source_url": "https://money.tmx.com/en/quote/FCMO%3ACC",
+          "close": 22.03,
+          "next_close": 21.97
+        }
+      ],
+      "revised_close": 22.03,
+      "yahoo_next_close_available": true,
+      "confirmation": "Revised historical close confirmed by Yahoo and TMX; adjacent closes taken together from TMX."
+    },
+    {
+      "ticker": "FCUL",
+      "recorded_on": "2026-11-30",
+      "date": "2026-11-27",
+      "accepted_close": 60.23,
+      "next_date": "2026-11-30",
+      "next_close": 59.91,
+      "evidence": [
+        {
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/quote/FCUL.NE/history/",
+          "close": 60.599998474121094,
+          "next_close": 59.90999984741211
+        },
+        {
+          "source": "TMX Money",
+          "source_url": "https://money.tmx.com/en/quote/FCUL%3ACC",
+          "close": 60.6,
+          "next_close": 59.91
+        }
+      ],
+      "revised_close": 60.6,
+      "yahoo_next_close_available": true,
+      "confirmation": "Revised historical close confirmed by Yahoo and TMX; adjacent closes taken together from TMX."
+    },
+    {
+      "ticker": "FEQT",
+      "recorded_on": "2026-11-30",
+      "date": "2026-11-27",
+      "accepted_close": 18.56,
+      "next_date": "2026-11-30",
+      "next_close": 18.71,
+      "evidence": [
+        {
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/quote/FEQT.NE/history/",
+          "close": 18.780000686645508,
+          "next_close": 18.709999084472656
+        },
+        {
+          "source": "TMX Money",
+          "source_url": "https://money.tmx.com/en/quote/FEQT%3ACC",
+          "close": 18.78,
+          "next_close": 18.71
+        }
+      ],
+      "revised_close": 18.78,
+      "yahoo_next_close_available": true,
+      "confirmation": "Revised historical close confirmed by Yahoo and TMX; adjacent closes taken together from TMX."
+    },
+    {
+      "ticker": "FGRO",
+      "recorded_on": "2026-11-30",
+      "date": "2026-11-27",
+      "accepted_close": 18.76,
+      "next_date": "2026-11-30",
+      "next_close": 18.87,
+      "evidence": [
+        {
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/quote/FGRO.NE/history/",
+          "close": 18.93000030517578,
+          "next_close": 18.8700008392334
+        },
+        {
+          "source": "TMX Money",
+          "source_url": "https://money.tmx.com/en/quote/FGRO%3ACC",
+          "close": 18.93,
+          "next_close": 18.87
+        }
+      ],
+      "revised_close": 18.93,
       "yahoo_next_close_available": true,
       "confirmation": "Revised historical close confirmed by Yahoo and TMX; adjacent closes taken together from TMX."
     }
@@ -6435,6 +6676,38 @@
       "historical_close_confirmed": false,
       "comparison_close": 30.83,
       "confirmation": "New adjacent close confirmed by Yahoo and TMX. Historical sources disagree; accepted historical value and units retained."
+    },
+    {
+      "ticker": "FINN",
+      "recorded_on": "2026-11-30",
+      "date": "2026-11-27",
+      "accepted_close": 31.32,
+      "next_date": "2026-11-30",
+      "next_close": 31.93000030517578,
+      "evidence": [
+        {
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/quote/FINN.NE/history/",
+          "close": 31.479999542236328,
+          "next_close": 31.93000030517578
+        },
+        {
+          "source": "TMX Money",
+          "source_url": "https://money.tmx.com/en/quote/FINN%3ACC",
+          "close": 31.53,
+          "next_close": 31.97
+        }
+      ],
+      "next_close_confirmation": {
+        "source": "Fidelity Investments Canada",
+        "source_url": "https://fidcaproductsapi.fidelity.ca/FidcaProductsAPI/api/fundPage/fund/EN/FINN",
+        "date": "2026-11-30",
+        "close": 31.93
+      },
+      "accepted_source": "TMX Money",
+      "historical_close_confirmed": false,
+      "comparison_close": 31.479999542236328,
+      "confirmation": "Fidelity's dated market price corroborates the new close. Historical sources disagree; accepted historical value and units retained."
     }
   ],
   "methodology": {
