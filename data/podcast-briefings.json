@@ -8,16 +8,16 @@
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
       "status": "new",
       "episode": {
-        "title": "Nvidia Tightens Security as Huang Heads to Capitol Hill",
-        "published_date": "2026-11-30",
-        "url": "https://open.spotify.com/episode/6U4ftOXyoXWI83AGyawUev",
+        "title": "Nvidia’s Huang Faces Congress",
+        "published_date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=1vRUTAwquYA",
         "source_kind": "transcript",
-        "source_url": "https://ceointerviews.ai/interview/3466106/",
+        "source_url": "https://ceointerviews.ai/interview/3485385/",
         "summary": [
-          "1:04 et 23:01 · Nvidia devant le Congrès. Ian King explique les deux volets du changement annoncé par Nvidia : un logiciel de suivi pour documenter où ses puces sont utilisées et de nouveaux responsables de la conformité qui relèvent de la haute direction. L’objectif est de pouvoir répondre avec des données à des questions simples : qui utilise le matériel, où et à quelles fins? L’annonce ne règle pas à elle seule les questions sur les exportations.",
-          "12:33 · Anthropic. Dario Amodei dit que l’entreprise a repoussé d’au moins six semaines le début de l’entraînement de son prochain modèle afin de renforcer ses mesures de sécurité. Ce n’est pas simplement un report d’annonce commerciale. Il propose aussi que Washington puisse imposer une pause au développement des systèmes les plus avancés lorsque les risques le justifient.",
-          "30:01 · Le point financier le plus révélateur. Ronan Martin explique que les énormes émissions de dette d’Amazon, d’Alphabet et de Meta ont rapproché les primes des obligations AA de celles des obligations A. Ça ne signifie pas automatiquement que les bilans des géants se détériorent : quand plusieurs emprunteurs arrivent en même temps avec de gros besoins, les investisseurs peuvent exiger plus pour absorber l’offre. Pour un portefeuille obligataire, la concentration par émetteur importe donc autant que la note moyenne.",
-          "34:24 · Nuvacore. Gerard Williams décrit un CPU destiné aux grandes plateformes infonuagiques et aux centres de données. La société a levé plus de 200 M$ US à une valorisation de 2,2 G$ US pour avancer la conception et les essais. Ce n’est pas la même proposition qu’un accélérateur Trainium : Nuvacore mise sur le processeur généraliste et son efficacité pour certains usages d’inférence. La levée finance le pari; elle ne valide pas encore la performance commerciale."
+          "1:23 · Nvidia devant le Congrès. Kailey Leinz présente les déclarations préparées de Jensen Huang pendant que l’audience à huis clos est en cours. Huang soutient que Nvidia a respecté les règles d’exportation et dit ne pas avoir communiqué de renseignements sensibles. Pour les élus, une question demeure : quel matériel s’est retrouvé en Chine, et qu’est-ce que Nvidia en savait? L’épisode montre la position du dirigeant, pas la conclusion d’une enquête.",
+          "4:15 et 30:57 · Deux angles sur la sécurité de l’IA. David Sacks répond à Dario Amodei : selon lui, une définition trop large des modèles avancés et des obligations coûteuses pourraient avantager les grandes entreprises au détriment des jeunes pousses. Irene Solaiman, de Hugging Face, apporte un autre angle en discutant de l’accès aux modèles à poids ouverts et de la façon de concilier recherche, innovation et sécurité.",
+          "20:25 et 39:11 · AWS veut aller au-delà de l’hébergement. À re:Invent, Swami Sivasubramanian et Colleen Aubrey décrivent des agents destinés aux équipes de travail et au service à la clientèle. L’idée avec Amazon Connect : utiliser le contexte d’interactions passées pour aider un agent à mieux répondre ou à anticiper un besoin. Côté entreprise, le gain éventuel vient du temps économisé ou d’un service plus efficace; une démo ne mesure pas ce gain.",
+          "Vers 39:00 · Bloomberg rapporte qu’Amazon cherche à lever 13 G$ US par obligations convertibles, pour ses besoins généraux, dont les dépenses d’investissement. À retenir : à la différence d’une obligation classique, une convertible peut donner accès aux actions si certaines conditions sont réunies. C’est un autre moyen pour un grand groupe de financer son expansion, avec une dilution possible, pas une émission d’actions immédiate."
         ]
       }
     },
