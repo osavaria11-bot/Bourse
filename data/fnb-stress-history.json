@@ -460,6 +460,14 @@
           "currency": "CAD",
           "total_return": true,
           "source_url": "https://finance.yahoo.com/quote/ZUQ.TO/history/"
+        },
+        "ZLU": {
+          "return": -0.25126618855341964,
+          "start": "2020-02-19",
+          "end": "2020-03-23",
+          "currency": "CAD",
+          "total_return": true,
+          "source_url": "https://finance.yahoo.com/quote/ZLU.TO/history/"
         }
       },
       "factor_shocks": {
@@ -863,6 +871,14 @@
           "currency": "CAD",
           "total_return": true,
           "source_url": "https://finance.yahoo.com/quote/ZUQ.TO/history/"
+        },
+        "ZLU": {
+          "return": 0.07943153037206918,
+          "start": "2021-12-31",
+          "end": "2022-12-30",
+          "currency": "CAD",
+          "total_return": true,
+          "source_url": "https://finance.yahoo.com/quote/ZLU.TO/history/"
         }
       },
       "factor_shocks": {
