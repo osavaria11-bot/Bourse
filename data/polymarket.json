@@ -2,11 +2,11 @@
   "schema_version": 1,
   "kind": "polymarket_events",
   "provider": "polymarket",
-  "generated_at": "2026-12-01T08:40:14.001931Z",
+  "generated_at": "2026-12-02T09:35:56.625126Z",
   "groups": {
     "finance": {
       "fetch_status": "fresh",
-      "fetched_at": "2026-12-01T08:40:14.001931Z",
+      "fetched_at": "2026-12-02T09:35:56.625126Z",
       "ranking": "volume",
       "events": [
         {
@@ -14,19 +14,19 @@
           "slug": "fed-decision-in-december-20260729232808632",
           "title": "Fed Decision in December?",
           "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
-          "volume": 78092892.027911,
-          "volume_24h": 5652326.310904,
+          "volume": 85177427.314105,
+          "volume_24h": 6961392.886259002,
           "ends_at": "2026-12-10T04:59:00Z",
           "outcomes": [
             {
               "label": "25 bps increase",
-              "probability": 0.9565,
+              "probability": 0.9425,
               "market_id": "3215008",
               "ends_at": "2026-12-09T23:59:00Z"
             },
             {
               "label": "50+ bps increase",
-              "probability": 0.022,
+              "probability": 0.0425,
               "market_id": "3215009",
               "ends_at": "2026-12-09T23:59:00Z"
             }
@@ -37,19 +37,19 @@
           "slug": "how-many-fed-rate-cuts-in-2026",
           "title": "How many Fed rate cuts in 2026?",
           "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
-          "volume": 56637218.231235996,
-          "volume_24h": 26068.87,
+          "volume": 56676716.622531995,
+          "volume_24h": 38595.231296,
           "ends_at": "2027-01-01T04:59:00Z",
           "outcomes": [
             {
               "label": "0 (0 bps)",
-              "probability": 0.9895,
+              "probability": 0.9905,
               "market_id": "616902",
               "ends_at": "2027-01-01T04:59:00Z"
             },
             {
               "label": "1 (25 bps)",
-              "probability": 0.0035,
+              "probability": 0.0015,
               "market_id": "616903",
               "ends_at": "2027-01-01T04:59:00Z"
             }
@@ -60,8 +60,8 @@
           "slug": "which-companies-will-be-acquired-before-2027",
           "title": "Which companies will be acquired before 2027?",
           "url": "https://polymarket.com/event/which-companies-will-be-acquired-before-2027",
-          "volume": 18458155.216428,
-          "volume_24h": 1611.595107,
+          "volume": 18459191.316576,
+          "volume_24h": 1036.100148,
           "ends_at": "2027-01-01T04:59:00Z",
           "outcomes": [
             {
@@ -82,7 +82,7 @@
     },
     "popular": {
       "fetch_status": "fresh",
-      "fetched_at": "2026-12-01T08:40:14.001931Z",
+      "fetched_at": "2026-12-02T09:35:56.625126Z",
       "ranking": "volume24hr",
       "events": [
         {
@@ -90,113 +90,113 @@
           "slug": "next-french-presidential-election",
           "title": "Next French Presidential Election",
           "url": "https://polymarket.com/event/next-french-presidential-election",
-          "volume": 189301366.516805,
-          "volume_24h": 1147349.2053699999,
+          "volume": 191425105.815073,
+          "volume_24h": 1945451.470292,
           "ends_at": "2027-04-19T03:59:00Z",
           "outcomes": [
             {
               "label": "Marine Le Pen",
-              "probability": 0.4545,
+              "probability": 0.4755,
               "market_id": "679018",
               "ends_at": "2027-04-19T03:59:00Z"
             },
             {
               "label": "David Lisnard",
-              "probability": 0.2225,
+              "probability": 0.2685,
               "market_id": "679022",
               "ends_at": "2027-04-19T03:59:00Z"
             }
           ]
         },
         {
-          "id": "1435244",
-          "slug": "elon-musk-of-tweets-november-24-december-1-2026",
-          "title": "Elon Musk # tweets November 24 - December 1, 2026?",
-          "url": "https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026",
-          "volume": 2503431.511114,
-          "volume_24h": 623454.850775,
-          "ends_at": "2026-12-01T17:00:00Z",
+          "id": "31875",
+          "slug": "republican-presidential-nominee-2028",
+          "title": "Republican Presidential Nominee 2028",
+          "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+          "volume": 746462502.569048,
+          "volume_24h": 330863.139351,
+          "ends_at": "2028-11-08T04:59:00Z",
           "outcomes": [
             {
-              "label": "300-319",
+              "label": "J.D. Vance",
+              "probability": 0.3145,
+              "market_id": "561974",
+              "ends_at": "2028-11-08T04:59:00Z"
+            },
+            {
+              "label": "Marco Rubio",
+              "probability": 0.2125,
+              "market_id": "561975",
+              "ends_at": "2028-11-08T04:59:00Z"
+            }
+          ]
+        },
+        {
+          "id": "655483",
+          "slug": "next-prime-minister-of-serbia-20260629223938642",
+          "title": "Next Prime Minister of Serbia?",
+          "url": "https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642",
+          "volume": 5673581.004821,
+          "volume_24h": 288821.82313,
+          "ends_at": "2028-07-01T03:59:00Z",
+          "outcomes": [
+            {
+              "label": "Jugoslav Gašić",
+              "probability": 0.356,
+              "market_id": "2757911",
+              "ends_at": "2028-07-01T03:59:00Z"
+            },
+            {
+              "label": "Sanja Fric",
+              "probability": 0.14,
+              "market_id": "2757915",
+              "ends_at": "2028-07-01T03:59:00Z"
+            }
+          ]
+        },
+        {
+          "id": "1473908",
+          "slug": "elon-musk-of-tweets-november-30-december-2-2026",
+          "title": "Elon Musk # tweets November 30 - December 2, 2026?",
+          "url": "https://polymarket.com/event/elon-musk-of-tweets-november-30-december-2-2026",
+          "volume": 358928.14377599995,
+          "volume_24h": 253077.74720100002,
+          "ends_at": "2026-12-02T17:00:00Z",
+          "outcomes": [
+            {
+              "label": "65-89",
               "probability": 0.585,
-              "market_id": "7217539",
-              "ends_at": "2026-12-01T17:00:00Z"
+              "market_id": "7425356",
+              "ends_at": "2026-12-02T17:00:00Z"
             },
             {
-              "label": "320-339",
-              "probability": 0.3635,
-              "market_id": "7217540",
-              "ends_at": "2026-12-01T17:00:00Z"
+              "label": "40-64",
+              "probability": 0.395,
+              "market_id": "7425352",
+              "ends_at": "2026-12-02T17:00:00Z"
             }
           ]
         },
         {
-          "id": "30829",
-          "slug": "democratic-presidential-nominee-2028",
-          "title": "Democratic Presidential Nominee 2028",
-          "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-          "volume": 1335208047.083598,
-          "volume_24h": 488098.734421,
-          "ends_at": "2028-11-08T04:59:00Z",
+          "id": "1487278",
+          "slug": "kim-jong-un-visits-china-by",
+          "title": "Kim Jong Un visits China by...?",
+          "url": "https://polymarket.com/event/kim-jong-un-visits-china-by",
+          "volume": 393088.692116,
+          "volume_24h": 232494.83011999997,
+          "ends_at": "2027-02-01T04:59:00Z",
           "outcomes": [
             {
-              "label": "Jon Ossoff",
-              "probability": 0.2395,
-              "market_id": "559661",
-              "ends_at": "2028-11-08T04:59:00Z"
+              "label": "January 31, 2027",
+              "probability": 0.105,
+              "market_id": "7492179",
+              "ends_at": "2027-02-01T04:59:00Z"
             },
             {
-              "label": "Alexandria Ocasio-Cortez",
-              "probability": 0.1705,
-              "market_id": "559653",
-              "ends_at": "2028-11-08T04:59:00Z"
-            }
-          ]
-        },
-        {
-          "id": "31552",
-          "slug": "presidential-election-winner-2028",
-          "title": "Presidential Election Winner 2028",
-          "url": "https://polymarket.com/event/presidential-election-winner-2028",
-          "volume": 748556340.59165,
-          "volume_24h": 477030.931347,
-          "ends_at": "2028-11-08T04:59:00Z",
-          "outcomes": [
-            {
-              "label": "Jon Ossoff",
-              "probability": 0.1775,
-              "market_id": "561261",
-              "ends_at": "2028-11-08T04:59:00Z"
-            },
-            {
-              "label": "Alexandria Ocasio-Cortez",
-              "probability": 0.1055,
-              "market_id": "561231",
-              "ends_at": "2028-11-08T04:59:00Z"
-            }
-          ]
-        },
-        {
-          "id": "699735",
-          "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-          "title": "US announces end of Iranian blockade by...?",
-          "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-          "volume": 56088839.762266,
-          "volume_24h": 270890.927098,
-          "ends_at": "2027-04-01T03:59:00Z",
-          "outcomes": [
-            {
-              "label": "March 31",
-              "probability": 0.425,
-              "market_id": "4906129",
-              "ends_at": "2027-04-01T03:59:00Z"
-            },
-            {
-              "label": "February 28",
-              "probability": 0.305,
-              "market_id": "7155711",
-              "ends_at": "2027-03-01T04:59:00Z"
+              "label": "December 31",
+              "probability": 0.026,
+              "market_id": "7492178",
+              "ends_at": "2027-01-01T04:59:00Z"
             }
           ]
         }
@@ -204,7 +204,7 @@
     },
     "trending": {
       "fetch_status": "fresh",
-      "fetched_at": "2026-12-01T08:40:14.001931Z",
+      "fetched_at": "2026-12-02T09:35:56.625126Z",
       "ranking": "volume24hr",
       "events": [
         {
@@ -212,44 +212,44 @@
           "slug": "what-price-will-bitcoin-hit-before-2027",
           "title": "What price will Bitcoin hit in 2026?",
           "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-          "volume": 100608285.239244,
-          "volume_24h": 2420970.466113,
+          "volume": 101461985.164059,
+          "volume_24h": 765734.195839,
           "ends_at": "2027-01-01T05:00:00Z",
           "outcomes": [
             {
               "label": "↓ 55,000",
-              "probability": 0.475,
+              "probability": 0.495,
               "market_id": "701501",
               "ends_at": "2027-01-01T05:00:00Z"
             },
             {
               "label": "↓ 50,000",
-              "probability": 0.2355,
+              "probability": 0.236,
               "market_id": "1339767",
               "ends_at": "2027-01-01T05:00:00Z"
             }
           ]
         },
         {
-          "id": "989016",
-          "slug": "uefa-europa-league-league-phase-winner",
-          "title": "UEFA Europa League: League Phase Winner",
-          "url": "https://polymarket.com/event/uefa-europa-league-league-phase-winner",
-          "volume": 960069.851539,
-          "volume_24h": 767458.455439,
-          "ends_at": "2027-02-28T23:59:00Z",
+          "id": "711714",
+          "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+          "title": "Israel x Iran ceasefire continues through...?",
+          "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+          "volume": 65099903.58756801,
+          "volume_24h": 569778.519199,
+          "ends_at": "2026-12-31T20:29:00Z",
           "outcomes": [
             {
-              "label": "Bournemouth",
-              "probability": 0.725,
-              "market_id": "4370952",
-              "ends_at": "2027-02-28T23:59:00Z"
+              "label": "December 2",
+              "probability": 0.994,
+              "market_id": "7485808",
+              "ends_at": "2026-12-03T04:59:00Z"
             },
             {
-              "label": "Juventus",
-              "probability": 0.1195,
-              "market_id": "4370933",
-              "ends_at": "2027-02-28T23:59:00Z"
+              "label": "December 3",
+              "probability": 0.977,
+              "market_id": "7485806",
+              "ends_at": "2026-12-04T04:59:00Z"
             }
           ]
         }
