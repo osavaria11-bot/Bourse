@@ -38,6 +38,42 @@ class ReturnGuards(unittest.TestCase):
         self.assertAlmostEqual(r["assets"]["cash"], .001)
         self.assertAlmostEqual(r["mer"], .0038)
 
+    def test_fidelity_digital_assets_requires_a_verified_nonzero_bitcoin_position(self):
+        old = {"name": "Cryptocurrencies", "pct": "2.5"}
+        new = {"name": "Digital Assets", "pct": "2.5",
+               "funds": [{"fundNm": "Fidelity Advantage Bitcoin ETF®", "pct": "2.5"}]}
+        self.assertEqual(sources.fidelity_wrapper_crypto([old]), .025)
+        self.assertEqual(sources.fidelity_wrapper_crypto([new]), .025)
+        for rows in ([], [old, new], [{**new, "funds": []}],
+                     [{**new, "pct": "2.0"}], [{**old, "pct": "0"}]):
+            with self.subTest(rows=rows), self.assertRaises(ValueError):
+                sources.fidelity_wrapper_crypto(rows)
+
+    def test_fciv_uses_dated_disclosed_equities_without_relabeling_signed_assets(self):
+        def alloc(values):
+            return {"CM": {"asOfDate": "2026-10-31",
+                           "allocations": {k: {"value": str(v)} for k, v in values.items()}}}
+        d = {"axisCode": "FCIV", "series": {"L": {"currency": "CAD", "merPct": "0.5%"}},
+             "allocations": {"assetAllocations": alloc({"Foreign Equities": 100.4, "Other Investments": -.4}),
+                             "countryAllocations": alloc({"Japan": 100}),
+                             "sectorAllocations": alloc({"Financials": 100})},
+             "holdings": {"holdingsByCategory": {"": {"asOfDate": "2026-12-01", "holdings": [
+                 {"name": "Equity", "netPercent": "99.19%", "marketValue": "$999"},
+                 {"name": "MSCI EAFE FUT DEC26 MFSZ6", "netPercent": "-0.03%", "marketValue": "-$3"},
+             ]}}}}
+        class Client:
+            def json(self, url):
+                return {"asOfDate": "2026-11-30", "dailyPerformanceBySeries": {"L": [1.0] * 100}} if "dailyPerformance" in url else d
+        fund = model.read(ROOT / "data/fnb-model.json")["funds"]["FCIV"]
+        obtained = sources.fidelity(Client(), "FCIV", fund, "2026-11")
+        self.assertAlmostEqual(obtained["assets"]["equity"], .9919)
+        self.assertEqual(obtained["dates"]["assets"], "2026-12-01")
+        self.assertEqual(obtained["dates"]["geography"], "2026-10-31")
+        self.assertEqual(obtained["exposure_status"]["status"], "official_holdings_based")
+        d["holdings"]["holdingsByCategory"][""]["holdings"][0]["netPercent"] = "102%"
+        with self.assertRaisesRegex(ValueError, "disclosed long equity holdings"):
+            sources.fidelity(Client(), "FCIV", fund, "2026-11")
+
     def test_total_return_levels_retain_distributions_and_splits_without_raw_price_spikes(self):
         points = [("2024-09-30", 100.), ("2024-10-15", 102.), ("2024-10-31", 103.09), ("2024-11-29", 105.)]
         r = sources.monthly_from_levels(points, "2024-11")

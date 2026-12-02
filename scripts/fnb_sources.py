@@ -192,6 +192,23 @@ def fidelity_allocation_snapshot(alloc):
     raise ValueError("Fidelity has no coherent nonnegative asset allocation snapshot")
 
 
+def fidelity_wrapper_crypto(categories):
+    # Fidelity changed the heading while retaining the underlying Bitcoin ETF.
+    rows = [c for c in categories if c["name"] in ("Cryptocurrencies", "Digital Assets")]
+    if len(rows) != 1: raise ValueError("Fidelity wrapper cryptocurrency disclosure missing or ambiguous")
+    row = rows[0]
+    if row["name"] == "Digital Assets":
+        constituents = row.get("funds") or []
+        if not constituents or any("bitcoin" not in f["fundNm"].lower() for f in constituents):
+            raise ValueError("Fidelity Digital Assets breakdown is unverified")
+        if abs(sum(number(f["pct"]) for f in constituents) - number(row["pct"])) > .051:
+            raise ValueError("Fidelity Digital Assets breakdown does not sum")
+    crypto = number(row["pct"]) / 100
+    if not math.isfinite(crypto) or not 0 < crypto <= 1:
+        raise ValueError("Fidelity wrapper cryptocurrency exposure invalid")
+    return crypto
+
+
 def fidelity(client, ticker, fund, cutoff):
     url = FID + "fund/EN/" + ticker
     d = client.json(url)
@@ -227,8 +244,7 @@ def fidelity(client, ticker, fund, cutoff):
     target = alloc.get("targetAllocations") or {}
     if ticker in ["FEQT", "FBAL", "FGRO"]:
         categories = target.get("categories") or []
-        crypto = sum(number(c["pct"]) for c in categories if c["name"] == "Cryptocurrencies") / 100
-        if not categories or not crypto: raise ValueError("Fidelity wrapper cryptocurrency disclosure missing")
+        crypto = fidelity_wrapper_crypto(categories)
         # Latest wrapper allocations separate bonds, crypto and the four equity regions.
         groups = {c["name"]: number(c["pct"]) for c in categories}
         global_equity = groups.get("Global Equities", 0)
@@ -267,6 +283,12 @@ def fidelity(client, ticker, fund, cutoff):
     out["holdings"]["data_url"] = url
     if fund.get("assets_from_positive_holdings"):
         out["dates"]["assets"] = selected[0]["asOfDate"]
+        out["exposure_status"] = {
+            "status": "official_holdings_based",
+            "latest_date": asset["asOfDate"],
+            "used_date": selected[0]["asOfDate"],
+            "reason": "Actions longues publiées; solde non attribué, ventilation signée non interprétée.",
+        }
         out["return_method"] += " Actifs : poids des positions d’actions positives détaillées au " + selected[0]["asOfDate"] + "; solde non attribué présenté avec les autres actifs. Pays et secteurs conditionnels aux actions, normalisés à partir de leurs propres relevés datés. Le résiduel signé de l’ancienne ventilation d’actifs n’est pas interprété."
     if warning:
         out["exposure_status"] = warning

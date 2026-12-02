@@ -25,7 +25,8 @@
       "max_weight": 0.35,
       "mer": 0.005,
       "quote_symbol": "FCIV.TO",
-      "provider": "fidelity"
+      "provider": "fidelity",
+      "assets_from_positive_holdings": true
     },
     "FCMO": {
       "name": "Fidelity U.S. Momentum ETF",
