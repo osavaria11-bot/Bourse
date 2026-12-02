@@ -39,7 +39,7 @@ async function main() {
     await page.waitForFunction(() => document.querySelectorAll(".weekly-report-document a").length === 2);
     await page.waitForFunction(()=>document.querySelectorAll("#researchPerformance tbody tr").length===4);
     const sleeve = page.locator('[data-simulation="rank_6_20"]');
-    assert.match(await sleeve.locator("th").textContent(), /Rangs 6 à 20/);
+    assert.deepEqual(await page.locator("#researchPerformance tbody th").allTextContents(), ["Top 5","Top 6-20","Autres","SPY"]);
     const lastSleeveValue = performance.rank_6_20.values.at(-1);
     if (lastSleeveValue === undefined) {
       assert.match(await sleeve.locator("td").first().textContent(), /9\s400,00.*départ prévu/);

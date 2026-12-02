@@ -76,8 +76,12 @@
     for (const label of ["Portefeuille", "Valeur USD", "Période", "Cumul", "Écart / SPY¹"]) {const th = el("th", "", label); th.scope = "col"; headings.append(th);}
     head.append(headings); table.append(head); const body = el("tbody");
     const percent = v => v === null ? "—" : U.formatNumber(v * 100, 2) + " %", money = v => U.formatNumber(v, 2) + " $";
-    for (const row of W.performanceRows(performance)) {
-      const tr = el("tr"), name = {top5:"A · Top 5", others:"B historique · Autres", rank_6_20:"Rangs 6 à 20", spy:"SPY"}[row.id]; tr.dataset.simulation = row.id;
+    const labels = {top5:"Top 5", rank_6_20:"Top 6-20", others:"Autres", spy:"SPY"};
+    const rows = new Map(W.performanceRows(performance).map(row => [row.id, row]));
+    for (const [id, name] of Object.entries(labels)) {
+      const row = rows.get(id);
+      if (!row) continue;
+      const tr = el("tr"); tr.dataset.simulation = id;
       const th = el("th", "", name); th.scope = "row"; tr.append(th);
       for (const value of [money(row.value) + (row.pending ? " (départ prévu)" : ""), percent(row.period), percent(row.total), row.id === "spy" || row.gap_total === null ? "—" : U.formatNumber(row.gap_total * 100, 2) + " pts"]) tr.append(el("td", "", value));
       body.append(tr);
