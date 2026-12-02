@@ -523,8 +523,26 @@ def rbc(client, ticker, fund, cutoff):
     geo, sec = [0.] * 5, [0.] * len(SECTORS)
     for row in d["portfolio"]["geographic"]: geo[geo_group(row["en"])] += row["val"]
     for name, value in d["portfolio"]["sector"].items(): sec[SECTORS.index(SECTOR_NAMES.get(name, "other"))] += value
-    positions = [[name, w / 100 * equity] for name, w in d["portfolio"]["holdings"]["allHoldings"].items() if w > 0]
+    raw_holdings = d["portfolio"]["holdings"]["allHoldings"]
+    positions = [[name, w / 100 * equity] for name, w in raw_holdings.items() if w > 0]
     dates = d["analysisDate"]
+    warning = None
+    if ticker == "RUD" and equity > 1 and bond < 0:
+        # Approved RUD exception: represent the disclosed long-equity basket
+        # on a fully invested basis. Do not infer the nature of the offset.
+        if (not all(math.isfinite(w) and w >= 0 for w in raw_holdings.values())
+                or not 1 < equity <= 1.05 or abs(equity + bond - 1) > .0001):
+            raise ValueError("RUD signed allocation or long holdings are outside the normalization guard")
+        total = math.fsum(raw_holdings.values())
+        if not 99.5 <= total <= 100.5:
+            raise ValueError("RUD relative holdings do not reconcile to approximately 100%")
+        positions = [[name, w / total] for name, w in raw_holdings.items() if w > 0]
+        warning = {"status": "normalized_long_equity_sleeve",
+            "latest_date": dates["assetMix"], "used_date": dates["holdings"],
+            "official_equity_pct": d["equityRatio"],
+            "official_fixed_income_pct": d["fixedIncomeRatio"],
+            "reason": "Panier d’actions longues ramené à 100 % pour le modèle; la ventilation signée RBC est conservée séparément. Ce n’est pas la ventilation nette de l’émetteur."}
+        equity, bond = 1., 0.
     out = result(fund, returns, geo, sec, {"equity": equity, "bond": bond, "cash": 1 - equity - bond, "crypto": 0., "gold": 0.},
         positions, {"prices": dates["performance"], "holdings": dates["holdings"], "geography": dates["geographic"],
             "sectors": dates["portfolio"], "assets": dates["assetMix"]},
@@ -532,6 +550,12 @@ def rbc(client, ticker, fund, cutoff):
     # RBC publishes MER as a fraction, unlike Fidelity's percentage string.
     out["mer"] = number(d["mer"])
     out["holdings"]["data_url"] = data_url
+    if warning:
+        out["exposure_status"] = warning
+        out["dates"]["assets"] = dates["holdings"]
+        out["holdings"]["weight_basis"] = "normalized_long_equity_sleeve"
+        out["holdings"]["source_asset_mix"] = warning
+        out["return_method"] += " " + warning["reason"]
     return out
 
 

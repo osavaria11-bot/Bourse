@@ -126,6 +126,33 @@ class ReturnGuards(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "RBC identity"):
             sources.rbc(Client(), "RUD", fund, "2026-09")
 
+    def test_rud_normalizes_only_reconciled_long_holdings_and_keeps_raw_mix(self):
+        day = "2026-10-31"
+        d = {"currency": "CAD", "ticker": "RUD", "exchange": "TSX",
+             "equityRatio": 102.9588, "fixedIncomeRatio": -2.9588, "mer": .0043,
+             "performance": {"growth10k": {"2026-07-31": {"val": 100}, "2026-08-31": {"val": 101}}},
+             "portfolio": {"geographic": [{"en": "United States", "val": 100}],
+                           "sector": {"Information Technology": 100},
+                           "holdings": {"allHoldings": {"Apple": 60.000002, "Microsoft": 40}}},
+             "analysisDate": {k: day for k in ["performance", "holdings", "geographic", "portfolio", "assetMix"]}}
+        d["analysisDate"]["holdings"] = "2026-12-01"
+        class Client:
+            def get(self, url): return "const fundData = " + json.dumps(d) + ";\n"
+        fund = {"mer": .0043, "source_url": "https://www.rbcgam.com/en/ca/products/etfs/RUD/detail", "provider": "rbc"}
+        r = sources.rbc(Client(), "RUD", fund, "2026-08")
+        self.assertEqual(r["assets"]["equity"], 1.)
+        self.assertEqual(r["assets"]["bond"], 0.)
+        self.assertAlmostEqual(sum(w for _, w in r["holdings"]["positions"]), 1.)
+        self.assertAlmostEqual(dict(r["holdings"]["positions"])["Apple"], .60)
+        self.assertEqual(r["holdings"]["weight_basis"], "normalized_long_equity_sleeve")
+        self.assertEqual(r["exposure_status"]["official_equity_pct"], 102.9588)
+        self.assertEqual(r["exposure_status"]["official_fixed_income_pct"], -2.9588)
+        self.assertEqual(r["exposure_status"]["latest_date"], day)
+        self.assertEqual(r["dates"]["assets"], "2026-12-01")
+        d["portfolio"]["holdings"]["allHoldings"]["Microsoft"] = 10
+        with self.assertRaisesRegex(ValueError, "do not reconcile"):
+            sources.rbc(Client(), "RUD", fund, "2026-08")
+
     def test_completed_month_uses_the_actual_last_canadian_trading_day(self):
         self.assertEqual(sources.last_trading_day("2024-03"), date(2024,3,28))
         self.assertEqual(sources.last_trading_day("2026-10"), date(2026,10,30))
