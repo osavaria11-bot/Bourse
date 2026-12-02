@@ -628,6 +628,29 @@
       "published_at": "2026-11-06T07:43:42-05:00",
       "method": "buy_hold_fractional_ex_date_close_v1",
       "definition_sha256": "327d11b3ca47ace63a79b9ef3a6edcbe812ec25dfb3f2fd8cf4621c830d239f0"
+    },
+    {
+      "id": "proposal-2026-12",
+      "name": "SAVY Actions · 2026-12",
+      "color": "#9ce3cb",
+      "kind": "portfolio",
+      "launch_date": "2026-12-02",
+      "capital": 10000.0,
+      "currency": "CAD",
+      "weights": {
+        "FCIV": 0.061,
+        "FINN": 0.126,
+        "RUD": 0.137,
+        "VDY": 0.271,
+        "VEE": 0.061,
+        "XMI": 0.202,
+        "ZEB": 0.02,
+        "ZUQ": 0.122
+      },
+      "definition_source": "data/fnb-history/2026-12.json",
+      "published_at": "2026-12-02T13:17:17-05:00",
+      "method": "buy_hold_fractional_ex_date_close_v1",
+      "definition_sha256": "3cfb731b00b7d601167d101fd29e145256200915dcc6a6b90bd2af8551c351f3"
     }
   ]
 }

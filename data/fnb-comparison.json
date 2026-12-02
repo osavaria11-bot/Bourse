@@ -5,7 +5,7 @@
   "capital": 10000.0,
   "inception": "2026-10-19",
   "as_of": "2026-12-01",
-  "updated_at": "2026-12-01T22:49:29-05:00",
+  "updated_at": "2026-12-02T13:20:57-05:00",
   "benchmarks": [
     "FEQT",
     "VEQT",
@@ -5936,10 +5936,225 @@
           "units": 57.79987515105277
         }
       ]
+    },
+    {
+      "id": "proposal-2026-12",
+      "name": "SAVY Actions · 2026-12",
+      "color": "#9ce3cb",
+      "kind": "portfolio",
+      "launch_date": "2026-10-19",
+      "capital": 10000.0,
+      "currency": "CAD",
+      "weights": {
+        "FCIV": 0.061,
+        "FINN": 0.126,
+        "RUD": 0.137,
+        "VDY": 0.271,
+        "VEE": 0.061,
+        "XMI": 0.202,
+        "ZEB": 0.02,
+        "ZUQ": 0.122
+      },
+      "definition_source": "data/fnb-history/2026-12.json",
+      "published_at": "2026-12-02T13:17:17-05:00",
+      "method": "buy_hold_fractional_ex_date_close_v1",
+      "source_definition_sha256": "3cfb731b00b7d601167d101fd29e145256200915dcc6a6b90bd2af8551c351f3",
+      "actual_launch_date": "2026-12-02",
+      "series_type": "simulation",
+      "status": "complete",
+      "unavailable_reason": null,
+      "history": [
+        {
+          "date": "2026-10-19",
+          "value": 10000.0
+        },
+        {
+          "date": "2026-10-20",
+          "value": 10046.305080963739
+        },
+        {
+          "date": "2026-10-21",
+          "value": 10095.90285104665
+        },
+        {
+          "date": "2026-10-22",
+          "value": 10023.684284553061
+        },
+        {
+          "date": "2026-10-23",
+          "value": 9994.219058242035
+        },
+        {
+          "date": "2026-10-26",
+          "value": 10042.95543352024
+        },
+        {
+          "date": "2026-10-27",
+          "value": 10077.561559844904
+        },
+        {
+          "date": "2026-10-28",
+          "value": 10051.465112368733
+        },
+        {
+          "date": "2026-10-29",
+          "value": 10089.435538351723
+        },
+        {
+          "date": "2026-10-30",
+          "value": 9987.953592628368
+        },
+        {
+          "date": "2026-11-02",
+          "value": 9996.248938445593
+        },
+        {
+          "date": "2026-11-03",
+          "value": 9971.184887044461
+        },
+        {
+          "date": "2026-11-04",
+          "value": 10115.9944138541
+        },
+        {
+          "date": "2026-11-05",
+          "value": 9874.20076304725
+        },
+        {
+          "date": "2026-11-06",
+          "value": 9891.253935585793
+        },
+        {
+          "date": "2026-11-09",
+          "value": 10041.08840459299
+        },
+        {
+          "date": "2026-11-10",
+          "value": 10069.260369303911
+        },
+        {
+          "date": "2026-11-11",
+          "value": 10165.030487101065
+        },
+        {
+          "date": "2026-11-12",
+          "value": 10139.155671595716
+        },
+        {
+          "date": "2026-11-13",
+          "value": 10171.755193893483
+        },
+        {
+          "date": "2026-11-16",
+          "value": 10049.924686046323
+        },
+        {
+          "date": "2026-11-17",
+          "value": 9938.895039644987
+        },
+        {
+          "date": "2026-11-18",
+          "value": 9845.709683890198
+        },
+        {
+          "date": "2026-11-19",
+          "value": 9710.760448953251
+        },
+        {
+          "date": "2026-11-20",
+          "value": 9498.750441353817
+        },
+        {
+          "date": "2026-11-23",
+          "value": 9744.13020540423
+        },
+        {
+          "date": "2026-11-24",
+          "value": 9701.797664855512
+        },
+        {
+          "date": "2026-11-25",
+          "value": 9706.023780570853
+        },
+        {
+          "date": "2026-11-26",
+          "value": 9789.58751601815
+        },
+        {
+          "date": "2026-11-27",
+          "value": 9847.871961667444
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9864.961395178743
+        },
+        {
+          "date": "2026-12-01",
+          "value": 9877.933268087807
+        }
+      ],
+      "initial_positions": [
+        {
+          "ticker": "FCIV",
+          "name": "Fidelity International Value ETF",
+          "weight": 0.061,
+          "close": 53.20000076293945,
+          "units": 11.466165249097935
+        },
+        {
+          "ticker": "FINN",
+          "name": "Fidelity Global Innovators ETF",
+          "weight": 0.126,
+          "close": 33.130001068115234,
+          "units": 38.03199394438418
+        },
+        {
+          "ticker": "RUD",
+          "name": "RBC Quant U.S. Dividend Leaders ETF",
+          "weight": 0.137,
+          "close": 31.700000762939453,
+          "units": 43.217664575001216
+        },
+        {
+          "ticker": "VDY",
+          "name": "Vanguard FTSE Canadian High Dividend Yield Index ETF",
+          "weight": 0.271,
+          "close": 77.13999938964844,
+          "units": 35.13093105317888
+        },
+        {
+          "ticker": "VEE",
+          "name": "Vanguard FTSE Emerging Markets All Cap Index ETF",
+          "weight": 0.061,
+          "close": 49.20000076293945,
+          "units": 12.398373791479502
+        },
+        {
+          "ticker": "XMI",
+          "name": "iShares MSCI Min Vol EAFE Index ETF",
+          "weight": 0.202,
+          "close": 50.43000030517578,
+          "units": 40.05552226404967
+        },
+        {
+          "ticker": "ZEB",
+          "name": "BMO Equal Weight Banks Index ETF",
+          "weight": 0.02,
+          "close": 73.37999725341797,
+          "units": 2.725538395828765
+        },
+        {
+          "ticker": "ZUQ",
+          "name": "BMO MSCI USA High Quality Index ETF",
+          "weight": 0.122,
+          "close": 114.16000366210938,
+          "units": 10.686755088156394
+        }
+      ]
     }
   ],
   "source_ledger_sha256": "fab489685be8e04cf072adf44a7794c96621b1d55666a07cbf32f9e1c7dbf2c8",
-  "source_registry_sha256": "aaf162ca44e1258d08415d91c63d7d92a3b4706a627c6d954346fe20a81ac10b",
+  "source_registry_sha256": "c0d628f36c6c89b51a27aef588b54658e1ecf24856a8203c40c66b228ef963e3",
   "supplemental_sha256": "9108b0216c33e90bf8b5a229a5dce790d7dcb9f5c7d910e5e4ad8e0b59f319e8",
   "price_revisions": [
     {
