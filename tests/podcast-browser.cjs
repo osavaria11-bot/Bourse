@@ -18,12 +18,12 @@ const fixture = {schema_version:1, checked_at:"2026-12-02T13:00:00Z", shows:name
   episode:i===5 ? null : {
     title:"Épisode vérifié " + i, published_date:"2026-12-01", url:"https://example.com/episode-" + i,
     source_kind:["transcript", "excerpts", "notes", "headlines"][i % 4], source_url:"https://example.com/source-" + i,
-    summary:["Point essentiel " + i, "Détail supplémentaire"],
+    summary:["**En bref :** Point essentiel " + i, "Détail supplémentaire **<img src=x>** et **marque incomplète"],
   },
 }))};
 const weekend = fixture.shows[2];
 const saturday = {...weekend.episode, title:"Grand écran", published_date:"2026-11-28",
-  url:"https://example.com/weekend-saturday", source_url:"https://example.com/weekend-source-saturday", summary:["Détail propre au samedi"]};
+  url:"https://example.com/weekend-saturday", source_url:"https://example.com/weekend-source-saturday", summary:["**En bref :** Détail propre au samedi"]};
 const sunday = {...weekend.episode, title:"Nouvelles du week-end", published_date:"2026-11-29",
   url:"https://example.com/weekend-sunday", source_url:"https://example.com/weekend-source-sunday", summary:["Détail propre au dimanche"]};
 weekend.weekend_editions = {saturday, sunday};
@@ -53,6 +53,9 @@ weekend.episode = sunday;
     await page.locator("#podcastRows summary").first().focus();
     await page.keyboard.press("Enter");
     assert.equal(await page.getByText("Point essentiel 0").isVisible(), true);
+    assert.deepEqual(await page.locator('[data-show="show-0"] .portal-balado-points strong').allTextContents(), ["En bref :", "<img src=x>"]);
+    assert.equal(await page.locator('[data-show="show-0"] .portal-balado-points img').count(), 0);
+    assert.match(await page.locator('[data-show="show-0"] .portal-balado-points').textContent(), /marque incomplète/);
     assert.equal(await page.locator("#podcastRows time").first().getAttribute("datetime"), "2026-12-01");
     assert.deepEqual(await page.locator(".portal-balado-badge").allTextContents(), ["Transcription", "Extraits de transcription", "Nouveau", "Deux éditions", "Notes de l’épisode", "Notes de l’épisode", "Manchettes vérifiées", "Transcription", "Vérification indisponible"]);
     assert.equal(await page.getByRole("link",{name:/Écouter l’épisode/}).getAttribute("href"), "https://example.com/episode-0");
@@ -67,10 +70,11 @@ weekend.episode = sunday;
     for (const [i, episode] of [saturday, sunday].entries()) {
       const row = entries.nth(i);
       assert.equal(await row.getByText(episode.title).isVisible(), true);
-      assert.equal(await row.getByText(episode.summary[0]).isVisible(), true);
+      assert.equal(await row.getByText(episode.summary[0].split("**").at(-1).trim()).isVisible(), true);
       assert.equal(await row.getByRole("link",{name:/Écouter/}).getAttribute("href"), episode.url);
       assert.equal(await row.getByRole("link",{name:/Voir la source/}).getAttribute("href"), episode.source_url);
     }
+    assert.equal(await entries.first().locator(".portal-balado-points strong").textContent(), "En bref :");
     await page.setViewportSize({width:320,height:740});
     assert.equal(await table.isVisible(), true);
     assert.equal(await table.evaluate(node => node.scrollWidth > node.clientWidth), false);

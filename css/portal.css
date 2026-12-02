@@ -203,8 +203,8 @@ body.savy-portal {font-family:var(--font-sans);font-size:14px;line-height:1.5}
 .portal-balado-chevron {width:8px;height:8px;margin-left:2px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg)}
 .portal-balado[open] .portal-balado-chevron {transform:rotate(225deg)}
 .portal-balado-content {padding:12px 16px 16px}
-.portal-balado-content ul {padding-left:18px;margin:0 0 10px;max-width:850px}
-.portal-balado-content li+li {margin-top:4px}
+.portal-balado-content .portal-balado-points {padding-left:18px;margin:0 0 14px;max-width:70ch;line-height:1.55}
+.portal-balado-points li+li {margin-top:10px}
 @media(max-width:600px) {
   .portal-balado-toggle {grid-template-columns:minmax(0,1fr) 14px;gap:6px 10px;padding:10px 12px}
   .portal-balado-info {grid-row:2;grid-column:1;justify-content:flex-start}

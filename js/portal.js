@@ -98,8 +98,16 @@
     }).format(new Date(dateOnly ? date + "T00:00:00Z" : date));
   }
   function podcastEpisodeContent(episode, alwaysSource = false) {
-    const points = el("ul");
-    episode.summary.forEach(point => points.append(el("li", "", point)));
+    const points = el("ul", "portal-balado-points");
+    for (const point of episode.summary) {
+      const item = el("li");
+      // Support only paired bold marks; everything stays plain DOM text.
+      const chunks = point.split(/\*\*([^*\n]+)\*\*/);
+      chunks.forEach((chunk, index) => {
+        if (chunk) item.append(index % 2 ? el("strong", "", chunk) : document.createTextNode(chunk));
+      });
+      points.append(item);
+    }
     const actions = el("div", "portal-balado-links");
     actions.append(podcastLink("Écouter l’épisode ↗", episode.url));
     if (alwaysSource || episode.source_url !== episode.url) actions.append(podcastLink("Voir la source du résumé ↗", episode.source_url));
