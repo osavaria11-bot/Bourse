@@ -18,7 +18,7 @@ const fixture = {schema_version:1, checked_at:"2026-12-02T13:00:00Z", shows:name
   episode:i===5 ? null : {
     title:"Épisode vérifié " + i, published_date:"2026-12-01", url:"https://example.com/episode-" + i,
     source_kind:["transcript", "excerpts", "notes", "headlines"][i % 4], source_url:"https://example.com/source-" + i,
-    summary:["**En bref :** Point essentiel " + i, "Détail supplémentaire **<img src=x>** et **marque incomplète"],
+    summary:["**En bref :** Point essentiel " + i, "Détail supplémentaire **<img src=x>** et ==13 G$ US==, ==<img>== et **marque incomplète"],
   },
 }))};
 const weekend = fixture.shows[2];
@@ -54,7 +54,9 @@ weekend.episode = sunday;
     await page.keyboard.press("Enter");
     assert.equal(await page.getByText("Point essentiel 0").isVisible(), true);
     assert.deepEqual(await page.locator('[data-show="show-0"] .portal-balado-points strong').allTextContents(), ["En bref :", "<img src=x>"]);
+    assert.deepEqual(await page.locator('[data-show="show-0"] .portal-balado-points mark').allTextContents(), ["13 G$ US","<img>"]);
     assert.equal(await page.locator('[data-show="show-0"] .portal-balado-points img').count(), 0);
+    assert.doesNotMatch(await page.locator('[data-show="show-0"] .portal-balado-points').textContent(), /==/);
     assert.match(await page.locator('[data-show="show-0"] .portal-balado-points').textContent(), /marque incomplète/);
     assert.equal(await page.locator("#podcastRows time").first().getAttribute("datetime"), "2026-12-01");
     assert.deepEqual(await page.locator(".portal-balado-badge").allTextContents(), ["Transcription", "Extraits de transcription", "Nouveau", "Deux éditions", "Notes de l’épisode", "Notes de l’épisode", "Manchettes vérifiées", "Transcription", "Vérification indisponible"]);

@@ -205,6 +205,7 @@ body.savy-portal {font-family:var(--font-sans);font-size:14px;line-height:1.5}
 .portal-balado-content {padding:12px 16px 16px}
 .portal-balado-content .portal-balado-points {padding-left:18px;margin:0 0 14px;max-width:70ch;line-height:1.55}
 .portal-balado-points li+li {margin-top:10px}
+.portal-balado-points mark {background:#ffedaa;color:#302508;border-radius:3px;padding:0 .17em}
 @media(max-width:600px) {
   .portal-balado-toggle {grid-template-columns:minmax(0,1fr) 14px;gap:6px 10px;padding:10px 12px}
   .portal-balado-info {grid-row:2;grid-column:1;justify-content:flex-start}

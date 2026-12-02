@@ -101,11 +101,14 @@
     const points = el("ul", "portal-balado-points");
     for (const point of episode.summary) {
       const item = el("li");
-      // Support only paired bold marks; everything stays plain DOM text.
-      const chunks = point.split(/\*\*([^*\n]+)\*\*/);
-      chunks.forEach((chunk, index) => {
-        if (chunk) item.append(index % 2 ? el("strong", "", chunk) : document.createTextNode(chunk));
-      });
+      // Only bold and highlights are recognized; content always becomes DOM text.
+      let cursor = 0;
+      for (const match of point.matchAll(/\*\*([^*\n]+)\*\*|==([^=\n]+)==/g)) {
+        if (match.index > cursor) item.append(document.createTextNode(point.slice(cursor, match.index)));
+        item.append(match[1] !== undefined ? el("strong", "", match[1]) : el("mark", "", match[2]));
+        cursor = match.index + match[0].length;
+      }
+      if (cursor < point.length) item.append(document.createTextNode(point.slice(cursor)));
       points.append(item);
     }
     const actions = el("div", "portal-balado-links");
