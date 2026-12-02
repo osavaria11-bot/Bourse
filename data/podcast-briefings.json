@@ -14,9 +14,10 @@
         "source_kind": "transcript",
         "source_url": "https://ceointerviews.ai/interview/3466106/",
         "summary": [
-          "Nvidia annonce un logiciel pour suivre l’utilisation de ses puces et renforce son équipe de conformité avant le passage de Jensen Huang au Congrès.",
-          "Anthropic repousse le début de l’entraînement de son prochain modèle d’au moins six semaines pour améliorer sa sécurité. Dario Amodei demande de nouvelles règles fédérales.",
-          "Les emprunts des géants du cloud rapprochent les primes de risque des obligations AA de celles des obligations A. Nuvacore lève plus de 200 M$ US pour développer des CPU destinés aux centres de données."
+          "1:04 et 23:01 · Nvidia devant le Congrès. Ian King explique les deux volets du changement annoncé par Nvidia : un logiciel de suivi pour documenter où ses puces sont utilisées et de nouveaux responsables de la conformité qui relèvent de la haute direction. L’objectif est de pouvoir répondre avec des données à des questions simples : qui utilise le matériel, où et à quelles fins? L’annonce ne règle pas à elle seule les questions sur les exportations.",
+          "12:33 · Anthropic. Dario Amodei dit que l’entreprise a repoussé d’au moins six semaines le début de l’entraînement de son prochain modèle afin de renforcer ses mesures de sécurité. Ce n’est pas simplement un report d’annonce commerciale. Il propose aussi que Washington puisse imposer une pause au développement des systèmes les plus avancés lorsque les risques le justifient.",
+          "30:01 · Le point financier le plus révélateur. Ronan Martin explique que les énormes émissions de dette d’Amazon, d’Alphabet et de Meta ont rapproché les primes des obligations AA de celles des obligations A. Ça ne signifie pas automatiquement que les bilans des géants se détériorent : quand plusieurs emprunteurs arrivent en même temps avec de gros besoins, les investisseurs peuvent exiger plus pour absorber l’offre. Pour un portefeuille obligataire, la concentration par émetteur importe donc autant que la note moyenne.",
+          "34:24 · Nuvacore. Gerard Williams décrit un CPU destiné aux grandes plateformes infonuagiques et aux centres de données. La société a levé plus de 200 M$ US à une valorisation de 2,2 G$ US pour avancer la conception et les essais. Ce n’est pas la même proposition qu’un accélérateur Trainium : Nuvacore mise sur le processeur généraliste et son efficacité pour certains usages d’inférence. La levée finance le pari; elle ne valide pas encore la performance commerciale."
         ]
       }
     },
@@ -32,9 +33,10 @@
         "source_kind": "headlines",
         "source_url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272",
         "summary": [
-          "Jensen Huang apparaît par surprise à la conférence de Nvidia à Washington, après son témoignage au Congrès.",
-          "La Cour suprême entend les contestations de deux interdictions d’armes d’assaut. L’audience ne tranche pas encore les causes.",
-          "Seules ces deux manchettes ont été recoupées. Le reste de l’épisode n’a pas été vérifié."
+          "Jensen Huang est apparu par surprise au GTC de Nvidia à Washington après avoir témoigné au Congrès. La différence par rapport au balado Bloomberg Tech de la veille : ce dernier annonçait les audiences et les nouvelles mesures de conformité; le bulletin présente un développement qui a eu lieu ensuite, son retour sur scène. Selon le reportage recoupé, Huang a aussi plaidé pour que les États-Unis accélèrent leur développement de l’IA.",
+          "Ce qui compte pour comprendre la nouvelle : un retour à la conférence montre qu’il a repris un rôle public dans l’événement de Nvidia. Ça ne signifie pas que les élus ont fermé le dossier ni que les questions sur les exportations sont réglées. Il faut distinguer le déroulement de la conférence, les déclarations du dirigeant et les conclusions éventuelles des autorités.",
+          "La Cour suprême américaine a entendu deux contestations regroupées portant sur les interdictions d’armes d’assaut du Connecticut et du comté de Cook. La question est constitutionnelle : jusqu’où les gouvernements peuvent-ils imposer ces restrictions? La Cour a entendu les arguments; elle n’a pas tranché à cette étape.",
+          "Limite : je n’ai pas trouvé de transcription intégrale ni de notes détaillées de ce bulletin précis. Les deux nouvelles ci-dessus sont les seules que j’ai pu recouper; je ne peux pas confirmer ce que couvre le reste de l’épisode."
         ]
       }
     },
@@ -50,9 +52,10 @@
         "source_kind": "transcript",
         "source_url": "https://www.listennotes.com/podcasts/bloomberg-this/box-office-bets-putting-down-VN2fi3hGOb6/transcript/",
         "summary": [
-          "Caleb Silver parle de la rentabilité des films indépendants, du rapprochement Paramount–Warner et de la concurrence pour l’attention entre les gros films et GTA VI.",
-          "Ken Chenault plaide pour concevoir l’IA avec des garde-fous, garder une supervision humaine et évaluer si la technologie améliore le quotidien.",
-          "Arthur Brooks propose de mettre le téléphone de côté à certains moments. L’exemple de l’observation des oiseaux montre comment une appli peut faciliter l’accès à un loisir tout en changeant le plaisir d’apprendre."
+          "1:15 · Hollywood. Caleb Silver présente le rapprochement Paramount–Warner comme deux paris à la fois : réaliser des économies et continuer à livrer un volume de sorties suffisant pour attirer les spectateurs. Il oppose cette logique à celle des films indépendants, qui peuvent être rentables avec moins de recettes parce que leur budget est plus petit. Dans le streaming, une courte sortie en salle peut aussi servir à mesurer l’intérêt avant la mise en ligne.",
+          "9:36 · GTA VI et l’IA au cinéma. Silver compare le lancement d’un grand jeu à celui d’un film, avec une campagne publicitaire de grande envergure, mais une expérience interactive qui se dispute le même temps libre. Du côté des studios, l’IA peut déjà servir à préparer des scènes et à essayer plusieurs versions d’un storyboard. Ça prouve qu’elle peut aider la production, pas qu’un long métrage généré par IA trouvera son public.",
+          "22:18 · Ken Chenault, ancien PDG d’American Express, décrit trois principes pour une IA responsable : intégrer la sécurité dès la conception, garder des personnes qualifiées dans les décisions clés et tenir les entreprises responsables. Le détail le plus concret de l’entretien : il propose d’évaluer la technologie aussi à partir d’un résultat pour les ménages, comme une baisse du coût de la vie, plutôt qu’à partir de la seule vitesse de développement.",
+          "28:44 et 36:25 · Arthur Brooks propose des moments bien précis sans défilement sur le téléphone : le réveil, les repas et l’heure précédant le coucher. Alexandra Marvar illustre un compromis similaire avec Merlin, qui reconnaît les chants d’oiseaux. L’appli ouvre la porte aux débutants; elle peut aussi raccourcir le processus d’observation et de reconnaissance qui fait partie du plaisir pour certains."
         ]
       }
     },
@@ -68,8 +71,10 @@
         "source_kind": "notes",
         "source_url": "https://estrie.rythmefm.com/balados/328612/episode/819510/une-femme-souffrant-d-alzheimer-a-400-km-de-chez-elle-cyberattaque-contre-le-canada-et-warren-buffett-s-eteint",
         "summary": [
-          "Après un congé d’hôpital, Louise Mathieu, 91 ans, est conduite par erreur à un CHSLD à plus de 400 km de sa résidence de Saint-Hubert.",
-          "La revue de presse aborde aussi une fuite touchant le système fédéral de permis d’exportation, le décès de Warren Buffett et le démenti de Jensen Huang au Congrès."
+          "Le dossier principal porte sur une résidente de CHSLD de 91 ans atteinte d’Alzheimer. Après une chute et un séjour dans un hôpital près de Saint-Hubert, elle devait être reconduite à son établissement. Le transport adapté l’a plutôt déposée à un autre CHSLD, à Saint-Alexandre-de-Kamouraska, après environ cinq heures de route. Sa petite-nièce a cherché à comprendre comment une sortie qui devait être simple s’était transformée en trajet de plus de 400 kilomètres.",
+          "Le détail qui ressort : l’hôpital a reconnu une suite d’erreurs humaines et de communication. Ce n’est donc pas simplement l’histoire d’un chauffeur qui prend la mauvaise route. Le problème se situe dans le passage d’information entre les personnes qui préparent le congé, celles qui transmettent la destination et celles qui assurent le transport. Ici, une erreur administrative a eu des conséquences directes pour une personne qui ne pouvait pas facilement signaler qu’elle se rendait au mauvais endroit.",
+          "La revue aborde aussi une fuite dans le système fédéral de permis d’exportation. En contexte, Affaires mondiales Canada a confirmé que ce service était concerné. Le périmètre est important : ça ne revient pas à dire que toutes les données du gouvernement fédéral ont été exposées.",
+          "Arcand revient enfin sur le décès de Warren Buffett à 96 ans, en abordant son rôle d’investisseur et de philanthrope, ainsi que sur le démenti de Jensen Huang au sujet de la transmission d’informations confidentielles. Ce résumé repose sur les notes de l’émission et des sources publiques recoupées; il ne restitue pas les commentaires complets d’Arcand."
         ]
       }
     },
@@ -85,8 +90,10 @@
         "source_kind": "notes",
         "source_url": "https://www.castbox.fm/episode/White-House-Eyes-Major-Food-Overhaul-id7479155-id1030527693",
         "summary": [
-          "La Maison-Blanche travaille sur une définition qui classerait environ 60 % de l’offre alimentaire américaine comme ultratransformée. Le projet pourrait avoir des effets sur les écoles et les épiceries, mais ce n’est pas une interdiction adoptée.",
-          "Jason Zweig revient sur Warren Buffett. La MLB amorce un lockout, faute d’accord sur un plafond salarial."
+          "Le projet à Washington : établir une définition fédérale des aliments ultratransformés. Selon le WSJ, la définition envisagée ferait entrer autour de 60 % de l’offre alimentaire américaine dans cette catégorie. Liz Essley Whyte explique les répercussions possibles pour les menus scolaires et les produits vendus en épicerie. Le chiffre décrit la portée de la définition proposée; il ne signifie pas que 60 % des produits vont disparaître des tablettes.",
+          "Le point important : la définition envisagée servirait d’abord à la recherche. Il faut distinguer la classification, qui permet de mesurer et d’étudier ce qu’on appelle « ultratransformé », d’une règle éventuelle qui changerait l’étiquetage ou les achats des écoles. Des règles futures pourraient intéresser les fabricants et les détaillants, mais l’épisode ne décrit pas une interdiction déjà adoptée ni une hausse de prix certaine.",
+          "Autre sujet : Jason Zweig revient sur Warren Buffett, avec qui il entretenait une correspondance de longue date. Ce segment est présenté comme un regard sur l’investisseur et la personne. Les notes ne donnent pas le détail des anecdotes, alors je ne leur attribue pas de propos précis.",
+          "Baseball : les propriétaires de la MLB ont déclenché un lockout après l’expiration de la convention collective. Le désaccord sur le plafond salarial est au cœur des négociations. Selon les explications publiées par la ligue, les transactions de l’intersaison sont suspendues; ça ne veut pas dire que des matchs de saison régulière sont déjà annulés. Résumé basé sur les notes du WSJ et les reportages associés, pas sur une transcription intégrale."
         ]
       }
     },
@@ -102,9 +109,10 @@
         "source_kind": "excerpts",
         "source_url": "https://www.ft.com/content/d4faf43a-6388-4f59-a6a1-188c7e2cd75a",
         "summary": [
-          "Warren Buffett est mort à 96 ans. Le FT revient sur la transformation de Berkshire Hathaway et sur les premiers mois de Greg Abel comme PDG.",
-          "Le FTSE 100 a devancé le S&P 500 en devises locales, dividendes inclus, aidé par les banques et les ressources. La devise compte pour comparer les rendements.",
-          "Le bulletin aborde également le démenti de Jensen Huang et les ramifications de la guerre russo-ukrainienne en Libye."
+          "Buffett et la succession. Le FT revient sur le parcours de Warren Buffett, mort à 96 ans, et sur la transformation d’une entreprise textile en un groupe valant environ 1 200 G$ US. Berkshire est devenu un conglomérat qui englobe notamment l’assurance, l’énergie et le transport ferroviaire. Greg Abel était déjà PDG depuis janvier : le décès ne déclenche pas un changement de PDG. La question soulevée dans l’épisode est plutôt la marge dont Abel dispose pour imprimer son propre style.",
+          "Le point marchés : selon la comparaison du FT, dividendes inclus et chacun dans sa devise, le FTSE 100 a gagné plus de 13 % depuis le début de l’année, contre environ 9 % pour le S&P 500. Sur cinq ans, le FT rapporte environ 82 % et 76 %, respectivement. La composition explique une partie du résultat : banques et ressources ont aidé Londres pendant le recul des valeurs technologiques américaines.",
+          "La nuance compte pour un investisseur canadien : comparer un indice britannique en livres et un indice américain en dollars ne donne pas le rendement qu’un Canadien aurait touché en dollars canadiens. Le FT note d’ailleurs que le Nasdaq 100 conserve un léger avantage sur le FTSE 100 si on fait cette autre comparaison en dollars américains. C’est un bon exemple de l’effet du change et des dividendes sur un classement qui semble simple.",
+          "L’épisode couvre également le démenti de Jensen Huang au Congrès et explique comment la Libye est devenue un terrain de confrontation indirecte entre la Russie et l’Ukraine. Ce résumé s’appuie sur les extraits accessibles de la transcription et sur la comparaison d’indices publiée par le FT."
         ]
       }
     }
