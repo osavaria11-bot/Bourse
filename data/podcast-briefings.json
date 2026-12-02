@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-02T18:16:10.951Z",
+  "shows": [
+    {
+      "id": "bloomberg-tech",
+      "name": "Bloomberg Tech",
+      "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
+      "status": "new",
+      "episode": {
+        "title": "Nvidia Tightens Security as Huang Heads to Capitol Hill",
+        "published_date": "2026-11-30",
+        "url": "https://open.spotify.com/episode/6U4ftOXyoXWI83AGyawUev",
+        "source_kind": "transcript",
+        "source_url": "https://ceointerviews.ai/interview/3466106/",
+        "summary": [
+          "Nvidia annonce un logiciel pour suivre l’utilisation de ses puces et renforce son équipe de conformité avant le passage de Jensen Huang au Congrès.",
+          "Anthropic repousse le début de l’entraînement de son prochain modèle d’au moins six semaines pour améliorer sa sécurité. Dario Amodei demande de nouvelles règles fédérales.",
+          "Les emprunts des géants du cloud rapprochent les primes de risque des obligations AA de celles des obligations A. Nuvacore lève plus de 200 M$ US pour développer des CPU destinés aux centres de données."
+        ]
+      }
+    },
+    {
+      "id": "bloomberg-news-now",
+      "name": "Bloomberg News Now",
+      "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
+      "status": "new",
+      "episode": {
+        "title": "Huang Surprises Nvidia Event, Supreme Court Takes Up AR-15 Ban, More",
+        "published_date": "2026-12-02",
+        "url": "https://open.spotify.com/episode/3bj8rMwMqhGoR72necOYoR",
+        "source_kind": "headlines",
+        "source_url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272",
+        "summary": [
+          "Jensen Huang apparaît par surprise à la conférence de Nvidia à Washington, après son témoignage au Congrès.",
+          "La Cour suprême entend les contestations de deux interdictions d’armes d’assaut. L’audience ne tranche pas encore les causes.",
+          "Seules ces deux manchettes ont été recoupées. Le reste de l’épisode n’a pas été vérifié."
+        ]
+      }
+    },
+    {
+      "id": "bloomberg-this-weekend",
+      "name": "Bloomberg This Weekend",
+      "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-this-weekend/id1878739308",
+      "status": "new",
+      "episode": {
+        "title": "Box Office Bets; Putting Down the Phone",
+        "published_date": "2026-11-29",
+        "url": "https://open.spotify.com/episode/3O49NpwnGVl1MYJygbMMq1",
+        "source_kind": "transcript",
+        "source_url": "https://www.listennotes.com/podcasts/bloomberg-this/box-office-bets-putting-down-VN2fi3hGOb6/transcript/",
+        "summary": [
+          "Caleb Silver parle de la rentabilité des films indépendants, du rapprochement Paramount–Warner et de la concurrence pour l’attention entre les gros films et GTA VI.",
+          "Ken Chenault plaide pour concevoir l’IA avec des garde-fous, garder une supervision humaine et évaluer si la technologie améliore le quotidien.",
+          "Arthur Brooks propose de mettre le téléphone de côté à certains moments. L’exemple de l’observation des oiseaux montre comment une appli peut faciliter l’accès à un loisir tout en changeant le plaisir d’apprendre."
+        ]
+      }
+    },
+    {
+      "id": "paul-arcand",
+      "name": "La revue de presse de Paul Arcand",
+      "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
+      "status": "new",
+      "episode": {
+        "title": "Une femme souffrant d’Alzheimer à 400 km de chez elle, cyberattaque contre le Canada et Warren Buffett s’éteint",
+        "published_date": "2026-12-02",
+        "url": "https://open.spotify.com/episode/0134o4uARODANXIFpnvtZU",
+        "source_kind": "notes",
+        "source_url": "https://estrie.rythmefm.com/balados/328612/episode/819510/une-femme-souffrant-d-alzheimer-a-400-km-de-chez-elle-cyberattaque-contre-le-canada-et-warren-buffett-s-eteint",
+        "summary": [
+          "Après un congé d’hôpital, Louise Mathieu, 91 ans, est conduite par erreur à un CHSLD à plus de 400 km de sa résidence de Saint-Hubert.",
+          "La revue de presse aborde aussi une fuite touchant le système fédéral de permis d’exportation, le décès de Warren Buffett et le démenti de Jensen Huang au Congrès."
+        ]
+      }
+    },
+    {
+      "id": "wsj-whats-news",
+      "name": "WSJ What’s News",
+      "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
+      "status": "new",
+      "episode": {
+        "title": "White House Eyes Major Food Overhaul",
+        "published_date": "2026-12-02",
+        "url": "https://open.spotify.com/episode/5T1Z3b3LOf5YYjNTQazkny",
+        "source_kind": "notes",
+        "source_url": "https://www.castbox.fm/episode/White-House-Eyes-Major-Food-Overhaul-id7479155-id1030527693",
+        "summary": [
+          "La Maison-Blanche travaille sur une définition qui classerait environ 60 % de l’offre alimentaire américaine comme ultratransformée. Le projet pourrait avoir des effets sur les écoles et les épiceries, mais ce n’est pas une interdiction adoptée.",
+          "Jason Zweig revient sur Warren Buffett. La MLB amorce un lockout, faute d’accord sur un plafond salarial."
+        ]
+      }
+    },
+    {
+      "id": "ft-news-briefing",
+      "name": "FT News Briefing",
+      "show_url": "https://shows.acast.com/ftnewsbriefing",
+      "status": "new",
+      "episode": {
+        "title": "Warren Buffett dies at 96",
+        "published_date": "2026-12-02",
+        "url": "https://open.spotify.com/episode/75cs5xGml8MP1HXu9M4enC",
+        "source_kind": "excerpts",
+        "source_url": "https://www.ft.com/content/d4faf43a-6388-4f59-a6a1-188c7e2cd75a",
+        "summary": [
+          "Warren Buffett est mort à 96 ans. Le FT revient sur la transformation de Berkshire Hathaway et sur les premiers mois de Greg Abel comme PDG.",
+          "Le FTSE 100 a devancé le S&P 500 en devises locales, dividendes inclus, aidé par les banques et les ressources. La devise compte pour comparer les rendements.",
+          "Le bulletin aborde également le démenti de Jensen Huang et les ramifications de la guerre russo-ukrainienne en Libye."
+        ]
+      }
+    }
+  ]
+}

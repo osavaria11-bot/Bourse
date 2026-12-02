@@ -76,6 +76,78 @@
   // Move the original, live components. Their IDs, data and event handlers remain intact.
   move(".market-section", pane("marches", "indices"));
   move("#briefingCard", pane("accueil", "news"));
+
+  const podcastPanel = pane("accueil", "balados"), podcastIntro = el("div", "portal-balados-intro");
+  const podcastHeading = el("h2", "", "Balados"), podcastStatus = el("p", "meta", "Chargement des balados…");
+  podcastHeading.id = "podcastTitle"; podcastPanel.setAttribute("aria-labelledby", podcastHeading.id);
+  podcastStatus.setAttribute("role", "status");
+  const podcastList = el("div", "portal-balados-list"); podcastList.id = "podcastRows";
+  podcastIntro.append(podcastHeading, el("p", "meta", "Six balados · Vérification quotidienne à 8 h, heure du Québec."), podcastStatus);
+  podcastPanel.append(podcastIntro, podcastList);
+  const podcastSources = {transcript: "Transcription", excerpts: "Extraits de transcription", notes: "Notes de l’épisode", headlines: "Manchettes vérifiées"};
+  let podcastLoading = null, podcastData = null;
+  function podcastLink(label, url) {
+    const anchor = el("a", "", label);
+    anchor.href = url; anchor.target = "_blank"; anchor.rel = "noopener noreferrer";
+    return anchor;
+  }
+  function podcastDate(date) {
+    const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(date);
+    return new Intl.DateTimeFormat("fr-CA", {
+      timeZone: dateOnly ? "UTC" : "America/Toronto", day: "numeric", month: "short", year: "numeric",
+    }).format(new Date(dateOnly ? date + "T00:00:00Z" : date));
+  }
+  function renderPodcasts(data) {
+    const open = new Set([...podcastList.querySelectorAll("details[open]")].map(row => row.dataset.show));
+    const rows = data.shows.map(show => {
+      const row = el("details", "portal-balado"); row.dataset.show = show.id; row.open = open.has(show.id);
+      const toggle = el("summary", "portal-balado-toggle"), text = el("span", "portal-balado-text");
+      const info = el("span", "portal-balado-info");
+      const episode = show.episode;
+      text.append(el("strong", "", show.name), el("span", "", episode?.title || "Aucun épisode vérifié"));
+      if (episode) {
+        const date = el("time", "meta", podcastDate(episode.published_date)); date.dateTime = episode.published_date;
+        info.append(date, el("span", "portal-balado-badge", podcastSources[episode.source_kind]));
+      }
+      if (show.status === "unavailable") info.append(el("span", "portal-balado-badge", "Vérification indisponible"));
+      else if (show.status === "new" && episode) info.append(el("span", "portal-balado-badge portal-balado-new", "Nouveau"));
+      const marker = el("span", "portal-balado-chevron"); marker.setAttribute("aria-hidden", "true");
+      toggle.append(text, info, marker); row.append(toggle);
+      const content = el("div", "portal-balado-content");
+      if (show.status === "unavailable" && episode) content.append(el("p", "meta", "Dernier épisode vérifié conservé."));
+      if (episode) {
+        const points = el("ul");
+        episode.summary.forEach(point => points.append(el("li", "", point)));
+        const actions = el("div", "portal-balado-links");
+        actions.append(podcastLink("Écouter l’épisode ↗", episode.url));
+        if (episode.source_url !== episode.url) actions.append(podcastLink("Voir la source du résumé ↗", episode.source_url));
+        content.append(points, actions);
+      } else content.append(podcastLink("Voir le balado ↗", show.show_url));
+      row.append(content);
+      return row;
+    });
+    podcastList.replaceChildren(...rows);
+  }
+  function loadPodcasts() {
+    if (podcastLoading) return podcastLoading;
+    podcastLoading = (async () => {
+      try {
+        const response = await fetch("data/podcast-briefings.json", {cache: "no-store", signal: AbortSignal.timeout(12000)});
+        if (!response.ok) throw new Error("Podcast data unavailable");
+        const snapshot = R.podcastBriefings(await response.json());
+        if (!snapshot) throw new Error("Podcast data incomplete");
+        if (!podcastData || JSON.stringify(snapshot) !== JSON.stringify(podcastData)) renderPodcasts(snapshot);
+        podcastData = snapshot;
+        const checked = new Intl.DateTimeFormat("fr-CA", {timeZone: "America/Toronto", dateStyle: "long", timeStyle: "short"}).format(new Date(snapshot.checked_at));
+        podcastStatus.textContent = "Dernière vérification : " + checked + " (Québec).";
+      } catch {
+        podcastStatus.textContent = podcastData
+          ? "Actualisation indisponible. Les derniers résumés vérifiés sont conservés."
+          : "Les résumés sont temporairement indisponibles. Réessaie avec Actualiser.";
+      } finally {podcastLoading = null;}
+    })();
+    return podcastLoading;
+  }
   move("#indicators", pane("marches", "economy"));
   $("#indicatorsTitle").textContent = "Les indicateurs économiques";
   $("#indicators .eyebrow").textContent = "Économie · Données et cycles";
@@ -406,6 +478,7 @@
     if (active.page === "analyses") {const url=fundReportUrl();fundFullScreen.href=url;if(fundFrame.getAttribute("src")!==url)fundFrame.src=url;fitReport();}
     $("#portfolioManage").hidden = all || active.tab === "positions";
     syncIndicators(); syncMarkets();
+    if (active.page === "accueil" && active.tab === "balados") loadPodcasts();
     window.scrollTo({top: 0, behavior: "instant"}); window.dispatchEvent(new Event("resize"));
     if (focus) {const panel = pane(active.page, active.tab); panel.tabIndex = -1; panel.focus({preventScroll: true});}
     document.dispatchEvent(new CustomEvent("savy:navigate", {detail: {...active}}));
@@ -429,6 +502,7 @@
   document.addEventListener("savy:quotes", () => homeMarkets());
   $("#refreshButton").addEventListener("click", async () => {
     archives();
+    if (active.page === "accueil" && active.tab === "balados") loadPodcasts();
     fundFrame.contentWindow?.SavyFnbPerformance?.refresh();
     if (fundFrame.getAttribute("src")) {
       try {

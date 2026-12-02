@@ -4,7 +4,7 @@
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   "use strict";
   const PAGES = {
-    accueil: {label: "Accueil", tabs: {overview: "Vue d’ensemble", news: "Actualités & audio"}},
+    accueil: {label: "Accueil", tabs: {overview: "Vue d’ensemble", news: "Actualités & audio", balados: "Balados"}},
     marches: {label: "Marchés", tabs: {indices: "Indices", economy: "Économie", rates: "Taux & décisions", breadth: "Participation SMA", resources: "Ressources"}},
     portefeuilles: {label: "Portefeuilles", tabs: {overview: "Vue d’ensemble", positions: "Positions", allocations: "Allocations", performance: "Performance & risque", earnings: "Résultats", transactions: "Transactions", analysis: "Analyse"}},
     recherche: {label: "Recherche", tabs: {latest: "Recherche & suivi", archives: "Archives", forward: "Valorisation forward"}},
@@ -49,5 +49,38 @@
       seen.add(row.path); return true;
     }).sort((a, b) => b.date.localeCompare(a.date));
   }
-  return {PAGES, route, address, preserveRoute, archiveEntries};
+  // This data is published independently; reject an incomplete update rather than leaving a misleading partial list.
+  function podcastBriefings(payload) {
+    function publicLink(value) {
+      try {
+        const url = new URL(value);
+        return url.protocol === "https:" && !url.username && !url.password;
+      } catch {return false;}
+    }
+    const hasText = value => typeof value === "string" && value.trim() !== "";
+    const timestamp = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d{1,3})?)?(?:Z|[+-]\d{2}:\d{2})$/;
+    const validTime = value => typeof value === "string" && timestamp.test(value) && Number.isFinite(Date.parse(value));
+    const validDate = value => {
+      if (typeof value !== "string") return false;
+      if (/^\d{4}-\d{2}-\d{2}$/.test(value)) {
+        const date = new Date(value + "T00:00:00Z");
+        return Number.isFinite(+date) && date.toISOString().slice(0, 10) === value;
+      }
+      return validTime(value);
+    };
+    if (payload?.schema_version !== 1 || !validTime(payload.checked_at) || !Array.isArray(payload.shows) || payload.shows.length !== 6) return null;
+    const seen = new Set();
+    for (const show of payload.shows) {
+      if (!show || !hasText(show.id) || seen.has(show.id) || !hasText(show.name) || !publicLink(show.show_url) ||
+          !["new", "unchanged", "unavailable"].includes(show.status)) return null;
+      seen.add(show.id);
+      const episode = show.episode;
+      if (episode !== null && (!episode || !hasText(episode.title) || !validDate(episode.published_date) ||
+          !publicLink(episode.url) || !publicLink(episode.source_url) ||
+          !["transcript", "excerpts", "notes", "headlines"].includes(episode.source_kind) ||
+          !Array.isArray(episode.summary) || !episode.summary.length || !episode.summary.every(hasText))) return null;
+    }
+    return payload;
+  }
+  return {PAGES, route, address, preserveRoute, archiveEntries, podcastBriefings};
 });
