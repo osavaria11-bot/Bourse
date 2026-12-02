@@ -14,13 +14,20 @@ const server = createServer((req, res) => {
 });
 const names = ["Bloomberg Tech", "Bloomberg News Now", "Bloomberg This Weekend", "Paul Arcand", "WSJ What’s News", "FT News Briefing"];
 const fixture = {schema_version:1, checked_at:"2026-12-02T13:00:00Z", shows:names.map((name, i) => ({
-  id:"show-" + i, name, show_url:"https://example.com/show-" + i, status:i===5 ? "unavailable" : i===1 ? "new" : "unchanged",
+  id:i===2 ? "bloomberg-this-weekend" : "show-" + i, name, show_url:"https://example.com/show-" + i, status:i===5 ? "unavailable" : i===1 ? "new" : "unchanged",
   episode:i===5 ? null : {
     title:"Épisode vérifié " + i, published_date:"2026-12-01", url:"https://example.com/episode-" + i,
     source_kind:["transcript", "excerpts", "notes", "headlines"][i % 4], source_url:"https://example.com/source-" + i,
     summary:["Point essentiel " + i, "Détail supplémentaire"],
   },
 }))};
+const weekend = fixture.shows[2];
+const saturday = {...weekend.episode, title:"Grand écran", published_date:"2026-11-28",
+  url:"https://example.com/weekend-saturday", source_url:"https://example.com/weekend-source-saturday", summary:["Détail propre au samedi"]};
+const sunday = {...weekend.episode, title:"Nouvelles du week-end", published_date:"2026-11-29",
+  url:"https://example.com/weekend-sunday", source_url:"https://example.com/weekend-source-sunday", summary:["Détail propre au dimanche"]};
+weekend.weekend_editions = {saturday, sunday};
+weekend.episode = sunday;
 (async () => {
   await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
   const browser = await chromium.launch({headless:true, executablePath:process.env.PODCAST_CHROMIUM_PATH || undefined});
@@ -47,10 +54,26 @@ const fixture = {schema_version:1, checked_at:"2026-12-02T13:00:00Z", shows:name
     await page.keyboard.press("Enter");
     assert.equal(await page.getByText("Point essentiel 0").isVisible(), true);
     assert.equal(await page.locator("#podcastRows time").first().getAttribute("datetime"), "2026-12-01");
-    assert.deepEqual(await page.locator(".portal-balado-badge").allTextContents(), ["Transcription", "Extraits de transcription", "Nouveau", "Notes de l’épisode", "Manchettes vérifiées", "Transcription", "Vérification indisponible"]);
+    assert.deepEqual(await page.locator(".portal-balado-badge").allTextContents(), ["Transcription", "Extraits de transcription", "Nouveau", "Deux éditions", "Notes de l’épisode", "Notes de l’épisode", "Manchettes vérifiées", "Transcription", "Vérification indisponible"]);
     assert.equal(await page.getByRole("link",{name:/Écouter l’épisode/}).getAttribute("href"), "https://example.com/episode-0");
     assert.equal(await page.getByRole("link",{name:/Voir la source du résumé/}).getAttribute("rel"), "noopener noreferrer");
+    const weekendDisclosure = page.locator('[data-show="bloomberg-this-weekend"]');
+    await weekendDisclosure.locator("summary").click();
+    const table = weekendDisclosure.getByRole("table",{name:"Éditions de Bloomberg This Weekend"});
+    const entries = table.locator("tbody tr");
+    assert.equal(await entries.count(), 2);
+    assert.deepEqual(await table.getByRole("rowheader").allTextContents(), ["Samedi", "Dimanche"]);
+    assert.deepEqual(await table.locator("time").evaluateAll(nodes => nodes.map(node => node.dateTime)), ["2026-11-28", "2026-11-29"]);
+    for (const [i, episode] of [saturday, sunday].entries()) {
+      const row = entries.nth(i);
+      assert.equal(await row.getByText(episode.title).isVisible(), true);
+      assert.equal(await row.getByText(episode.summary[0]).isVisible(), true);
+      assert.equal(await row.getByRole("link",{name:/Écouter/}).getAttribute("href"), episode.url);
+      assert.equal(await row.getByRole("link",{name:/Voir la source/}).getAttribute("href"), episode.source_url);
+    }
     await page.setViewportSize({width:320,height:740});
+    assert.equal(await table.isVisible(), true);
+    assert.equal(await table.evaluate(node => node.scrollWidth > node.clientWidth), false);
     await page.locator("#podcastRows summary").last().click();
     assert.equal(await page.getByRole("link",{name:/Voir le balado/}).isVisible(), true);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
@@ -65,6 +88,11 @@ const fixture = {schema_version:1, checked_at:"2026-12-02T13:00:00Z", shows:name
     await page.goto(home + podcasts);
     await page.locator("#podcastRows details").nth(5).waitFor();
     assert.equal(await page.getByRole("heading",{name:"Balados"}).isVisible(), true);
+    fixture.shows[2].weekend_editions.saturday = null;
+    await page.reload();
+    await page.locator('[data-show="bloomberg-this-weekend"] summary').click();
+    assert.equal(await page.getByText("Aucun épisode vérifié pour cette journée.").isVisible(), true);
+    assert.equal(await page.getByText(sunday.summary[0]).isVisible(), true);
     assert.deepEqual(errors, []);
     console.log("Balados: navigation, six lignes, sources, clavier, mobile, Actualiser, panne et lien direct.");
   } finally {await browser.close();}

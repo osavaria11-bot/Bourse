@@ -68,17 +68,22 @@
       }
       return validTime(value);
     };
+    const validEpisode = episode => episode === null || (!!episode && hasText(episode.title) && validDate(episode.published_date) &&
+      publicLink(episode.url) && publicLink(episode.source_url) &&
+      ["transcript", "excerpts", "notes", "headlines"].includes(episode.source_kind) &&
+      Array.isArray(episode.summary) && episode.summary.length > 0 && episode.summary.every(hasText));
     if (payload?.schema_version !== 1 || !validTime(payload.checked_at) || !Array.isArray(payload.shows) || payload.shows.length !== 6) return null;
     const seen = new Set();
     for (const show of payload.shows) {
       if (!show || !hasText(show.id) || seen.has(show.id) || !hasText(show.name) || !publicLink(show.show_url) ||
           !["new", "unchanged", "unavailable"].includes(show.status)) return null;
       seen.add(show.id);
-      const episode = show.episode;
-      if (episode !== null && (!episode || !hasText(episode.title) || !validDate(episode.published_date) ||
-          !publicLink(episode.url) || !publicLink(episode.source_url) ||
-          !["transcript", "excerpts", "notes", "headlines"].includes(episode.source_kind) ||
-          !Array.isArray(episode.summary) || !episode.summary.length || !episode.summary.every(hasText))) return null;
+      if (!validEpisode(show.episode)) return null;
+      if (Object.hasOwn(show, "weekend_editions")) {
+        const entries = show.weekend_editions;
+        if (show.id !== "bloomberg-this-weekend" || !entries || typeof entries !== "object" || Array.isArray(entries) ||
+            !validEpisode(entries.saturday) || !validEpisode(entries.sunday)) return null;
+      }
     }
     return payload;
   }

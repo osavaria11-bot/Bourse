@@ -57,6 +57,34 @@
           "22:18 · Ken Chenault, ancien PDG d’American Express, décrit trois principes pour une IA responsable : intégrer la sécurité dès la conception, garder des personnes qualifiées dans les décisions clés et tenir les entreprises responsables. Le détail le plus concret de l’entretien : il propose d’évaluer la technologie aussi à partir d’un résultat pour les ménages, comme une baisse du coût de la vie, plutôt qu’à partir de la seule vitesse de développement.",
           "28:44 et 36:25 · Arthur Brooks propose des moments bien précis sans défilement sur le téléphone : le réveil, les repas et l’heure précédant le coucher. Alexandra Marvar illustre un compromis similaire avec Merlin, qui reconnaît les chants d’oiseaux. L’appli ouvre la porte aux débutants; elle peut aussi raccourcir le processus d’observation et de reconnaissance qui fait partie du plaisir pour certains."
         ]
+      },
+      "weekend_editions": {
+        "saturday": {
+          "title": "Holiday Shopping; Patriotic Philanthropy",
+          "published_date": "2026-11-28",
+          "url": "https://podcasts.apple.com/ca/podcast/holiday-shopping-patriotic-philanthropy/id1878739308?i=1000804567404",
+          "source_kind": "transcript",
+          "source_url": "https://www.listennotes.com/podcasts/bloomberg-this/holiday-shopping-patriotic-ul2BtqJoYxM/transcript/",
+          "summary": [
+            "Achats des Fêtes. Poonam Goyal, de Bloomberg Intelligence, explique qu’une hausse de quelques pour cent des ventes ne veut pas dire que les gens achètent plus de cadeaux. Une partie de la hausse vient des prix : une fois l’inflation retranchée, le volume pourrait être stable ou en baisse selon la catégorie. Les ménages au budget serré cherchent d’abord le meilleur prix; les acheteurs plus aisés peuvent privilégier l’article précis qu’ils veulent.",
+            "Le détail qui ressort : l’IA change le trajet entre recherche et achat. Goyal décrit des assistants capables de surveiller les prix ou de recommander un vendeur que l’acheteur ne connaissait pas. Pour les détaillants, cela pose une question concrète : si l’achat se fait sans visiter autant de pages, il y a moins d’occasions de montrer des publicités ou de vendre un autre produit à côté.",
+            "Patrimoine et philanthropie. David Rubenstein raconte avoir acheté une copie ancienne de la Magna Carta pour qu’elle demeure accessible aux États-Unis. Il a ensuite financé la conservation de documents et de monuments. L’argument n’est pas que le contenu est introuvable en ligne : il pense que voir un original donne aux visiteurs une raison d’en apprendre davantage sur son histoire.",
+            "L’émission passe aussi par la Nouvelle-Zélande. Bloomberg souligne le contraste entre l’intérêt du pays pour des investisseurs fortunés venus de l’étranger et le départ de résidents en âge de travailler vers l’Australie. L’arrivée de capitaux et la capacité de retenir des travailleurs ne mesurent pas la même chose."
+          ]
+        },
+        "sunday": {
+          "title": "Box Office Bets; Putting Down the Phone",
+          "published_date": "2026-11-29",
+          "url": "https://open.spotify.com/episode/3O49NpwnGVl1MYJygbMMq1",
+          "source_kind": "transcript",
+          "source_url": "https://www.listennotes.com/podcasts/bloomberg-this/box-office-bets-putting-down-VN2fi3hGOb6/transcript/",
+          "summary": [
+            "1:15 · Hollywood. Caleb Silver présente le rapprochement Paramount–Warner comme deux paris à la fois : réaliser des économies et continuer à livrer un volume de sorties suffisant pour attirer les spectateurs. Il oppose cette logique à celle des films indépendants, qui peuvent être rentables avec moins de recettes parce que leur budget est plus petit. Dans le streaming, une courte sortie en salle peut aussi servir à mesurer l’intérêt avant la mise en ligne.",
+            "9:36 · GTA VI et l’IA au cinéma. Silver compare le lancement d’un grand jeu à celui d’un film, avec une campagne publicitaire de grande envergure, mais une expérience interactive qui se dispute le même temps libre. Du côté des studios, l’IA peut déjà servir à préparer des scènes et à essayer plusieurs versions d’un storyboard. Ça prouve qu’elle peut aider la production, pas qu’un long métrage généré par IA trouvera son public.",
+            "22:18 · Ken Chenault, ancien PDG d’American Express, décrit trois principes pour une IA responsable : intégrer la sécurité dès la conception, garder des personnes qualifiées dans les décisions clés et tenir les entreprises responsables. Le détail le plus concret de l’entretien : il propose d’évaluer la technologie aussi à partir d’un résultat pour les ménages, comme une baisse du coût de la vie, plutôt qu’à partir de la seule vitesse de développement.",
+            "28:44 et 36:25 · Arthur Brooks propose des moments bien précis sans défilement sur le téléphone : le réveil, les repas et l’heure précédant le coucher. Alexandra Marvar illustre un compromis similaire avec Merlin, qui reconnaît les chants d’oiseaux. L’appli ouvre la porte aux débutants; elle peut aussi raccourcir le processus d’observation et de reconnaissance qui fait partie du plaisir pour certains."
+          ]
+        }
       }
     },
     {

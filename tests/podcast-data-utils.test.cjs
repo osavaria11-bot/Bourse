@@ -34,3 +34,25 @@ test('public podcast snapshot has exactly six stable shows and traceable summari
     assert.ok(e.summary.every(s => typeof s === 'string' && s.trim().length > 0 && s.length <= 700));
   }
 });
+
+test('Bloomberg This Weekend preserves distinct correctly dated Saturday and Sunday editions', () => {
+  const show = data.shows.find(s => s.id === 'bloomberg-this-weekend');
+  const editions = show.weekend_editions;
+  assert.deepEqual(Object.keys(editions).sort(), ['saturday', 'sunday']);
+  const dates = [];
+  for (const [key, day] of [['saturday', 6], ['sunday', 0]]) {
+    const e = editions[key];
+    if (e === null) continue;
+    const iso = e.published_date.slice(0, 10);
+    assert.equal(new Date(iso + 'T00:00:00Z').getUTCDay(), day);
+    https(e.url);
+    https(e.source_url);
+    assert.ok(['transcript', 'excerpts', 'notes', 'headlines'].includes(e.source_kind));
+    assert.ok(e.summary.length >= 2 && e.summary.length <= 14);
+    assert.ok(e.summary.every(s => s.trim().length > 0 && s.length <= 700));
+    dates.push(e);
+  }
+  assert.ok(dates.length > 0);
+  dates.sort((a, b) => a.published_date.localeCompare(b.published_date));
+  assert.deepEqual(show.episode, dates.at(-1));
+});

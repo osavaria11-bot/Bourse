@@ -97,6 +97,36 @@
       timeZone: dateOnly ? "UTC" : "America/Toronto", day: "numeric", month: "short", year: "numeric",
     }).format(new Date(dateOnly ? date + "T00:00:00Z" : date));
   }
+  function podcastEpisodeContent(episode, alwaysSource = false) {
+    const points = el("ul");
+    episode.summary.forEach(point => points.append(el("li", "", point)));
+    const actions = el("div", "portal-balado-links");
+    actions.append(podcastLink("Écouter l’épisode ↗", episode.url));
+    if (alwaysSource || episode.source_url !== episode.url) actions.append(podcastLink("Voir la source du résumé ↗", episode.source_url));
+    return [points, actions];
+  }
+  function podcastWeekendTable(editions, showUrl) {
+    const table = el("table", "portal-weekend-table"), head = el("thead"), header = el("tr"), body = el("tbody");
+    for (const label of ["Jour", "Épisode et résumé"]) {
+      const cell = el("th", "", label); cell.scope = "col"; header.append(cell);
+    }
+    head.append(header);
+    table.append(el("caption", "", "Éditions de Bloomberg This Weekend"), head, body);
+    for (const [key, label] of [["saturday", "Samedi"], ["sunday", "Dimanche"]]) {
+      const row = el("tr"), day = el("th", "", label), content = el("td"); day.scope = "row";
+      const episode = editions[key];
+      if (episode) {
+        const meta = el("div", "portal-weekend-meta");
+        const date = el("time", "meta", podcastDate(episode.published_date)); date.dateTime = episode.published_date;
+        meta.append(date, el("span", "portal-balado-badge", podcastSources[episode.source_kind]));
+        content.append(el("strong", "portal-weekend-title", episode.title), meta, ...podcastEpisodeContent(episode, true));
+      } else {
+        content.append(el("p", "meta", "Aucun épisode vérifié pour cette journée."), podcastLink("Voir le balado ↗", showUrl));
+      }
+      row.append(day, content); body.append(row);
+    }
+    return table;
+  }
   function renderPodcasts(data) {
     const open = new Set([...podcastList.querySelectorAll("details[open]")].map(row => row.dataset.show));
     const rows = data.shows.map(show => {
@@ -104,8 +134,10 @@
       const toggle = el("summary", "portal-balado-toggle"), text = el("span", "portal-balado-text");
       const info = el("span", "portal-balado-info");
       const episode = show.episode;
-      text.append(el("strong", "", show.name), el("span", "", episode?.title || "Aucun épisode vérifié"));
-      if (episode) {
+      const weekend = show.id === "bloomberg-this-weekend" ? show.weekend_editions : null;
+      text.append(el("strong", "", show.name), el("span", "", weekend ? "Éditions du samedi et du dimanche" : (episode?.title || "Aucun épisode vérifié")));
+      if (weekend) info.append(el("span", "portal-balado-badge", "Deux éditions"));
+      else if (episode) {
         const date = el("time", "meta", podcastDate(episode.published_date)); date.dateTime = episode.published_date;
         info.append(date, el("span", "portal-balado-badge", podcastSources[episode.source_kind]));
       }
@@ -114,15 +146,10 @@
       const marker = el("span", "portal-balado-chevron"); marker.setAttribute("aria-hidden", "true");
       toggle.append(text, info, marker); row.append(toggle);
       const content = el("div", "portal-balado-content");
-      if (show.status === "unavailable" && episode) content.append(el("p", "meta", "Dernier épisode vérifié conservé."));
-      if (episode) {
-        const points = el("ul");
-        episode.summary.forEach(point => points.append(el("li", "", point)));
-        const actions = el("div", "portal-balado-links");
-        actions.append(podcastLink("Écouter l’épisode ↗", episode.url));
-        if (episode.source_url !== episode.url) actions.append(podcastLink("Voir la source du résumé ↗", episode.source_url));
-        content.append(points, actions);
-      } else content.append(podcastLink("Voir le balado ↗", show.show_url));
+      if (show.status === "unavailable" && (episode || weekend)) content.append(el("p", "meta", weekend ? "Dernières éditions vérifiées conservées, si disponibles." : "Dernier épisode vérifié conservé."));
+      if (weekend) content.append(podcastWeekendTable(weekend, show.show_url));
+      else if (episode) content.append(...podcastEpisodeContent(episode));
+      else content.append(podcastLink("Voir le balado ↗", show.show_url));
       row.append(content);
       return row;
     });
