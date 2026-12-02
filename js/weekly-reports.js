@@ -66,7 +66,7 @@
   }
   function renderPerformance() {
     const target = document.getElementById("researchPerformance"); if (!target) return;
-    target.replaceChildren(el("h3", "", "Suivi simulé · A / B / SPY"));
+    target.replaceChildren(el("h3", "", "Suivi simulé Finviz"));
     if (!performance) {target.append(el("p", "meta", "Suivi indisponible · aucun rendement estimé ou remis à zéro.")); return;}
     const time = el("time", "meta", "Clôture du " + U.observationLabel(performance.as_of)); time.dateTime = performance.as_of;
     target.append(time, el("p", "meta", "Période : " + U.observationLabel(performance.period_start) + " → " + U.observationLabel(performance.as_of) + " · cumul depuis le 30 septembre 2026."));
@@ -75,14 +75,18 @@
     wrap.tabIndex = 0; wrap.setAttribute("aria-label", "Valeurs et rendements simulés en dollars américains");
     for (const label of ["Portefeuille", "Valeur USD", "Période", "Cumul", "Écart / SPY¹"]) {const th = el("th", "", label); th.scope = "col"; headings.append(th);}
     head.append(headings); table.append(head); const body = el("tbody");
-    const percent = v => U.formatNumber(v * 100, 2) + " %", money = v => U.formatNumber(v, 2) + " $";
+    const percent = v => v === null ? "—" : U.formatNumber(v * 100, 2) + " %", money = v => U.formatNumber(v, 2) + " $";
     for (const row of W.performanceRows(performance)) {
-      const tr = el("tr"), name = {top5:"A · Top 5", others:"B · Autres", spy:"SPY"}[row.id]; tr.dataset.simulation = row.id;
+      const tr = el("tr"), name = {top5:"A · Top 5", others:"B historique · Autres", rank_6_20:"Rangs 6 à 20", spy:"SPY"}[row.id]; tr.dataset.simulation = row.id;
       const th = el("th", "", name); th.scope = "row"; tr.append(th);
-      for (const value of [money(row.value), percent(row.period), percent(row.total), row.id === "spy" ? "—" : U.formatNumber(row.gap_total * 100, 2) + " pts"]) tr.append(el("td", "", value));
+      for (const value of [money(row.value) + (row.pending ? " (départ prévu)" : ""), percent(row.period), percent(row.total), row.id === "spy" || row.gap_total === null ? "—" : U.formatNumber(row.gap_total * 100, 2) + " pts"]) tr.append(el("td", "", value));
       body.append(tr);
     }
     table.append(body); wrap.append(table); target.append(wrap, el("p", "meta", "¹ Écart de rendement cumulé en points de pourcentage, aux mêmes dates et hors dividendes."));
+    if (performance.rank_6_20) {
+      const start = U.observationLabel(performance.rank_6_20.launch_date);
+      target.append(el("p", "meta", "Rangs 6 à 20 : départ à la clôture du " + start + ". Cumul et écart à SPY calculés depuis cette date; pas de rendement pour une période qui commence avant le départ."));
+    }
     const method = el("details", "portal-method"); method.append(el("summary", "", "Méthode et continuité"), el("p", "meta", performance.method_note)); target.append(method);
   }
   try {data = W.normalize(JSON.parse(localStorage.getItem(KEY))); copy = true; render();} catch { /* Read the published editions. */ }

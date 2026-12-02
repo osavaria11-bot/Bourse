@@ -326,7 +326,7 @@
   const schedule = el("div", "research-schedule");
   for (const [step, title, time, note, detail] of [
     ["1 · Recherche", "Top 5 du screener Finviz", "Mercredi · 22 h", "Heure de Toronto · tâche hebdomadaire unique", "Admissibles, classement et instructions pour la prochaine clôture admissible."],
-    ["2 · Suivi", "Suivi des portefeuilles Finviz", "Mercredi · 22 h", "Même livraison · heure de Toronto", "Valeurs à la dernière clôture, rendements A/B/SPY et instructions en attente."],
+    ["2 · Suivi", "Suivi des portefeuilles Finviz", "Mercredi · 22 h", "Même livraison · heure de Toronto", "Valeurs à la dernière clôture, rendements des simulations et instructions en attente."],
   ]) {
     const card = el("article", "research-schedule-card");
     card.append(el("span", "eyebrow", step), el("h3", "", title), el("strong", "research-time", time), el("span", "meta", note), el("p", "meta", detail)); schedule.append(card);
@@ -335,12 +335,12 @@
   const researchPerformance = el("section", "research-performance"); researchPerformance.id = "researchPerformance";
   researchPerformance.setAttribute("aria-label", "Suivi des portefeuilles simulés Finviz"); plan.append(researchPerformance);
   const strategies = el("details", "portal-method research-rules"); strategies.id = "researchStrategies";
-  strategies.append(el("summary", "", "Règles des deux portefeuilles simulés"));
+  strategies.append(el("summary", "", "Règles des portefeuilles simulés"));
   const strategyList = el("div", "portal-strategies");
-  for (const [title, allocation, rule] of [["Top 5 pondéré", "30 % · 25 % · 20 % · 15 % · 10 %", "Pondération selon le classement hebdomadaire."], ["Autres titres admissibles", "Équipondération", "Répartition égale entre les autres titres de la sélection."]]) {
+  for (const [title, allocation, rule] of [["Top 5 pondéré", "30 % · 25 % · 20 % · 15 % · 10 %", "Pondération selon le classement hebdomadaire."], ["B historique · Autres titres admissibles", "Équipondération", "Répartition égale entre tous les titres hors Top 5."], ["Rangs 6 à 20", "Équipondération", "Poche distincte : 9 400 USD au départ le 3 décembre 2026. Aucun historique repris des autres stratégies."]]) {
     const article = el("article"); article.append(el("h3", "", title), el("strong", "", allocation), el("p", "meta", rule)); strategyList.append(article);
   }
-  strategies.append(strategyList, el("p", "meta", "Recherche et suivi sont livrés ensemble le mercredi à 22 h, heure de Toronto. Rééquilibrage simulé à la clôture du jeudi avec le dernier classement publié avant cette clôture, ou à la séance ouverte suivante en cas de congé. Base initiale : 10 000 USD par portefeuille au 30 septembre 2026. Chaque nouvelle édition reprend le suivi A/B/SPY dans son résumé et son PDF, avec la date réelle des valeurs. L’état et le classeur existants conservent leurs historiques."));
+  strategies.append(strategyList, el("p", "meta", "Recherche et suivi sont livrés ensemble le mercredi à 22 h, heure de Toronto. Rééquilibrage simulé à la clôture du jeudi avec le dernier classement publié avant cette clôture, ou à la séance ouverte suivante en cas de congé. Base initiale historique : 10 000 USD par portefeuille A et B au 30 septembre 2026. Chaque nouvelle édition reprend le suivi des simulations et de SPY dans son résumé et son PDF, avec la date réelle des valeurs. L’état et le classeur existants conservent leurs historiques."));
   plan.append(strategies);
   for (const [page, kind] of [["recherche", "stocks"], ["immobilier", "real_estate"]]) {
     const panel = pane(page, "archives"); panel.append(el("h2", "", "Les éditions précédentes"));

@@ -41,7 +41,7 @@ rapport Finviz ni performance simulée.
 ## Chiffres et continuité dans Recherche
 
 `data/research-performance.json` est la projection publique des seules valeurs
-de A, B et SPY de l’état de simulation existant. Il ne contient aucune position
+de A, B historique, SPY et de la poche rangs 6 à 20 de l’état de simulation existant. Il ne contient aucune position
 personnelle, quantité, transaction détaillée ou identité de fichier privé.
 Le tableau indique sa propre clôture réelle et ses dates de période : il peut
 être plus récent que le PDF de recherche sans modifier cette édition archivée.
@@ -72,6 +72,33 @@ dates, en points de pourcentage. La base historique reste **USD hors dividendes*
 sans frais ni fiscalité : un dividende à recevoir ne s’ajoute pas à cette série.
 Le lecteur conserve le dernier relevé validé en cas de panne ou d’historique
 incompatible et ne présente pas les résultats du backtest FNB comme ceux de Finviz.
+
+### Poche distincte « Rangs 6 à 20 »
+
+Le 3 décembre 2026 à la clôture de Toronto, départ simulé en USD à
+9 400; ne pas modifier A, B historique ou SPY. Équipondérer les rangs 6 à
+20 effectivement admissibles du classement vérifié, sans substituts ni
+doublons. Sans titres admissibles ou sans prix vérifiables pour tous les
+titres, rester en espèces à la première clôture; continuer ensuite la
+méthode du jeudi. Le rapport doit précéder la clôture d’exécution. Les
+dividendes sont exclus, pas de levier, ni de coûts ou fiscalité. Vérifier
+et consigner un prix de clôture réel et daté pour chaque exécution; aucune
+exécution ou valorisation anticipée.
+
+Ajouter à l’état privé `rank_6_20` avec `launch_date: "2026-12-03"`,
+`initial_capital: 9400`, `cash`, `positions` (quantités), `values`
+(lignes `{date, nav, return_since_start, daily_return?}` pour chaque date
+du registre général à partir du départ), et journal/mode d’attente privé.
+Utiliser les mêmes `prices` de l’état pour les clôtures; la première
+NAV vaut 9 400 à la clôture du 3, avant le premier mouvement de marché.
+Conserver les valeurs déjà publiées et contrôler les achats contre les rangs.
+Le générateur ne projette publiquement que la date, le capital et les NAV;
+aucune quantité ou transaction. Avant la clôture du 3, la ligne affiche
+le capital prévu sans rendements. Mesurer le cumul et l’écart à SPY
+avec la clôture du 3 comme base commune, et afficher la période seulement
+si son début est au moins à la date de lancement. Le premier traitement
+peut compléter une clôture passée à partir de ses prix réels, jamais
+créer rétroactivement une instruction qui n’était pas publiée avant celle-ci.
 
 ## Publier une nouvelle édition
 

@@ -62,3 +62,25 @@ test("Finviz tracking cannot reset, delete or rewrite a published valuation", ()
   assert.throws(()=>W.continuePerformance(next,previous));
   const missing=structuredClone(next);missing.dates[1]="2026-10-04";assert.throws(()=>W.continuePerformance(previous,missing));
 });
+test("ranks 6–20 start with planned capital, carry independent history and use matching SPY dates", () => {
+  const now = Date.parse("2026-12-10T20:30:00Z"), raw = performance();
+  raw.rank_6_20 = {launch_date:"2026-12-03",initial_capital:9400,values:[],private_positions:{}};
+  const planned = W.normalizePerformance(raw, now), row = W.performanceRows(planned)[2];
+  assert.deepEqual(row,{id:"rank_6_20",value:9400,launch_date:"2026-12-03",pending:true,total:null,period:null,gap_total:null});
+  assert.equal(planned.rank_6_20.private_positions,undefined);
+  raw.dates.push("2026-12-03","2026-12-04");
+  raw.as_of = "2026-12-04";
+  raw.values.top5.push(9500,9450);raw.values.others.push(10500,10450);raw.values.spy.push(11000,11220);
+  raw.rank_6_20.values = [9400,9870];
+  const next = W.normalizePerformance(raw, now);
+  const active = W.performanceRows(W.continuePerformance(planned,next))[2];
+  assert.equal(active.pending,false);assert.equal(active.value,9870);assert.equal(active.period,null);
+  assert.ok(Math.abs(active.gap_total - .03) < 1e-12);
+  assert.ok(Math.abs(W.performanceRows({...next,period_start:"2026-12-03"})[2].period - .05) < 1e-12);
+  const changed = structuredClone(next); changed.rank_6_20.values[1] = 9850;
+  assert.throws(() => W.continuePerformance(next,changed));
+  delete changed.rank_6_20;
+  assert.throws(() => W.continuePerformance(next,changed));
+  raw.rank_6_20.values[0] = 0;
+  assert.throws(() => W.normalizePerformance(raw,now));
+});

@@ -43,6 +43,15 @@
     return {...payload, reports};
   }
   const PERFORMANCE_IDS = ["top5", "others", "spy"];
+  function normalizeRank620(sleeve, dates) {
+    if (sleeve?.launch_date !== "2026-12-03" || sleeve.initial_capital !== 9400 || !Array.isArray(sleeve.values))
+      throw new Error("Configuration des rangs 6 à 20 invalide");
+    const days = dates.filter(day => day >= sleeve.launch_date);
+    if (sleeve.values.length !== days.length || sleeve.values.some(v => !U.validNumber(v) || v <= 0) ||
+        (days.length && (days[0] !== sleeve.launch_date || sleeve.values[0] !== sleeve.initial_capital)))
+      throw new Error("Historique des rangs 6 à 20 incompatible");
+    return {launch_date:sleeve.launch_date, initial_capital:sleeve.initial_capital, values:[...sleeve.values]};
+  }
   function normalizePerformance(value, now = Date.now()) {
     if (value?.schema_version !== 1 || value.kind !== "savy_finviz_performance" || value.currency !== "USD" ||
         value.return_basis !== "price_return" || value.initial_capital !== 10000 || value.launch_date !== "2026-09-30" ||
@@ -63,19 +72,34 @@
     // Explicit public projection: never retain private fields from the source state.
     return {schema_version:1, kind:value.kind, generated_at:value.generated_at, currency:"USD", return_basis:"price_return",
       initial_capital:10000, launch_date:value.launch_date, as_of:value.as_of, period_start:value.period_start,
-      dates:[...value.dates], values, method_note:value.method_note};
+      dates:[...value.dates], values, method_note:value.method_note,
+      ...(value.rank_6_20 ? {rank_6_20:normalizeRank620(value.rank_6_20, value.dates)} : {})};
   }
   function continuePerformance(previous, next) {
     if (previous && (next.dates.length < previous.dates.length || previous.dates.some((day,i) => day !== next.dates[i] ||
         PERFORMANCE_IDS.some(id => previous.values[id][i] !== next.values[id][i]))))
       throw new Error("L’historique Finviz publié doit être conservé");
+    if (previous?.rank_6_20 && (!next.rank_6_20 ||
+        previous.rank_6_20.values.some((value, i) => value !== next.rank_6_20.values[i])))
+      throw new Error("L’historique des rangs 6 à 20 doit être conservé");
     return next;
   }
   function performanceRows(data) {
     const start = data.dates.indexOf(data.period_start), total = id => data.values[id].at(-1) / data.initial_capital - 1;
     const period = id => data.values[id].at(-1) / data.values[id][start] - 1;
-    return PERFORMANCE_IDS.map(id => ({id, value:data.values[id].at(-1), total:total(id), period:period(id),
+    const rows = PERFORMANCE_IDS.map(id => ({id, value:data.values[id].at(-1), total:total(id), period:period(id),
       gap_total:total(id)-total("spy"), gap_period:period(id)-period("spy")}));
+    const sleeve = data.rank_6_20;
+    if (sleeve) {
+      const first = data.dates.indexOf(sleeve.launch_date);
+      const value = sleeve.values.at(-1);
+      const total = value === undefined ? null : value / sleeve.initial_capital - 1;
+      rows.splice(2, 0, {id:"rank_6_20", value:value ?? sleeve.initial_capital, launch_date:sleeve.launch_date,
+        pending:value === undefined, total,
+        period:value === undefined || start < first ? null : value / sleeve.values[start - first] - 1,
+        gap_total:total === null ? null : total - (data.values.spy.at(-1) / data.values.spy[first] - 1)});
+    }
+    return rows;
   }
   return {KINDS, localDay, normalizeReport, normalize, PERFORMANCE_IDS, normalizePerformance, continuePerformance, performanceRows};
 });

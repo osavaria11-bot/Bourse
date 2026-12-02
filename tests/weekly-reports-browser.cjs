@@ -30,14 +30,25 @@ const server = http.createServer((req, res) => {
 });
 async function main() {
   await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
-  const browser = await chromium.launch({headless:true});
+  const browser = await chromium.launch({headless:true, ...(process.env.SAVY_CHROMIUM ? {executablePath:process.env.SAVY_CHROMIUM} : {})});
   try {
     const page = await componentPage(browser,{viewport:{width:1440,height:1000}}), errors = [];
     page.on("pageerror", error => errors.push(error.message)); await page.route("https://**", route => route.abort());
     const url = "http://127.0.0.1:" + server.address().port;
     await page.goto(url + "/#weeklyReports");
     await page.waitForFunction(() => document.querySelectorAll(".weekly-report-document a").length === 2);
-    await page.waitForFunction(()=>document.querySelectorAll("#researchPerformance tbody tr").length===3);
+    await page.waitForFunction(()=>document.querySelectorAll("#researchPerformance tbody tr").length===4);
+    const sleeve = page.locator('[data-simulation="rank_6_20"]');
+    assert.match(await sleeve.locator("th").textContent(), /Rangs 6 à 20/);
+    const lastSleeveValue = performance.rank_6_20.values.at(-1);
+    if (lastSleeveValue === undefined) {
+      assert.match(await sleeve.locator("td").first().textContent(), /9\s400,00.*départ prévu/);
+      assert.deepEqual(await sleeve.locator("td").allTextContents().then(cells=>cells.slice(1)), ["—","—","—"]);
+    } else {
+      const label = new Intl.NumberFormat("fr-CA",{minimumFractionDigits:2,maximumFractionDigits:2}).format(lastSleeveValue);
+      assert.ok((await sleeve.locator("td").first().textContent()).includes(label));
+      assert.doesNotMatch(await sleeve.locator("td").first().textContent(), /départ prévu/);
+    }
     assert.equal(await page.locator("#researchPerformance time").getAttribute("datetime"),performance.as_of);
     const value=new Intl.NumberFormat("fr-CA",{minimumFractionDigits:2,maximumFractionDigits:2}).format(performance.values.top5.at(-1));
     assert.ok((await page.locator('[data-simulation="top5"] td').first().textContent()).includes(value));
@@ -70,7 +81,7 @@ async function main() {
     mode = "offline"; await page.reload();
     await page.waitForFunction(() => document.getElementById("weeklyReportsStatus").textContent.includes("conservées"));
     assert.equal(await page.locator(".weekly-report-document a").count(), 2);
-    assert.equal(await page.locator("#researchPerformance tbody tr").count(),3,"Preserve tracking in outage");
+    assert.equal(await page.locator("#researchPerformance tbody tr").count(),4,"Preserve tracking in outage");
     for (const width of [1440, 800, 375, 320]) {
       await page.setViewportSize({width,height:1000}); await page.locator("#weeklyReportsTitle").scrollIntoViewIfNeeded();
       for (const theme of ["petrol", "light", "dark"]) {
