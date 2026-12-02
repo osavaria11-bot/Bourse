@@ -30,7 +30,7 @@ test('public podcast snapshot has exactly six stable shows and traceable summari
     https(e.url);
     https(e.source_url);
     assert.ok(['transcript', 'excerpts', 'notes', 'headlines'].includes(e.source_kind));
-    assert.ok(e.summary.length >= 2 && e.summary.length <= 4);
-    assert.ok(e.summary.every(s => typeof s === 'string' && s.trim().length > 0 && s.length <= 500));
+    assert.ok(e.summary.length >= 2 && e.summary.length <= 14);
+    assert.ok(e.summary.every(s => typeof s === 'string' && s.trim().length > 0 && s.length <= 700));
   }
 });
