@@ -32418,7 +32418,7 @@
   "weights_signature": "83a3e61d97f254b90397446e02127e4bb17300f920948bc8492ba7360058d6ea",
   "shape_estimators": "bias_corrected_fisher",
   "status": "stale",
-  "error": "Clôtures non confirmées dans le risque FNB. Dernier échantillon validé : 2026-11-30.",
+  "error": "Insufficient common daily coverage: 231/797",
   "results": {
     "prospective-2026-10-perspectives": {
       "weights": {
