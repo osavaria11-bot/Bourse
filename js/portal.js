@@ -82,7 +82,7 @@
   podcastHeading.id = "podcastTitle"; podcastPanel.setAttribute("aria-labelledby", podcastHeading.id);
   podcastStatus.setAttribute("role", "status");
   const podcastList = el("div", "portal-balados-list"); podcastList.id = "podcastRows";
-  podcastIntro.append(podcastHeading, el("p", "meta", "Six balados · Vérification quotidienne à 8 h, heure du Québec."), podcastStatus);
+  podcastIntro.append(podcastHeading, el("p", "meta", "Vérification quotidienne à 8 h, heure du Québec."), podcastStatus);
   podcastPanel.append(podcastIntro, podcastList);
   const podcastSources = {transcript: "Transcription", excerpts: "Extraits de transcription", notes: "Notes de l’épisode", headlines: "Manchettes vérifiées"};
   let podcastLoading = null, podcastData = null;

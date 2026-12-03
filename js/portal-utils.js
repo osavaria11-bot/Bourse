@@ -72,7 +72,7 @@
       publicLink(episode.url) && publicLink(episode.source_url) &&
       ["transcript", "excerpts", "notes", "headlines"].includes(episode.source_kind) &&
       Array.isArray(episode.summary) && episode.summary.length > 0 && episode.summary.every(hasText));
-    if (payload?.schema_version !== 1 || !validTime(payload.checked_at) || !Array.isArray(payload.shows) || payload.shows.length !== 6) return null;
+    if (payload?.schema_version !== 1 || !validTime(payload.checked_at) || !Array.isArray(payload.shows) || ![6, 7].includes(payload.shows.length)) return null;
     const seen = new Set();
     for (const show of payload.shows) {
       if (!show || !hasText(show.id) || seen.has(show.id) || !hasText(show.name) || !publicLink(show.show_url) ||
@@ -85,6 +85,7 @@
             !validEpisode(entries.saturday) || !validEpisode(entries.sunday)) return null;
       }
     }
+    if (payload.shows.length === 7 && payload.shows.at(-1).id !== "all-in") return null;
     return payload;
   }
   return {PAGES, route, address, preserveRoute, archiveEntries, podcastBriefings};

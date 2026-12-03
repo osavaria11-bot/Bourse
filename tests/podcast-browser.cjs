@@ -12,9 +12,9 @@ const server = createServer((req, res) => {
   res.setHeader("content-type", types[path.extname(file)] || "application/octet-stream");
   fs.createReadStream(file).pipe(res);
 });
-const names = ["Bloomberg Tech", "Bloomberg News Now", "Bloomberg This Weekend", "Paul Arcand", "WSJ What’s News", "FT News Briefing"];
+const names = ["Bloomberg Tech", "Bloomberg News Now", "Bloomberg This Weekend", "Paul Arcand", "WSJ What’s News", "FT News Briefing", "All-In"];
 const fixture = {schema_version:1, checked_at:"2026-12-02T13:00:00Z", shows:names.map((name, i) => ({
-  id:i===2 ? "bloomberg-this-weekend" : "show-" + i, name, show_url:"https://example.com/show-" + i, status:i===5 ? "unavailable" : i===1 ? "new" : "unchanged",
+  id:i===2 ? "bloomberg-this-weekend" : i===6 ? "all-in" : "show-" + i, name, show_url:"https://example.com/show-" + i, status:i===5 ? "unavailable" : i===1 ? "new" : "unchanged",
   episode:i===5 ? null : {
     title:"Épisode vérifié " + i, published_date:"2026-12-01", url:"https://example.com/episode-" + i,
     source_kind:["transcript", "excerpts", "notes", "headlines"][i % 4], source_url:"https://example.com/source-" + i,
@@ -45,7 +45,7 @@ weekend.episode = sunday;
     assert.equal(requests, 0, "The feed is not loaded until the tab opens");
     assert.deepEqual(await page.locator("#page-accueil .portal-tabs a").allTextContents(), ["Vue d’ensemble", "Actualités & audio", "Balados"]);
     await page.getByRole("link",{name:"Balados",exact:true}).click();
-    await page.locator("#podcastRows details").nth(5).waitFor();
+    await page.locator("#podcastRows details").nth(6).waitFor();
     assert.equal(new URL(page.url()).hash, podcasts);
     assert.deepEqual(await page.locator(".portal-balado-text strong").allTextContents(), names);
     assert.match(await page.locator("#panel-accueil-balados [role=status]").textContent(), /Dernière vérification.*8 h 00/);
@@ -59,7 +59,7 @@ weekend.episode = sunday;
     assert.doesNotMatch(await page.locator('[data-show="show-0"] .portal-balado-points').textContent(), /==/);
     assert.match(await page.locator('[data-show="show-0"] .portal-balado-points').textContent(), /marque incomplète/);
     assert.equal(await page.locator("#podcastRows time").first().getAttribute("datetime"), "2026-12-01");
-    assert.deepEqual(await page.locator(".portal-balado-badge").allTextContents(), ["Transcription", "Extraits de transcription", "Nouveau", "Deux éditions", "Notes de l’épisode", "Notes de l’épisode", "Manchettes vérifiées", "Transcription", "Vérification indisponible"]);
+    assert.deepEqual(await page.locator(".portal-balado-badge").allTextContents(), ["Transcription", "Extraits de transcription", "Nouveau", "Deux éditions", "Notes de l’épisode", "Notes de l’épisode", "Manchettes vérifiées", "Transcription", "Vérification indisponible", "Notes de l’épisode"]);
     assert.equal(await page.getByRole("link",{name:/Écouter l’épisode/}).getAttribute("href"), "https://example.com/episode-0");
     assert.equal(await page.getByRole("link",{name:/Voir la source du résumé/}).getAttribute("rel"), "noopener noreferrer");
     const weekendDisclosure = page.locator('[data-show="bloomberg-this-weekend"]');
@@ -79,8 +79,10 @@ weekend.episode = sunday;
     assert.equal(await entries.first().locator(".portal-balado-points strong").textContent(), "En bref :");
     await page.setViewportSize({width:320,height:740});
     assert.equal(await table.isVisible(), true);
+    await page.locator('[data-show="all-in"] summary').click();
+    assert.equal(await page.getByText("Point essentiel 6").isVisible(), true);
     assert.equal(await table.evaluate(node => node.scrollWidth > node.clientWidth), false);
-    await page.locator("#podcastRows summary").last().click();
+    await page.locator('[data-show="show-5"] summary').click();
     assert.equal(await page.getByRole("link",{name:/Voir le balado/}).isVisible(), true);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
     const beforeRefresh = requests;
@@ -88,11 +90,11 @@ weekend.episode = sunday;
     await page.locator("#refreshButton").click();
     await page.getByText(/Les derniers résumés vérifiés sont conservés/).waitFor();
     assert.ok(requests > beforeRefresh);
-    assert.equal(await page.locator("#podcastRows details").count(), 6);
+    assert.equal(await page.locator("#podcastRows details").count(), 7);
     assert.equal(await page.getByText("Point essentiel 0").isVisible(), true);
     outage = false;
     await page.goto(home + podcasts);
-    await page.locator("#podcastRows details").nth(5).waitFor();
+    await page.locator("#podcastRows details").nth(6).waitFor();
     assert.equal(await page.getByRole("heading",{name:"Balados"}).isVisible(), true);
     fixture.shows[2].weekend_editions.saturday = null;
     await page.reload();
@@ -100,6 +102,6 @@ weekend.episode = sunday;
     assert.equal(await page.getByText("Aucun épisode vérifié pour cette journée.").isVisible(), true);
     assert.equal(await page.getByText(sunday.summary[0]).isVisible(), true);
     assert.deepEqual(errors, []);
-    console.log("Balados: navigation, six lignes, sources, clavier, mobile, Actualiser, panne et lien direct.");
+    console.log("Balados: navigation, sept lignes, sources, clavier, mobile, Actualiser, panne et lien direct.");
   } finally {await browser.close();}
 })().catch(error => {console.error(error); process.exitCode=1;}).finally(() => server.close());

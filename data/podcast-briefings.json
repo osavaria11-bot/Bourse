@@ -144,6 +144,25 @@
           "**Les fonds privés poussent les régulateurs américains de l’assurance à adapter leur surveillance.** Lee Harris explique que le secteur est encadré par 56 autorités d’États et de territoires. Le reportage du FT décrit notamment le recours à la réassurance hors des États-Unis. Le président de l’association des régulateurs reconnaît que les superviseurs doivent constamment adapter leurs règles à de nouvelles structures financières."
         ]
       }
+    },
+    {
+      "id": "all-in",
+      "name": "All-In",
+      "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
+      "status": "new",
+      "episode": {
+        "title": "CrowdStrike CEO: AI Cyberattack Wave, Hyperspeed Hacks, & The Patching Problem",
+        "published_date": "2026-11-24",
+        "url": "https://open.spotify.com/episode/67oIp26kZlicu3tNc6Sac6",
+        "source_kind": "transcript",
+        "source_url": "https://allin.podspun.com/episodes/crowdstrike-ceo-ai-cyberattack-wave-hyperspeed-hacks-the-patching-problem",
+        "summary": [
+          "**L’IA réduit le délai dont disposent les équipes de sécurité.** George Kurtz, PDG de CrowdStrike, estime que l’automatisation raccourcit le temps entre la découverte d’une faille et son utilisation. Pour lui, une entreprise ne peut plus compter sur les mêmes délais de mise à jour qu’avant. Il précise toutefois qu’une panne publique n’est pas, à elle seule, la preuve d’une cyberattaque : un problème technique ou un changement logiciel peut aussi interrompre un service (1:38 et 10:36).",
+          "**Corriger vite peut couper un service; attendre peut le laisser exposé.** Kurtz dit que des dirigeants lui ont demandé s’ils devaient suspendre une partie de leurs services le temps d’appliquer un correctif. Le choix dépend de ce que le service fait et des conséquences d’une interruption. Les systèmes anciens rendent l’arbitrage plus difficile : une modification peut toucher d’autres applications qui en dépendent. Dans les systèmes conçus pour être remplacés rapidement, il donne l’exemple d’une mise à jour de l’environnement de référence plutôt que d’une intervention sur chaque instance (16:33 à 28:09).",
+          "**Kurtz veut équiper les défenseurs pour répondre à la même vitesse.** À ses yeux, les protections intégrées aux grands modèles ne suffisent pas à protéger les entreprises : d’autres modèles peuvent être exécutés localement. Il plaide pour des outils de défense capables de donner rapidement aux équipes une vue de ce qui se passe, sans présenter ces outils comme un substitut à la gestion courante des risques (33:40).",
+          "**Un compte compromis peut suffire, même sans nouvelle faille logicielle.** Kurtz distingue la correction du logiciel de la surveillance des accès. Une connexion peut sembler normale si elle utilise un compte authentique; il faut alors regarder si son usage correspond à ce qui est attendu. Selon lui, la sécurité ne se résume donc pas à installer les correctifs : elle couvre aussi ==la protection des identités== et le suivi des connexions (42:38)."
+        ]
+      }
     }
   ]
 }
