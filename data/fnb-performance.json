@@ -3,9 +3,9 @@
   "currency": "CAD",
   "capital": 10000.0,
   "inception": "2026-10-19",
-  "as_of": "2026-12-01",
-  "updated_at": "2026-12-01T22:49:27-05:00",
-  "ledger_sha256": "fab489685be8e04cf072adf44a7794c96621b1d55666a07cbf32f9e1c7dbf2c8",
+  "as_of": "2026-12-02",
+  "updated_at": "2026-12-03T05:02:46-05:00",
+  "ledger_sha256": "c744a1b4312d5314378654b1a6f8cb403edb225d3a891a26eb323910ced559d1",
   "benchmarks": [
     "FEQT",
     "VEQT",
@@ -161,6 +161,10 @@
         {
           "date": "2026-12-01",
           "value": 9742.81019353856
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9797.44007751588
         }
       ],
       "initial_positions": [
@@ -350,6 +354,10 @@
         {
           "date": "2026-12-01",
           "value": 9980.26753560157
+        },
+        {
+          "date": "2026-12-02",
+          "value": 10034.663724754604
         }
       ],
       "initial_positions": [
@@ -552,6 +560,10 @@
         {
           "date": "2026-12-01",
           "value": 10064.43771112575
+        },
+        {
+          "date": "2026-12-02",
+          "value": 10095.608434126549
         }
       ],
       "initial_positions": [
@@ -750,6 +762,10 @@
         {
           "date": "2026-12-01",
           "value": 9938.110430072076
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9991.563989387501
         }
       ],
       "initial_positions": [
@@ -969,6 +985,10 @@
         {
           "date": "2026-12-01",
           "value": 9854.926511591451
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9898.59893402899
         }
       ],
       "initial_positions": [
@@ -1187,6 +1207,10 @@
         {
           "date": "2026-12-01",
           "value": 9835.479390856266
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9859.358446896274
         }
       ],
       "initial_positions": [
@@ -1398,6 +1422,10 @@
         {
           "date": "2026-12-01",
           "value": 9752.05497256836
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9810.917813371792
         }
       ],
       "initial_positions": [
@@ -1607,6 +1635,10 @@
         {
           "date": "2026-12-01",
           "value": 9637.366493880136
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9695.58978980495
         }
       ],
       "initial_positions": [
@@ -1802,6 +1834,10 @@
         {
           "date": "2026-12-01",
           "value": 9547.657064034323
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9598.866272420171
         }
       ],
       "initial_positions": [
@@ -1996,6 +2032,10 @@
         {
           "date": "2026-12-01",
           "value": 9759.22397114421
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9794.171988205999
         }
       ],
       "initial_positions": [
@@ -2183,6 +2223,10 @@
         {
           "date": "2026-12-01",
           "value": 9769.49523364221
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9823.625087575327
         }
       ],
       "initial_positions": [
@@ -2366,6 +2410,10 @@
         {
           "date": "2026-12-01",
           "value": 9801.773565580803
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9848.721922201468
         }
       ],
       "initial_positions": [
@@ -2521,6 +2569,10 @@
         {
           "date": "2026-12-01",
           "value": 9785.067581109013
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9807.691916472928
         }
       ],
       "initial_positions": [
@@ -2676,6 +2728,10 @@
         {
           "date": "2026-12-01",
           "value": 9843.91443137556
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9858.679989221328
         }
       ],
       "initial_positions": [
@@ -2831,6 +2887,10 @@
         {
           "date": "2026-12-01",
           "value": 9903.381375432537
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9923.721576966484
         }
       ],
       "initial_positions": [
@@ -2993,6 +3053,10 @@
         {
           "date": "2026-12-01",
           "value": 10013.65102870779
+        },
+        {
+          "date": "2026-12-02",
+          "value": 10038.26890072265
         }
       ],
       "initial_positions": [
@@ -3195,6 +3259,10 @@
         {
           "date": "2026-12-01",
           "value": 9757.032979299107
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9802.12252439174
         }
       ],
       "initial_positions": [
@@ -3394,6 +3462,10 @@
         {
           "date": "2026-12-01",
           "value": 9730.244374296832
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9771.384901988107
         }
       ],
       "initial_positions": [
@@ -3621,6 +3693,10 @@
         {
           "date": "2026-12-01",
           "value": 9712.385304295314
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9750.89315371902
         }
       ],
       "initial_positions": [
@@ -3835,6 +3911,10 @@
         {
           "date": "2026-12-01",
           "value": 9841.32457735577
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9836.840977776239
         }
       ],
       "initial_positions": [
@@ -4016,6 +4096,10 @@
         {
           "date": "2026-12-01",
           "value": 9845.577494449031
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9843.725309597383
         }
       ],
       "initial_positions": [
@@ -4211,6 +4295,10 @@
         {
           "date": "2026-12-01",
           "value": 9814.858458980636
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9811.696902068534
         }
       ],
       "initial_positions": [
@@ -4399,6 +4487,10 @@
         {
           "date": "2026-12-01",
           "value": 9907.588316780751
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9883.825473677562
         }
       ],
       "initial_positions": [
@@ -4541,6 +4633,10 @@
         {
           "date": "2026-12-01",
           "value": 9660.043345110747
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9715.168113745916
         }
       ],
       "initial_positions": [
@@ -4729,6 +4825,10 @@
         {
           "date": "2026-12-01",
           "value": 9722.108898340863
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9746.965308969375
         }
       ],
       "initial_positions": [
@@ -4926,6 +5026,10 @@
         {
           "date": "2026-12-01",
           "value": 9697.935459584862
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9738.006843260584
         }
       ],
       "initial_positions": [
@@ -5117,6 +5221,10 @@
         {
           "date": "2026-12-01",
           "value": 9859.9158478178
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9900.388598404952
         }
       ],
       "initial_positions": [
@@ -5267,6 +5375,10 @@
         {
           "date": "2026-12-01",
           "value": 9948.114087114245
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9955.7995605334
         }
       ],
       "initial_positions": [
@@ -5438,6 +5550,10 @@
         {
           "date": "2026-12-01",
           "value": 9974.66487089221
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9987.092966893617
         }
       ],
       "initial_positions": [
@@ -5535,63 +5651,68 @@
       "published_at": "2026-12-02T13:17:17-05:00",
       "method": "buy_hold_fractional_ex_date_close_v1",
       "definition_sha256": "3cfb731b00b7d601167d101fd29e145256200915dcc6a6b90bd2af8551c351f3",
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-02",
+          "value": 10000.0
+        }
+      ],
       "initial_positions": [
         {
           "ticker": "FCIV",
           "name": "Fidelity International Value ETF",
           "weight": 0.061,
-          "close": null,
-          "units": null
+          "close": 53.63999938964844,
+          "units": 11.372110494798386
         },
         {
           "ticker": "FINN",
           "name": "Fidelity Global Innovators ETF",
           "weight": 0.126,
-          "close": null,
-          "units": null
+          "close": 32.13,
+          "units": 39.2156862745098
         },
         {
           "ticker": "RUD",
           "name": "RBC Quant U.S. Dividend Leaders ETF",
           "weight": 0.137,
-          "close": null,
-          "units": null
+          "close": 31.049999237060547,
+          "units": 44.122384336963215
         },
         {
           "ticker": "VDY",
           "name": "Vanguard FTSE Canadian High Dividend Yield Index ETF",
           "weight": 0.271,
-          "close": null,
-          "units": null
+          "close": 75.72000122070312,
+          "units": 35.78975113987505
         },
         {
           "ticker": "VEE",
           "name": "Vanguard FTSE Emerging Markets All Cap Index ETF",
           "weight": 0.061,
-          "close": null,
-          "units": null
+          "close": 47.07,
+          "units": 12.959422137242404
         },
         {
           "ticker": "XMI",
           "name": "iShares MSCI Min Vol EAFE Index ETF",
           "weight": 0.202,
-          "close": null,
-          "units": null
+          "close": 51.63999938964844,
+          "units": 39.116964056450435
         },
         {
           "ticker": "ZEB",
           "name": "BMO Equal Weight Banks Index ETF",
           "weight": 0.02,
-          "close": null,
-          "units": null
+          "close": 70.94000244140625,
+          "units": 2.8192838048630238
         },
         {
           "ticker": "ZUQ",
           "name": "BMO MSCI USA High Quality Index ETF",
           "weight": 0.122,
-          "close": null,
-          "units": null
+          "close": 113.87999725341797,
+          "units": 10.713031519355637
         }
       ]
     }
