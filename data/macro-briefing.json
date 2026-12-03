@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T20:16:57.728929+00:00",
+  "generated_at": "2026-12-03T22:18:21.037462+00:00",
   "last_successful_update": "2026-11-28T04:57:00.406417+00:00",
   "update_status": "partial_data",
   "coverage": {
     "total": 42,
-    "fresh": 6,
-    "cached": 36,
+    "fresh": 7,
+    "cached": 35,
     "unavailable": 0
   },
   "data_provider": "FRED / Banque du Canada / Statistique Canada / Numerco / Fed de New York / U.S. Treasury",
@@ -223,7 +223,7 @@
       "previous_value": 2.5,
       "previous_date": "2026-12-01",
       "unit": "%",
-      "fetch_status": "cached"
+      "fetch_status": "fresh"
     }
   ]
 }
