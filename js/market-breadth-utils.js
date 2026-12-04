@@ -26,5 +26,28 @@
   for(const p of m.preliminary||[]){const row=rows.get(p.date);rows.set(p.date,{...(row||{date:p.date,values:Object.fromEntries(WINDOWS.map(w=>[w,null]))}),estimate:p});}
   return [...rows.values()].sort((a,b)=>a.date.localeCompare(b.date));
  }
- return {chartRows,normalize,range,latest,nearest,rsiAt,IDS,WINDOWS};
+ // Use the validated value first, then any eligible per-horizon EEM reading.
+ // Split styling between segments, not the line itself. An unavailable row
+ // breaks both paths, so there is no interpolation across missing readings.
+ function lineSeries(rows,w,point){
+  const values=rows.map(row=>{
+   const value=row.values[w],p=row.estimate,e=p?.windows[w];
+   if(Number.isFinite(value))return {row,value,estimated:false};
+   if(!e||!Number.isFinite(e.value))return null;
+   return {row,value:e.value,estimated:e.eligible<p.universe*.9};
+  });
+  let solid='',estimated='',lastType=null;
+  const isolated=[];
+  for(let i=0;i<values.length;i++){
+   const current=values[i],prev=values[i-1];
+   if(!current){lastType=null;continue;}
+   if(!prev){lastType=null;if(!values[i+1]&&current.row.estimate?.windows[w])isolated.push(current);continue;}
+   const type=prev.estimated||current.estimated?'estimated':'solid';
+   const segment=(type===lastType?'':'M'+point(prev.row,prev.value)+' ')+'L'+point(current.row,current.value)+' ';
+   if(type==='estimated')estimated+=segment;else solid+=segment;
+   lastType=type;
+  }
+  return {solid,estimated,isolated};
+ }
+ return {chartRows,lineSeries,normalize,range,latest,nearest,rsiAt,IDS,WINDOWS};
 });

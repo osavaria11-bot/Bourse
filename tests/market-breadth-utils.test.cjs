@@ -19,3 +19,12 @@ test('qualified provisional EEM estimates render separately and never alter vali
  assert.equal(U.latest(m).date,'2026-10-21');assert.equal(JSON.stringify(m.history),before);
  p.windows[20].upper=65;assert.throws(()=>U.normalize(d));
 });
+test('chart joins validated and eligible recent points by horizon, with different styling under 90%',()=>{
+ const row=(date,value,eligible=0,estimate=undefined)=>({date,values:{20:value,200:null},...(eligible?{estimate:{universe:100,windows:{20:{value:estimate,eligible}}}}:{})});
+ const rows=[row('01',40),row('02',45,82,90),row('03',null,95,50),row('04',null,89,60),row('05',null,87,63),row('06',null),row('07',null,92,65),row('08',null,97,69),row('09',null),row('10',null,80,70)];
+ const chart=U.lineSeries(rows,20,(r,v)=>r.date+','+v);
+ assert.equal(chart.solid,'M01,40 L02,45 L03,50 M07,65 L08,69 ');
+ assert.equal(chart.estimated,'M03,50 L04,60 L05,63 ');
+ assert.deepEqual(chart.isolated.map(p=>[p.row.date,p.value,p.estimated]),[['10',70,true]]);
+ assert.deepEqual(U.lineSeries(rows,200,(r,v)=>r.date+','+v),{solid:'',estimated:'',isolated:[]});
+});
