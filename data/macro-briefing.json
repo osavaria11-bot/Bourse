@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T00:37:13.910687+00:00",
+  "generated_at": "2026-12-04T09:54:22.280058+00:00",
   "last_successful_update": "2026-11-28T04:57:00.406417+00:00",
   "update_status": "partial_data",
   "coverage": {
     "total": 42,
-    "fresh": 41,
-    "cached": 1,
+    "fresh": 10,
+    "cached": 32,
     "unavailable": 0
   },
-  "data_provider": "FRED / Banque du Canada / Statistique Canada / Numerco / Fed de New York",
-  "briefing_paragraph": "Dernières observations publiées — Inflation CPI · annuelle : 3,72 % (période : 2026-09-01); Inflation PCE sous-jacente · annuelle : 3,26 % (période : 2026-10-01); Inflation Canada · IPC global annuel : 3,1 % (période : 2026-10-01); Inflation Canada · CPI-trim annuel : 1,8 % (période : 2026-10-01); Inflation Canada · CPI-median annuel : 2,0 % (période : 2026-10-01); Taux de chômage · États-Unis : 4,10 % (période : 2026-10-01); Taux de chômage · Canada : 6,70 % (période : 2026-10-01); Assurance-chômage US · demandes initiales : 181000 demandes (période : 2026-11-28); Assurance-chômage US · moyenne de 4 semaines : 194000 demandes (période : 2026-11-28); Créations nettes d’emplois · mensuelles : 165 milliers (période : 2026-10-01); Croissance du PIB réel · trimestre annualisé : 4,28 % (période : 2026-07-01); Taux directeur américain · borne inférieure : 3,75 % (période : 2026-12-03); Taux directeur américain · borne supérieure : 4,00 % (période : 2026-12-03); Trésor américain · 10 ans : 5,07 % (période : 2026-12-02); Taux réel américain · 10 ans (TIPS) : 2,91 % (période : 2026-12-02); Courbe des taux · 10 ans – 2 ans : 0,22 pt (période : 2026-12-03); Volatilité anticipée · VIX : 18,38 points (période : 2026-12-02); USD/CAD · dollars canadiens pour 1 $ US : 1,4367 $ CA/$ US (période : 2026-11-23); Taux directeur canadien : 2,50 % (période : 2026-12-02).",
+  "data_provider": "FRED / Banque du Canada / Statistique Canada / Numerco / Fed de New York / U.S. Treasury",
+  "briefing_paragraph": "Dernières observations publiées — Inflation CPI · annuelle : 3,72 % (période : 2026-09-01); Inflation PCE sous-jacente · annuelle : 3,26 % (période : 2026-10-01); Inflation Canada · IPC global annuel : 3,1 % (période : 2026-10-01); Inflation Canada · CPI-trim annuel : 1,8 % (période : 2026-10-01); Inflation Canada · CPI-median annuel : 2,0 % (période : 2026-10-01); Taux de chômage · États-Unis : 4,10 % (période : 2026-10-01); Taux de chômage · Canada : 6,70 % (période : 2026-10-01); Assurance-chômage US · demandes initiales : 181000 demandes (période : 2026-11-28); Assurance-chômage US · moyenne de 4 semaines : 194000 demandes (période : 2026-11-28); Créations nettes d’emplois · mensuelles : 165 milliers (période : 2026-10-01); Croissance du PIB réel · trimestre annualisé : 4,28 % (période : 2026-07-01); Taux directeur américain · borne inférieure : 3,75 % (période : 2026-12-03); Taux directeur américain · borne supérieure : 4,00 % (période : 2026-12-03); Trésor américain · 10 ans : 5,08 % (période : 2026-12-03); Taux réel américain · 10 ans (TIPS) : 2,95 % (période : 2026-12-03); Courbe des taux · 10 ans – 2 ans : 0,22 pt (période : 2026-12-03); Volatilité anticipée · VIX : 18,38 points (période : 2026-12-02); USD/CAD · dollars canadiens pour 1 $ US : 1,4367 $ CA/$ US (période : 2026-11-23); Taux directeur canadien : 2,50 % (période : 2026-12-02).",
   "news_digest_note": "Veille complémentaire. Les données suivent le calendrier de publication de chaque source.",
   "news_sources": [
     {
@@ -49,11 +49,11 @@
       "id": "DFEDTARU",
       "title": "Taux directeur américain · borne supérieure",
       "date": "2026-12-03",
-      "value": 4.0,
-      "previous_value": 4.0,
+      "value": 4,
+      "previous_value": 4,
       "previous_date": "2026-12-02",
       "unit": "%",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "DFEDTARL",
@@ -63,25 +63,25 @@
       "previous_value": 3.75,
       "previous_date": "2026-12-02",
       "unit": "%",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "DGS10",
       "title": "Trésor américain · 10 ans",
-      "date": "2026-12-02",
-      "value": 5.07,
-      "previous_value": 5.06,
-      "previous_date": "2026-12-01",
+      "date": "2026-12-03",
+      "value": 5.08,
+      "previous_value": 5.07,
+      "previous_date": "2026-12-02",
       "unit": "%",
       "fetch_status": "fresh"
     },
     {
       "id": "DFII10",
       "title": "Taux réel américain · 10 ans (TIPS)",
-      "date": "2026-12-02",
-      "value": 2.91,
-      "previous_value": 2.88,
-      "previous_date": "2026-12-01",
+      "date": "2026-12-03",
+      "value": 2.95,
+      "previous_value": 2.91,
+      "previous_date": "2026-12-02",
       "unit": "%",
       "fetch_status": "fresh"
     },
@@ -93,7 +93,7 @@
       "previous_value": 3.353016,
       "previous_date": "2026-08-01",
       "unit": "%",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "PCEPILFE",
@@ -103,7 +103,7 @@
       "previous_value": 3.142429,
       "previous_date": "2026-09-01",
       "unit": "%",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "V41690973",
@@ -143,7 +143,7 @@
       "previous_value": 4.2,
       "previous_date": "2026-09-01",
       "unit": "%",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "V2062815",
@@ -153,37 +153,37 @@
       "previous_value": 6.5,
       "previous_date": "2026-09-01",
       "unit": "%",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "ICSA",
       "title": "Assurance-chômage US · demandes initiales",
       "date": "2026-11-28",
-      "value": 181000.0,
-      "previous_value": 191000.0,
+      "value": 181000,
+      "previous_value": 191000,
       "previous_date": "2026-11-21",
       "unit": "demandes",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "IC4WSA",
       "title": "Assurance-chômage US · moyenne de 4 semaines",
       "date": "2026-11-28",
-      "value": 194000.0,
-      "previous_value": 196500.0,
+      "value": 194000,
+      "previous_value": 196500,
       "previous_date": "2026-11-21",
       "unit": "demandes",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "PAYEMS",
       "title": "Créations nettes d’emplois · mensuelles",
       "date": "2026-10-01",
-      "value": 165.0,
-      "previous_value": 60.0,
+      "value": 165,
+      "previous_value": 60,
       "previous_date": "2026-09-01",
       "unit": "milliers",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "GDPC1",
@@ -193,7 +193,7 @@
       "previous_value": 2.220208,
       "previous_date": "2026-04-01",
       "unit": "%",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "VIXCLS",
@@ -203,7 +203,7 @@
       "previous_value": 19.26,
       "previous_date": "2026-12-01",
       "unit": "points",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "DEXCAUS",
@@ -213,7 +213,7 @@
       "previous_value": 1.4323,
       "previous_date": "2026-11-20",
       "unit": "$ CA/$ US",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "V39079",
