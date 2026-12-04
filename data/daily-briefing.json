@@ -3,80 +3,100 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-03",
-  "generated_at": "2026-12-03T14:02:12.337Z",
-  "editorial_note": "Édition de rattrapage du 3 décembre. Les nouvelles s’appuient sur les informations disponibles avant l’ouverture nord-américaine; les données de marché citées sont datées.",
+  "edition_date": "2026-12-04",
+  "generated_at": "2026-12-04T10:07:09.591Z",
+  "editorial_note": "Édition préparée avant les rapports sur l’emploi américain et canadien de 8 h 30. Les données réalisées, les consensus et les observations de marché sont distingués et datés.",
   "stories": [
     {
-      "topic": "États-Unis · emploi et taux",
-      "title": "Les embauches privées américaines déçoivent légèrement",
-      "summary": "ADP estime que les entreprises américaines ont ajouté 76 000 emplois en novembre, contre 80 000 attendus par les économistes interrogés par Reuters. Le chiffre d’octobre a été abaissé de 86 000 à 67 000. Les créations accélèrent donc légèrement par rapport au mois révisé, mais les deux mois sont moins solides que ne le suggéraient les attentes. Le tableau industriel est partagé : ADP mesure une baisse des emplois manufacturiers en novembre, tandis que l’indice d’emploi des usines de l’ISM signale une nette amélioration. Le sondage de Reuters situe l’attente pour le rapport officiel de vendredi à 90 000 créations tous secteurs, après 165 000 en octobre, et à un chômage stable à 4,1 %.",
-      "impact": "Ma lecture : la révision d’octobre compte autant que l’écart de novembre. Un rapport officiel nettement plus faible, surtout si les salaires ralentissent, pourrait réduire la pression sur les rendements courts et le dollar. Des embauches et des salaires plus fermes iraient dans l’autre sens. La divergence entre enquêtes rend prématuré un changement de lecture de la Fed sur le seul chiffre ADP.",
-      "source_label": "Reuters, repris par Investing.com",
-      "source_url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-increase-moderately-in-november-adp-says-5061634",
-      "published_date": "2026-12-02"
+      "topic": "Emploi et taux américains",
+      "title": "L’emploi de novembre doit départager une demande solide et des embauches plus fragiles",
+      "summary": "Le rapport officiel américain sur l’emploi de novembre sera publié à 8 h 30, heure de Toronto. Le consensus Reuters vise environ 90 000 emplois non agricoles, après 165 000 en octobre, et un chômage stable à 4,1 %. Les données de jeudi ont durci le point de départ : les nouvelles demandes d’assurance-chômage ont reculé à 181 000, leur plus bas niveau depuis 1969, tandis que l’indice ISM des services a progressé à 55,8. Les nouvelles commandes ont bondi à 61,9, mais l’emploi des services s’est contracté à 48,9. Le rapport officiel reste donc nécessaire pour trancher entre faible rotation de la main-d’œuvre et véritable réaccélération des embauches.",
+      "impact": "Ma lecture : un gain nettement supérieur à 90 000, accompagné de salaires fermes, renforcerait le scénario de taux élevés et mettrait surtout sous pression les obligations longues et les actions dont la valorisation dépend de profits lointains. Une surprise faible avec chômage en hausse ferait baisser les rendements, mais son soutien aux multiples serait limité si elle signale aussi une demande plus faible. Le marché des swaps attribue ce matin 78 % à une hausse de la Fed le 9 décembre; la composition du rapport compte donc autant que le chiffre principal.",
+      "source_label": "Reuters et Institute for Supply Management",
+      "source_url": "https://wkzo.com/2026/12/04/slower-pace-of-us-job-growth-anticipated-in-november-after-octobers-surge/",
+      "published_date": "2026-12-04"
     },
     {
-      "topic": "Logiciels · résultats et valorisation",
-      "title": "Salesforce dépasse les attentes, mais son action recule après la clôture",
-      "summary": "Salesforce (NYSE : CRM) a publié un bénéfice ajusté de 4,14 $ US par action au trimestre clos en octobre, contre 3,45 $ US attendus. Le chiffre d’affaires de 11,63 G$ US a augmenté de 13 %, dont 470 M$ US apportés par Informatica. Le bénéfice ajusté comprend 0,47 $ US par action de gains sur placements stratégiques, tandis que le flux de trésorerie disponible a reculé de 33 %. Pour le trimestre en cours, la société prévoit entre 12,14 et 12,29 G$ US de ventes, sous le consensus de 12,34 G$ US. La direction prévoit aussi que la croissance des revenus contractés à court terme passe de 15 % à 10 % à taux de change constants. Le titre reculait d’environ 11 % après la clôture du 2 décembre selon Reuters.",
-      "impact": "Ma lecture : le carnet attendu et la conversion des ventes en trésorerie éclairent mieux la réaction que le bénéfice ajusté isolé. Un changement dans le calendrier de signature ou de facturation pourrait expliquer une partie de la faiblesse du trimestre suivant. Sans reprise du carnet et du flux de trésorerie, le trimestre ne suffit pas à confirmer que les nouveaux produits d’IA relancent durablement la croissance.",
-      "source_label": "Reuters; chiffres recoupés avec Salesforce",
-      "source_url": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/",
-      "published_date": "2026-12-02"
-    },
-    {
-      "topic": "Canada · alimentation et consommation",
-      "title": "Les prix alimentaires monteraient de 1,5 à 3,5 % en 2027",
-      "summary": "Le Rapport canadien sur les prix alimentaires projette une hausse de 1,5 à 3,5 % pour 2027, après une hausse observée de 3,92 % en 2026. Dans le haut de la projection, une famille de quatre dépenserait 17 826,50 $ CA sur l’année, soit jusqu’à 602,83 $ CA de plus. La viande est la catégorie qui a le plus renchéri en 2026 selon les auteurs, à 6,3 %. La projection porte sur l’alimentation et non sur l’inflation nationale dans son ensemble; elle ne donne pas le prix du panier particulier d’un ménage.",
-      "impact": "Ma lecture : une inflation alimentaire plus lente réduit la pression supplémentaire sur les budgets, sans effacer la hausse cumulée. Si le coût de la viande continue de grimper plus vite que le reste, les ménages pourraient changer de produits plutôt qu’augmenter leur budget à proportion; pour les épiciers, une hausse des ventes en dollars ne voudrait pas nécessairement dire plus de volume.",
-      "source_label": "Université Dalhousie, Rapport canadien sur les prix alimentaires",
-      "source_url": "https://www.dal.ca/sites/agri-food/research/canada-s-food-price-report-2027.html",
+      "topic": "Canada",
+      "title": "Les services canadiens se contractent avant un rapport sur l’emploi décisif pour la Banque du Canada",
+      "summary": "L’activité des services au Canada est tombée à 47,7 en novembre, contre 48,1 en octobre, soit un sixième mois sous le seuil de 50 et la contraction la plus marquée depuis août. Les services financiers et immobiliers ont mené le recul, tandis que les logiciels et communications ont mieux résisté. Le rapport canadien sur l’emploi de novembre est attendu ce matin; le consensus cité par Reuters prévoit environ 20 000 emplois, et les estimations disponibles placent le chômage près de 6,6 %. Jeudi, le dollar canadien s’est affaibli à environ 1,4260 par dollar américain alors que le pétrole reculait.",
+      "impact": "Ma lecture : le contraste entre services faibles et marché de l’emploi potentiellement résilient complique la décision de la Banque du Canada. Les swaps CORRA attribuent 74 % à une hausse de 25 points de base le 9 décembre. Un emploi supérieur aux attentes conforterait ce prix et pourrait aider le dollar canadien; une hausse du chômage, surtout avec moins d’heures travaillées, rendrait ce pari plus vulnérable. Pour les actifs canadiens, le risque immédiat vient du couple taux-change : un resserrement sans amélioration de la demande intérieure pèserait sur l’immobilier, le crédit et les petites capitalisations.",
+      "source_label": "Reuters",
+      "source_url": "https://new.streetinsider.com/Reuters/Canada%27s%2Bservices%2BPMI%2Bhits%2Bthree-month%2Blow%2Bon%2Buncertain%2Bbusiness%2Benvironment/27432481.html",
       "published_date": "2026-12-03"
+    },
+    {
+      "topic": "Énergie",
+      "title": "La production américaine fait reculer le pétrole malgré le risque persistant dans le Golfe",
+      "summary": "Le pétrole a prolongé son recul vendredi après une baisse d’environ 2 % jeudi. Le Brent se négociait près de 92 dollars le baril, tandis que le West Texas Intermediate repassait sous 84 dollars. La hausse des stocks américains et un sixième record hebdomadaire consécutif de production ont temporairement dominé les attaques contre des navires dans le Golfe. Les flux de brut par le détroit d’Ormuz demeuraient néanmoins autour de 80 % de leur niveau d’avant-guerre en novembre, avec des coûts et des risques de transport plus élevés.",
+      "impact": "Ma lecture : l’offre américaine empêche pour l’instant le risque géopolitique de produire une nouvelle flambée, ce qui réduit un peu la pression immédiate sur l’inflation et les marges des entreprises consommatrices d’énergie. Le plancher reste toutefois plus élevé qu’en l’absence de conflit. Une baisse durable exige que les exportations du Golfe restent fluides et que les stocks continuent de se reconstituer; une nouvelle perturbation physique du détroit ferait rapidement remonter la prime. Pour le Canada, ce recul retire simultanément du soutien au dollar et aux producteurs d’énergie.",
+      "source_label": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
+      "published_date": "2026-12-03"
+    },
+    {
+      "topic": "Technologie et risque",
+      "title": "Les inquiétudes sur Nvidia et le chiffrement déplacent la prime de risque dans la technologie",
+      "summary": "Les actions asiatiques et les contrats à terme américains ont reculé vendredi, le Nasdaq 100 perdant environ 1,4 % avant l’ouverture. Nvidia a cédé 0,8 % jeudi après une audition au Congrès qui a ravivé les questions sur ses contrôles d’exportation vers la Chine; AMD a gagné 7 %. En parallèle, le bitcoin a reculé de 3,5 % vers 51 835 dollars après une chute de 9 % la veille, après que des autorités et entreprises technologiques ont appelé à renforcer la cryptographie face aux progrès de l’intelligence artificielle. Les actions de cybersécurité ont progressé.",
+      "impact": "Ma lecture : le marché ne traite plus seulement la demande de calcul comme moteur de bénéfices; il réévalue aussi le coût réglementaire, la gouvernance des exportations et la sécurité de l’infrastructure numérique. Cela favorise une dispersion plus forte entre fournisseurs de puces, cybersécurité et actifs dépendants du chiffrement. Le signal s’invaliderait si l’audition ne débouche sur aucune restriction supplémentaire et si les standards de sécurité évoluent sans interruption opérationnelle. Avant l’emploi américain, la hausse des rendements amplifie néanmoins toute déception sur les titres technologiques chers.",
+      "source_label": "Reuters",
+      "source_url": "https://ca.marketscreener.com/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-ce7851ddd080f326",
+      "published_date": "2026-12-04"
     }
   ],
   "fred_watch": [
     {
-      "series_id": "UNRATE",
-      "title": "Le chômage américain reste le point d’ancrage du rapport de vendredi",
-      "explanation": "En octobre, le chômage était de 4,1 %, contre 4,2 % en septembre. Ce taux est distinct du nombre d’emplois privés mesuré par ADP : le rapport officiel de novembre peut faire évoluer la lecture des embauches et celle du chômage dans des directions différentes.",
-      "observation_date": "2026-10-01",
-      "source_url": "https://fred.stlouisfed.org/series/UNRATE"
-    },
-    {
-      "series_id": "PCEPILFE",
-      "title": "L’inflation sous-jacente PCE s’est raffermie en octobre",
-      "explanation": "Le tableau de bord indique 3,26 % sur douze mois en octobre, contre 3,14 % en septembre. Cette mesure exclut l’alimentation et l’énergie. Le niveau rend une modération des embauches moins déterminante pour la Fed si l’inflation ne ralentit pas aussi.",
-      "observation_date": "2026-10-01",
-      "source_url": "https://fred.stlouisfed.org/series/PCEPILFE"
-    },
-    {
       "series_id": "DGS10",
-      "title": "Le dernier dix ans affiché sur FRED dans SAVY est encore daté du 30 novembre",
-      "explanation": "SAVY affiche 4,93 % au 30 novembre, après 4,94 % le 27. C’est un point de comparaison daté pour le coût du capital, pas une cotation du matin. Les variations des derniers jours ne doivent pas être déduites de ce graphique tant que ses observations n’ont pas été actualisées.",
-      "observation_date": "2026-11-30",
+      "title": "Le taux américain à dix ans remonte au-dessus de 5 %",
+      "explanation": "Le rendement du Trésor à dix ans atteint 5,08 % au 3 décembre, contre 5,07 % le 2. Ce niveau augmente le taux d’actualisation des actions et le coût du financement; le rapport sur l’emploi peut accentuer ou renverser le mouvement.",
+      "observation_date": "2026-12-03",
       "source_url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "series_id": "DFII10",
+      "title": "Le taux réel à dix ans explique l’essentiel de la pression récente",
+      "explanation": "Le rendement réel à dix ans monte à 2,95 % au 3 décembre, après 2,91 % le 2. Une hausse du taux réel, plutôt que des seules anticipations d’inflation, resserre directement les conditions financières et pèse sur les valorisations de croissance.",
+      "observation_date": "2026-12-03",
+      "source_url": "https://fred.stlouisfed.org/series/DFII10"
+    },
+    {
+      "series_id": "BAMLH0A0HYM2",
+      "title": "Le crédit à haut rendement ne confirme pas encore un stress généralisé",
+      "explanation": "L’écart du haut rendement américain s’établit à 3,48 points au 2 décembre, contre 3,51 le 1er. Il reste resserré malgré la volatilité technologique; une hausse conjointe du chômage et de cet écart serait un signal de ralentissement plus sérieux.",
+      "observation_date": "2026-12-02",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+    },
+    {
+      "series_id": "T10Y2Y",
+      "title": "La courbe 10 ans–2 ans reste légèrement positive",
+      "explanation": "L’écart entre les taux à dix et deux ans est de 0,22 point au 3 décembre, contre 0,21 le 2. Cette pente positive n’écarte pas un ralentissement; elle indique surtout que le marché exige davantage sur les échéances longues alors que la Fed reste restrictive.",
+      "observation_date": "2026-12-03",
+      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-03",
-    "source_generated_at": "2026-12-03T14:02:12.337Z",
-    "intro": "Voici le briefing SAVY du jeudi trois décembre. Trois sujets : le premier signal sur l’emploi américain, la réaction aux résultats de Salesforce et la projection du coût des aliments au Canada.",
+    "edition_date": "2026-12-04",
+    "source_generated_at": "2026-12-04T10:07:09.591Z",
+    "intro": "Bonjour. Voici le briefing SAVY du vendredi 4 décembre, préparé vers cinq heures dix, heure de Toronto. Les deux rapports sur l’emploi, aux États-Unis et au Canada, sont encore attendus ce matin. Je vais donc séparer clairement ce qui est déjà publié de ce que le marché prévoit.",
     "stories": [
       {
-        "title": "Les embauches privées américaines déçoivent légèrement",
-        "text": "Commençons par l’emploi américain. ADP compte soixante-seize mille embauches privées en novembre. C’est un peu moins que prévu, mais davantage qu’en octobre une fois octobre révisé à la baisse. C’est surtout cette révision qu’il faut retenir. Et il y a un désaccord sur les usines : l’emploi manufacturier baisse d’après ADP, alors que l’enquête de l’ISM s’améliore. Vendredi, le rapport officiel apportera un autre signal, notamment sur les salaires. Ce sont deux enquêtes différentes, pas deux versions du même chiffre."
+        "title": "L’emploi de novembre doit départager une demande solide et des embauches plus fragiles",
+        "text": "On commence avec l’emploi américain. Le rapport officiel de novembre sort à huit heures trente. Le consensus Reuters vise environ quatre-vingt-dix mille emplois, après cent soixante-cinq mille en octobre, avec un chômage stable à quatre virgule un pour cent. Les signaux déjà publiés ne racontent pas une histoire simple. Les nouvelles demandes d’assurance-chômage sont tombées à cent quatre-vingt-un mille, leur plus bas niveau depuis 1969. En même temps, l’enquête de l’Institut for Supply Management montre des services solides, avec un indice à cinquante-cinq virgule huit et de nouvelles commandes à soixante et un virgule neuf, mais sa composante emploi est passée sous cinquante. Autrement dit, la demande tient mieux que l’embauche. Ma lecture : une forte surprise sur les emplois et les salaires ferait monter les taux et pèserait surtout sur les obligations longues et les valeurs de croissance. Une surprise faible pourrait faire baisser les rendements, mais elle ne serait pas automatiquement bonne pour les actions si elle indique aussi une demande plus fragile."
       },
       {
-        "title": "Salesforce dépasse les attentes, mais son action recule après la clôture",
-        "text": "En logiciels, Salesforce a fait mieux que prévu pour le trimestre écoulé. Son bénéfice ajusté atteint quatre dollars et quatorze cents par action. Mais presque cinquante cents viennent de gains sur des placements stratégiques. Et le flux de trésorerie disponible a baissé d’environ un tiers. La prévision de ventes pour le trimestre en cours est sous le consensus. L’action a reculé d’environ onze pour cent après la clôture. La question, au prochain trimestre, sera de voir si la croissance des contrats et la rentrée de fonds reprennent ensemble."
+        "title": "Les services canadiens se contractent avant un rapport sur l’emploi décisif pour la Banque du Canada",
+        "text": "Au Canada, l’image est plus faible. L’indice d’activité des services a reculé à quarante-sept virgule sept en novembre. C’est un sixième mois de contraction. Les services financiers et immobiliers ont été les plus touchés. Le rapport canadien sur l’emploi arrive aussi ce matin. Les économistes cités par Reuters attendent environ vingt mille emplois, et le chômage devrait rester près de six virgule six pour cent. Les swaps de taux donnent maintenant soixante-quatorze pour cent à une hausse de la Banque du Canada la semaine prochaine. Ma lecture : un emploi solide validerait davantage ce prix et aiderait possiblement le dollar canadien. Un chômage en hausse rendrait le pari plus fragile, surtout si les heures travaillées reculent. Le risque pour les actifs canadiens vient d’un resserrement qui arriverait pendant que la demande intérieure ralentit déjà."
       },
       {
-        "title": "Les prix alimentaires monteraient de 1,5 à 3,5 % en 2027",
-        "text": "Au Canada, une équipe d’universités prévoit une hausse du prix des aliments comprise entre un et demi et trois et demi pour cent l’an prochain. Au haut de la fourchette, une famille de quatre consacrerait environ six cents dollars de plus à l’alimentation sur l’année. C’est un ralentissement de la hausse, pas une baisse du prix du panier. La viande a été le poste le plus inflationniste cette année. Devant ces écarts, les familles peuvent modifier les produits achetés plutôt que laisser leur facture augmenter exactement au même rythme."
+        "title": "La production américaine fait reculer le pétrole malgré le risque persistant dans le Golfe",
+        "text": "Le pétrole a changé de direction. Après les attaques contre les navires dans le Golfe, la hausse des stocks américains et un nouveau record de production ont repris le dessus. Le Brent se traite près de quatre-vingt-douze dollars et le pétrole américain est repassé sous quatre-vingt-quatre dollars. Les exportations par le détroit d’Ormuz sont encore autour de quatre-vingts pour cent de leur niveau d’avant-guerre. Ma lecture : l’offre américaine réduit la pression immédiate sur l’inflation et sur les entreprises qui consomment beaucoup d’énergie. Mais le risque physique n’a pas disparu. Une perturbation réelle des flux ferait remonter rapidement la prime. Pour le Canada, le recul du pétrole enlève du soutien à la fois aux producteurs et au dollar."
+      },
+      {
+        "title": "Les inquiétudes sur Nvidia et le chiffrement déplacent la prime de risque dans la technologie",
+        "text": "Enfin, la prime de risque se déplace dans la technologie. Nvidia a reculé après une audition au Congrès qui a ravivé les questions sur les contrôles d’exportation vers la Chine, tandis qu’AMD a fortement progressé. En parallèle, le bitcoin est tombé vers cinquante et un mille huit cents dollars après des appels à renforcer la cryptographie face aux progrès de l’intelligence artificielle. Les titres de cybersécurité ont mieux fait. Ma lecture : le marché commence à chiffrer le coût de la réglementation et de la sécurité, en plus de la demande pour les puces. Cela devrait créer plus d’écarts entre les gagnants et les perdants. Cette lecture serait trop sévère si le Congrès n’ajoute aucune restriction et si les nouveaux standards de chiffrement sont adoptés sans perturbation."
       }
     ],
-    "watch": "Sur les graphiques de SAVY, le chômage américain était à quatre virgule un pour cent en octobre. L’inflation sous-jacente américaine PCE, elle, remontait à un peu plus de trois virgule deux pour cent sur un an. Le rendement à dix ans affiché dans le graphique est daté du trente novembre; ce n’est pas le cours du jour.",
-    "outro": "Le rapport officiel sur l’emploi américain de vendredi aidera à départager les signaux de la semaine. C’était le briefing SAVY."
+    "watch": "Dans les graphiques, le taux américain à dix ans est à cinq virgule zéro huit pour cent au 3 décembre. Le taux réel à dix ans monte à deux virgule quatre-vingt-quinze pour cent, ce qui resserre directement les conditions financières. L’écart du crédit à haut rendement reste contenu à trois virgule quarante-huit points au 2 décembre, et la courbe dix ans moins deux ans demeure légèrement positive à zéro virgule vingt-deux point. Ces dates sont celles des observations économiques, pas des cotations de ce matin.",
+    "outro": "La prochaine vérification est à huit heures trente, avec les deux rapports sur l’emploi. Les sources et les graphiques datés sont dans le briefing écrit. Bonne journée."
   }
 }
