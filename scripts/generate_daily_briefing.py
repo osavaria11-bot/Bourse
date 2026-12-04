@@ -20,6 +20,7 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 TIMEOUT_SECONDS = 20
@@ -479,6 +480,25 @@ def migrate_previous(definitions: list[dict], legacy: dict | None) -> dict | Non
                          "last_successful_fetch": legacy.get("last_successful_update"), "fetch_status": "cached"})
     return {"series": migrated, "last_successful_update": legacy.get("last_successful_update")}
 
+def keep_better_same_day_snapshot(previous: dict | None, candidate: dict) -> bool:
+    """A failed recheck alone must not replace a better same-day observation set."""
+    if not previous or previous.get("schema_version") != candidate.get("schema_version"):
+        return False
+    try:
+        local = ZoneInfo("America/Toronto")
+        old_day, new_day = (datetime.fromisoformat(p["generated_at"]).astimezone(local).date()
+                            for p in (previous, candidate))
+    except (KeyError, ValueError, TypeError):
+        return False
+    if old_day != new_day or previous.get("coverage", {}).get("fresh", 0) <= candidate["coverage"]["fresh"]:
+        return False
+    fields = ("date", "value", "previous_date", "previous_value", "unit", "transform", "provider", "history")
+    def observations(snapshot):
+        return {point["id"]: tuple(point.get(field) for field in fields) for point in snapshot["series"]}
+    # Keep publishing actual new observations, revisions, or new series.
+    return observations(previous) == observations(candidate)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=ROOT / "data")
@@ -498,13 +518,17 @@ def main() -> None:
         except ModuleNotFoundError:
             from refresh_interest_rates import enrich
         dataset = enrich(dataset, datetime.now(timezone.utc), fetch_text, previous)
+    preserve = keep_better_same_day_snapshot(previous, dataset)
+    if preserve:
+        print("::warning::Tentative partielle sans nouvelle observation; le meilleur relevé vérifié du jour est conservé.")
     briefing = build_briefing(dataset)
     # Validate both documents before replacing either previous file.
     json.dumps(dataset, allow_nan=False)
     json.dumps(briefing, allow_nan=False)
-    atomic_write_json(args.output_dir / "macro-data.json", dataset, compact=True)
-    # News is maintained separately; an observation refresh must never overwrite it.
-    atomic_write_json(args.output_dir / "macro-briefing.json", briefing)
+    if not preserve:
+        atomic_write_json(args.output_dir / "macro-data.json", dataset, compact=True)
+        # News is maintained separately; an observation refresh must never overwrite it.
+        atomic_write_json(args.output_dir / "macro-briefing.json", briefing)
     print(f"Collecte : {dataset['coverage']}; statut : {dataset['update_status']}")
     for error in dataset["errors"]:
         print(f"::warning::{error['id']}: {error['message']}")

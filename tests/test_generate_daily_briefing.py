@@ -368,6 +368,23 @@ class ConfigurationTests(unittest.TestCase):
             self.assertGreater(item["max_age_days"], 0)
             self.assertTrue(item["description"])
 
+class SnapshotPublicationTests(unittest.TestCase):
+    def test_preserve_only_better_unchanged_same_day_snapshot(self):
+        points = [point()]
+        previous = {"schema_version": 2, "generated_at": NOW.isoformat(),
+                    "coverage": {"fresh": 1}, "series": points}
+        candidate = {**previous, "generated_at": "2026-10-10T20:00:00+00:00",
+                     "coverage": {"fresh": 0}, "series": [{**points[0], "fetch_status": "cached"}]}
+        keep = generator.keep_better_same_day_snapshot
+        self.assertTrue(keep(previous, candidate))
+        self.assertFalse(keep(previous, {**candidate, "generated_at": "2026-10-11T12:00:00+00:00"}))
+        self.assertFalse(keep(previous, {**candidate, "coverage": {"fresh": 1}}))
+        self.assertFalse(keep(previous, {**candidate, "series": [{**points[0], "value": 4.1}]}))
+        revised_history = [["2026-08-01", 3.0], ["2026-09-01", 3.2]]
+        self.assertFalse(keep(previous, {**candidate, "series": [{**points[0], "history": revised_history}]}))
+        self.assertFalse(keep(None, candidate))
+
+
 if __name__ == "__main__":
     unittest.main()
 
