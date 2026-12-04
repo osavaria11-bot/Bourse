@@ -8,6 +8,12 @@
    for(const p of m.history){if(!validDate(p.date)||p.date<=previous||!Number.isInteger(p.universe)||p.universe<=0)throw Error('Dates ou univers invalides.');previous=p.date;
     for(const w of WINDOWS){const a=p.above[w],n=p.eligible[w],v=p.values[w];if(!Number.isInteger(a)||!Number.isInteger(n)||a<0||a>n||n>p.universe||v!==null&&(!Number.isFinite(v)||v<0||v>100||n<p.universe*.9||Math.abs(v-a/n*100)>.0001))throw Error('Pourcentage ou couverture invalide.');}
    }
+   previous=latest(m)?.date||'';for(const p of m.preliminary||[]){
+    if(m.id!=='emerging'||!validDate(p.date)||p.date<=previous||p.date>data.expected_cutoff||!validDate(p.composition_date)||!Number.isInteger(p.universe)||p.universe<=0||!Object.keys(p.windows).length)throw Error('Estimation EEM invalide.');previous=p.date;
+    for(const [w,v] of Object.entries(p.windows)){const a=v.above,n=v.eligible,l=v.lagged,t=p.universe;
+     if(!WINDOWS.includes(Number(w))||![a,n,l].every(Number.isInteger)||a<0||a>n||n>t||l<0||l>n||n<t*.8||n-l<t*.5||[['value',a/n],['lower',a/t],['upper',(a+t-n)/t]].some(([k,x])=>!Number.isFinite(v[k])||Math.abs(v[k]-x*100)>.0001))throw Error('Couverture de l’estimation EEM invalide.');
+    }
+   }
    previous='';for(const p of m.rsi_history||[]){if(!validDate(p.date)||p.date<=previous||p.value!==null&&(!Number.isFinite(p.value)||p.value<0||p.value>100))throw Error('Historique RSI invalide.');previous=p.date;}
   }return data;
  }
@@ -15,5 +21,10 @@
  function latest(m,windows=WINDOWS){return [...m.history].reverse().find(p=>windows.every(w=>p.values[w]!==null))||null;}
  function nearest(history,fraction){if(!history.length)return null;const first=Date.parse(history[0].date),target=first+Math.max(0,Math.min(1,fraction))*(Date.parse(history.at(-1).date)-first);let low=0,high=history.length-1;while(low<high){const mid=Math.floor((low+high)/2);if(Date.parse(history[mid].date)<target)low=mid+1;else high=mid;}return low>0&&target-Date.parse(history[low-1].date)<=Date.parse(history[low].date)-target?history[low-1]:history[low];}
  function rsiAt(m,day){const rows=m.rsi_history||[];let low=0,high=rows.length;while(low<high){const mid=Math.floor((low+high)/2);if(rows[mid].date<=day)low=mid+1;else high=mid;}const p=rows[low-1];return p&&(Date.parse(day)-Date.parse(p.date))/86400000<=3?p:null;}
- return {normalize,range,latest,nearest,rsiAt,IDS,WINDOWS};
+ function chartRows(m){
+  const rows=new Map(m.history.map(p=>[p.date,p]));
+  for(const p of m.preliminary||[]){const row=rows.get(p.date);rows.set(p.date,{...(row||{date:p.date,values:Object.fromEntries(WINDOWS.map(w=>[w,null]))}),estimate:p});}
+  return [...rows.values()].sort((a,b)=>a.date.localeCompare(b.date));
+ }
+ return {chartRows,normalize,range,latest,nearest,rsiAt,IDS,WINDOWS};
 });

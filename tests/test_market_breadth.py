@@ -19,6 +19,20 @@ class BreadthTests(unittest.TestCase):
         self.assertEqual(last['above'],{str(w):1 for w in B.WINDOWS})
         self.assertIsNone(next(r for r in rows if r['date']==dates[100])['values']['200'])
 
+    def test_preliminary_eem_excludes_old_dates_and_stale_or_sparse_windows(self):
+        def point(day):
+            windows=list(map(str,B.WINDOWS))
+            return {'date':day,'values':dict.fromkeys(windows,None),'universe':100,
+                'composition_date':'2026-12-02',
+                'above':dict(zip(windows,[44,35,36,36])),
+                'eligible':dict(zip(windows,[80,79,90,90])),
+                'lagged':dict(zip(windows,[10,0,41,40]))}
+        accepted={'date':'2026-12-02','values':{str(w):50 for w in B.WINDOWS}}
+        rows=B.eem_preliminary([point('2026-12-02'),point('2026-12-03')],[accepted],'2026-12-03')
+        self.assertEqual(len(rows),1)
+        self.assertEqual(set(rows[0]['windows']),{'20','200'})
+        self.assertEqual(rows[0]['windows']['20'], {'above':44,'eligible':80,'lagged':10,'value':55,'lower':44,'upper':64})
+
     def test_insufficient_coverage_is_missing_not_zero(self):
         from datetime import date,timedelta
         dates=[(date(2025,1,1)+timedelta(days=i)).isoformat() for i in range(220)]

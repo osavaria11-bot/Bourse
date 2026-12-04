@@ -25,6 +25,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 WINDOWS = [20, 50, 100, 200]
 MIN_COVERAGE = .90
+EEM_PRELIMINARY_COVERAGE = .80
 MAX_LOCAL_LAG_DAYS = 3
 HISTORY_YEARS = 10
 RSI_PERIOD = 14
@@ -249,6 +250,30 @@ def breadth_history(holdings, histories, cutoff, composition_date, coverage=MIN_
     return result
 
 
+def eem_preliminary(history, published, cutoff):
+    # Keep the 90% series intact. A near-complete new date can be shown
+    # separately, without assuming that missing constituents follow the sample.
+    current = max((p['date'] for p in published if all(v is not None for v in p['values'].values())), default='')
+    start = (date.fromisoformat(cutoff) - timedelta(days=30)).isoformat()
+    result = []
+    for p in history:
+        if not start <= p['date'] <= cutoff or p['date'] <= current:
+            continue
+        total = p['universe']
+        windows = {}
+        for w in map(str, WINDOWS):
+            a, n, lag = p['above'][w], p['eligible'][w], p['lagged'][w]
+            if total and n >= total * EEM_PRELIMINARY_COVERAGE and n - lag >= total * .5:
+                windows[w] = {'above':a, 'eligible':n, 'lagged':lag,
+                              'value':round(100*a/n,4),
+                              'lower':round(100*a/total,4),
+                              'upper':round(100*(a+total-n)/total,4)}
+        if windows:
+            result.append({'date':p['date'],'universe':total,
+                           'composition_date':p['composition_date'],'windows':windows})
+    return result
+
+
 def breadth_coverage_diagnostics(holdings, histories, cutoff, first_trade_dates):
     # Explain missing eligibility on this date without changing price acceptance,
     # window lengths, coverage, fallback, or what is published.
@@ -327,6 +352,21 @@ def validate(data):
             if p['date']<=previous_date or p['date']>data['expected_cutoff'] or v is not None and (not isinstance(v,(int,float)) or not math.isfinite(v) or not 0<=v<=100):raise ValueError('Invalid dated RSI value')
             previous_date=p['date']
         previous_date=''
+        prior_estimate=''
+        accepted=max((p['date'] for p in market.get('history',[]) if all(v is not None for v in p['values'].values())),default='')
+        for p in market.get('preliminary',[]):
+            date.fromisoformat(p['date']); date.fromisoformat(p['composition_date'])
+            total=p['universe']
+            if market['id']!='emerging' or not max(accepted,prior_estimate)<p['date']<=data['expected_cutoff'] or not isinstance(total,int) or total<=0 or not p['windows']:
+                raise ValueError('Invalid preliminary breadth date or universe')
+            prior_estimate=p['date']
+            for w,v in p['windows'].items():
+                a,n,lag=v['above'],v['eligible'],v['lagged']
+                if w not in map(str,WINDOWS) or not all(type(x) is int for x in (a,n,lag)) or not 0<=a<=n<=total or not 0<=lag<=n or n<total*EEM_PRELIMINARY_COVERAGE or n-lag<total*.5:
+                    raise ValueError('Invalid preliminary breadth coverage')
+                for key, fraction in [('value',a/n),('lower',a/total),('upper',(a+total-n)/total)]:
+                    if not math.isfinite(v[key]) or abs(v[key]-100*fraction)>.0001:
+                        raise ValueError('Invalid preliminary breadth estimate')
         for point in market.get('history',[]):
             date.fromisoformat(point['date'])
             if point['date'] in seen or point['date']<=previous_date or point['date']>data['expected_cutoff']:raise ValueError('Duplicate, unordered or future breadth date')
@@ -408,6 +448,10 @@ def main(argv=None):
         key=definition['id'];prior=old.get(key,{});entry=universes[key]
         preserved=[p for p in baseline.get('markets',{}).get(key,[]) if p['date']<=cutoff]
         item={**prior,**definition,'history':merge_accepted_history(prior.get('history',[]),prior.get('history',[]),seed_date,preserved)}
+        if key == 'emerging' and prior.get('history'):
+            # Do not revise an already presented observation, even an older
+            # reconstructed point with only some of the four windows.
+            item['history'] = prior['history']
         source=RSI_SOURCES[key];rsi=rsi_history(histories.get(source['symbol'],[]),result['history_start'])
         item.update(rsi_symbol=source['symbol'],rsi_label=source['label'],rsi_source_url='https://finance.yahoo.com/quote/'+quote(source['symbol'],safe='')+'/history/',rsi_history=rsi or prior.get('rsi_history',[]),rsi_status='current' if rsi and rsi[-1]['value'] is not None and rsi[-1]['date']==cutoff else 'stale')
         try:
@@ -425,6 +469,22 @@ def main(argv=None):
                     print('EEM missing quote coverage', json.dumps(
                         breadth_coverage_diagnostics(holdings, histories, cutoff, first_trade_dates),
                         sort_keys=True), flush=True)
+            if key == 'emerging':
+                archived = item['history']
+                archive_end = archived[-1]['date'] if archived else ''
+                fresh = [dict(p,kind='dated_snapshot' if p['date']==cutoff else 'reconstructed')
+                         for p in complete if p['date']>archive_end]
+                published = [*archived,*fresh]
+                recent_estimates = eem_preliminary(history,published,cutoff)
+                latest_complete=max((p['date'] for p in published if all(v is not None for v in p['values'].values())),default=None)
+                current=latest_complete==cutoff
+                item.update(history=published,preliminary=recent_estimates,holdings_date=dated,holdings_url=url,
+                            universe_size=len(holdings),quote_series=sum(h['symbol'] in histories for h in holdings),
+                            latest_date=latest_complete,status='current' if current else 'stale' if archived else 'unavailable',
+                            error=None if current else 'Relevé validé en attente au '+cutoff+'.')
+                result['markets'].append(item)
+                print(key,item['status'],item['latest_date'],len(published),'points;',len(recent_estimates),'preliminary',flush=True)
+                continue
             if not complete:raise ValueError('Insufficient complete coverage across the four SMAs')
             latest=complete[-1]['date']
             if (date.fromisoformat(cutoff)-date.fromisoformat(latest)).days>5:raise ValueError('Latest complete observation is stale')

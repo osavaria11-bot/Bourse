@@ -11,3 +11,11 @@ test('ten-year ranges and dated RSI readings preserve gaps and reject impossible
  const m={rsi_history:[{date:'2026-10-20',value:52},{date:'2026-10-21',value:null}]};assert.equal(U.rsiAt(m,'2026-10-20').value,52);assert.equal(U.rsiAt(m,'2026-10-22').value,null);assert.equal(U.rsiAt(m,'2026-10-26'),null);
  const d=sample();d.markets[0].rsi_history=[{date:'2026-10-20',value:101}];assert.throws(()=>U.normalize(d));
 });
+test('qualified provisional EEM estimates render separately and never alter validated history',()=>{
+ const d=sample(),m=d.markets.at(-1);d.expected_cutoff='2026-10-22';
+ const p={date:'2026-10-22',composition_date:'2026-10-21',universe:100,windows:{20:{above:44,eligible:80,lagged:10,value:55,lower:44,upper:64}}};
+ m.preliminary=[p];const before=JSON.stringify(m.history);
+ assert.equal(U.normalize(d),d);assert.equal(U.chartRows(m).at(-1).estimate,p);assert.equal(U.chartRows(m).at(-1).values[20],null);
+ assert.equal(U.latest(m).date,'2026-10-21');assert.equal(JSON.stringify(m.history),before);
+ p.windows[20].upper=65;assert.throws(()=>U.normalize(d));
+});
