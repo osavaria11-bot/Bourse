@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-03T13:05:07.996Z",
+  "checked_at": "2026-12-04T13:03:51.885Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -8,18 +8,16 @@
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
       "status": "new",
       "episode": {
-        "title": "Nvidia Execs Faces Mounting Scrutiny Over China Chip Exports",
-        "published_date": "2026-12-02",
-        "url": "https://www.youtube.com/watch?v=3GKO_RvwLZc",
+        "title": "Special Edition: Key Takeaways From Jensen Huang's Senate Testimony",
+        "published_date": "2026-12-03",
+        "url": "https://omny.fm/shows/bloomberg-tech/special-edition-key-takeaways-from-jensen-huangs-senate-testimony",
         "source_kind": "transcript",
-        "source_url": "https://ceointerviews.ai/interview/3493115/",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d8f59c74-0bc0-4c3d-a158-b515015e6718/transcript?format=TextWithTimestamps&t=1796332762",
         "summary": [
-          "**Huang reconnaît que des puces sont arrivées en Chine.** Selon le compte rendu de la Chambre cité par Bloomberg, Jensen Huang a admis, lors d’une audition à huis clos le 1er décembre, que des puces, dont certaines de Nvidia, avaient été détournées vers la Chine. Il a présenté le directeur juridique Tim Teter comme responsable de la conformité aux restrictions d’exportation. Teter était interrogé séparément le lendemain. Cette admission ne dit pas que Nvidia a sciemment vendu des puces en violation des règles.",
-          "**Huang revient sur scène avant son audition publique.** Le 2 décembre, il a rejoint sans annonce un panel de GTC à Washington. Il s’est excusé pour les événements des dernières semaines, a défendu le retour de la production industrielle aux États-Unis et a dit qu’il devait passer plus de temps à Washington. Au moment où Bloomberg faisait le point, le titre Nvidia cédait ==plus de 3 %==; ce n’était pas un cours de clôture.",
-          "**Franklin Templeton distingue demande et gouvernance.** Max Gokhman dit ne pas avoir vu l’affaire entamer la demande à long terme pour les GPU utilisés à l’entraînement et à l’exécution des modèles d’IA. Il distingue cette demande du risque de gouvernance : à ses yeux, les investisseurs pourraient payer moins cher une entreprise très dépendante de son fondateur même si ses produits se vendent toujours aussi bien.",
-          "**La location de GPU coûte moins cher en Asie dans les données de Silicon Data.** Carmen Li observe des tarifs généralement de ==10 à 15 % inférieurs== à ceux d’Amérique du Nord dans les marchés suivis. Elle dit avoir peu de données sur la nouvelle génération Rubin et distingue la location de la revente des serveurs : les transactions entre propriétaires peuvent bouger sans que les tarifs de location montrent la même variation.",
-          "**Anthropic et AWS proposent d’exécuter Claude dans les infrastructures du client.** Bloomberg rapporte que l’entente permet à une entreprise de faire tourner le modèle dans son propre centre de données, AWS gérant l’infrastructure de calcul. L’entreprise cliente peut ainsi garder les données dans ses installations plutôt que de les envoyer vers un environnement public partagé.",
-          "**Le Pentagone veut conserver une validation humaine pour l’IA.** Emil Michael, responsable de la recherche et de l’ingénierie au département américain de la Défense, a défendu les modèles ouverts américains. Sa position dans l’entretien : les institutions doivent pouvoir examiner ce que fait un système et maintenir un contrôle humain sur les décisions. Il a aussi confirmé que le désaccord du Pentagone avec Anthropic concernait les conditions d’utilisation de ses modèles."
+          "**Huang reconnaît que des puces ont abouti en Chine.** Après environ trois heures devant la commission bancaire du Sénat, le PDG de Nvidia ne contestait plus que des puces de l’entreprise avaient été détournées vers la Chine. Il maintenait toutefois qu’il ne croyait pas que le client singapourien MegaSpeed les avait détournées. Les sénateurs des deux partis lui ont demandé comment Nvidia pouvait affirmer respecter les restrictions tout en ignorant la destination finale de certains produits.",
+          "**Elizabeth Warren demande si Nvidia avait vraiment compté les puces.** La sénatrice confronte Huang à une déclaration antérieure où il disait ==savoir où les puces étaient allées==. Huang défend la sincérité de sa réponse, mais ne répond pas directement à la question sur le suivi des puces en cause. Le reportage distingue donc son affirmation sur un client précis d’une confirmation de la destination réelle des puces.",
+          "**Nvidia vend souvent à des intermédiaires.** Ed Ludlow rapporte que les fabricants de serveurs achètent des puces Nvidia, puis vendent leurs machines à des fournisseurs infonuagiques. Ian King souligne toutefois que Nvidia a moins de clients directs que les grands fabricants de puces généralistes et que ses produits les plus coûteux ne se vendent pas à une clientèle aussi dispersée. C’est le désaccord au cœur du segment sur la traçabilité : plusieurs intermédiaires, mais un nombre plus restreint de clients directs.",
+          "**La version de Huang sur son départ reste contestée.** Huang affirme avoir offert sa démission et ne pas avoir été congédié. King rappelle que cet exposé ne concorde pas entièrement avec les reportages antérieurs et explique qu’un témoignage des administrateurs pourrait vérifier sa version. L’édition audio spéciale est complète; ce n’est pas la reprise intégrale de la couverture télévisée de l’audience."
         ]
       }
     },
@@ -29,15 +27,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Huang to Testify Publicly, AI Quantum Concerns Rattle Crypto, More",
-        "published_date": "2026-12-03",
-        "url": "https://omny.fm/shows/bloomberg-news-now/huang-to-testify-publicly-ai-quantum-concerns-rattle-crypto-more",
-        "source_kind": "headlines",
-        "source_url": "https://omny.fm/shows/bloomberg-news-now/huang-to-testify-publicly-ai-quantum-concerns-rattle-crypto-more",
+        "title": "Huang Harangued in Senate, OpenAI Report Weighs on Tech, More",
+        "published_date": "2026-12-04",
+        "url": "https://omny.fm/shows/bloomberg-news-now/huang-harangued-in-senate-openai-report-weighs-on-tech-more",
+        "source_kind": "transcript",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/bd6544f8-6542-4a4d-989a-b51600d3905b/transcript?format=TextWithTimestamps&t=1796388738",
         "summary": [
-          "**Jensen Huang doit répondre publiquement au Sénat sur les exportations de puces.** C’est le premier témoignage public du PDG de Nvidia depuis son retour à la tête de l’entreprise. Les sénateurs examinent la conformité aux restrictions américaines et le détournement de puces vers la Chine. À 7 h 42, heure du Québec, l’audition n’avait pas encore eu lieu.",
-          "**Le bitcoin recule sur des craintes liées à la cryptographie.** Le deuxième sujet confirmé du bulletin porte sur la réaction du marché aux avertissements liés à l’IA et à l’informatique quantique. La NSA a demandé aux exploitants de systèmes américains sensibles de devancer leur passage à des normes résistantes aux futurs ordinateurs quantiques. Cela ne confirme pas une brèche dans Bitcoin.",
-          "**Autres sujets non vérifiés.** Le flux confirme le titre et l’heure du bulletin, mais la transcription du bulletin n’était pas accessible. Les deux sujets ci-dessus sont les seuls confirmés dans le titre et recoupés par les nouvelles du matin."
+          "**Des sénateurs veulent entendre le conseil d’administration de Nvidia.** Après l’audition publique de Jensen Huang, Bloomberg rapporte que des élus réclament le témoignage des administrateurs. Tim Scott et Elizabeth Warren avaient demandé au PDG de réconcilier ses assurances sur la traçabilité des puces avec sa reconnaissance de possibles détournements vers la Chine. La demande d’entendre le conseil ne veut pas dire que son témoignage est déjà fixé.",
+          "**Les contrats sur le Nasdaq reculent de ==1,5 %== avant l’ouverture.** Au moment du bulletin de 7 h 52, Nvidia baissait d’environ 4,5 % en avant-marché; les contrats sur le S&P 500 reculaient de 0,5 % et ceux sur le Dow Jones avançaient de 0,2 %. Le rendement américain à 10 ans s’affichait à 5,07 % et le bitcoin perdait environ 2,5 %, au-dessus de 52 000 $ US. Bloomberg cite aussi l’information du Wall Street Journal selon laquelle OpenAI est sous sa cible interne de revenus.",
+          "**Anthropic doit rejoindre le Nasdaq-100 le 21 décembre.** Son titre reculait d’environ 2,5 % en avant-marché. Le rapport américain sur l’emploi n’était pas encore sorti : le consensus cité attendait 90 000 créations de postes, tandis que BMO en prévoyait 85 000 et un chômage stable à 4,1 %.",
+          "**Charles III réunit des dirigeants de l’IA autour de principes communs.** Le bulletin mentionne aussi une visite prévue du président américain à un projet d’usine de semi-conducteurs à Phoenix et le prononcé attendu de la peine de John Bolton."
         ]
       }
     },
@@ -94,16 +93,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
       "status": "new",
       "episode": {
-        "title": "Encore un cas de négligence à l’hôpital Charles-Le Moyne, hausse modérée des prix à l’épicerie et un juge permet à une personne trans de bloquer sa puberté",
-        "published_date": "2026-12-03",
-        "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/encore-un-cas-de-n-gligence-l-h-pital-charles-le-moyne-hausse-mod-r-e-des-prix-l-picerie-et-un-juge-permet-une-personne-trans-de-bloquer-sa-pubert",
+        "title": "Le «boys club» du poste 39, le PDG de Nvidia se fait brasser au Sénat et El Niño jusqu’en mai",
+        "published_date": "2026-12-04",
+        "url": "https://www.985fm.ca/balados/328612/episode/820064/le-boys-club-du-poste-39-le-pdg-de-nvidia-se-fait-brasser-au-senat-et-el-nino-jusqu-en-mai",
         "source_kind": "notes",
-        "source_url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/encore-un-cas-de-n-gligence-l-h-pital-charles-le-moyne-hausse-mod-r-e-des-prix-l-picerie-et-un-juge-permet-une-personne-trans-de-bloquer-sa-pubert",
+        "source_url": "https://www.985fm.ca/balados/328612/episode/820064/le-boys-club-du-poste-39-le-pdg-de-nvidia-se-fait-brasser-au-senat-et-el-nino-jusqu-en-mai",
         "summary": [
-          "**Un homme de 93 ans laissé aux urgences après un transfert à Longueuil.** Selon le Journal de Montréal, cité dans la revue de presse, l’établissement d’origine a refusé de reprendre le patient parce qu’il n’avait pas accès à son dossier médical. Le cas suit celui rapporté la veille par La Presse : une patiente atteinte d’Alzheimer avait été transportée par erreur à quelque 400 km de chez elle après une hospitalisation. Les notes publiques ne précisent pas la suite donnée aux deux dossiers.",
-          "**L’épicerie pourrait coûter jusqu’à 603 $ de plus à une famille de quatre en 2027.** Le Rapport canadien sur les prix alimentaires prévoit une hausse de ==1,5 à 3,5 %==, jusqu’à environ 17 827 $ de dépenses annuelles dans son scénario haut. Le rapport chiffre la hausse observée en 2026 à 3,92 %, dont 6,3 % pour la viande. L’inflation ralentirait donc, mais les aliments resteraient plus chers qu’aujourd’hui. La fiche de Cogeco indique aussi que les ventes de bœuf augmentent malgré les hausses de prix; elle n’en précise pas la mesure.",
-          "**Un juge autorise des bloqueurs de puberté dans un dossier individuel.** La revue de presse mentionne une décision concernant une personne de 12 ans. Les notes publiques ne donnent pas les motifs du tribunal et ne permettent pas de tirer une conclusion sur d’autres dossiers.",
-          "**Des Québécois perdent des économies dans des fraudes liées aux cryptomonnaies.** Cogeco confirme ce sujet dans les notes, sans détailler les montants ni les circonstances. Ces pertes sont attribuées à des fraudes rapportées dans l’émission, non aux fluctuations du marché."
+          "**Des documents d’enquête détaillent des allégations de racisme au poste 39.** Selon les documents cités dans la revue de presse, des policiers du SPVM à Montréal-Nord auraient conservé des mèches de cheveux et des photos dégradantes issues de leurs interventions. Ce sont des allégations rapportées dans les documents, pas des faits établis par un jugement.",
+          "**Jensen Huang reconnaît qu’il aurait dû faire preuve de plus de prudence.** Le PDG de Nvidia en a convenu sous les questions de sénateurs américains. Les notes du 98,5 ne donnent pas le détail de ses réponses.",
+          "**Un cocktail à ==18 000 $== et des déplacements font l’objet de questions.** Le 98,5 mentionne une dépense de 18 000 $ pour un cocktail dînatoire ainsi que des voyages en Afrique et à Monaco dans son volet sur les dépenses publiques. Les notes ne détaillent pas la ventilation des frais ni les réponses des organismes concernés.",
+          "**Les effets d’El Niño pourraient durer jusqu’en mai.** C’est l’horizon évoqué dans la revue de presse. Les notes ne donnent pas de prévision locale détaillée ni de scénario précis pour le Québec."
         ]
       }
     },
@@ -113,16 +112,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "Could AI Usher In Bitcoin Doomsday?",
-        "published_date": "2026-12-03",
-        "url": "https://www.wsj.com/podcasts/whats-news/could-ai-usher-in-bitcoin-doomsday/90ca85de-7161-4176-8654-5f2dcbaaef30",
+        "title": "The State Going All-In on Data Centers",
+        "published_date": "2026-12-04",
+        "url": "https://www.wsj.com/podcasts/whats-news/the-state-going-all-in-on-data-centers/7a9da237-1b03-4233-bef4-55023093da62",
         "source_kind": "transcript",
-        "source_url": "https://www.wsj.com/podcasts/whats-news/could-ai-usher-in-bitcoin-doomsday/90ca85de-7161-4176-8654-5f2dcbaaef30",
+        "source_url": "https://www.wsj.com/podcasts/whats-news/the-state-going-all-in-on-data-centers/7a9da237-1b03-4233-bef4-55023093da62",
         "summary": [
-          "**Le bitcoin tombe à son plus bas niveau en deux ans après une alerte sur la cryptographie.** La NSA a demandé aux exploitants de systèmes américains sensibles d’accélérer leur migration vers des normes conçues pour résister aux futurs ordinateurs quantiques. Apple, Google et Microsoft ont aussi appelé à accélérer la transition. Le WSJ souligne que les détails de la faiblesse signalée n’étaient pas publics : la chute des cours reflète la crainte d’une faille, pas la preuve qu’un portefeuille Bitcoin a été compromis.",
-          "**Un résultat théorique relance les questions de sécurité.** Le WSJ distingue l’alerte de la NSA d’un résultat présenté par Anthropic plus tôt dans la semaine. Celui-ci porte sur une méthode de cryptographie de nouvelle génération, pas sur une attaque démontrée contre Bitcoin. Le reportage explique que les investisseurs se demandent maintenant si des systèmes déjà largement utilisés pourraient aussi être moins robustes que prévu.",
-          "**Flock annonce des licenciements après avoir tenté de réduire ses coûts.** L’entreprise de technologies de surveillance retranche ==28 %== de son personnel. Elle dit avoir d’abord limité les déplacements et offert des départs volontaires pour réduire ses coûts. L’annonce survient alors que ses caméras suscitent des critiques aux États-Unis sur la protection de la vie privée et la possibilité d’un usage abusif.",
-          "**Des dirigeants européens traitent la dépendance aux plateformes américaines comme une question de sécurité.** Le correspondant Yaroslav Trofimov explique que les grandes plateformes utilisées en Europe sont contrôlées à l’étranger alors qu’elles influencent l’information politique. L’UE dispose déjà du règlement sur les services numériques; selon lui, la crainte de représailles américaines freine son application. Les contenus générés par IA compliquent aussi la distinction entre des échanges authentiques et des campagnes coordonnées."
+          "**OpenAI manquerait sa cible interne de revenus.** Selon les sources du Wall Street Journal, OpenAI se situait autour de ==50 milliards $ US== de revenus annualisés à la fin novembre, pratiquement au même niveau qu’à la fin septembre et environ 20 % sous sa cible interne pour le trimestre. Ce chiffre extrapole les abonnements actifs et l’usage récent : ce n’est pas le chiffre d’affaires réalisé sur l’année. Le Journal rapporte que l’écart complique la comparaison avec Anthropic à l’approche d’une éventuelle entrée en Bourse, qui n’est pas confirmée.",
+          "**Le chantier de Meta change l’économie locale en Louisiane.** Rachel Wolfe rapporte que des commerces et de nouveaux parcs pour véhicules récréatifs profitent de l’arrivée des travailleurs dans la paroisse de Richland. Des résidents se plaignent de la congestion et du manque de préavis; des critiques jugent les incitatifs fiscaux trop généreux. Meta prévoit jusqu’à 7 500 emplois au sommet du chantier, contre environ 1 000 postes une fois le centre en service.",
+          "**La banque centrale de l’Inde relève son taux directeur à 6 %.** La hausse atteint 50 points de base, deux fois les 25 points attendus, selon le bulletin. Du côté des entreprises, la présidente du conseil de Tesla dit qu’un rapprochement avec SpaceX demeure possible sans être acquis.",
+          "**De la science-fiction à Art Basel.** La sélection culturelle nomme la série « Blade Runner 2099 », la trame sonore de « Grand Theft Auto VI » et les foires d’art de Miami, dont Art Basel."
         ]
       }
     },
@@ -132,16 +131,15 @@
       "show_url": "https://shows.acast.com/ftnewsbriefing",
       "status": "new",
       "episode": {
-        "title": "Nvidia CEO Jensen Huang to publicly testify about spy scandal",
-        "published_date": "2026-12-03",
-        "url": "https://shows.acast.com/ftnewsbriefing/episodes/nvidia-ceo-jensen-huang-to-publicly-testify-about-spy-scanda",
-        "source_kind": "notes",
-        "source_url": "https://shows.acast.com/ftnewsbriefing/episodes/nvidia-ceo-jensen-huang-to-publicly-testify-about-spy-scanda",
+        "title": "US senators eviscerate Jensen Huang over AI chip smuggling",
+        "published_date": "2026-12-04",
+        "url": "https://shows.acast.com/ftnewsbriefing/episodes/us-senators-eviscerate-jensen-huang-over-ai-chip-smuggling",
+        "source_kind": "transcript",
+        "source_url": "https://www.ft.com/content/37d70292-9f11-40a1-b698-1cb25ae45e73",
         "summary": [
-          "**Le Sénat doit entendre Jensen Huang en public sur les exportations de puces.** L’audition du 3 décembre est distincte de l’interrogatoire à huis clos à la Chambre plus tôt dans la semaine. Le FT rapporte que Huang s’engage à tenir compte de la sécurité nationale. Les questions portent sur le respect des restrictions d’exportation et sur ce que Nvidia et sa direction savaient des détournements vers la Chine. L’épisode est paru avant l’audition et n’en rapporte pas les réponses.",
-          "**Arm retient Rene Haas jusqu’en 2033 après une approche de Nvidia.** Selon le FT, Haas a refusé d’aller diriger Nvidia et a négocié une rémunération qui pourrait valoir plusieurs centaines de millions de dollars au cours d’Arm au moment du reportage. Ce n’est pas un montant fixe déjà versé. Arm a confirmé la durée de l’entente, sans publier ce montant; Haas a aussi été nommé vice-président du conseil de SoftBank.",
-          "**Londres veut annoncer une mesure par semaine sur le coût de la vie.** Le FT rapporte que le gouvernement d’Andy Burnham en prépare ==150== et compte les présenter d’ici les prochaines élections. Parmi les exemples : le chancelier John Healey prévoit d’écrire aux ménages pour leur présenter les tarifs fixes d’énergie avant la hausse prévue du plafond en janvier. Il s’agit d’un plan de déploiement, pas de 150 mesures déjà en vigueur.",
-          "**Les fonds privés poussent les régulateurs américains de l’assurance à adapter leur surveillance.** Lee Harris explique que le secteur est encadré par 56 autorités d’États et de territoires. Le reportage du FT décrit notamment le recours à la réassurance hors des États-Unis. Le président de l’association des régulateurs reconnaît que les superviseurs doivent constamment adapter leurs règles à de nouvelles structures financières."
+          "**Huang dit avoir agi dans les limites autorisées par Washington.** Le PDG de Nvidia a défendu sa conduite devant le Sénat après des questions sur le client singapourien MegaSpeed. Selon le récit de Derek Brower, quand une dirigeante de MegaSpeed l’a interrogé au sujet d’une enquête à Singapour, Huang a demandé l’aide des avocats de Nvidia, qui ont ensuite contacté le département américain du Commerce. Elizabeth Warren lui a opposé ses assurances passées sur son suivi des puces. Le FT distingue ce que Huang soutient de ce que les sénateurs cherchent encore à établir.",
+          "**Les autorités américaines et britanniques pressent les organisations de moderniser leur chiffrement.** Le FT rapporte qu’OpenAI et Anthropic ont signalé aux autorités américaines des avancées susceptibles de fragiliser certaines protections actuelles. La NSA a demandé des changements immédiats à des responsables de systèmes de sécurité nationale; d’autres organismes américains et britanniques ont diffusé des avertissements plus larges. Le journaliste Tom Wilson dit que le message vise surtout à respecter les échéances de migration déjà fixées ou à établir un plan. L’épisode n’établit pas qu’un système précis a été compromis.",
+          "**Sebastian Mallaby gagne le prix du livre d’affaires du FT pour la deuxième fois.** « The Infinity Machine » retrace la naissance de DeepMind à travers son cofondateur Demis Hassabis et resitue le laboratoire face à OpenAI et à Anthropic. Andrew Hill indique que Mallaby a consacré plus de 30 heures d’entretiens à Hassabis. L’auteur avait déjà remporté le prix en 2016 avec sa biographie d’Alan Greenspan."
         ]
       }
     },
@@ -149,7 +147,7 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "CrowdStrike CEO: AI Cyberattack Wave, Hyperspeed Hacks, & The Patching Problem",
         "published_date": "2026-11-24",
