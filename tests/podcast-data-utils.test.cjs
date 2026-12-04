@@ -3,14 +3,14 @@ const assert = require('node:assert/strict');
 const data = require('../data/podcast-briefings.json');
 const { podcastBriefings } = require('../js/portal-utils.js');
 const expected = ['bloomberg-tech', 'bloomberg-news-now', 'bloomberg-this-weekend',
-  'paul-arcand', 'wsj-whats-news', 'ft-news-briefing', 'all-in'];
+  'paul-arcand', 'wsj-whats-news', 'ft-news-briefing', 'all-in', 'bloomberg-daybreak-us'];
 function https(value) {
   assert.equal(typeof value, 'string');
   const parsed = new URL(value);
   assert.equal(parsed.protocol, 'https:');
   assert.equal(parsed.username + parsed.password, '');
 }
-test('public podcast snapshot has exactly seven stable shows and traceable summaries', () => {
+test('public podcast snapshot has exactly eight stable shows and traceable summaries', () => {
   assert.equal(data.schema_version, 1);
   assert.ok(Number.isFinite(Date.parse(data.checked_at)));
   assert.deepEqual(data.shows.map(show => show.id), expected);
@@ -58,10 +58,12 @@ test('Bloomberg This Weekend preserves distinct correctly dated Saturday and Sun
   assert.deepEqual(show.episode, dates.at(-1));
 });
 
-test("adds All-In and still accepts the previous six-show snapshot", () => {
+test("adds Daybreak and still accepts the previous six- and seven-show snapshots", () => {
   assert.equal(podcastBriefings(data), data);
   const previous = {...data, shows: data.shows.slice(0, 6)};
   assert.equal(podcastBriefings(previous), previous);
-  const wrong = {...data, shows: [...previous.shows, {...data.shows[6], id: "unlisted"}]};
+  const seven = {...data, shows: data.shows.slice(0, 7)};
+  assert.equal(podcastBriefings(seven), seven);
+  const wrong = {...data, shows: [...seven.shows, {...data.shows[7], id: "unlisted"}]};
   assert.equal(podcastBriefings(wrong), null);
 });

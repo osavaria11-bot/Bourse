@@ -161,6 +161,26 @@
           "**Un compte compromis peut suffire, même sans nouvelle faille logicielle.** Kurtz distingue la correction du logiciel de la surveillance des accès. Une connexion peut sembler normale si elle utilise un compte authentique; il faut alors regarder si son usage correspond à ce qui est attendu. Selon lui, la sécurité ne se résume donc pas à installer les correctifs : elle couvre aussi ==la protection des identités== et le suivi des connexions (42:38)."
         ]
       }
+    },
+    {
+      "id": "bloomberg-daybreak-us",
+      "name": "Bloomberg Daybreak: US Edition",
+      "show_url": "https://omny.fm/shows/bloomberg-daybreak",
+      "status": "new",
+      "episode": {
+        "title": "Jensen Huang's Dramatic Testimony; Tech Stocks Selloff on OpenAI Report",
+        "published_date": "2026-12-04",
+        "url": "https://open.spotify.com/episode/4xK9o0yZkgwG17z9wLYf6r",
+        "source_kind": "transcript",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f5063b45-646f-48a4-b75f-b51600b167fd/transcript?format=TextWithTimestamps&t=1796384189",
+        "summary": [
+          "**Huang nie que Nvidia ait sciemment fourni des puces visées par les restrictions.** Après trois heures devant la commission bancaire du Sénat, le PDG a reconnu qu’il aurait dû être plus prudent, compte tenu du rôle que Nvidia joue désormais dans la sécurité nationale. Le sénateur républicain Pete Ricketts veut entendre le conseil d’administration sous assignation. Il dit que les dirigeants de la commission appuient l’idée, mais qu’aucun vote n’a eu lieu pendant l’audience.",
+          "**Washington distingue les puces qu’il peut vendre de celles qu’il veut protéger.** Le représentant américain au Commerce, Jamieson Greer, appuie le resserrement des contrôles et une enquête sur les exportations en cause. Il dit vouloir maintenir le commerce avec la Chine pour les puces autorisées, tout en restreignant l’accès aux technologies les plus sensibles. NVIDIA, selon Bloomberg, offre aussi à certains employés une attribution exceptionnelle d’actions qui deviennent acquises après deux ans.",
+          "**OpenAI serait environ 20 % sous sa cible interne.** Selon les sources du Wall Street Journal citées par Bloomberg, le rythme annualisé des revenus a plafonné à ==50 milliards $ US== fin novembre. Ce chiffre n’est pas le revenu annuel encaissé. Le Journal lie une partie du ralentissement à un accueil plus faible que prévu pour le nouveau modèle. Au moment du bulletin, les contrats sur le Nasdaq perdaient environ 2,1 % et SoftBank, un investisseur d’OpenAI, reculait de 7 %.",
+          "**Le bitcoin est tombé à son plus bas en plus de deux ans.** Bloomberg situe son creux londonien près de 50 000 $ US et la valeur totale des cryptomonnaies sous les 2 000 milliards $ US. Selon Matt Hougan de Bitwise, les réseaux ont moins de temps qu’il ne pensait pour moderniser leur chiffrement. C’est l’évaluation de Hougan, pas la preuve qu’un réseau a été compromis.",
+          "**Le pétrole recule malgré les tensions dans le golfe Persique.** Bloomberg dit que les attentes d’une offre abondante dominaient, à l’heure du bulletin. Le WTI se négociait juste sous 83 $ US le baril et le Brent autour de 91 $ US, tous deux en baisse d’environ 2 %."
+        ]
+      }
     }
   ]
 }
