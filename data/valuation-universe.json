@@ -703,6 +703,160 @@
       "symbol": "GAU",
       "financial": false,
       "listing_note": "Action ordinaire NYSE American en USD. Également cotée GAU.TO en CAD. Les bénéfices de l’émetteur sont publiés en USD."
+    },
+    {
+      "id": "ADSK",
+      "title": "Autodesk",
+      "type": "stock",
+      "symbol": "ADSK",
+      "financial": false
+    },
+    {
+      "id": "ADI",
+      "title": "Analog Devices",
+      "type": "stock",
+      "symbol": "ADI",
+      "financial": false
+    },
+    {
+      "id": "KEYS",
+      "title": "Keysight Technologies Inc",
+      "type": "stock",
+      "symbol": "KEYS",
+      "financial": false
+    },
+    {
+      "id": "SEIC",
+      "title": "SEI Investments Co",
+      "type": "stock",
+      "symbol": "SEIC",
+      "financial": true
+    },
+    {
+      "id": "HTHT",
+      "title": "H World Group Limited ADR",
+      "type": "stock",
+      "symbol": "HTHT",
+      "financial": false,
+      "listing_note": "ADS Nasdaq HTHT en USD (10 actions ordinaires par ADS); états en RMB. Les cours ADS et BPA ordinaires requièrent une conversion."
+    },
+    {
+      "id": "LRCX",
+      "title": "Lam Research Corp",
+      "type": "stock",
+      "symbol": "LRCX",
+      "financial": false
+    },
+    {
+      "id": "AMAT",
+      "title": "Applied Materials Inc",
+      "type": "stock",
+      "symbol": "AMAT",
+      "financial": false
+    },
+    {
+      "id": "VRT",
+      "title": "Vertiv Holdings Co",
+      "type": "stock",
+      "symbol": "VRT",
+      "financial": false
+    },
+    {
+      "id": "MLI",
+      "title": "Mueller Industries Inc",
+      "type": "stock",
+      "symbol": "MLI",
+      "financial": false
+    },
+    {
+      "id": "JBL",
+      "title": "Jabil Inc",
+      "type": "stock",
+      "symbol": "JBL",
+      "financial": false
+    },
+    {
+      "id": "CRS",
+      "title": "Carpenter Technology Corp",
+      "type": "stock",
+      "symbol": "CRS",
+      "financial": false
+    },
+    {
+      "id": "WSE",
+      "title": "Wise Group",
+      "type": "stock",
+      "symbol": "WSE",
+      "financial": true,
+      "listing_note": "Actions de catégorie A de Wise Group plc cotées WSE au Nasdaq en USD et WISE à Londres; résultats en GBP. Accepter une conversion seulement après vérification de la classe et de la devise de la source."
+    },
+    {
+      "id": "FORM",
+      "title": "FormFactor Inc",
+      "type": "stock",
+      "symbol": "FORM",
+      "financial": false
+    },
+    {
+      "id": "PUK",
+      "title": "Prudential plc ADR",
+      "type": "stock",
+      "symbol": "PUK",
+      "financial": true,
+      "listing_note": "ADR NYSE PUK en USD (deux actions ordinaires par ADR) et action PRU.L distincte; états Prudential plc en USD."
+    },
+    {
+      "id": "VST",
+      "title": "Vistra Corp",
+      "type": "stock",
+      "symbol": "VST",
+      "financial": false
+    },
+    {
+      "id": "PR",
+      "title": "Permian Resources Holdings Inc",
+      "type": "stock",
+      "symbol": "PR",
+      "financial": false
+    },
+    {
+      "id": "ARIS",
+      "title": "Aris Mining Corp",
+      "type": "stock",
+      "symbol": "ARIS",
+      "financial": false,
+      "listing_note": "NYSE American ARIS en USD pour le screener. Double cotation TSX ARIS en CAD; états d’Aris Mining en USD."
+    },
+    {
+      "id": "IAG",
+      "title": "Iamgold Corp",
+      "type": "stock",
+      "symbol": "IAG",
+      "financial": false,
+      "listing_note": "NYSE IAG en USD; la cotation canadienne est IMG.TO en CAD. États d’IAMGOLD en USD."
+    },
+    {
+      "id": "BTG",
+      "title": "B2gold Corp",
+      "type": "stock",
+      "symbol": "BTG",
+      "financial": false,
+      "listing_note": "NYSE American BTG en USD pour le screener; BTO à Toronto en CAD, résultats B2Gold en USD."
+    },
+    {
+      "id": "SCZM",
+      "title": "Santacruz Silver Mining Ltd",
+      "type": "stock",
+      "symbol": "SCZM",
+      "financial": false,
+      "listing_note": "Nasdaq SCZM en USD pour le screener et TSX SCZ en CAD; résultats de groupe publiés en USD."
+    },
+    {
+      "id": "CCLD",
+      "title": "CareCloud Inc",
+      "type": "stock",
+      "symbol": "CCLD",
+      "financial": false
     }
   ],
   "research_editions": [
@@ -835,6 +989,53 @@
       ],
       "source": "reports/stocks/2026-11-25.pdf",
       "note": "Cinq titres individuels analysés. Clôtures régulières USD, dont ATAT, ADS Nasdaq de trois actions ordinaires."
+    },
+    {
+      "date": "2026-12-03",
+      "tickers": [
+        "MSFT",
+        "TSM",
+        "ADSK",
+        "ADI",
+        "META",
+        "KEYS",
+        "ASML",
+        "APH",
+        "ATAT",
+        "SEIC",
+        "AVGO",
+        "HTHT",
+        "LRCX",
+        "CLS",
+        "NVT",
+        "FIX",
+        "AMAT",
+        "VRT",
+        "MLI",
+        "JBL",
+        "DXCM",
+        "CRS",
+        "WSE",
+        "ASX",
+        "FORM",
+        "EXTR",
+        "PUK",
+        "VST",
+        "PR",
+        "HBM",
+        "MU",
+        "STX",
+        "SKHY",
+        "SNDKUS",
+        "ARIS",
+        "IAG",
+        "BTG",
+        "GAU",
+        "SCZM",
+        "CCLD"
+      ],
+      "source": "reports/stocks/2026-12-03.pdf",
+      "note": "40 titres individuels analysés. Le screener utilise les cotations américaines en USD. HBM.TO et CLS.TO désignent des cotations canadiennes en CAD; TSM suit 2330.TW en TWD et SKHY suit 000660.KS en KRW. Le module rapproche les devises des consensus. SNDKUS est l’action américaine SNDK, fractionnée 8 pour 1 le 20 novembre."
     }
   ]
 }
