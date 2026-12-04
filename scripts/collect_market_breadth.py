@@ -6,7 +6,7 @@ Accepted dated aggregates are append-only. Missing quotes never become prices.
 """
 import argparse
 import calendar
-from collections import deque
+from collections import Counter, defaultdict, deque
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import csv
 from datetime import date, datetime, timedelta, timezone
@@ -248,6 +248,53 @@ def breadth_history(holdings, histories, cutoff, composition_date, coverage=MIN_
             'lagged':{w:c[2] for w,c in groups.items()},'universe':active,'current_universe':size,'composition_date':composition_date,'kind':'reconstructed','cohort_basis':'current_members_first_quoted_by_date'})
     return result
 
+
+def breadth_coverage_diagnostics(holdings, histories, cutoff, first_trade_dates):
+    # Explain missing eligibility on this date without changing price acceptance,
+    # window lengths, coverage, fallback, or what is published.
+    cutoff_date = date.fromisoformat(cutoff)
+    counts = Counter()
+    missing_by_country = defaultdict(Counter)
+    examples = defaultdict(list)
+    for h in holdings:
+        symbol = h.get('symbol')
+        if first_trade_dates.get(symbol, '') > cutoff:
+            continue
+        counts['universe'] += 1
+        if not symbol:
+            reason, last_date = 'unmapped_symbol', None
+        else:
+            series = histories.get(symbol, ())
+            prior = iter((d, price) for d, price in reversed(series) if d <= cutoff)
+            last_date, price = next(prior, (None, None))
+            if last_date is None:
+                reason = 'no_quote_series'
+            elif (cutoff_date - date.fromisoformat(last_date)).days > MAX_LOCAL_LAG_DAYS:
+                reason = 'local_close_too_old'
+            elif price is None:
+                reason = 'latest_adjusted_close_null'
+            else:
+                n = 1
+                for _, value in prior:
+                    if value is None or n == max(WINDOWS):
+                        break
+                    n += 1
+                for w in WINDOWS:
+                    if n >= w:
+                        counts[str(w)] += 1
+                if n >= max(WINDOWS):
+                    continue
+                reason = 'insufficient_consecutive_closes'
+        country = h.get('country') or 'unknown'
+        missing_by_country[country][reason] += 1
+        if len(examples[reason]) < 6:
+            examples[reason].append({'symbol': symbol or h.get('ticker'), 'country': country, 'latest_local_date': last_date})
+    return {'date': cutoff, 'universe': counts['universe'],
+            'eligible': {str(w): counts[str(w)] for w in WINDOWS},
+            'sma200_missing_by_country': dict(sorted(missing_by_country.items())),
+            'examples': dict(examples)}
+
+
 def rsi_history(points, start, period=RSI_PERIOD):
     out=[];previous=None;gains=[];losses=[];avg_gain=avg_loss=None
     for day,value in points:
@@ -367,6 +414,17 @@ def main(argv=None):
             if isinstance(entry,str):raise ValueError(entry)
             dated,holdings,url=entry;history=breadth_history(holdings,histories,cutoff,dated,first_trade_dates=first_trade_dates,history_start=result['history_start'])
             complete=[p for p in history if all(v is not None for v in p['values'].values())]
+            if not complete or complete[-1]['date'] != cutoff:
+                candidate = next((p for p in reversed(history) if p['date'] == cutoff), None)
+                print('breadth cutoff coverage', key, json.dumps(
+                    {'holdings_date': dated, 'cutoff': cutoff,
+                     'last_complete': complete[-1]['date'] if complete else None,
+                     'candidate': {field: candidate[field] for field in ('universe','eligible','lagged','values')} if candidate else None},
+                    sort_keys=True), flush=True)
+                if key == 'emerging':
+                    print('EEM missing quote coverage', json.dumps(
+                        breadth_coverage_diagnostics(holdings, histories, cutoff, first_trade_dates),
+                        sort_keys=True), flush=True)
             if not complete:raise ValueError('Insufficient complete coverage across the four SMAs')
             latest=complete[-1]['date']
             if (date.fromisoformat(cutoff)-date.fromisoformat(latest)).days>5:raise ValueError('Latest complete observation is stale')

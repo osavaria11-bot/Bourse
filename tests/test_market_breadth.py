@@ -91,6 +91,27 @@ class BreadthTests(unittest.TestCase):
         points=B.parse_prices(payload,'A','2026-10-20',1);self.assertEqual(points,[('2026-10-20',10.)])
         with self.assertRaises(ValueError):B.parse_prices(payload,'B','2026-10-20',1)
 
+
+    def test_coverage_diagnostics_match_sma_and_distinguish_each_absence(self):
+        from datetime import date, timedelta
+        dates=[(date(2025,12,1)+timedelta(days=i)).isoformat() for i in range(222)]
+        cutoff=dates[-1]
+        full=list(zip(dates,range(1,223)))
+        holdings=[{'symbol':s,'country':c} for s,c in
+            [('A','Taiwan'),('B','Taiwan'),('C','China'),('D','India'),
+             ('E','India'),('F','Brazil'),(None,'Malaysia'),('G','China')]]
+        hist={'A':full,'B':full[:-2],'C':full[:-4],
+              'D':full[:-1]+[(cutoff,None)],'E':full[-51:]}
+        first={'G':'2026-10-01'}
+        diag=B.breadth_coverage_diagnostics(holdings,hist,cutoff,first)
+        row=B.breadth_history(holdings,hist,cutoff,cutoff,first_trade_dates=first)[-1]
+        self.assertEqual(diag['eligible'],row['eligible'])
+        self.assertEqual(diag['universe'],row['universe'])
+        self.assertEqual(diag['sma200_missing_by_country'],
+            {'China':{'local_close_too_old':1},'India':{'latest_adjusted_close_null':1,'insufficient_consecutive_closes':1},
+             'Brazil':{'no_quote_series':1},'Malaysia':{'unmapped_symbol':1}})
+        self.assertEqual(diag['examples']['local_close_too_old'][0]['latest_local_date'],dates[-5])
+
     def test_historical_survivor_cohort_excludes_only_verified_future_first_quotes(self):
         from datetime import date,timedelta
         dates=[(date(2025,1,1)+timedelta(days=i)).isoformat() for i in range(230)]
