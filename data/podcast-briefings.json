@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T13:03:51.885Z",
+  "checked_at": "2026-12-05T13:00:11Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -8,16 +8,17 @@
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
       "status": "new",
       "episode": {
-        "title": "Special Edition: Key Takeaways From Jensen Huang's Senate Testimony",
-        "published_date": "2026-12-03",
-        "url": "https://omny.fm/shows/bloomberg-tech/special-edition-key-takeaways-from-jensen-huangs-senate-testimony",
+        "title": "Nvidia Shares Slide as Huang Faces Mounting Scrutiny",
+        "published_date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=Sq9zdlfNrAA",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d8f59c74-0bc0-4c3d-a158-b515015e6718/transcript?format=TextWithTimestamps&t=1796332762",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/9d92dbbf-9c03-49e4-b5c9-b51601274c30/transcript?format=TextWithTimestamps&t=1796407259",
         "summary": [
-          "**Huang reconnaît que des puces ont abouti en Chine.** Après environ trois heures devant la commission bancaire du Sénat, le PDG de Nvidia ne contestait plus que des puces de l’entreprise avaient été détournées vers la Chine. Il maintenait toutefois qu’il ne croyait pas que le client singapourien MegaSpeed les avait détournées. Les sénateurs des deux partis lui ont demandé comment Nvidia pouvait affirmer respecter les restrictions tout en ignorant la destination finale de certains produits.",
-          "**Elizabeth Warren demande si Nvidia avait vraiment compté les puces.** La sénatrice confronte Huang à une déclaration antérieure où il disait ==savoir où les puces étaient allées==. Huang défend la sincérité de sa réponse, mais ne répond pas directement à la question sur le suivi des puces en cause. Le reportage distingue donc son affirmation sur un client précis d’une confirmation de la destination réelle des puces.",
-          "**Nvidia vend souvent à des intermédiaires.** Ed Ludlow rapporte que les fabricants de serveurs achètent des puces Nvidia, puis vendent leurs machines à des fournisseurs infonuagiques. Ian King souligne toutefois que Nvidia a moins de clients directs que les grands fabricants de puces généralistes et que ses produits les plus coûteux ne se vendent pas à une clientèle aussi dispersée. C’est le désaccord au cœur du segment sur la traçabilité : plusieurs intermédiaires, mais un nombre plus restreint de clients directs.",
-          "**La version de Huang sur son départ reste contestée.** Huang affirme avoir offert sa démission et ne pas avoir été congédié. King rappelle que cet exposé ne concorde pas entièrement avec les reportages antérieurs et explique qu’un témoignage des administrateurs pourrait vérifier sa version. L’édition audio spéciale est complète; ce n’est pas la reprise intégrale de la couverture télévisée de l’audience."
+          "**Huang défend la vente de puces de génération précédente à la Chine.** Le PDG de Nvidia dit que son entreprise ne peut pas mettre fin seule aux détournements et réclame une collaboration avec Washington. Il maintient que MegaSpeed elle-même n’a pas détourné de puces, mais reconnaît que des sociétés affiliées pourraient l’avoir fait. Le sénateur Chris Coons rejette son argument commercial : à ses yeux, le contrôle des exportations de puces est l’un des rares leviers dont les États-Unis disposent pour conserver leur avance.",
+          "**Des sénateurs veulent savoir quand le conseil de Nvidia a été informé.** Le républicain Pete Ricketts veut établir à quel moment les administrateurs ont appris que des puces avaient pu être détournées et quelles mesures ils ont prises. Une convocation du conseil est envisagée, mais n’est pas présentée comme décidée. Bloomberg rapporte aussi que trois propositions sur le contrôle des exportations pourraient être intégrées au projet de loi annuel sur la défense. L’une empêcherait Nvidia de vendre ses puces Blackwell en Chine pendant ==au moins 18 mois==; ce n’est pas encore une loi.",
+          "**Le rythme annualisé des revenus d’OpenAI serait resté autour de 50 G$ US.** D’après le Wall Street Journal, cité par Bloomberg, ce rythme n’aurait pas progressé depuis la fin septembre et serait inférieur à l’objectif de l’entreprise. Le titre Nvidia est aussi sous pression après un reportage de Semafor sur un report de son dépôt trimestriel. Pour Marta Norton, d’Empower, le risque est que la monétisation tarde alors que les entreprises du secteur se financent entre elles et continuent d’émettre de la dette.",
+          "**Covenant lève 500 M$ US et atteint une valorisation de 4 G$ US.** La présidente Abby Denburg dit que ce financement, mené par Andreessen Horowitz, doit aider l’entreprise de défense à honorer des commandes existantes et à accroître sa capacité de production. Il s’agit d’un objectif annoncé, pas de livraisons déjà réalisées.",
+          "**AWS présente deux outils pour encadrer les agents d’IA.** Matt Garman dit que Greenlight sert à faire respecter les limites fixées aux agents, notamment sur leurs permissions et les données qu’ils peuvent partager. Continuum vise la détection et la correction de failles. Le PDG d’AWS dit que des clients utilisent déjà le service et distingue les incidents liés à des correctifs déployés rapidement des pannes qui n’ont pas de cause commune."
         ]
       }
     },
@@ -27,16 +28,14 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Huang Harangued in Senate, OpenAI Report Weighs on Tech, More",
-        "published_date": "2026-12-04",
-        "url": "https://omny.fm/shows/bloomberg-news-now/huang-harangued-in-senate-openai-report-weighs-on-tech-more",
-        "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/bd6544f8-6542-4a4d-989a-b51600d3905b/transcript?format=TextWithTimestamps&t=1796388738",
+        "title": "Nvidia CEO Hearing Transcripts, F-16 Pilot Rescued Near Iran, More",
+        "published_date": "2026-12-05",
+        "url": "https://omny.fm/shows/bloomberg-news-now/nvidia-ceo-to-testify-again-next-week-f-16-pilot-rescued-more",
+        "source_kind": "headlines",
+        "source_url": "https://omny.fm/shows/bloomberg-news-now/playlists/podcast.rss",
         "summary": [
-          "**Des sénateurs veulent entendre le conseil d’administration de Nvidia.** Après l’audition publique de Jensen Huang, Bloomberg rapporte que des élus réclament le témoignage des administrateurs. Tim Scott et Elizabeth Warren avaient demandé au PDG de réconcilier ses assurances sur la traçabilité des puces avec sa reconnaissance de possibles détournements vers la Chine. La demande d’entendre le conseil ne veut pas dire que son témoignage est déjà fixé.",
-          "**Les contrats sur le Nasdaq reculent de 1,5 % avant l’ouverture.** Au moment du bulletin de 7 h 52, Nvidia baissait d’environ ==4,5 %== en avant-marché; les contrats sur le S&P 500 reculaient de 0,5 % et ceux sur le Dow Jones avançaient de 0,2 %. Le rendement américain à 10 ans s’affichait à 5,07 % et le bitcoin perdait environ 2,5 %, au-dessus de 52 000 $ US. Bloomberg cite aussi l’information du Wall Street Journal selon laquelle OpenAI est sous sa cible interne de revenus.",
-          "**Anthropic doit rejoindre le Nasdaq-100 le 21 décembre.** Son titre reculait d’environ 2,5 % en avant-marché. Le rapport américain sur l’emploi n’était pas encore sorti : le consensus cité attendait 90 000 créations de postes, tandis que BMO en prévoyait 85 000 et un chômage stable à 4,1 %.",
-          "**Charles III réunit des dirigeants de l’IA autour de principes communs.** Le bulletin mentionne aussi une visite prévue du président américain à un projet d’usine de semi-conducteurs à Phoenix et le prononcé attendu de la peine de John Bolton."
+          "**Le bulletin du samedi revient sur les transcriptions des auditions de Nvidia.** Le titre officiel annonce le sujet, mais le flux ne précise ni les passages discutés ni les nouveaux éléments qu’ils contiennent.",
+          "**Bloomberg signale le sauvetage d’un pilote près de l’Iran.** Le flux officiel ne donne pas les circonstances de l’opération. Seuls les sujets nommés dans le titre sont vérifiés; le reste du bulletin n’est pas détaillé dans les notes."
         ]
       }
     },
@@ -91,7 +90,7 @@
       "id": "paul-arcand",
       "name": "La revue de presse de Paul Arcand",
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Le «boys club» du poste 39, le PDG de Nvidia se fait brasser au Sénat et El Niño jusqu’en mai",
         "published_date": "2026-12-04",
@@ -112,16 +111,14 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "The State Going All-In on Data Centers",
-        "published_date": "2026-12-04",
-        "url": "https://www.wsj.com/podcasts/whats-news/the-state-going-all-in-on-data-centers/7a9da237-1b03-4233-bef4-55023093da62",
-        "source_kind": "transcript",
-        "source_url": "https://www.wsj.com/podcasts/whats-news/the-state-going-all-in-on-data-centers/7a9da237-1b03-4233-bef4-55023093da62",
+        "title": "What’s News in Markets: Nvidia Chief Faces Congress, AI Warning Weighs on Crypto, SpaceX and Tesla to Merge?",
+        "published_date": "2026-12-05",
+        "url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/5f72f358-60f4-4ec7-9ff8-7fd31e85e726/audio/128/default.mp3",
+        "source_kind": "notes",
+        "source_url": "https://video-api.wsj.com/podcast/rss/wsj/whats-news",
         "summary": [
-          "**OpenAI manquerait sa cible interne de revenus.** Selon les sources du Wall Street Journal, OpenAI se situait autour de ==50 milliards $ US== de revenus annualisés à la fin novembre, pratiquement au même niveau qu’à la fin septembre et environ 20 % sous sa cible interne pour le trimestre. Ce chiffre extrapole les abonnements actifs et l’usage récent : ce n’est pas le chiffre d’affaires réalisé sur l’année. Le Journal rapporte que l’écart complique la comparaison avec Anthropic à l’approche d’une éventuelle entrée en Bourse, qui n’est pas confirmée.",
-          "**Le chantier de Meta change l’économie locale en Louisiane.** Rachel Wolfe rapporte que des commerces et de nouveaux parcs pour véhicules récréatifs profitent de l’arrivée des travailleurs dans la paroisse de Richland. Des résidents se plaignent de la congestion et du manque de préavis; des critiques jugent les incitatifs fiscaux trop généreux. Meta prévoit jusqu’à 7 500 emplois au sommet du chantier, contre environ 1 000 postes une fois le centre en service.",
-          "**La banque centrale de l’Inde relève son taux directeur à 6 %.** La hausse atteint 50 points de base, deux fois les 25 points attendus, selon le bulletin. Du côté des entreprises, la présidente du conseil de Tesla dit qu’un rapprochement avec SpaceX demeure possible sans être acquis.",
-          "**De la science-fiction à Art Basel.** La sélection culturelle nomme la série « Blade Runner 2099 », la trame sonore de « Grand Theft Auto VI » et les foires d’art de Miami, dont Art Basel."
+          "**Tesla et SpaceX négocient toujours, mais n’ont pas annoncé d’accord.** À l’assemblée de Tesla, la présidente du conseil, Robyn Denholm, a dit que les discussions avancent, sans garantie qu’elles aboutissent. C’est le contexte rapporté séparément par le Journal pour le sujet de fusion abordé dans l’édition marchés.",
+          "**Nvidia et les cryptos font partie des mouvements de marché de la semaine.** Le Journal relie son segment sur Nvidia au témoignage de Jensen Huang et celui sur les cryptos aux inquiétudes concernant le chiffrement. Dans sa couverture de la même semaine, le Journal rapporte que le bitcoin est tombé à un creux de deux ans dans le contexte de ces avertissements. Les notes de l’épisode ne donnent pas le détail des variations ni de preuve que le chiffrement des cryptomonnaies a été compromis."
         ]
       }
     },
@@ -129,7 +126,7 @@
       "id": "ft-news-briefing",
       "name": "FT News Briefing",
       "show_url": "https://shows.acast.com/ftnewsbriefing",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "US senators eviscerate Jensen Huang over AI chip smuggling",
         "published_date": "2026-12-04",
@@ -147,18 +144,18 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "CrowdStrike CEO: AI Cyberattack Wave, Hyperspeed Hacks, & The Patching Problem",
-        "published_date": "2026-11-24",
-        "url": "https://open.spotify.com/episode/67oIp26kZlicu3tNc6Sac6",
+        "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+        "published_date": "2026-12-05",
+        "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
         "source_kind": "transcript",
-        "source_url": "https://allin.podspun.com/episodes/crowdstrike-ceo-ai-cyberattack-wave-hyperspeed-hacks-the-patching-problem",
+        "source_url": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
         "summary": [
-          "**L’IA réduit le délai dont disposent les équipes de sécurité.** George Kurtz, PDG de CrowdStrike, estime que l’automatisation raccourcit le temps entre la découverte d’une faille et son utilisation. Pour lui, une entreprise ne peut plus compter sur les mêmes délais de mise à jour qu’avant. Il précise toutefois qu’une panne publique n’est pas, à elle seule, la preuve d’une cyberattaque : un problème technique ou un changement logiciel peut aussi interrompre un service (1:38 et 10:36).",
-          "**Corriger vite peut couper un service; attendre peut le laisser exposé.** Kurtz dit que des dirigeants lui ont demandé s’ils devaient suspendre une partie de leurs services le temps d’appliquer un correctif. Le choix dépend de ce que le service fait et des conséquences d’une interruption. Les systèmes anciens rendent l’arbitrage plus difficile : une modification peut toucher d’autres applications qui en dépendent. Dans les systèmes conçus pour être remplacés rapidement, il donne l’exemple d’une mise à jour de l’environnement de référence plutôt que d’une intervention sur chaque instance (16:33 à 28:09).",
-          "**Kurtz veut équiper les défenseurs pour répondre à la même vitesse.** À ses yeux, les protections intégrées aux grands modèles ne suffisent pas à protéger les entreprises : d’autres modèles peuvent être exécutés localement. Il plaide pour des outils de défense capables de donner rapidement aux équipes une vue de ce qui se passe, sans présenter ces outils comme un substitut à la gestion courante des risques (33:40).",
-          "**Un compte compromis peut suffire, même sans nouvelle faille logicielle.** Kurtz distingue la correction du logiciel de la surveillance des accès. Une connexion peut sembler normale si elle utilise un compte authentique; il faut alors regarder si son usage correspond à ce qui est attendu. Selon lui, la sécurité ne se résume donc pas à installer les correctifs : elle couvre aussi ==la protection des identités== et le suivi des connexions (42:38)."
+          "**L’hommage à Warren Buffett porte sur ce qu’il choisissait de ne pas acheter.** Les participants reviennent sur son ==cercle de compétence== : savoir quelles entreprises on comprend assez bien pour juger de leur qualité et reconnaître quand on en sort. Ils lient cette discipline à sa préférence pour des entreprises durables, achetées à un prix raisonnable et capables de faire croître leur valeur pendant longtemps, plutôt qu’à la recherche du secteur le plus populaire.",
+          "**Le retour de Jensen Huang ne règle pas le débat sur les exportations de Nvidia.** Les participants distinguent le rôle du dirigeant, les questions soulevées au Congrès et la politique américaine de vente de puces à la Chine. Ils débattent de la place du gouvernement dans les décisions d’exportation et du rôle des modèles ouverts dans la concurrence entre les écosystèmes américain et chinois.",
+          "**Les investissements de Nvidia chez ses clients font débat.** Jason Calacanis défend la capacité de Nvidia à repérer des entreprises prometteuses et à leur fournir à la fois du capital et des puces. L’autre lecture discutée est celle du financement circulaire : quand un fournisseur investit dans une entreprise qui lui achète de l’équipement, la transaction ne renseigne pas à elle seule sur la demande de clients indépendants.",
+          "**Le débat sur le chiffrement porte sur un risque, pas sur une rupture démontrée.** Le dernier segment discute de travaux de recherche qui mettent en question la solidité de certaines protections envisagées contre les ordinateurs quantiques. Les invités ne s’entendent pas sur l’imminence du risque. L’émission ne démontre pas que les systèmes utilisés aujourd’hui ont déjà été compromis."
         ]
       }
     },
@@ -166,7 +163,7 @@
       "id": "bloomberg-daybreak-us",
       "name": "Bloomberg Daybreak: US Edition",
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Jensen Huang's Dramatic Testimony; Tech Stocks Selloff on OpenAI Report",
         "published_date": "2026-12-04",
