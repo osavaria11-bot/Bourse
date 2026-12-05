@@ -21,20 +21,28 @@ for(const id of ["top5","others"]){
  near(nav,source[id].at(-1).nav,"Positions + cash "+id);
 }
 near(state.benchmark_position.quantity*price("SPY")+(state.benchmark_position.cash||0),source.spy.at(-1).nav,"SPY buy and hold");
-for(const trade of state.trades){
+for(const trade of [...state.trades,...(state.restart ? (state.rank_6_20?.trades??[]) : [])]){
  near(trade.notional,trade.quantity*trade.price,"Trade notional");
- if(trade.execution_at&&trade.report_date!==state.dates[0]){
+ if(trade.execution_at&&(state.restart||trade.report_date!==state.dates[0])){
   const report=state.editions.find(e=>e.report_date===trade.report_date);
   assert.ok(report&&Date.parse(report.published_at)<Date.parse(trade.execution_at),"No transaction before report publication");
  }
 }
 const window=state.reporting_windows.at(-1);assert.equal(window.end,asOf);
 const previous=fs.existsSync(dest)?W.normalizePerformance(JSON.parse(fs.readFileSync(dest,"utf8"))):null;
-const existing=previous?.rank_6_20;
+const restart=state.restart;
+let archive;
+if(restart){
+ assert.equal(restart.baseline_date,state.dates[0]);
+ archive=previous?.previous_series??previous;
+ assert.equal(archive?.launch_date,restart.previous_launch_date);
+ assert.equal(archive?.as_of,restart.previous_as_of);
+}
+const existing=previous?.launch_date===state.dates[0]?previous.rank_6_20:undefined;
 const sleeve=state.rank_6_20;
 let rank620=existing;
 if(sleeve){
- const {launch_date,initial_capital}=existing??{launch_date:"2026-12-03",initial_capital:9400};
+ const {launch_date,initial_capital}=existing??(restart?{launch_date:state.dates[0],initial_capital:10000}:{launch_date:"2026-12-03",initial_capital:9400});
  assert.equal(sleeve.initial_capital,initial_capital);assert.equal(sleeve.launch_date,launch_date);
  const days=state.dates.filter(d=>d>=launch_date);
  assert.equal(sleeve.values.length,days.length);
@@ -57,7 +65,8 @@ if(sleeve){
 const payload=W.normalizePerformance({schema_version:1,kind:"savy_finviz_performance",generated_at:new Date().toISOString(),
  initial_capital:10000,currency:"USD",return_basis:"price_return",launch_date:state.dates[0],as_of:asOf,period_start:window.start,
  ...(rank620?{rank_6_20:rank620}:{}),dates:state.dates,values:Object.fromEntries(Object.entries(source).map(([id,rows])=>[id,rows.map(r=>r.nav)])),
- method_note:"Simulation en USD : 10 000 $ par portefeuille au 30 septembre 2026. Série de cours hors dividendes, sans frais ni impôts. Historique reconstitué jusqu’au 8 octobre; suivi enregistré ensuite. Les nouvelles pondérations s’appliquent après la clôture d’exécution, jamais à la période passée. Rééquilibrages du jeudi; valeurs actualisées lors de la livraison hebdomadaire, pas en intraday. Les clôtures et dates ci-dessus sont celles du dernier relevé enregistré, pas celles de la consultation."});
+ ...(archive?{previous_series:archive}:{}),
+ method_note:restart?state.public_method_note:"Simulation en USD : 10 000 $ par portefeuille au 30 septembre 2026. Série de cours hors dividendes, sans frais ni impôts. Historique reconstitué jusqu’au 8 octobre; suivi enregistré ensuite. Les nouvelles pondérations s’appliquent après la clôture d’exécution, jamais à la période passée. Rééquilibrages du jeudi; valeurs actualisées lors de la livraison hebdomadaire, pas en intraday. Les clôtures et dates ci-dessus sont celles du dernier relevé enregistré, pas celles de la consultation."});
 for(const row of W.performanceRows(payload)){
  if(row.id==="rank_6_20")continue;
  const recorded=window.values[row.id];near(recorded.period_return,row.period,"Period "+row.id);near(recorded.cumulative_return,row.total,"Total "+row.id);
@@ -66,3 +75,4 @@ for(const row of W.performanceRows(payload)){
 W.continuePerformance(previous,payload);
 fs.writeFileSync(dest,JSON.stringify(payload,null,2)+"\n");
 console.log("Verified public Finviz NAVs:",asOf,"·",state.dates.length,"dates ·",state.trades.length,"transactions checked; source state unchanged.");
+

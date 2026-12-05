@@ -1,5 +1,23 @@
 # Rapports hebdomadaires sur SAVY
 
+## Nouveau départ des simulations au 4 décembre 2026
+
+Le classement Finviz du 4 décembre reprend les admissibles de l’édition du
+3 décembre aux cours de clôture du vendredi. Il classe l’espérance à 24 mois
+avec 25 % pour le scénario prudent, 50 % pour le central et 25 % pour le favorable.
+Top 5, Top 6–20, Autres et SPY partent en liquidités à 10 000 USD à cette
+clôture. La première instruction est admissible à la clôture du lundi
+7 décembre, sous réserve de la publication préalable du PDF et des cours
+vérifiés de la séance. L’ordre en attente de l’ancienne série appartient à
+l’archive. La règle de clôture du jeudi s’applique ensuite aux rééquilibrages.
+
+Le fichier public conserve l’ancienne série intégrale dans `previous_series`.
+Le générateur lit l’état de la nouvelle série, préserve cette archive et
+vérifie les positions, les liquidités et les transactions comme auparavant.
+Pour la première exécution, `scripts/settle_finviz_restart.cjs` prend l’état,
+les clôtures vérifiées de lundi et un chemin de sortie privé. Il valide la
+publication, les cours et les poids avant de produire l’état d’exécution.
+
 La section `#weeklyReports`, en bas de `index.html`, lit `data/weekly-reports.json`.
 Elle présente indépendamment le dernier débriefing immobilier et le dernier
 classement Finviz, puis un lien ouvrant chaque document PDF dans un nouvel onglet.
@@ -59,9 +77,9 @@ node scripts/validate_weekly_reports.cjs
 Le générateur vérifie les NAV contre les positions et liquidités de clôture,
 les montants des transactions, leur antériorité de publication, les rendements
 journaliers/cumulés et ceux de la fenêtre enregistrée ainsi que les écarts à SPY.
-Il compare la projection avec l’historique public existant et refuse toute
-réinitialisation ou réécriture. Publier cette projection, le registre et le PDF
-de la nouvelle édition ensemble. Ne jamais publier le fichier d’état source.
+Il préserve les valeurs publiques déjà observées, y compris la série archivée
+lors du redémarrage du 4 décembre. Publier cette projection, le registre et le
+PDF de la nouvelle édition ensemble. Le fichier d’état source reste privé.
 Si une clôture ou un contrôle manque, conserver le dernier relevé avec sa date;
 ne pas combler avec zéro ou appeler une ancienne clôture celle du jour.
 
@@ -73,7 +91,7 @@ sans frais ni fiscalité : un dividende à recevoir ne s’ajoute pas à cette s
 Le lecteur conserve le dernier relevé validé en cas de panne ou d’historique
 incompatible et ne présente pas les résultats du backtest FNB comme ceux de Finviz.
 
-### Poche distincte « Rangs 6 à 20 »
+### Poche distincte « Rangs 6 à 20 » avant le 4 décembre
 
 Le 3 décembre 2026 à la clôture de Toronto, départ simulé en USD à
 9 400; ne pas modifier A, B historique ou SPY. Équipondérer les rangs 6 à
@@ -143,3 +161,4 @@ sans URL temporaire ni accès à un espace de fichiers authentifié.
 
 Ne publier aucune clé personnelle, sauvegarde de positions réelles, identifiant
 de fichier privé ou autre renseignement personnel dans les rapports publics.
+

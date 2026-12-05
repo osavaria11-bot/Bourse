@@ -84,3 +84,22 @@ test("ranks 6–20 start with planned capital, carry independent history and use
   raw.rank_6_20.values[0] = 0;
   assert.throws(() => W.normalizePerformance(raw,now));
 });
+
+test("a dated restart needs an intact archive and opens all four simulations at the same capital", () => {
+  const now = Date.parse("2026-12-07T23:00:00Z");
+  const previous = W.normalizePerformance(performance(), now);
+  const day = "2026-12-04";
+  const next = W.normalizePerformance({...previous, generated_at:"2026-12-05T01:00:00Z",
+    launch_date:day,as_of:day,period_start:day,dates:[day],previous_series:previous,
+    values:{top5:[10000],others:[10000],spy:[10000]},
+    rank_6_20:{launch_date:day,initial_capital:10000,values:[10000]}}, now);
+  assert.deepEqual(W.performanceRows(W.continuePerformance(previous,next)).map(row => [row.value,row.total]),
+    [[10000,0],[10000,0],[10000,0],[10000,0]]);
+  assert.throws(() => W.normalizePerformance({...next,previous_series:undefined}, now));
+  const changed = structuredClone(next);
+  changed.previous_series.values.top5[1] = 10999;
+  assert.throws(() => W.continuePerformance(previous,W.normalizePerformance(changed,now)));
+  assert.throws(() => W.continuePerformance(next,W.normalizePerformance(changed,now)));
+  assert.throws(() => W.continuePerformance(next,previous));
+});
+

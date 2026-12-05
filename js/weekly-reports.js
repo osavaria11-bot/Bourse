@@ -69,7 +69,7 @@
     target.replaceChildren(el("h3", "", "Suivi simulé Finviz"));
     if (!performance) {target.append(el("p", "meta", "Suivi indisponible · aucun rendement estimé ou remis à zéro.")); return;}
     const time = el("time", "meta", "Clôture du " + U.observationLabel(performance.as_of)); time.dateTime = performance.as_of;
-    target.append(time, el("p", "meta", "Période : " + U.observationLabel(performance.period_start) + " → " + U.observationLabel(performance.as_of) + " · cumul depuis le 30 septembre 2026."));
+    target.append(time, el("p", "meta", "Période : " + U.observationLabel(performance.period_start) + " → " + U.observationLabel(performance.as_of) + " · cumul depuis le " + U.observationLabel(performance.launch_date) + "."));
     if (performanceCopy) target.append(el("p", "meta", "Dernier relevé vérifié conservé · actualisation indisponible ou historique incompatible."));
     const wrap = el("div", "research-performance-table"), table = el("table"), head = el("thead"), headings = el("tr");
     wrap.tabIndex = 0; wrap.setAttribute("aria-label", "Valeurs et rendements simulés en dollars américains");
@@ -92,6 +92,16 @@
       target.append(el("p", "meta", "Rangs 6 à 20 : départ à la clôture du " + start + ". Cumul et écart à SPY calculés depuis cette date; pas de rendement pour une période qui commence avant le départ."));
     }
     const method = el("details", "portal-method"); method.append(el("summary", "", "Méthode et continuité"), el("p", "meta", performance.method_note)); target.append(method);
+    if (performance.previous_series) {
+      const prior = performance.previous_series;
+      const archive = el("details", "portal-method");
+      const list = el("ul");
+      for (const row of W.performanceRows(prior)) {
+        list.append(el("li", "", labels[row.id] + " · " + money(row.value) + " · " + percent(row.total)));
+      }
+      archive.append(el("summary", "", "Série précédente · clôture du " + U.observationLabel(prior.as_of)), list);
+      target.append(archive);
+    }
   }
   try {data = W.normalize(JSON.parse(localStorage.getItem(KEY))); copy = true; render();} catch { /* Read the published editions. */ }
   try {performance = W.normalizePerformance(JSON.parse(localStorage.getItem(KEY + ":performance"))); performanceCopy = true; renderPerformance();} catch { /* No invented performance without a validated snapshot. */ }
@@ -127,3 +137,4 @@
   document.addEventListener("visibilitychange", () => {if (document.visibilityState === "visible") refresh();});
   refresh();
 })();
+

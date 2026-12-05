@@ -43,8 +43,11 @@
     return {...payload, reports};
   }
   const PERFORMANCE_IDS = ["top5", "others", "spy"];
-  function normalizeRank620(sleeve, dates) {
-    if (sleeve?.launch_date !== "2026-12-03" || sleeve.initial_capital !== 9400 || !Array.isArray(sleeve.values))
+  const LEGACY_LAUNCH = "2026-09-30";
+  function normalizeRank620(sleeve, dates, restarted) {
+    const launch = restarted ? dates[0] : "2026-12-03";
+    const capital = restarted ? 10000 : 9400;
+    if (sleeve?.launch_date !== launch || sleeve.initial_capital !== capital || !Array.isArray(sleeve.values))
       throw new Error("Configuration des rangs 6 à 20 invalide");
     const days = dates.filter(day => day >= sleeve.launch_date);
     if (sleeve.values.length !== days.length || sleeve.values.some(v => !U.validNumber(v) || v <= 0) ||
@@ -52,9 +55,10 @@
       throw new Error("Historique des rangs 6 à 20 incompatible");
     return {launch_date:sleeve.launch_date, initial_capital:sleeve.initial_capital, values:[...sleeve.values]};
   }
-  function normalizePerformance(value, now = Date.now()) {
+  function normalizeSeries(value, now, archive) {
     if (value?.schema_version !== 1 || value.kind !== "savy_finviz_performance" || value.currency !== "USD" ||
-        value.return_basis !== "price_return" || value.initial_capital !== 10000 || value.launch_date !== "2026-09-30" ||
+        value.return_basis !== "price_return" || value.initial_capital !== 10000 ||
+        (archive ? !U.isDate(value.launch_date) || value.launch_date <= archive.as_of || !value.rank_6_20 : value.launch_date !== LEGACY_LAUNCH) ||
         !Number.isFinite(U.parseTimestamp(value.generated_at)) || U.parseTimestamp(value.generated_at) > now + 300000 ||
         !Array.isArray(value.dates) || !value.dates.length || value.dates.length > 10000 || value.dates[0] !== value.launch_date ||
         value.as_of !== value.dates.at(-1) || !value.dates.includes(value.period_start) || !text(value.method_note, 2000))
@@ -73,15 +77,33 @@
     return {schema_version:1, kind:value.kind, generated_at:value.generated_at, currency:"USD", return_basis:"price_return",
       initial_capital:10000, launch_date:value.launch_date, as_of:value.as_of, period_start:value.period_start,
       dates:[...value.dates], values, method_note:value.method_note,
-      ...(value.rank_6_20 ? {rank_6_20:normalizeRank620(value.rank_6_20, value.dates)} : {})};
+      ...(value.rank_6_20 ? {rank_6_20:normalizeRank620(value.rank_6_20, value.dates, Boolean(archive))} : {})};
   }
-  function continuePerformance(previous, next) {
-    if (previous && (next.dates.length < previous.dates.length || previous.dates.some((day,i) => day !== next.dates[i] ||
-        PERFORMANCE_IDS.some(id => previous.values[id][i] !== next.values[id][i]))))
+  function normalizePerformance(value, now = Date.now()) {
+    if (value?.previous_series?.previous_series !== undefined) throw new Error("Archives Finviz incompatibles");
+    const archive = value?.previous_series === undefined ? null : normalizeSeries(value.previous_series, now, null);
+    const series = normalizeSeries(value, now, archive);
+    return archive ? {...series, previous_series:archive} : series;
+  }
+  function preserveHistory(previous, next) {
+    if (next.dates.length < previous.dates.length || previous.dates.some((day,i) => day !== next.dates[i] ||
+        PERFORMANCE_IDS.some(id => previous.values[id][i] !== next.values[id][i])))
       throw new Error("L’historique Finviz publié doit être conservé");
-    if (previous?.rank_6_20 && (!next.rank_6_20 ||
+    if (previous.rank_6_20 && (!next.rank_6_20 ||
         previous.rank_6_20.values.some((value, i) => value !== next.rank_6_20.values[i])))
       throw new Error("L’historique des rangs 6 à 20 doit être conservé");
+  }
+  function continuePerformance(previous, next) {
+    if (!previous) return next;
+    if (previous.launch_date !== next.launch_date) {
+      if (previous.previous_series || next.previous_series?.launch_date !== previous.launch_date ||
+          next.launch_date <= next.previous_series.as_of) throw new Error("Un nouveau départ requiert l’archive complète");
+      preserveHistory(previous, next.previous_series);
+    } else {
+      preserveHistory(previous, next);
+      if (JSON.stringify(previous.previous_series) !== JSON.stringify(next.previous_series))
+        throw new Error("L’archive Finviz doit être conservée");
+    }
     return next;
   }
   function performanceRows(data) {
@@ -103,3 +125,4 @@
   }
   return {KINDS, localDay, normalizeReport, normalize, PERFORMANCE_IDS, normalizePerformance, continuePerformance, performanceRows};
 });
+
