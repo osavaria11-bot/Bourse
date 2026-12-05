@@ -3,7 +3,8 @@ const assert = require("node:assert/strict"), fs = require("node:fs"), path = re
 const {chromium} = require(process.env.PLAYWRIGHT_MODULE_PATH || "playwright");
 const root = path.resolve(__dirname, "..");
 const day = new Intl.DateTimeFormat("en-CA", {timeZone: "America/Toronto"}).format(Date.now());
-const now = Math.max(Date.now(), Date.parse(day + "T17:00:00Z"));
+// Keep the synthetic regular session away from the Toronto date rollover.
+const now = Date.parse(day + "T17:00:00Z");
 const envelope = (time, price) => ({schema_version: 1, kind: "intraday_quotes", generated_at: new Date(time).toISOString(), quotes:
   [["SPX", "^GSPC"], ["AAPL", "AAPL"]].map(([id, quote_symbol]) => ({id, quote_symbol, currency: "USD", price,
     previous_close: 100, timestamp: new Date(time - 1000).toISOString(), fetched_at: new Date(time).toISOString(),
@@ -25,7 +26,7 @@ async function main() {
   try {
     const page = await browser.newPage(), errors = []; let unavailable = false, tick = now;
     page.on("pageerror", error => errors.push(error.message));
-    await page.addInitScript(time => {Date.now = () => time;}, now);
+    await page.clock.setFixedTime(new Date(now));
     await page.route("https://**", route => route.abort());
     await page.route("https://raw.githubusercontent.com/osavaria11-bot/Bourse/savy-live-quotes/intraday-quotes.json?*", route =>
       route.fulfill({status: unavailable ? 503 : 200, contentType: "application/json", headers: {"Access-Control-Allow-Origin": "*"},
@@ -40,7 +41,7 @@ async function main() {
     unavailable = true; await page.evaluate(() => window.SavyLiveQuotes.refresh());
     assert.equal(await page.evaluate(() => window.SavyLiveQuotes.current("SPX").price), 200);
     tick += 300000; unavailable = false;
-    await page.evaluate(time => {Date.now = () => time;}, tick);
+    await page.clock.setFixedTime(new Date(tick));
     await page.evaluate(() => window.SavyLiveQuotes.refresh());
     assert.equal(await page.evaluate(() => window.SavyLiveQuotes.current("SPX").price), 205);
     assert.equal(await page.evaluate(() => window.SavyLiveQuotes.current("AAPL").price), 205);
