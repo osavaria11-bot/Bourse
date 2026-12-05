@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "retrying",
-  "checked_at": "2026-12-05T14:17:28-05:00",
+  "checked_at": "2026-12-05T15:51:06-05:00",
   "expected_session": "2026-12-04",
   "message": "Clôtures incomplètes : dernier historique validé conservé. Reprise automatique.",
   "error": "Unconfirmed historical close revision: FCUQ"
