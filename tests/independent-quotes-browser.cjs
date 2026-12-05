@@ -10,9 +10,25 @@ const envelope = (time, price) => ({schema_version: 1, kind: "intraday_quotes", 
     previous_close: 100, timestamp: new Date(time - 1000).toISOString(), fetched_at: new Date(time).toISOString(),
     exchange_timezone: "America/New_York", session_date: day, market_state: "regular", fetch_status: "fresh",
     session_start: new Date(now - 3600000).toISOString(), session_end: new Date(now + 3600000).toISOString()}))});
+// The app rejects daily closes collected after the frozen browser time.
+// Keep the daily baseline as synthetic as the live quote so collection time
+// and the production snapshot cannot affect this independent-feed test.
+const baselineDate = daysAgo => new Date(now - daysAgo * 86400000).toISOString().slice(0, 10);
+const indexBaseline = {
+  schema_version: 2, kind: "market_indices", generated_at: new Date(now - 7200000).toISOString(),
+  series: [["SPX", "^GSPC"], ["IXIC", "^IXIC"], ["TSX", "^GSPTSE"], ["STOXX600", "^STOXX"],
+    ["EEM", "EEM"], ["FEQT", "FEQT.NE"]].map(([id, quote_symbol]) => ({
+      id, quote_symbol, currency: ["TSX", "FEQT"].includes(id) ? "CAD" : "USD",
+      date: baselineDate(1), value: 100, history: [[baselineDate(2), 99], [baselineDate(1), 100]],
+      fetch_status: "fresh"
+    }))
+};
 const types = {".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json"};
 const server = http.createServer((req, res) => {
   const name = new URL(req.url, "http://localhost").pathname;
+  if (name === "/data/market-indices.json") {
+    res.writeHead(200, {"Content-Type": "application/json"}); res.end(JSON.stringify(indexBaseline)); return;
+  }
   if (name === "/data/intraday-quotes.json") {
     res.writeHead(200, {"Content-Type": "application/json"}); res.end(JSON.stringify(envelope(now - 3600000, 100))); return;
   }
@@ -36,6 +52,7 @@ async function main() {
     await page.locator('.portal-nav [data-page="marches"]').click();
     await page.locator('#marketSelect').selectOption("SPX");
     const card = page.locator('.market-card[data-id="SPX"]');
+    await page.waitForFunction(() => /200/.test(document.querySelector('.market-card[data-id="SPX"] .market-value')?.textContent ?? ""));
     assert.match(await card.innerText(), /200/);
     assert.match(await card.locator('.meta').first().innerText(), /En séance/);
     unavailable = true; await page.evaluate(() => window.SavyLiveQuotes.refresh());
