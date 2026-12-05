@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "reviewed_earnings_highlights",
-  "reviewed_at": "2026-11-25T10:53:34.629Z",
+  "reviewed_at": "2026-12-05T10:05:21.520Z",
   "reports": {
     "NFLX:2026-10-20": {
       "report_url": "https://www.marketbeat.com/earnings/reports/2026-10-20-netflix-inc-stock/",
@@ -966,6 +966,87 @@
         "Les ventes comparables de marchandises ont progressé de 1,8 % aux États-Unis et de 1,3 % en Europe, mais reculé de 0,4 % au Canada. La marge marchandises américaine a gagné 10 points de base à 34,8 %, tandis que celle du Canada a perdu 130 points de base à 32,9 %.",
         "Les volumes de carburant comparables ont baissé de 2,4 % aux États-Unis et de 5,4 % en Europe, alors qu’ils ont augmenté de 1,2 % au Canada. La rentabilité repose donc encore sur la marge par litre et l’exécution en magasin plutôt que sur une reprise généralisée des volumes.",
         "L’offre de 32 zlotys par action sur Żabka est devenue inconditionnelle après les autorisations réglementaires; elle doit clore le 7 décembre et le prix ne sera pas relevé. Le dividende trimestriel monte de 9,3 % à 0,235 $ CA, mais l’intégration de Żabka devient le prochain test d’allocation du capital."
+      ]
+    },
+    "BMO:2026-12-02": {
+      "source_url": "https://newsroom.bmo.com/2026-12-02-BMO-Financial-Group-Reports-Fourth-Quarter-and-Fiscal-2026-Results",
+      "report_url": null,
+      "messages": [
+        "Rentabilité — Le bénéfice net ajusté du T4 atteint 2,76 G$ CA, en hausse de 10 %, et le BPA ajusté progresse de 14 % à 3,74 $. Le rendement des capitaux propres ajusté remonte à 13,2 %, signe d’une meilleure productivité du capital.",
+        "Qualité du crédit — Les provisions pour pertes sur créances reculent à 718 M$ CA contre 755 M$ un an plus tôt. La Banque de détail canadienne profite à la fois d’une marge nette d’intérêt plus élevée, de la croissance des volumes et de provisions moindres.",
+        "Capital — Le ratio CET1 reste à 13,0 % sur le trimestre : la génération interne et les ventes d’actifs compensent les rachats d’actions et la hausse des actifs pondérés. Le dividende trimestriel monte de 4 % à 1,77 $."
+      ]
+    },
+    "BNS:2026-12-01": {
+      "source_url": "https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q4/Q426_Quarterly_Press_Release-EN.pdf",
+      "report_url": null,
+      "messages": [
+        "Résultat — Le BPA ajusté du T4 atteint 2,16 $ CA contre 1,93 $ un an plus tôt, tandis que le rendement des capitaux propres ajusté monte à 13,4 %. Les quatre lignes d’affaires ont amélioré leur bénéfice annuel.",
+        "Banque canadienne — Le bénéfice annuel augmente de 19 %, porté par l’élargissement des marges, les revenus de frais et des provisions plus faibles. Le rendement des capitaux propres atteint 19,7 % au T4, ce qui confirme l’amélioration du moteur domestique.",
+        "Capital — Le ratio CET1 s’établit à 12,7 %, sous l’objectif de rendement des capitaux propres de 14 % que la banque n’a pas encore atteint. Ma lecture : la prochaine étape est de convertir l’élan opérationnel en rendement sans rogner le coussin de capital."
+      ]
+    },
+    "CM:2026-12-02": {
+      "source_url": "https://cibc.mediaroom.com/2026-12-03-CIBC-announces-fourth-quarter-and-fiscal-2026-results",
+      "report_url": null,
+      "messages": [
+        "Résultat — Le BPA ajusté du T4 atteint 2,58 $ CA, en hausse de 17 % sur un an mais en baisse de 5 % sur le trimestre. Le rendement des capitaux propres ajusté est de 15,9 %, avec un ratio CET1 de 13,2 %.",
+        "Banque canadienne — Les revenus de détail et PME progressent à 3,41 G$ CA grâce aux marges et aux prêts; la marge nette d’intérêt monte à 3,23 %. Les provisions sur prêts douteux augmentent toutefois, ce qui tempère la lecture du levier opérationnel positif.",
+        "Diversification — La gestion de patrimoine bénéficie des actifs sous gestion et de l’activité client, tandis que les marchés de capitaux progressent surtout grâce au financement et aux gains sur titres. Les dépenses technologiques restent un investissement et une pression sur les coûts."
+      ]
+    },
+    "CRM:2026-12-02": {
+      "source_url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx",
+      "report_url": null,
+      "messages": [
+        "Croissance — Les obligations de performance courantes atteignent 33,6 G$ US, en hausse de 14 %, et les revenus d’abonnement et soutien montent de 14 %, dont 454 M$ provenant d’Informatica. La demande est solide, mais l’acquisition gonfle une partie de la croissance.",
+        "Perspectives — Salesforce relève de 75 M$ US le point médian de ses revenus annuels, à 46,25–46,40 G$; à devises constantes, la hausse équivaut à 175 M$. Le T4 est attendu entre 12,14 et 12,29 G$, soit 8 % à 10 % de croissance publiée.",
+        "Cash et marges — La marge opérationnelle non-GAAP atteint 36,4 %, mais le flux de trésorerie disponible trimestriel chute de 33 % à 1,5 G$ US. Le rachat accéléré de 25 G$ a réduit le nombre d’actions de 14 %, ce qui soutient le BPA au-delà de l’exploitation."
+      ]
+    },
+    "DSG:2026-12-02": {
+      "source_url": "https://www.descartes.com/resources/news/descartes-announces-fiscal-2027-third-quarter-financial-results",
+      "report_url": null,
+      "messages": [
+        "Croissance — Les revenus du T3 atteignent 218,3 M$ US, en hausse de 16 %, avec 93 % provenant des services. Cette forte récurrence améliore la visibilité, tandis que l’expansion de 9 % sur le trimestre inclut l’effet des acquisitions.",
+        "Rentabilité — Le BAIIA ajusté progresse de 17 % à 99,9 M$ US et conserve une marge de 46 %. Le bénéfice d’exploitation monte de 16 %, mais la marge nette reste à 23 %, sous les 25 % du trimestre précédent.",
+        "Cash — Les flux de trésorerie d’exploitation augmentent de 14 % à 83,9 M$ US. La trésorerie tombe à 262,6 M$ après les acquisitions; la capacité d’autofinancement reste forte, mais la discipline d’intégration devient le principal contrôle à suivre."
+      ]
+    },
+    "EQB:2026-12-02": {
+      "source_url": "https://eqb.investorroom.com/2026-12-02-EQB-reports-fourth-quarter-and-fiscal-2026-results-with-record-revenues-including-a-full-quarter-contribution-from-PC-Financial%2C-and-announces-dividend-increase",
+      "report_url": null,
+      "messages": [
+        "Intégration — Le premier trimestre complet de PC Financial porte les revenus ajustés à un record de 567,4 M$ CA, en hausse de 84 %, et la marge nette d’intérêt à 3,06 %, soit 65 points de base de plus sur le trimestre.",
+        "Risque — Le BPA ajusté atteint 2,87 $ et le rendement des capitaux propres ajusté 13,2 %, mais les provisions ajustées grimpent à 111,7 M$, soit +33 % sur le trimestre et +105 % sur un an. La qualité du crédit doit donc confirmer l’effet de diversification.",
+        "Capital — Le ratio CET1 demeure élevé à 13,5 %. EQB hausse le dividende de 3 % à 0,65 $ et a racheté 209 402 actions au T4; la vente de Bennington recentre les activités et entraîne une charge après impôt de 64,2 M$ exclue de l’ajusté."
+      ]
+    },
+    "NA:2026-12-04": {
+      "source_url": "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/resultats-trimestriels/2026/comm-q4-2026.pdf",
+      "report_url": null,
+      "messages": [
+        "Résultat — Le bénéfice net ajusté du T4 atteint 1,319 G$ CA, en hausse de 14 %, et le BPA ajusté progresse de 17 % à 3,29 $. La banque attribue l’avance à l’ensemble des segments, surtout les particuliers et la gestion de patrimoine.",
+        "Intégration — La croissance annuelle inclut une contribution supplémentaire de Canadian Western Bank et des provisions initiales moins lourdes qu’en 2025. Ma lecture : la comparaison s’améliore, mais l’exécution des intégrations CWB et Laurentienne reste le test de qualité.",
+        "Capital — Le ratio CET1 recule à 13,2 % contre 13,8 % un an plus tôt, surtout à cause des rachats et de la croissance des actifs pondérés. Le dividende augmente de 0,11 $ à 1,43 $, ce qui utilise une partie de la capacité de capital."
+      ]
+    },
+    "RY:2026-12-03": {
+      "source_url": "https://www.rbc.com/investor-relations/_assets-custom/pdf/2026q4release.pdf",
+      "report_url": null,
+      "messages": [
+        "Rentabilité — Le bénéfice net du T4 augmente de 6 % à 5,79 G$ CA et le BPA ajusté de 7 % à 4,13 $. Le bénéfice avant provisions et impôts progresse de 5 %, porté par les actifs de clients, les volumes et les marges.",
+        "Crédit — Les provisions totales baissent de 9 % à 913 M$ CA et le ratio de provisions sur prêts recule à 33 points de base. Les provisions sur prêts performants montent toutefois avec une prévision macro moins favorable, signal à surveiller en 2027.",
+        "Capital — Le ratio CET1 est de 13,3 %, en baisse de 20 points de base sur le trimestre. Le rendement des capitaux propres annuel atteint 17,4 %, au-dessus de l’objectif de 17 %, et 16 G$ ont été rendus aux actionnaires en dividendes et rachats."
+      ]
+    },
+    "TD:2026-12-03": {
+      "source_url": "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2026/q4/2026-q4-earnings-newsrelease-en.pdf",
+      "report_url": null,
+      "messages": [
+        "Perspectives — TD vise en 2027 un rendement des capitaux propres ajusté d’au moins 15 % et une croissance du BPA ajusté de 8 % à 10 %. La direction relève aussi plusieurs objectifs 2029 après avoir dépassé ses cibles 2026 de coûts et de rendement.",
+        "Banque canadienne — Le bénéfice du segment augmente de 9 % et les revenus atteignent un record de 5,64 G$ CA, soutenus par quatre trimestres d’expansion des marges et la croissance des volumes. Les provisions plus élevées absorbent une partie du levier.",
+        "États-Unis — Les dépenses américaines comprennent encore 116 M$ US liés à la remédiation contre le blanchiment, même si les coûts de gouvernance diminuent. Ma lecture : le redressement des contrôles reste la condition pour convertir les économies en croissance durable."
       ]
     }
   }
