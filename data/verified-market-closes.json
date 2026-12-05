@@ -49,6 +49,18 @@
         "https://money.tmx.com/en/quote/MAXQ",
         "https://www.investing.com/equities/maritime-launch-services-historical-data"
       ]
+    },
+    {
+      "quote_symbol": "FEQT.NE",
+      "currency": "CAD",
+      "session": "2026-12-04",
+      "provider_close": 18.870001,
+      "close": 18.74,
+      "verified_at": "2026-12-05T22:01:40.264041+00:00",
+      "source_urls": [
+        "https://money.tmx.com/en/quote/FEQT%3ACC",
+        "https://fidcaproductsapi.fidelity.ca/FidcaProductsAPI/api/fundPage/fund/EN/FEQT"
+      ]
     }
   ]
 }
