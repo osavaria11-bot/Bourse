@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-05T13:00:11Z",
+  "checked_at": "2026-12-06T13:00:15Z",
   "shows": [
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Nvidia Shares Slide as Huang Faces Mounting Scrutiny",
         "published_date": "2026-12-04",
@@ -28,14 +28,14 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Nvidia CEO Hearing Transcripts, F-16 Pilot Rescued Near Iran, More",
-        "published_date": "2026-12-05",
-        "url": "https://omny.fm/shows/bloomberg-news-now/nvidia-ceo-to-testify-again-next-week-f-16-pilot-rescued-more",
+        "title": "NYT: Schumer Will Retire in 2028, Ford Hood Shooter Killed, More",
+        "published_date": "2026-12-06",
+        "url": "https://omny.fm/shows/bloomberg-news-now/nyt-schumer-will-retire-in-2028-ford-hood-shooter-killed-more",
         "source_kind": "headlines",
         "source_url": "https://omny.fm/shows/bloomberg-news-now/playlists/podcast.rss",
         "summary": [
-          "**Le bulletin du samedi revient sur les transcriptions des auditions de Nvidia.** Le titre officiel annonce le sujet, mais le flux ne précise ni les passages discutés ni les nouveaux éléments qu’ils contiennent.",
-          "**Bloomberg signale le sauvetage d’un pilote près de l’Iran.** Le flux officiel ne donne pas les circonstances de l’opération. Seuls les sujets nommés dans le titre sont vérifiés; le reste du bulletin n’est pas détaillé dans les notes."
+          "**Chuck Schumer ne se représenterait pas en 2028.** Le bulletin de 6 h 42, heure du Québec, reprend cette information du New York Times. Il s’agit du prochain renouvellement de son siège, pas d’une annonce de départ immédiat du Sénat.",
+          "**Le bulletin rapporte la mort de l’auteur de l’attaque de Fort Hood.** Le flux officiel ne fournit ni transcription ni notes détaillées. Les autres nouvelles et leur contexte n’ont donc pas pu être vérifiés à partir de la fiche publique."
         ]
       }
     },
@@ -111,14 +111,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "What’s News in Markets: Nvidia Chief Faces Congress, AI Warning Weighs on Crypto, SpaceX and Tesla to Merge?",
-        "published_date": "2026-12-05",
-        "url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/5f72f358-60f4-4ec7-9ff8-7fd31e85e726/audio/128/default.mp3",
-        "source_kind": "notes",
-        "source_url": "https://video-api.wsj.com/podcast/rss/wsj/whats-news",
+        "title": "The Stories Behind Years of Covering Warren Buffett",
+        "published_date": "2026-12-06",
+        "url": "https://www.youtube.com/watch?v=zZFQpsSIIY0",
+        "source_kind": "excerpts",
+        "source_url": "https://www.wsj.com/finance/investing/warren-will-call-you-how-wsj-got-to-know-buffett-over-decades-3bb7fde2",
         "summary": [
-          "**Tesla et SpaceX négocient toujours, mais n’ont pas annoncé d’accord.** À l’assemblée de Tesla, la présidente du conseil, Robyn Denholm, a dit que les discussions avancent, sans garantie qu’elles aboutissent. C’est le contexte rapporté séparément par le Journal pour le sujet de fusion abordé dans l’édition marchés.",
-          "**Nvidia et les cryptos font partie des mouvements de marché de la semaine.** Le Journal relie son segment sur Nvidia au témoignage de Jensen Huang et celui sur les cryptos aux inquiétudes concernant le chiffrement. Dans sa couverture de la même semaine, le Journal rapporte que le bitcoin est tombé à un creux de deux ans dans le contexte de ces avertissements. Les notes de l’épisode ne donnent pas le détail des variations ni de preuve que le chiffrement des cryptomonnaies a été compromis."
+          "**Le témoignage de 1991 sur Salomon Brothers a marqué un tournant dans la notoriété de Buffett.** Jason Zweig raconte qu’en plein scandale sur les adjudications de bons du Trésor, Buffett s’est excusé devant le Congrès et a expliqué les principes qu’il appliquait chez Berkshire Hathaway. Pour Zweig, cette intervention télévisée a fait connaître Buffett bien au-delà du milieu des placements.",
+          "**Les assemblées de Berkshire sont devenues un accès direct à Buffett et Charlie Munger.** Zweig, qui a interviewé Buffett pour la première fois en 2000, a été invité en 2008 à se joindre aux journalistes chargés de poser des questions lors de l’assemblée à Omaha. Le balado revient sur ce rôle et sur la façon dont les journalistes établissaient leurs faits, en dehors des réponses publiques.",
+          "**Buffett répondait aux questions de vérification, même après publication.** Karen Langley se souvient lui avoir envoyé des séries de questions détaillées pour vérifier un article et avoir reçu des réponses successives. Dans une autre anecdote, Buffett a envoyé une ancienne circulaire de procuration avec la page pertinente indiquée, alors que l’article était déjà paru. Krystal Hur, elle, a couvert le passage de la direction à Greg Abel. Le WSJ a publié cette table ronde en audio le 6 décembre; la fiche se fonde sur les extraits publics de la discussion."
         ]
       }
     },
@@ -144,7 +145,7 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
         "published_date": "2026-12-05",
