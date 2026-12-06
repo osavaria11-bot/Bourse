@@ -369,20 +369,34 @@ class ConfigurationTests(unittest.TestCase):
             self.assertTrue(item["description"])
 
 class SnapshotPublicationTests(unittest.TestCase):
-    def test_preserve_only_better_unchanged_same_day_snapshot(self):
-        points = [point()]
-        previous = {"schema_version": 2, "generated_at": NOW.isoformat(),
-                    "coverage": {"fresh": 1}, "series": points}
-        candidate = {**previous, "generated_at": "2026-10-10T20:00:00+00:00",
-                     "coverage": {"fresh": 0}, "series": [{**points[0], "fetch_status": "cached"}]}
-        keep = generator.keep_better_same_day_snapshot
-        self.assertTrue(keep(previous, candidate))
-        self.assertFalse(keep(previous, {**candidate, "generated_at": "2026-10-11T12:00:00+00:00"}))
-        self.assertFalse(keep(previous, {**candidate, "coverage": {"fresh": 1}}))
-        self.assertFalse(keep(previous, {**candidate, "series": [{**points[0], "value": 4.1}]}))
-        revised_history = [["2026-08-01", 3.0], ["2026-09-01", 3.2]]
-        self.assertFalse(keep(previous, {**candidate, "series": [{**points[0], "history": revised_history}]}))
-        self.assertFalse(keep(None, candidate))
+    def test_preserve_unchanged_verification_even_after_midnight(self):
+        base = {**point(), "fetch_status": "fresh", "last_successful_fetch": NOW.isoformat()}
+        prior = {"schema_version": 2, "generated_at": NOW.isoformat(), "series": [base], "errors": []}
+        failed = {**base, "fetch_status": "cached", "error": "Timed out"}
+        candidate = {**prior, "generated_at": "2026-10-11T12:00:00+00:00", "series": [failed]}
+        keep = generator.retain_verified_on_unchanged_observations
+        self.assertIs(keep(prior, candidate), prior)
+        overdue = {**candidate, "generated_at": "2026-10-14T12:00:00+00:00"}
+        self.assertIs(keep(prior, overdue), overdue)
+        changed = {**candidate, "series": [{**failed, "value": 4.1}]}
+        self.assertIs(keep(prior, changed), changed)
+        revision = {**candidate, "series": [{**failed, "history": [["2026-08-01", 3.0]]}]}
+        self.assertIs(keep(prior, revision), revision)
+        self.assertIs(keep(None, candidate), candidate)
+
+    def test_merge_successes_without_claiming_failed_recheck_was_fresh_today(self):
+        base = {**point(), "id": "A", "fetch_status": "fresh", "last_successful_fetch": NOW.isoformat()}
+        old = {**base, "id": "B", "fetch_status": "cached"}
+        prior = {"schema_version": 2, "generated_at": NOW.isoformat(), "series": [base, old], "errors": []}
+        later = "2026-10-11T12:00:00+00:00"
+        error = {"id": "A", "message": "Timed out"}
+        candidate = {**prior, "generated_at": later, "series": [{**base, "fetch_status": "cached"},
+            {**old, "fetch_status": "fresh", "last_successful_fetch": later}], "errors": [error]}
+        result = generator.retain_verified_on_unchanged_observations(prior, candidate)
+        self.assertEqual(result["series"], [base, candidate["series"][1]])
+        self.assertEqual(result["coverage"], {"total": 2, "fresh": 2, "cached": 0, "unavailable": 0})
+        self.assertEqual(result["errors"], [])
+        self.assertEqual(result["generated_at"], later)
 
 
 if __name__ == "__main__":

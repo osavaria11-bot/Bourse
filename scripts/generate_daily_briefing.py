@@ -15,7 +15,7 @@ import re
 import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
@@ -480,23 +480,48 @@ def migrate_previous(definitions: list[dict], legacy: dict | None) -> dict | Non
                          "last_successful_fetch": legacy.get("last_successful_update"), "fetch_status": "cached"})
     return {"series": migrated, "last_successful_update": legacy.get("last_successful_update")}
 
-def keep_better_same_day_snapshot(previous: dict | None, candidate: dict) -> bool:
-    """A failed recheck alone must not replace a better same-day observation set."""
+def retain_verified_on_unchanged_observations(previous: dict | None, candidate: dict) -> dict:
+    """Retain verified evidence when an unchanged collection only partially succeeds."""
     if not previous or previous.get("schema_version") != candidate.get("schema_version"):
-        return False
+        return candidate
     try:
-        local = ZoneInfo("America/Toronto")
-        old_day, new_day = (datetime.fromisoformat(p["generated_at"]).astimezone(local).date()
-                            for p in (previous, candidate))
+        elapsed = datetime.fromisoformat(candidate["generated_at"]) - datetime.fromisoformat(previous["generated_at"])
+        if not timedelta(0) <= elapsed <= timedelta(days=3):
+            return candidate
     except (KeyError, ValueError, TypeError):
-        return False
-    if old_day != new_day or previous.get("coverage", {}).get("fresh", 0) <= candidate["coverage"]["fresh"]:
-        return False
+        return candidate
     fields = ("date", "value", "previous_date", "previous_value", "unit", "transform", "provider", "history")
     def observations(snapshot):
-        return {point["id"]: tuple(point.get(field) for field in fields) for point in snapshot["series"]}
-    # Keep publishing actual new observations, revisions, or new series.
-    return observations(previous) == observations(candidate)
+        return {p["id"]: tuple(p.get(field) for field in fields) for p in snapshot["series"]}
+    # Actual new observations, historical revisions, or new series still publish normally.
+    if observations(previous) != observations(candidate):
+        return candidate
+    old = {p["id"]: p for p in previous["series"]}
+    def recent(point):
+        if point.get("fetch_status") != "fresh":
+            return False
+        try:
+            verified = datetime.fromisoformat(point["last_successful_fetch"])
+            return timedelta(0) <= datetime.fromisoformat(candidate["generated_at"]) - verified <= timedelta(days=3)
+        except (KeyError, ValueError, TypeError):
+            return False
+    downgraded = {p["id"] for p in candidate["series"] if p.get("fetch_status") != "fresh"
+                  and old[p["id"]].get("fetch_status") == "fresh"}
+    retained = {sid for sid in downgraded if recent(old[sid])}
+    if not retained:
+        return candidate
+    # Leave original per-series timestamps intact. Failed rechecks are logged,
+    # not relabelled as successful, and successful new verifications are retained.
+    improved = any(p.get("fetch_status") == "fresh" and old[p["id"]].get("fetch_status") != "fresh"
+                   for p in candidate["series"])
+    if not improved and retained == downgraded:
+        return previous
+    points = [old[p["id"]] if p["id"] in retained else p for p in candidate["series"]]
+    counts = {status: sum(p.get("fetch_status") == status for p in points)
+              for status in ("fresh", "cached", "unavailable")}
+    return {**candidate, "series": points, "coverage": {"total": len(points), **counts},
+            "update_status": "fresh_data" if counts["fresh"] == len(points) else "partial_data" if counts["fresh"] else "stale_data_kept",
+            "errors": [e for e in candidate["errors"] if e["id"] not in retained]}
 
 
 def main() -> None:
@@ -518,15 +543,15 @@ def main() -> None:
         except ModuleNotFoundError:
             from refresh_interest_rates import enrich
         dataset = enrich(dataset, datetime.now(timezone.utc), fetch_text, previous)
-    preserve = keep_better_same_day_snapshot(previous, dataset)
-    if preserve:
-        print("::warning::Tentative partielle sans nouvelle observation; le meilleur relevé vérifié du jour est conservé.")
-    briefing = build_briefing(dataset)
+    result = retain_verified_on_unchanged_observations(previous, dataset)
+    if result is not dataset:
+        print("::warning::Tentative partielle sans nouvelle observation; vérifications antérieures conservées.")
+    briefing = build_briefing(result)
     # Validate both documents before replacing either previous file.
-    json.dumps(dataset, allow_nan=False)
+    json.dumps(result, allow_nan=False)
     json.dumps(briefing, allow_nan=False)
-    if not preserve:
-        atomic_write_json(args.output_dir / "macro-data.json", dataset, compact=True)
+    if result is not previous:
+        atomic_write_json(args.output_dir / "macro-data.json", result, compact=True)
         # News is maintained separately; an observation refresh must never overwrite it.
         atomic_write_json(args.output_dir / "macro-briefing.json", briefing)
     print(f"Collecte : {dataset['coverage']}; statut : {dataset['update_status']}")
