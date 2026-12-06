@@ -195,15 +195,22 @@ def tmx_closes(client, ticker, first, last):
         if row["datetime"][:10] in adjusted and row["closePrice"] is not None and adjusted[row["datetime"][:10]] is not None}
 
 
-def fidelity_market_close(client, ticker, day):
+FIDELITY_LISTING_EXCHANGE = {".NE": "Cboe CA", ".TO": "Toronto Stock Exchange"}
+
+
+def fidelity_market_close(client, ticker, day, symbol=None):
+    symbol = symbol or ticker + ".NE"
+    exchange = FIDELITY_LISTING_EXCHANGE.get(symbol[-3:])
+    if not exchange or symbol[:-3] != ticker:
+        raise ValueError("Unexpected Fidelity CAD listing symbol")
     source_url = FID + "fund/EN/" + quote(ticker)
     fund = client.json(source_url)
     series = fund["series"]["L"]
     market = series["etfMarketPrice"]
     if (fund.get("axisCode") != ticker or fund.get("etf") is not True
             or series.get("axisCd") != ticker or series.get("currency") != "CAD"
-            or series.get("exchangeName") != "Cboe CA" or market.get("priceAmtDt") != day):
-        raise ValueError("Missing dated Fidelity Cboe CAD market price")
+            or series.get("exchangeName") != exchange or market.get("priceAmtDt") != day):
+        raise ValueError("Missing dated Fidelity CAD market price on the expected exchange")
     close = float(market["priceAmt"].removeprefix("$").replace(",", ""))
     if not math.isfinite(close) or close <= 0:
         raise ValueError("Invalid Fidelity market price")
@@ -226,10 +233,87 @@ def yahoo_prices_url(symbol, first, last, interval="1d"):
     return YAHOO_CHART + quote(symbol) + "?" + urlencode(params)
 
 
+def cboe_quote_url(symbol):
+    return "https://www-api.cboe.com/ca/equities/securities-1/" + quote(symbol.removesuffix(".NE")) + "/quote/"
+
+
+def valid_cboe_close_confirmation(evidence, symbol, session, close):
+    """The public exchange quote's prev_close must refer to the target session."""
+    try:
+        seen = datetime.fromisoformat(evidence["observed_at"])
+        target = previous_trading_day(seen.astimezone(TZ).date() - timedelta(days=1)).isoformat()
+        return (symbol.endswith(".NE") and seen.tzinfo is not None and target == session
+            and evidence["date"] == session and evidence["source"] == "Cboe Canada"
+            and evidence["source_url"] == cboe_quote_url(symbol)
+            and evidence["field"] == "prev_close" and evidence["state"] == "Closed"
+            and evidence["symbol"] == symbol.removesuffix(".NE")
+            and abs(float(evidence["close"]) - close) <= .0001)
+    except (AttributeError, KeyError, TypeError, ValueError):
+        return False
+
+
+def corroborated_cboe_fidelity_pair(client, ticker, symbol, first, last, expected, anchor, daily, tmx=None):
+    # Keep the archive fixed. One whole issuer window supplies continuity; the
+    # listing exchange confirms the new close, and daily Yahoo corroborates the
+    # older issuer observation if it disagrees with the archive.
+    try:
+        if (symbol != ticker + ".NE" or expected != [first, last] or first != anchor["date"]
+                or next_session(date.fromisoformat(first)).isoformat() != last):
+            raise ValueError("Expected one adjacent Cboe session")
+        if any(daily[d]["split"] != 1 or daily[d]["distribution"] != 0 or
+               not math.isclose(daily[d]["adjusted_close"], daily[d]["close"], abs_tol=.0001, rel_tol=0)
+               for d in expected):
+            raise ValueError("Cannot bridge a corporate action")
+        latest = fidelity_market_close(client, ticker, last, symbol=symbol)
+        source_url = fidelity_history_url(ticker, first, last)
+        rows = client.json(source_url)["fundHistory"]
+        market = {}
+        for row in rows:
+            day = datetime.strptime(row["asAtDate"], "%d-%b-%Y").date().isoformat()
+            value = row["mktPrice"]
+            if (day not in expected or day in market or row.get("axisCode") != ticker or row.get("fundCode") != ticker
+                    or row.get("fundSeries") != "L" or type(value) not in (int, float) or not math.isfinite(value) or value <= 0):
+                raise ValueError("Invalid issuer history")
+            market[day] = value
+        if set(market) != set(expected) or abs(market[last] - latest["close"]) > .0001:
+            raise ValueError("Issuer history and dated market quote disagree")
+        if abs(market[first] - daily[first]["close"]) > .0001:
+            raise ValueError("Older issuer and daily close disagree")
+        q = client.json(cboe_quote_url(symbol))["data"]
+        if (q.get("symb_name") != ticker or q.get("primary_listing_exchange") != "Cboe Canada"):
+            raise ValueError("Unexpected Cboe quote identity")
+        seen = datetime.fromisoformat(q["ts"]).replace(tzinfo=TZ)
+        evidence = {"source": "Cboe Canada", "source_url": cboe_quote_url(symbol), "date": last,
+                    "observed_at": seen.isoformat(), "field": "prev_close", "state": q["state"],
+                    "symbol": ticker, "close": float(q["prev_close"]), "window": [first, last],
+                    "older_yahoo_close": daily[first]["close"], "older_fidelity_close": market[first]}
+        if (seen > datetime.now(TZ) + timedelta(minutes=5)
+                or not valid_cboe_close_confirmation(evidence, symbol, last, market[last])):
+            raise ValueError("Cboe previous close does not corroborate the target date")
+        pair = {}
+        for day, close in market.items():
+            comparison = {p["price_source"]: {"close": p["close"], "source_url": p["source_url"]}
+                          for p in (daily[day], (tmx or {}).get(day)) if p}
+            pair[day] = {"close": close, "adjusted_close": close, "distribution": 0., "split": 1.,
+                         "symbol": symbol, "price_source": FIDELITY_MARKET_SOURCE, "source_url": source_url,
+                         "corporate_actions_source": "Yahoo Finance", "daily_close_candidates": comparison}
+        pair[last]["close_confirmation"] = evidence
+        return pair
+    except (AttributeError, IndexError, KeyError, TypeError, ValueError) as exc:
+        raise ValueError("Unconfirmed Cboe closing window: " + ticker + "; " + str(exc)) from exc
+
+
 def valid_fidelity_price(price, session):
     evidence = price["close_confirmation"]
     first, last = evidence["window"]
     symbol = price["symbol"]
+    if evidence.get("source") == "Cboe Canada":
+        return (last == session and next_session(date.fromisoformat(first)).isoformat() == last
+            and price["source_url"] == fidelity_history_url(symbol.removesuffix(".NE"), first, last)
+            and price["corporate_actions_source"] == "Yahoo Finance"
+            and price["split"] == 1 and price["distribution"] == 0 and price["adjusted_close"] == price["close"]
+            and abs(evidence["older_fidelity_close"] - evidence["older_yahoo_close"]) <= .0001
+            and valid_cboe_close_confirmation(evidence, symbol, session, price["close"]))
     regular_minute = datetime.combine(date.fromisoformat(session), regular_close(date.fromisoformat(session)), TZ) - timedelta(minutes=1)
     return (symbol.endswith(".NE") and first <= session <= last
         and price["source_url"] == fidelity_history_url(symbol.removesuffix(".NE"), first, last)
@@ -324,9 +408,18 @@ def collect(config, tickers, first, last, client=None, preferred_tmx=(), anchors
         anchor = (anchors or {}).get(ticker)
         revised = anchor and anchor["date"] in yahoo and abs(yahoo[anchor["date"]]["close"] / anchor["close"] - 1) > .0001
         fidelity_cboe = fund.get("provider") == "fidelity" and symbol == ticker + ".NE"
+        fidelity_listed = fund.get("provider") == "fidelity" and symbol[:-3] == ticker and symbol[-3:] in FIDELITY_LISTING_EXCHANGE
         from_issuer = fidelity_cboe and anchor and anchor.get("price_source") == FIDELITY_MARKET_SOURCE
         def corroborate(tmx=None):
-            return corroborated_fidelity_window(client, ticker, symbol, first, last, expected, anchor, yahoo, tmx)
+            try:
+                return corroborated_fidelity_window(client, ticker, symbol, first, last, expected, anchor, yahoo, tmx)
+            except ValueError as exc:
+                if not fidelity_cboe or expected != [first, last]:
+                    raise
+                try:
+                    return corroborated_cboe_fidelity_pair(client, ticker, symbol, first, last, expected, anchor, yahoo, tmx)
+                except ValueError as exchange_error:
+                    raise ValueError(str(exc) + "; " + str(exchange_error)) from exchange_error
         if ticker in preferred_tmx or revised or any(day not in parsed for day in expected):
             # TMX identifies Canadian Cboe listings with :CC, not the bare TSX symbol.
             market_symbol = ticker + ":CC" if symbol.endswith(".NE") else ticker
@@ -358,16 +451,20 @@ def collect(config, tickers, first, last, client=None, preferred_tmx=(), anchors
                 # A published disagreement needs the dated market price for the same listing.
                 issuer = None
                 if following in yahoo and abs(yahoo[following]["close"] / tmx[following]["close"] - 1) > .0001:
-                    if not fidelity_cboe:
+                    if not fidelity_listed:
                         raise ValueError("Unconfirmed historical close revision: " + ticker)
                     try:
-                        issuer = fidelity_market_close(client, ticker, following)
-                    except (AttributeError, KeyError, TypeError, ValueError):
-                        return ticker, corroborate(tmx)
+                        issuer = fidelity_market_close(client, ticker, following, symbol=symbol)
+                    except (AttributeError, KeyError, TypeError, ValueError) as exc:
+                        if fidelity_cboe:
+                            return ticker, corroborate(tmx)
+                        raise ValueError("Unconfirmed historical close revision: " + ticker) from exc
                     confirmed = [history for history in (yahoo, tmx)
                                  if abs(history[following]["close"] / issuer["close"] - 1) <= .0001]
                     if len(confirmed) != 1 or not set(expected).issubset(confirmed[0]):
-                        return ticker, corroborate(tmx)
+                        if fidelity_cboe:
+                            return ticker, corroborate(tmx)
+                        raise ValueError("Unconfirmed historical close revision: " + ticker)
                     parsed = confirmed[0]
                 verification = {
                     "date": revised_day, "accepted_close": anchor["close"],
@@ -434,10 +531,10 @@ def valid_next_close(verification, anchor, day, price):
     if not isinstance(issuer_close, (float, int)) or not math.isfinite(issuer_close) or issuer_close <= 0:
         return False
     symbol = price["symbol"]
-    return (symbol.endswith(".NE") and anchor["price_source"] == price["price_source"]
+    return (symbol[-3:] in FIDELITY_LISTING_EXCHANGE and anchor["price_source"] == price["price_source"]
         and verification.get("yahoo_next_close_available", True) is True
         and issuer.get("source") == FIDELITY_MARKET_SOURCE and issuer.get("date") == day
-        and issuer.get("source_url") == FID + "fund/EN/" + quote(symbol.removesuffix(".NE"))
+        and issuer.get("source_url") == FID + "fund/EN/" + quote(symbol[:-3])
         and abs(issuer_close / price["close"] - 1) <= .0001
         and all(isinstance(e.get("next_close"), (float, int)) and math.isfinite(e["next_close"]) and e["next_close"] > 0
                 for e in evidence)
@@ -464,6 +561,18 @@ def make_day(day, registry, quotes, previous, recorded_at):
             if not min(low, high) - .0002 <= gross <= max(low, high) + .0002:
                 raise ValueError("Distribution/split does not reconcile with total return: " + t)
             if abs(anchor["close"] / old["close"] - 1) > .0001:
+                proof = p.get("close_confirmation", {})
+                if (proof.get("source") == "Cboe Canada" and valid_fidelity_price(p, day)
+                        and proof["window"][0] == previous["date"]
+                        and anchor["source_url"] == p["source_url"]
+                        and anchor["price_source"] == p["price_source"] == FIDELITY_MARKET_SOURCE
+                        and anchor["close"] == proof["older_fidelity_close"]):
+                    prices[t]["previous_close_source_change"] = {
+                        "date": previous["date"], "accepted_close": old["close"], "accepted_source": old["price_source"],
+                        "comparison_close": anchor["close"], "next_date": day, "next_close": p["close"],
+                        "historical_close_confirmed": False,
+                        "confirmation": "Fidelity historical market prices; Cboe confirms the new close. Accepted archive unchanged."}
+                    continue
                 change = anchor.get("verified_source_change", {})
                 if valid_source_change(change, anchor, old, previous["date"], day, p):
                     prices[t]["previous_close_source_change"] = deepcopy(change)
@@ -541,6 +650,13 @@ def snapshot(registry, days, config):
         source_changes = "Si les fournisseurs divergent sur une ancienne clôture, deux sources doivent corroborer le nouveau cours. Le registre signale séparément l’écart historique."
     if any(p.get("close_confirmation") for record in days for p in record["prices"].values()):
         revisions += " Si les séries quotidiennes ne concordent pas, l’historique de cours de marché Fidelity est utilisé sur une fenêtre sans distribution ni fractionnement, seulement si la dernière minute régulière Yahoo confirme chaque cours et que l’ancre archivée concorde."
+    if any(p.get("symbol", "").endswith(".TO") and "next_close_confirmation" in p.get(key, {})
+           for record in days for p in record["prices"].values()
+           for key in ("previous_close_revision", "previous_close_source_change")):
+        revisions = revisions.replace("coté à Cboe Canada", "coté à Cboe Canada ou à la TSX")
+    if any(p.get("close_confirmation", {}).get("source") == "Cboe Canada"
+           for record in days for p in record["prices"].values()):
+        revisions += " Le cours de clôture daté de la bourse de cotation peut aussi corroborer la nouvelle séance Fidelity; le cours déjà archivé reste inchangé."
     return {"schema_version": 1, "currency": "CAD", "capital": CAPITAL, "inception": START,
             "as_of": days[-1]["date"] if days else None, "updated_at": days[-1]["recorded_at"] if days else None,
             "ledger_sha256": days[-1]["sha256"] if days else None, "benchmarks": benchmark_ids(registry), "accounts": accounts,

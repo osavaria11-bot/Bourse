@@ -3,9 +3,9 @@
   "currency": "CAD",
   "capital": 10000.0,
   "inception": "2026-10-19",
-  "as_of": "2026-12-03",
-  "updated_at": "2026-12-03T16:33:11-05:00",
-  "ledger_sha256": "5eb408b1a28441bd640e9c5eeaf2dd68bb7c4a7ed02e2905885ac233276cc560",
+  "as_of": "2026-12-04",
+  "updated_at": "2026-12-05T20:19:13-05:00",
+  "ledger_sha256": "0cf9597da4ebbd253b9ce19abe035d55956e2ae13a36e4383159cb5a9f5f7e1b",
   "benchmarks": [
     "FEQT",
     "VEQT",
@@ -169,6 +169,10 @@
         {
           "date": "2026-12-03",
           "value": 9800.910050252005
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9749.333290490686
         }
       ],
       "initial_positions": [
@@ -366,6 +370,10 @@
         {
           "date": "2026-12-03",
           "value": 10031.366233963508
+        },
+        {
+          "date": "2026-12-04",
+          "value": 10018.924670605971
         }
       ],
       "initial_positions": [
@@ -576,6 +584,10 @@
         {
           "date": "2026-12-03",
           "value": 10094.183393228142
+        },
+        {
+          "date": "2026-12-04",
+          "value": 10069.05222650269
         }
       ],
       "initial_positions": [
@@ -782,6 +794,10 @@
         {
           "date": "2026-12-03",
           "value": 10000.627458502358
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9992.379987545208
         }
       ],
       "initial_positions": [
@@ -1009,6 +1025,10 @@
         {
           "date": "2026-12-03",
           "value": 9916.665676325083
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9878.387342898159
         }
       ],
       "initial_positions": [
@@ -1235,6 +1255,10 @@
         {
           "date": "2026-12-03",
           "value": 9890.141652441715
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9822.810228351778
         }
       ],
       "initial_positions": [
@@ -1454,6 +1478,10 @@
         {
           "date": "2026-12-03",
           "value": 9804.595226747906
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9782.061614805014
         }
       ],
       "initial_positions": [
@@ -1671,6 +1699,10 @@
         {
           "date": "2026-12-03",
           "value": 9716.738798593105
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9667.97328710654
         }
       ],
       "initial_positions": [
@@ -1874,6 +1906,10 @@
         {
           "date": "2026-12-03",
           "value": 9625.647422551276
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9577.152344367156
         }
       ],
       "initial_positions": [
@@ -2076,6 +2112,10 @@
         {
           "date": "2026-12-03",
           "value": 9810.852164217114
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9763.064278700787
         }
       ],
       "initial_positions": [
@@ -2271,6 +2311,10 @@
         {
           "date": "2026-12-03",
           "value": 9832.758202471374
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9803.175684125155
         }
       ],
       "initial_positions": [
@@ -2462,6 +2506,10 @@
         {
           "date": "2026-12-03",
           "value": 9848.721922201468
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9775.691145235991
         }
       ],
       "initial_positions": [
@@ -2625,6 +2673,10 @@
         {
           "date": "2026-12-03",
           "value": 9844.860555494628
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9733.354638429524
         }
       ],
       "initial_positions": [
@@ -2788,6 +2840,10 @@
         {
           "date": "2026-12-03",
           "value": 9892.428111543004
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9805.94849780504
         }
       ],
       "initial_positions": [
@@ -2951,6 +3007,10 @@
         {
           "date": "2026-12-03",
           "value": 9936.435294085697
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9893.210789705341
         }
       ],
       "initial_positions": [
@@ -3121,6 +3181,10 @@
         {
           "date": "2026-12-03",
           "value": 10062.458843748682
+        },
+        {
+          "date": "2026-12-04",
+          "value": 10033.206915101993
         }
       ],
       "initial_positions": [
@@ -3331,6 +3395,10 @@
         {
           "date": "2026-12-03",
           "value": 9800.064187254135
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9781.867976446101
         }
       ],
       "initial_positions": [
@@ -3538,6 +3606,10 @@
         {
           "date": "2026-12-03",
           "value": 9782.274973540698
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9741.447217101973
         }
       ],
       "initial_positions": [
@@ -3773,6 +3845,10 @@
         {
           "date": "2026-12-03",
           "value": 9770.41549773174
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9714.50004420589
         }
       ],
       "initial_positions": [
@@ -3995,6 +4071,10 @@
         {
           "date": "2026-12-03",
           "value": 9883.595693177927
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9727.879547270255
         }
       ],
       "initial_positions": [
@@ -4184,6 +4264,10 @@
         {
           "date": "2026-12-03",
           "value": 9901.27770226268
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9761.459997110347
         }
       ],
       "initial_positions": [
@@ -4387,6 +4471,10 @@
         {
           "date": "2026-12-03",
           "value": 9860.198305552443
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9702.685010579282
         }
       ],
       "initial_positions": [
@@ -4583,6 +4671,10 @@
         {
           "date": "2026-12-03",
           "value": 9913.925665836621
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9731.214211906126
         }
       ],
       "initial_positions": [
@@ -4733,6 +4825,10 @@
         {
           "date": "2026-12-03",
           "value": 9724.133303726614
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9659.789351285515
         }
       ],
       "initial_positions": [
@@ -4929,6 +5025,10 @@
         {
           "date": "2026-12-03",
           "value": 9776.467227161696
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9651.917741830135
         }
       ],
       "initial_positions": [
@@ -5134,6 +5234,10 @@
         {
           "date": "2026-12-03",
           "value": 9740.261098866049
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9649.964689385004
         }
       ],
       "initial_positions": [
@@ -5333,6 +5437,10 @@
         {
           "date": "2026-12-03",
           "value": 9903.16724468779
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9871.093491049025
         }
       ],
       "initial_positions": [
@@ -5491,6 +5599,10 @@
         {
           "date": "2026-12-03",
           "value": 10039.847650617505
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9909.90017252372
         }
       ],
       "initial_positions": [
@@ -5670,6 +5782,10 @@
         {
           "date": "2026-12-03",
           "value": 10057.448426071627
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9942.439680828184
         }
       ],
       "initial_positions": [
@@ -5775,6 +5891,10 @@
         {
           "date": "2026-12-03",
           "value": 9995.525937959423
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9951.506844326952
         }
       ],
       "initial_positions": [
@@ -5846,6 +5966,6 @@
     "source_url": "https://help.yahoo.com/kb/SLN28256.html",
     "schedule": "Premier passage automatique à 16 h 30 (Québec); reprises à 16 h 45, 17 h 15, 18 h 37, 21 h 37, 6 h 17 et 7 h 47. Séances complètes uniquement, selon la disponibilité des clôtures et le délai du planificateur.",
     "source_changes": "Si les fournisseurs divergent sur une ancienne clôture, deux sources doivent corroborer le nouveau cours. Le registre signale séparément l’écart historique. Les valeurs et parts déjà enregistrées restent figées; le rendement de transition peut inclure un écart de source.",
-    "revisions": "Une correction de cours historique exige l’accord de Yahoo et TMX sur le cours révisé. Si les fournisseurs divergent sur la nouvelle clôture d’un FNB Fidelity coté à Cboe Canada, le cours de marché daté de l’émetteur doit corroborer une seule des deux séries. Les deux clôtures adjacentes proviennent de la même série. Si les séries quotidiennes ne concordent pas, l’historique de cours de marché Fidelity est utilisé sur une fenêtre sans distribution ni fractionnement, seulement si la dernière minute régulière Yahoo confirme chaque cours et que l’ancre archivée concorde. La correction est consignée dans la séance suivante. Les cours, parts et valeurs déjà archivés restent figés; le rendement quotidien relie les deux valeurs réellement enregistrées."
+    "revisions": "Une correction de cours historique exige l’accord de Yahoo et TMX sur le cours révisé. Si les fournisseurs divergent sur la nouvelle clôture d’un FNB Fidelity coté à Cboe Canada ou à la TSX, le cours de marché daté de l’émetteur doit corroborer une seule des deux séries. Les deux clôtures adjacentes proviennent de la même série. Si les séries quotidiennes ne concordent pas, l’historique de cours de marché Fidelity est utilisé sur une fenêtre sans distribution ni fractionnement, seulement si la dernière minute régulière Yahoo confirme chaque cours et que l’ancre archivée concorde. Le cours de clôture daté de la bourse de cotation peut aussi corroborer la nouvelle séance Fidelity; le cours déjà archivé reste inchangé. La correction est consignée dans la séance suivante. Les cours, parts et valeurs déjà archivés restent figés; le rendement quotidien relie les deux valeurs réellement enregistrées."
   }
 }

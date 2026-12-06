@@ -189,6 +189,96 @@ class PermanentTracking(unittest.TestCase):
         with patch.object(F,"tmx_closes",return_value=official):
             with self.assertRaisesRegex(ValueError,"Unconfirmed"):F.collect(cfg,{"FBAL"},F.START,"2026-10-20",Client(),anchors={"FBAL":{"date":F.START,"close":100.}})
 
+    def test_cboe_previous_close_confirms_dated_issuer_window_and_keeps_archive(self):
+        ticker, symbol, first, date = "FGRO", "FGRO.NE", F.START, "2026-10-20"
+        initial = self.quotes()
+        initial[ticker][first].update(close=19.11, adjusted_close=19.11, price_source="TMX Money")
+        self.run_day(quotes=initial)
+        archive = self.root / "data/fnb-performance/days/2026-10-19.json"
+        frozen = archive.read_bytes()
+        listing = {"axisCd": ticker, "currency": "CAD", "exchangeName": "Cboe CA",
+                   "etfMarketPrice": {"priceAmt": "$19.38", "priceAmtDt": date}}
+        cboe = {"symb_name": ticker, "primary_listing_exchange": "Cboe Canada", "state": "Closed",
+                "ts": "2026-10-21 06:00:00", "prev_close": "19.3800", "last": "999"}
+        history = [{"asAtDate": d, "mktPrice": v, "axisCode": ticker, "fundCode": ticker, "fundSeries": "L"}
+                   for d, v in [("19-Oct-2026", 19.41), ("20-Oct-2026", 19.38)]]
+        class Client:
+            def json(self, url):
+                if url == F.cboe_quote_url(symbol):
+                    return {"data": cboe}
+                if url == F.fidelity_history_url(ticker, first, date):
+                    return {"fundHistory": history}
+                if url == F.FID + "fund/EN/FGRO":
+                    return {"axisCode": ticker, "etf": True, "series": {"L": listing}}
+                raise AssertionError(url)
+        daily = {d: {"close": v, "adjusted_close": v, "split": 1, "distribution": 0,
+                     "price_source": "Yahoo Finance", "source_url": "https://finance.yahoo.com/quote/FGRO.NE/history/"}
+                 for d, v in [(first, 19.41), (date, 19.34)]}
+        anchor = {"date": first, "close": 19.11, "price_source": "TMX Money"}
+        def get():
+            return F.corroborated_cboe_fidelity_pair(Client(), ticker, symbol, first, date, [first, date], anchor, daily)
+        quotes = self.quotes(date); quotes[ticker] = get()
+        self.run_day(date, quotes)
+        self.assertEqual(archive.read_bytes(), frozen)
+        _, days = F.load_state(self.root)
+        recorded = days[-1]["prices"][ticker]
+        self.assertEqual(recorded["close"], 19.38)
+        self.assertEqual(recorded["previous_close_source_change"]["accepted_close"], 19.11)
+        self.assertFalse(recorded["previous_close_source_change"]["historical_close_confirmed"])
+        self.assertEqual({k: v["units"] for k, v in days[0]["accounts"].items()}, {k: v["units"] for k, v in days[1]["accounts"].items()})
+        cboe["ts"] = "2026-10-20 18:30:00"
+        with self.assertRaisesRegex(ValueError, "does not corroborate"):
+            get()
+        cboe["ts"] = "2026-10-21 06:00:00"; cboe["prev_close"] = "19.37"
+        with self.assertRaisesRegex(ValueError, "does not corroborate"):
+            get()
+        cboe["prev_close"] = "19.38"; daily[date]["distribution"] = .01
+        with self.assertRaisesRegex(ValueError, "corporate action"):
+            get()
+
+    def test_toronto_fidelity_market_close_confirms_only_new_observation(self):
+        first, day, ticker, symbol = "2026-12-03", "2026-12-04", "FCUQ", "FCUQ.TO"
+        stamp = lambda d: int(datetime.fromisoformat(d + "T14:30:00+00:00").timestamp())
+        payload = {"chart": {"result": [{"meta": {"symbol": symbol, "currency": "CAD",
+            "instrumentType": "ETF", "exchangeTimezoneName": "America/Toronto"},
+            "timestamp": [stamp(first), stamp(day)], "indicators": {
+                "quote": [{"close": [75.63, 74.72]}], "adjclose": [{"adjclose": [75.63, 74.72]}]}}]}}
+        official = {d: {"close": v, "adjusted_close": v, "source_url": "https://money.tmx.com/en/quote/FCUQ"}
+                    for d, v in [(first, 75.64), (day, 74.83)]}
+        market = {"priceAmt": "$74.83", "priceAmtDt": day}
+        listing = {"axisCd": ticker, "currency": "CAD", "exchangeName": "Toronto Stock Exchange",
+                   "etfMarketPrice": market, "nav": 74.8381}
+        class Client:
+            def json(self, url):
+                if url == F.FID + "fund/EN/FCUQ":
+                    return {"axisCode": ticker, "etf": True, "series": {"L": listing}}
+                return payload
+        cfg = {"funds": {ticker: {"quote_symbol": symbol, "provider": "fidelity"}}}
+        previous = {"date": first, "close": 75.63, "price_source": "TMX Money"}
+        def collect():
+            return F.collect(cfg, {ticker}, first, day, Client(),
+                             preferred_tmx={ticker}, anchors={ticker: previous})[ticker]
+        with patch.object(F, "tmx_closes", return_value=official):
+            observed = collect()
+            anchor, close = observed[first], observed[day]
+            change = anchor["verified_source_change"]
+            self.assertEqual(close["close"], 74.83)
+            self.assertFalse(change["historical_close_confirmed"])
+            self.assertEqual(previous["close"], 75.63)
+            self.assertTrue(F.valid_source_change(change, anchor, previous, first, day, close))
+            for exchange in ("Cboe CA", "Unknown"):
+                listing["exchangeName"] = exchange
+                with self.assertRaisesRegex(ValueError, "Unconfirmed"):
+                    collect()
+            listing["exchangeName"] = "Toronto Stock Exchange"
+            market["priceAmtDt"] = first
+            with self.assertRaisesRegex(ValueError, "Unconfirmed"):
+                collect()
+            market["priceAmtDt"] = day
+            market["priceAmt"] = "$74.84"
+            with self.assertRaisesRegex(ValueError, "Unconfirmed"):
+                collect()
+
     def test_dated_fidelity_market_price_confirms_new_close_when_history_is_revised(self):
         day = "2026-10-20"
         ticker, symbol = "FGRO", "FGRO.NE"
