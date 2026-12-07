@@ -30,3 +30,14 @@ test('Public strategy uses NY market dates, the same four rules, and adjusted da
   assert.equal(e.cutoff('2026-12-24'),'12:55');
   assert.ok(v.validPublicPlan(JSON.parse(read('data/strategy-f.json','utf8'))));
 });
+test('Public history contains only consecutive, labeled market signals and no personal records',async()=>{
+ const [e,v]=await modules;
+ const plan=JSON.parse(read('data/strategy-f.json','utf8')), h=JSON.parse(read('data/strategy-f-history.json','utf8'));
+ assert.ok(v.validPublicHistory(h));
+ assert.equal(h.rows.length,20);
+ assert.equal(h.as_of,plan.close_date);
+ assert.deepEqual(h.rows[0],{close_date:plan.close_date,trade_date:plan.trade_date,signal:plan.signal,kind:'official'});
+ assert.ok(h.rows.some(r=>r.kind==='reconstructed')||h.rows.every(r=>r.kind==='official'));
+ assert.equal(v.validPublicHistory({...h,rows:h.rows.map((r,i)=>i===0?{...r,trades:[]}:r)}),false);
+ assert.equal(v.validPublicHistory({...h,rows:[h.rows[0],h.rows[2]]}),false);
+});

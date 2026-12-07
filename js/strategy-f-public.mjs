@@ -25,71 +25,140 @@ export function rebThreshold(value){
   return finitePrice(p) ? tick(p*1.03,true) : null;
 }
 
-export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document.baseURI), now=()=>new Date()}={}){
+export function validPublicHistory(h){
+  return keys(h,['schema_version','as_of','rows']) && h.schema_version===1 && isIso(h.as_of) &&
+    Array.isArray(h.rows) && h.rows.length>0 && h.rows.length<=20 && h.rows[0]?.close_date===h.as_of &&
+    h.rows.every((r,i)=>keys(r,['close_date','trade_date','signal','kind'])&&isIso(r.close_date)&&isSession(r.close_date)&&
+      r.trade_date===session(r.close_date,1)&&(i===0||r.close_date===session(h.rows[i-1].close_date,-1))&&
+      (r.signal===null||signalKeys.includes(r.signal))&&['official','reconstructed'].includes(r.kind));
+}
+
+export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document.baseURI),now=()=>new Date()}={}){
   const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
-  const title=el('h2','Stratégie F'), status=el('p','Chargement du dernier signal…','meta');
-  const snapshot=el('section',undefined,'strategy-f-card'), detail=el('div',undefined,'strategy-f-detail');
+  const title=el('h2','Stratégie F'), status=el('p','Chargement du dernier signal…','sf-status');
+  const intro=el('header',undefined,'sf-intro'), snapshot=el('section',undefined,'sf-hero'), detail=el('div',undefined,'strategy-f-detail');
+  const history=el('section',undefined,'sf-history');
   title.id='strategyFTitle';panel.setAttribute('aria-labelledby',title.id);status.setAttribute('role','status');
-  snapshot.append(el('p','SOXX · SOXL · SOXS','eyebrow'),title,status,detail);
-  panel.replaceChildren(snapshot,el('p','Calcul sur les clôtures régulières USD de Yahoo Finance. Vérification vers 18 h 30 et 21 h 30 (heure du Québec). Aucun ordre automatique.','meta strategy-f-note'));
+  const introLabel=el('div'), jump=el('button','Historique ↓','button quiet sf-jump');
+  introLabel.append(el('p','SAVY / SEMI-CONDUCTEURS','eyebrow'),title);
+  jump.type='button';
+  history.tabIndex=-1;
+  jump.addEventListener('click',()=>{history.scrollIntoView({block:'start'});history.focus({preventScroll:true});});
+  intro.append(introLabel,jump);
+  snapshot.append(el('p','SIGNAL DE SÉANCE','sf-kicker'),el('div',undefined,'sf-summary'),status);
+  history.setAttribute('aria-label','Historique des signaux');
+  panel.replaceChildren(intro,snapshot,detail,history,el('p','Clôtures régulières USD : Yahoo Finance · Vérifications vers 18 h 30 et 21 h 30 HE · Aucun ordre automatique.','meta strategy-f-note'));
+  const summary=snapshot.querySelector('.sf-summary');
   const usd=new Intl.NumberFormat('fr-CA',{style:'currency',currency:'USD',maximumFractionDigits:4});
   const pct=new Intl.NumberFormat('fr-CA',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:'exceptZero'});
   const plainDate=new Intl.DateTimeFormat('fr-CA',{dateStyle:'long',timeZone:'UTC'});
   const date=d=>plainDate.format(new Date(d+'T12:00:00Z'));
   const time=t=>t.replace(':',' h ');
-  let result=null, inFlight=null;
+  const label=id=>id?.replace('_',' ')??'Aucun signal';
+  const op={'<':'<','>':'>','<=':'≤','>=':'≥'};
+  let result=null,inFlight=null,paint='',historyData=null,historyPaint='',expanded=false;
   function draw(){
     if(!result)return;
-    const freshness=publicFreshness(result,now());
-    status.textContent=(freshness==='current'?'Séance du '+date(result.trade_date):freshness==='stale'?'Mise à jour en attente. Dernière clôture vérifiée : '+date(result.close_date)+'.':'Signal non confirmé pour la séance attendue.')+
-      (freshness==='current'?' · Clôtures du '+date(result.close_date)+'.':'');
-    detail.replaceChildren();
-    if(freshness!=='current')return;
-    const name=result.signal?.replace('_',' ')??'Aucun signal';
-    detail.append(el('h3',name,'strategy-f-signal'));
-    if(!result.signal){
-      detail.append(el('p','Aucune des quatre règles ne déclenche de nouvelle entrée pour cette séance.'));
-    } else if(result.corporate_action) {
-      detail.append(el('p','Opération sur le FNB signalée par la source. Confirmer les prix et les conditions avant toute entrée.'));
-    } else if(result.limit!==null){
-      detail.append(el('p','Entrée limite : '+usd.format(result.limit)+' à partir de 9 h 35.'));
-    } else {
-      detail.append(el('p','Seuil d’entrée : ouverture officielle du FNB × 1,03, arrondi au tick supérieur. Pas d’entrée avant 9 h 35.'));
-      const label=el('label','Ouverture officielle (USD) '), input=el('input'), output=el('output');
-      input.type='text';input.inputMode='decimal';input.maxLength=11;input.autocomplete='off';input.placeholder='Ex. 44,78';label.append(input);
-      output.setAttribute('aria-live','polite');
-      input.addEventListener('input',()=>{const threshold=rebThreshold(input.value);output.textContent=threshold===null?'':'Seuil indicatif : '+usd.format(threshold);});
-      detail.append(label,output);
+    const f=publicFreshness(result,now()), key=f+JSON.stringify(result);
+    if(key===paint)return;
+    paint=key;detail.replaceChildren();summary.replaceChildren();
+    snapshot.dataset.state=f==='current'?(result.signal?'active':'neutral'):'waiting';
+    if(f!=='current'){
+      summary.append(el('h3','Signal en attente','strategy-f-signal'));
+      status.textContent=f==='stale'?'Dernière clôture vérifiée : '+date(result.close_date)+'.':'Signal non confirmé pour la séance attendue.';
+      return;
     }
-    if(result.exit && !result.corporate_action){
-      detail.append(el('p','Si exécuté : sortie prévue le '+date(result.exit.d)+' à '+time(result.exit.t)+'. Annuler l’ordre non exécuté à '+time(result.cutoff)+'.'));
+    summary.append(el('h3',label(result.signal),'strategy-f-signal'),el('span',result.signal?'Règle déclenchée':'Pas de nouvelle entrée','sf-hero-badge'));
+    status.textContent='Séance du '+date(result.trade_date)+' · Clôtures du '+date(result.close_date)+'.';
+    if(result.signal){
+      const execution=el('section',undefined,'sf-execution');
+      execution.append(el('h3','Plan de séance'));
+      if(result.corporate_action){
+        execution.append(el('p','Opération sur le FNB signalée par la source. Confirmer les prix et les conditions avant toute entrée.'));
+      }else if(result.limit!==null){
+        execution.append(el('p','Entrée limite : '+usd.format(result.limit)+' à partir de 9 h 35.'));
+      }else{
+        execution.append(el('p','Seuil : ouverture officielle du FNB × 1,03, arrondi au tick supérieur. Pas d’entrée avant 9 h 35.'));
+        const field=el('label','Ouverture officielle (USD) '),input=el('input'),output=el('output');
+        input.type='text';input.inputMode='decimal';input.maxLength=11;input.autocomplete='off';input.placeholder='Ex. 44,78';field.append(input);
+        output.setAttribute('aria-live','polite');
+        input.addEventListener('input',()=>{const value=rebThreshold(input.value);output.textContent=value===null?'':'Seuil indicatif : '+usd.format(value);});
+        execution.append(field,output);
+      }
+      if(result.exit&&!result.corporate_action){
+        execution.append(el('p','Si exécuté : sortie le '+date(result.exit.d)+' à '+time(result.exit.t)+'. Annulation de l’ordre non exécuté à '+time(result.cutoff)+'.'));
+      }
+      detail.append(execution);
     }
-    const rules=el('div',undefined,'strategy-f-rules');
-    for(const rule of ruleProgress(result.metrics)){
+    const metrics=el('dl',undefined,'sf-metrics');
+    const m=result.metrics;
+    for(const [name,value] of [['SOXX · 1 séance',m.ret1],['SOXX · 2 séances',m.ret2],['SOXX vs MM50',m.soxx/m.sma50-1]]){
+      const x=el('div');x.dataset.tone=value<0?'down':value>0?'up':'flat';
+      x.append(el('dt',name),el('dd',pct.format(value)));metrics.append(x);
+    }
+    const section=el('section',undefined,'sf-rules-section'),heading=el('div',undefined,'sf-section-head');
+    heading.append(el('h3','Les quatre règles'),el('p','Conditions évaluées à la clôture.','meta'));
+    const grid=el('div',undefined,'strategy-f-rules');
+    for(const [i,rule] of ruleProgress(m).entries()){
       const row=el('article',undefined,'strategy-f-rule');
-      const passed=rule.conditions.every(c=>c.met);
-      row.append(el('h4',rule.id.replace('_',' ')),el('p',rule.id===result.signal?'Signal retenu':passed?'Remplie, priorité à un autre signal':rule.conditions.some(c=>c.near)?'Au moins une condition près du seuil':'Non déclenchée','meta'));
+      const met=rule.conditions.filter(c=>c.met).length, selected=rule.id===result.signal, all=met===rule.conditions.length, close=rule.conditions.some(c=>c.near);
+      row.dataset.state=selected?'active':all?'met':close?'near':'neutral';
+      const head=el('div',undefined,'sf-rule-head'), name=el('div');
+      name.append(el('span',String(i+1).padStart(2,'0')+' / '+(rule.id.startsWith('MOM')?'IMPULSION':'REBOND'),'sf-rule-index'),el('h4',label(rule.id)));
+      const badge=el('span',selected?'Retenu':all?'Bloqué par priorité':close?'Près d’un seuil':met+' / '+rule.conditions.length+' remplies','sf-rule-badge');head.append(name,badge);
+      const bar=el('div',undefined,'sf-rule-progress');bar.setAttribute('aria-hidden','true');
       const list=el('ul');
-      for(const c of rule.conditions){const op={'<':'<','>':'>','<=':'≤','>=':'≥'}[c.op];list.append(el('li',c.label+' : '+pct.format(c.value)+' ('+op+' '+pct.format(c.target)+') · '+(c.met?'OK':c.near?'près du seuil':'non')));}
-      row.append(list);rules.append(row);
+      for(const c of rule.conditions){
+        const segment=el('span');segment.dataset.state=c.met?'met':c.near?'near':'neutral';bar.append(segment);
+        const li=el('li'), icon=el('span',c.met?'✓':c.near?'≈':'○','sf-condition-icon');icon.setAttribute('aria-hidden','true');
+        li.dataset.state=segment.dataset.state;
+        const text=el('span');text.append(el('strong',c.label),el('small','Seuil '+op[c.op]+' '+pct.format(c.target)+' · '+(c.met?'Remplie':c.near?'Proche':'Non remplie')));
+        li.append(icon,text,el('b',pct.format(c.value),'sf-observation'));list.append(li);
+      }
+      row.append(head,bar,list);grid.append(row);
     }
-    detail.append(rules);
+    section.append(heading,grid);detail.append(metrics,section);
+  }
+  function drawHistory(){
+    const key=String(expanded)+JSON.stringify(historyData);
+    if(key===historyPaint)return;
+    historyPaint=key;history.replaceChildren();
+    const heading=el('div',undefined,'sf-section-head');heading.append(el('h3','Historique des signaux'));
+    if(historyData)heading.append(el('p',historyData.rows.length+' séances · pas des transactions','meta'));
+    history.append(heading);
+    if(!historyData){history.append(el('p','Historique momentanément indisponible.','meta'));return;}
+    const table=el('table'),head=el('thead'),headRow=el('tr'),body=el('tbody');
+    for(const name of ['Séance','Signal','Origine']){const th=el('th',name);th.scope='col';headRow.append(th);}
+    head.append(headRow);
+    for(const r of historyData.rows.slice(0,expanded?20:6)){
+      const tr=el('tr'), th=el('th',date(r.trade_date));th.scope='row';
+      const signal=el('td',label(r.signal));signal.dataset.signal=r.signal??'none';
+      tr.append(th,signal,el('td',r.kind==='official'?'Publié':'Recalculé'));body.append(tr);
+    }
+    table.append(head,body);history.append(table);
+    if(historyData.rows.length>6){
+      const more=el('button',expanded?'Voir moins':'Voir les '+historyData.rows.length+' séances','button quiet sf-more');
+      more.type='button';more.setAttribute('aria-expanded',String(expanded));
+      more.addEventListener('click',()=>{expanded=!expanded;drawHistory();history.querySelector('.sf-more')?.focus({preventScroll:true});});
+      history.append(more);
+    }
+    history.append(el('p','Les séances antérieures au lancement sont recalculées à partir des clôtures historiques. Un signal ne confirme pas une exécution.','meta'));
+  }
+  async function fetchValid(path,validate){
+    const response=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(8000)});
+    if(!response.ok)throw Error();
+    const x=await response.json();if(!validate(x))throw Error();return x;
   }
   return async function refresh(){
     if(inFlight)return inFlight;
     draw();
-    inFlight=(async()=>{
-      try{
-        const response=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(8000)});
-        if(!response.ok)throw Error();
-        const p=await response.json();
-        if(!validPublicPlan(p))throw Error();
-        result=p;draw();
-      }catch{
-        result=null;detail.replaceChildren();
-        status.textContent='Signal non vérifié : données indisponibles. Aucun plan affiché.';
-      }finally{inFlight=null;}
-    })();
+    inFlight=Promise.all([
+      fetchValid(url,validPublicPlan).then(p=>{result=p;draw();}).catch(()=>{
+        result=null;paint='';detail.replaceChildren();summary.replaceChildren(el('h3','Données indisponibles','strategy-f-signal'));
+        snapshot.dataset.state='waiting';status.textContent='Signal non vérifié. Aucun plan affiché.';
+      }),
+      fetchValid(new URL('strategy-f-history.json',url),validPublicHistory).then(h=>{historyData=h;drawHistory();}).catch(()=>{historyData=null;drawHistory();})
+    ]).finally(()=>{inFlight=null;});
     return inFlight;
   };
 }

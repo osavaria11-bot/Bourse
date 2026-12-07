@@ -37,10 +37,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- data/strategy-f.json && test -z "$(git status --porcelain -- data/strategy-f.json)"; then
+          if git diff --quiet -- data/strategy-f.json data/strategy-f-history.json && test -z "$(git status --porcelain -- data/strategy-f.json data/strategy-f-history.json)"; then
             expected="$(node -p "require('./data/strategy-f.json').close_date")"
             served="$(curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f.json | jq -r .close_date || true)"
-            if [ "$expected" != "$served" ]; then
+            archived="$(curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f-history.json | jq -r .as_of || true)"
+            if [ "$expected" != "$served" ] || [ "$expected" != "$archived" ]; then
               gh workflow run static.yml --ref main
             else
               echo "La clôture vérifiée est déjà en ligne."
@@ -49,7 +50,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/strategy-f.json
+          git add -- data/strategy-f.json data/strategy-f-history.json
           git commit -m "Mettre à jour la Stratégie F publique"
           git pull --rebase origin main
           git push origin HEAD:main
