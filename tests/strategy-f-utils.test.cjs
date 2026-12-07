@@ -15,6 +15,11 @@ test('Public strategy uses NY market dates, the same four rules, and adjusted da
   const plan=c.project(raw,day,now);
   assert.deepEqual([plan.signal,plan.limit,plan.trade_date,plan.exit],['MOM_SOXL',39,'2026-12-07',{d:'2026-12-08',t:'09:35'}]);
   assert.ok(v.validPublicPlan(plan));
+  assert.ok(Math.abs(plan.metrics.ret3-.04)<1e-12);
+  assert.deepEqual(e.flags({...plan.metrics,ret3:-.9}),e.flags(plan.metrics),'SOXX 3-day is informational only');
+  assert.equal(v.validPublicPlan({...plan,metrics:{...plan.metrics,ret3:null}}),false);
+  const {ret3,...legacyMetrics}=plan.metrics;
+  assert.ok(v.validPublicPlan({...plan,metrics:legacyMetrics}));
   assert.equal(v.validPublicPlan({...plan,transactions:[]}),false);
   assert.equal(v.validPublicPlan({...plan,signal:'REB_SOXS'}),false);
   assert.equal(v.publicFreshness(plan,new Date('2026-12-07T20:01Z')),'current');

@@ -120,7 +120,7 @@ body.savy-portal {font-family:var(--font-sans);font-size:14px;line-height:1.5}
 .sf-hero-badge {display:inline-flex;width:max-content;max-width:100%;border:1px solid #a7e6cb70;background:#0d322b70;color:#dcffee;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:650}
 .sf-status {margin:9px 0 0;color:#dcece7;font-size:12px;line-height:1.35}
 .strategy-f-detail {display:grid;gap:14px;min-width:0}
-.sf-metrics {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0 0;border:1px solid var(--border);background:var(--surface);border-radius:13px;overflow:hidden}
+.sf-metrics {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:12px 0 0;border:1px solid var(--border);background:var(--surface);border-radius:13px;overflow:hidden}
 .sf-metrics>div {min-width:0;padding:10px clamp(7px,2vw,16px)}
 .sf-metrics>div+div {border-inline-start:1px solid var(--border)}
 .sf-metrics dt {font-size:clamp(9px,2.5vw,12px);color:var(--muted);line-height:1.2}
@@ -320,3 +320,9 @@ body.savy-portal {font-family:var(--font-sans);font-size:14px;line-height:1.5}
 .sf-explore[hidden] {display:none}
 .sf-explore input {grid-column:1/-1;grid-row:2;width:100%;accent-color:var(--accent);min-height:30px;margin:0}
 .sf-explore output {color:var(--text);font-variant-numeric:tabular-nums;font-weight:700}
+
+@media (max-width: 480px) {
+  .sf-metrics {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sf-metrics>div:nth-child(3) {border-inline-start:0}
+  .sf-metrics>div:nth-child(n+3) {border-top:1px solid var(--border)}
+}

@@ -9,9 +9,9 @@ export function validPublicPlan(p){
     p.schema_version!==1||p.source!=='Yahoo Finance'||p.currency!=='USD'||
     !isIso(p.close_date)||!isSession(p.close_date)||p.trade_date!==session(p.close_date,1)||p.cutoff!==cutoff(p.trade_date)||
     typeof p.calculated_at!=='string'||!Number.isFinite(Date.parse(p.calculated_at))||nowNY(new Date(p.calculated_at)).d<p.close_date||
-    !keys(p.metrics,['soxx','sma50','ret1','ret2','soxl3','soxs3'])||
+    !keys(p.metrics,['soxx','sma50','ret1','ret2','soxl3','soxs3',...(p.metrics?.ret3===undefined?[]:['ret3'])])||
     !finitePrice(p.metrics.soxx)||!finitePrice(p.metrics.sma50)||
-    !['ret1','ret2','soxl3','soxs3'].every(k=>Number.isFinite(p.metrics[k])&&p.metrics[k]>-1)||
+    !['ret1','ret2','soxl3','soxs3',...(p.metrics?.ret3===undefined?[]:['ret3'])].every(k=>Number.isFinite(p.metrics[k])&&p.metrics[k]>-1)||
     ![null,'splits','dividends'].includes(p.corporate_action)) return false;
   const f=flags(p.metrics);
   if(p.signal!==(signalKeys.find(k=>f[k])||null))return false;
@@ -111,9 +111,9 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
     }
     const metrics=el('dl',undefined,'sf-metrics');
     const m=result.metrics;
-    for(const [name,value] of [['SOXX · 1 séance',m.ret1],['SOXX · 2 séances',m.ret2],['SOXX vs MM50',m.soxx/m.sma50-1]]){
+    for(const [name,value] of [['SOXX · 1 séance',m.ret1],['SOXX vs MM50',m.soxx/m.sma50-1],['SOXX · 2 séances',m.ret2],['SOXX · 3 séances',m.ret3]]){
       const x=el('div');x.dataset.tone=value<0?'down':value>0?'up':'flat';
-      x.append(el('dt',name),el('dd',pct.format(value)));metrics.append(x);
+      x.append(el('dt',name),el('dd',Number.isFinite(value)?pct.format(value):'N/D'));metrics.append(x);
     }
     const section=el('section',undefined,'sf-rules-section'),heading=el('div',undefined,'sf-section-head');
     heading.append(el('h3','Les quatre règles'),el('p','Conditions évaluées à la clôture.','meta'));

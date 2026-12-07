@@ -51,7 +51,7 @@ export function calculate(data,d,corp={}){
  }));
  const so=snaps.SOXX.map(x=>x.a);
  const ret=(key,n)=>snaps[key].at(-1).a/snaps[key].at(-1-n).a-1;
- const x={soxx:so.at(-1),sma50:so.reduce((a,b)=>a+b,0)/50,ret1:ret('SOXX',1),ret2:ret('SOXX',2),soxl3:ret('SOXL',3),soxs3:ret('SOXS',3)};
+ const x={soxx:so.at(-1),sma50:so.reduce((a,b)=>a+b,0)/50,ret1:ret('SOXX',1),ret2:ret('SOXX',2),ret3:ret('SOXX',3),soxl3:ret('SOXL',3),soxs3:ret('SOXS',3)};
  const f=flags(x),hits=Object.keys(f).filter(k=>f[k]),signal=hits[0]||null;
  const symbol=signal?.split('_')[1]||null, mom=signal?.startsWith('MOM'), same=signal==='MOM_SOXS';
  const base=symbol?snaps[symbol].at(-1).c:null;

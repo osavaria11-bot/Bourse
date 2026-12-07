@@ -106,7 +106,7 @@ async function run(){
   const sameCurve=validPublicCurve(curve)&&curve.as_of===date;
   const same=validPublicPlan(old)&&old.close_date===date;
   if(validPublicPlan(old)&&old.close_date>date)throw Error('Clôture publiée en avance sur la séance attendue.');
-  if(same&&sameCurve&&validPublicHistory(history)&&history.schema_version===2&&history.as_of===date&&
+  if(same&&Number.isFinite(old.metrics.ret3)&&sameCurve&&validPublicHistory(history)&&history.schema_version===2&&history.as_of===date&&
     !history.rows.some(r=>r.simulation.status==='unavailable'&&r.trade_date>=shift(nowNY().d,-29))){
     console.log('Clôture et historique déjà confirmés : '+date);
     return;
@@ -114,9 +114,15 @@ async function run(){
   const long=!sameCurve?fetchDaily('5y').then(responses=>({responses}),error=>({error})):null;
   const responses=await fetchDaily('6mo');
   const market=parseSeries(responses);
-  const data=same?old:planAt(market,date,new Date().toISOString());
+  let data=same?old:planAt(market,date,new Date().toISOString());
+  if(same&&!Number.isFinite(old.metrics.ret3)){
+    const computed=planAt(market,date,new Date().toISOString());
+    const agrees=['ret1','ret2'].every(k=>Math.abs(computed.metrics[k]-old.metrics[k])<1e-7);
+    if(agrees)data={...old,metrics:{...old.metrics,ret3:computed.metrics.ret3}};
+    else console.warn('SOXX sur trois séances en attente : les clôtures ne correspondent pas au signal déjà publié.');
+  }
   const nextHistory=await addReturns(market,data,projectHistory(market,data,history),history);
-  if(!same)await save(file,data);
+  if(data!==old)await save(file,data);
   if(JSON.stringify(history)!==JSON.stringify(nextHistory))await save(historyFile,nextHistory);
   if(!sameCurve){
     try{
