@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "reviewed_earnings_highlights",
-  "reviewed_at": "2026-12-05T10:05:21.520Z",
+  "reviewed_at": "2026-12-07T14:13:48.268665+00:00",
   "reports": {
     "NFLX:2026-10-20": {
       "report_url": "https://www.marketbeat.com/earnings/reports/2026-10-20-netflix-inc-stock/",
@@ -1047,6 +1047,15 @@
         "Perspectives — TD vise en 2027 un rendement des capitaux propres ajusté d’au moins 15 % et une croissance du BPA ajusté de 8 % à 10 %. La direction relève aussi plusieurs objectifs 2029 après avoir dépassé ses cibles 2026 de coûts et de rendement.",
         "Banque canadienne — Le bénéfice du segment augmente de 9 % et les revenus atteignent un record de 5,64 G$ CA, soutenus par quatre trimestres d’expansion des marges et la croissance des volumes. Les provisions plus élevées absorbent une partie du levier.",
         "États-Unis — Les dépenses américaines comprennent encore 116 M$ US liés à la remédiation contre le blanchiment, même si les coûts de gouvernance diminuent. Ma lecture : le redressement des contrôles reste la condition pour convertir les économies en croissance durable."
+      ]
+    },
+    "NA.TO:2026-12-04": {
+      "source_url": "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/resultats-trimestriels/2026/presentation-q4-2026.pdf",
+      "report_url": null,
+      "messages": [
+        "Crédit commercial : les provisions sur prêts douteux sont montées à 99 M$ CA, contre 58 M$ au trimestre précédent. La banque attribue la hausse à trois dossiers de secteurs différents. À l’échelle du groupe, ces provisions ont pourtant reculé de 223 à 212 M$ : le total masque la hausse du commercial.",
+        "Portefeuilles de la Banque Laurentienne : l’acquisition close le 1er novembre ajoute environ 6 G$ de dépôts de particuliers et 500 M$ de dépôts commerciaux. Pour le premier trimestre, la direction prévoit un effet d’environ −22 points de base sur le capital CET1 et une provision initiale de 35 M$ sur des prêts productifs, traitée comme élément particulier.",
+        "Perspectives 2027 : la direction prévoit un ratio de provisions sur prêts douteux de 25 à 35 points de base, soit la même fourchette que l’an dernier. Elle vise un ratio CET1 d’environ 13 % en fin d’exercice tout en poursuivant les rachats, et une amélioration d’environ 125 points de base du ratio d’efficacité ajusté."
       ]
     }
   }
