@@ -158,6 +158,7 @@ body.savy-portal {font-family:var(--font-sans);font-size:14px;line-height:1.5}
 .sf-history thead th,.sf-history td:last-child {color:var(--muted);font-size:11px}
 .sf-history td[data-signal]:not([data-signal=none]) {font-weight:700;color:var(--accent)}
 .sf-history .sf-return {font-weight:700}
+.sf-unfilled-reason {display:block;font-size:11px;font-weight:500;color:var(--muted);line-height:1.2;margin-top:2px}
 .sf-history .sf-return[data-tone=up] {color:var(--accent)}
 .sf-history .sf-return[data-tone=down] {color:var(--danger,#b53434)}
 .sf-history td[data-signal],.sf-history tbody th {white-space:nowrap}

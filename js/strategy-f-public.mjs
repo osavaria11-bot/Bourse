@@ -157,6 +157,7 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
       const performance=el('td',state==='closed'?pct.format(sim.return_pct):display[state],'sf-return');
       performance.dataset.tone=state!=='closed'?'flat':sim.return_pct>0?'up':sim.return_pct<0?'down':'flat';
       if(state==='closed')performance.title='Entrée simulée : '+usd.format(sim.entry)+' · Sortie simulée : '+usd.format(sim.exit);
+      if(state==='unfilled')performance.append(el('small',r.signal.startsWith('MOM')?'Prix limite non atteint':'Seuil d’achat non atteint','sf-unfilled-reason'));
       if(state==='unavailable')performance.title='Données intrajournalières insuffisantes';
       if(state==='corporate_action')performance.title='Opération sur le FNB';
       tr.append(th,signal,performance,el('td',r.kind==='official'?'Publié':'Recalculé'));body.append(tr);
