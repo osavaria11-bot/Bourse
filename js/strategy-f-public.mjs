@@ -26,11 +26,23 @@ export function rebThreshold(value){
 }
 
 export function validPublicHistory(h){
-  return keys(h,['schema_version','as_of','rows']) && h.schema_version===1 && isIso(h.as_of) &&
+  return keys(h,['schema_version','as_of','rows']) && [1,2].includes(h.schema_version) && isIso(h.as_of) &&
     Array.isArray(h.rows) && h.rows.length>0 && h.rows.length<=20 && h.rows[0]?.close_date===h.as_of &&
-    h.rows.every((r,i)=>keys(r,['close_date','trade_date','signal','kind'])&&isIso(r.close_date)&&isSession(r.close_date)&&
+    h.rows.every((r,i)=>keys(r,['close_date','trade_date','signal','kind',...(h.schema_version===2?['entry_limit','simulation']:[])])&&isIso(r.close_date)&&isSession(r.close_date)&&
       r.trade_date===session(r.close_date,1)&&(i===0||r.close_date===session(h.rows[i-1].close_date,-1))&&
-      (r.signal===null||signalKeys.includes(r.signal))&&['official','reconstructed'].includes(r.kind));
+      (r.signal===null||signalKeys.includes(r.signal))&&['official','reconstructed'].includes(r.kind)&&
+      (h.schema_version===1||validSimulation(r,h.as_of)));
+}
+function validSimulation(row,asOf){
+  const {signal,simulation:s,entry_limit:limit}=row;
+  if(limit!==null&&(!signal?.startsWith('MOM')||!finitePrice(limit)))return false;
+  if(s?.status==='closed')return signal!==null&&
+    (signal==='MOM_SOXS'?row.trade_date:session(row.trade_date,1))<=asOf&&
+    keys(s,['status','entry','exit','return_pct'])&&finitePrice(s.entry)&&finitePrice(s.exit)&&
+    s.return_pct===s.exit/s.entry-1;
+  return keys(s,['status'])&&(signal?
+    ['pending','unavailable','unfilled','corporate_action'].includes(s.status)&&(s.status!=='unfilled'||row.trade_date<=asOf):
+    s.status==='no_signal');
 }
 
 export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document.baseURI),now=()=>new Date()}={}){
@@ -52,6 +64,7 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
   const usd=new Intl.NumberFormat('fr-CA',{style:'currency',currency:'USD',maximumFractionDigits:4});
   const pct=new Intl.NumberFormat('fr-CA',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:'exceptZero'});
   const plainDate=new Intl.DateTimeFormat('fr-CA',{dateStyle:'long',timeZone:'UTC'});
+  const compactDate=new Intl.DateTimeFormat('fr-CA',{day:'numeric',month:'short',timeZone:'UTC'});
   const date=d=>plainDate.format(new Date(d+'T12:00:00Z'));
   const time=t=>t.replace(':',' h ');
   const label=id=>id?.replace('_',' ')??'Aucun signal';
@@ -124,16 +137,23 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
     if(key===historyPaint)return;
     historyPaint=key;history.replaceChildren();
     const heading=el('div',undefined,'sf-section-head');heading.append(el('h3','Historique des signaux'));
-    if(historyData)heading.append(el('p',historyData.rows.length+' séances · pas des transactions','meta'));
+    if(historyData)heading.append(el('p',historyData.rows.length+' séances · simulation, pas des transactions','meta'));
     history.append(heading);
     if(!historyData){history.append(el('p','Historique momentanément indisponible.','meta'));return;}
     const table=el('table'),head=el('thead'),headRow=el('tr'),body=el('tbody');
-    for(const name of ['Séance','Signal','Origine']){const th=el('th',name);th.scope='col';headRow.append(th);}
+    for(const name of ['Séance','Signal','Rendement simulé','Origine']){const th=el('th',name);th.scope='col';headRow.append(th);}
     head.append(headRow);
     for(const r of historyData.rows.slice(0,expanded?20:6)){
-      const tr=el('tr'), th=el('th',date(r.trade_date));th.scope='row';
+      const tr=el('tr'), th=el('th',compactDate.format(new Date(r.trade_date+'T12:00Z')));th.scope='row';th.title=date(r.trade_date);
       const signal=el('td',label(r.signal));signal.dataset.signal=r.signal??'none';
-      tr.append(th,signal,el('td',r.kind==='official'?'Publié':'Recalculé'));body.append(tr);
+      const sim=r.simulation, state=sim?.status??(r.signal?'unavailable':'no_signal');
+      const display={pending:'En attente',unfilled:'Non exécuté',unavailable:'N/D',corporate_action:'Non calculé',no_signal:'—'};
+      const performance=el('td',state==='closed'?pct.format(sim.return_pct):display[state],'sf-return');
+      performance.dataset.tone=state!=='closed'?'flat':sim.return_pct>0?'up':sim.return_pct<0?'down':'flat';
+      if(state==='closed')performance.title='Entrée simulée : '+usd.format(sim.entry)+' · Sortie simulée : '+usd.format(sim.exit);
+      if(state==='unavailable')performance.title='Données intrajournalières insuffisantes';
+      if(state==='corporate_action')performance.title='Opération sur le FNB';
+      tr.append(th,signal,performance,el('td',r.kind==='official'?'Publié':'Recalculé'));body.append(tr);
     }
     table.append(head,body);history.append(table);
     if(historyData.rows.length>6){
@@ -142,7 +162,7 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
       more.addEventListener('click',()=>{expanded=!expanded;drawHistory();history.querySelector('.sf-more')?.focus({preventScroll:true});});
       history.append(more);
     }
-    history.append(el('p','Les séances antérieures au lancement sont recalculées à partir des clôtures historiques. Un signal ne confirme pas une exécution.','meta'));
+    history.append(el('p','Rendement brut du FNB entre l’entrée et la sortie simulées, pas celui du portefeuille. Cours à la minute (Yahoo Finance), sans frais ni écart acheteur-vendeur. L’ouverture de 9 h 30 sert d’estimation pour REB. N/D : données insuffisantes.','meta'));
   }
   async function fetchValid(path,validate){
     const response=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(8000)});

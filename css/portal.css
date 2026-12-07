@@ -157,6 +157,10 @@ body.savy-portal {font-family:var(--font-sans);font-size:14px;line-height:1.5}
 .sf-history th,.sf-history td {padding:7px 3px;border-bottom:1px solid var(--border)}
 .sf-history thead th,.sf-history td:last-child {color:var(--muted);font-size:11px}
 .sf-history td[data-signal]:not([data-signal=none]) {font-weight:700;color:var(--accent)}
+.sf-history .sf-return {font-weight:700}
+.sf-history .sf-return[data-tone=up] {color:var(--accent)}
+.sf-history .sf-return[data-tone=down] {color:var(--danger,#b53434)}
+.sf-history td[data-signal],.sf-history tbody th {white-space:nowrap}
 .sf-history p {margin:8px 0 0}
 .sf-history .sf-section-head p {margin:0}
 .sf-more {margin:8px 0 0;min-height:40px}

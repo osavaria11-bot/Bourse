@@ -404,7 +404,7 @@
   strategyPanel.append(strategyLoading);
   let strategyRefresh;
   function refreshStrategy(){
-    strategyRefresh ??= import(new URL("js/strategy-f-public.mjs?v=20261207-f-historique", document.baseURI).href)
+    strategyRefresh ??= import(new URL("js/strategy-f-public.mjs?v=20261207-f-rendement", document.baseURI).href)
       .then(mod=>mod.mountStrategy(strategyPanel))
       .catch(()=>{strategyRefresh=null;strategyLoading.textContent="Stratégie F est momentanément indisponible.";});
     return strategyRefresh.then(refresh=>refresh?.());

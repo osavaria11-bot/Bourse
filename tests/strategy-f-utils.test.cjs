@@ -36,8 +36,39 @@ test('Public history contains only consecutive, labeled market signals and no pe
  assert.ok(v.validPublicHistory(h));
  assert.equal(h.rows.length,20);
  assert.equal(h.as_of,plan.close_date);
- assert.deepEqual(h.rows[0],{close_date:plan.close_date,trade_date:plan.trade_date,signal:plan.signal,kind:'official'});
+ const {entry_limit,simulation,...first}=h.rows[0];
+ assert.deepEqual(first,{close_date:plan.close_date,trade_date:plan.trade_date,signal:plan.signal,kind:'official'});
  assert.ok(h.rows.some(r=>r.kind==='reconstructed')||h.rows.every(r=>r.kind==='official'));
  assert.equal(v.validPublicHistory({...h,rows:h.rows.map((r,i)=>i===0?{...r,trades:[]}:r)}),false);
  assert.equal(v.validPublicHistory({...h,rows:[h.rows[0],h.rows[2]]}),false);
+ if(h.schema_version===2){
+   assert.equal(v.validPublicHistory({...h,rows:h.rows.map((r,i)=>i===0?{...r,simulation:{...r.simulation,account:'private'}}:r)}),false);
+   const closed=h.rows.find(r=>r.simulation.status==='closed');
+   if(closed)assert.equal(v.validPublicHistory({...h,rows:h.rows.map(r=>r===closed?{...r,simulation:{...r.simulation,return_pct:0.5}}:r)}),false);
+ }
+});
+test('Returns use actual minute windows, not the closing price or unfilled signals',async()=>{
+ const {simulate,parseMinutes}=await import('../scripts/strategy-f-returns.mjs');
+ const d='2026-11-27', next='2026-11-30';
+ const mom={trade_date:d,signal:'MOM_SOXS',limit:39,cutoff:'12:55',exit:{d,t:'12:55'}};
+ const overnight={...mom,signal:'MOM_SOXL',exit:{d:next,t:'09:35'}};
+ const reb={...overnight,signal:'REB_SOXL',limit:null};
+ const b=(open,high=open,low=open)=>({open,high,low});
+ const bars=new Map([[d+' 09:29',b(30)],[d+' 09:30',b(40)],[d+' 09:34',b(38)],[d+' 09:35',b(40,41,39)],[d+' 12:55',b(43)],[next+' 09:35',b(42)]]);
+ assert.deepEqual(simulate(mom,d,bars),{status:'closed',entry:39,exit:43,return_pct:43/39-1});
+ assert.deepEqual(simulate(overnight,d,bars),{status:'pending'});
+ assert.deepEqual(simulate(overnight,next,bars),{status:'closed',entry:39,exit:42,return_pct:42/39-1});
+ assert.deepEqual(simulate(overnight,next,bars,[{d:next,kind:'splits'}]),{status:'corporate_action'});
+ bars.set(d+' 09:35',b(43));
+ assert.deepEqual(simulate(reb,next,bars),{status:'closed',entry:43,exit:42,return_pct:42/43-1});
+ bars.set(d+' 09:35',b(40,41.20));
+ assert.deepEqual(simulate(reb,next,bars),{status:'closed',entry:41.2,exit:42,return_pct:42/41.2-1});
+ assert.deepEqual(simulate(mom,d,bars),{status:'unavailable'});
+ for(let m=9*60+35;m<12*60+55;m++)bars.set(d+' '+String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'),b(42));
+ bars.set(d+' 12:55',b(37)); // The order was already cancelled at 12:55.
+ assert.deepEqual(simulate(mom,d,bars),{status:'unfilled'});
+ const j={chart:{result:[{meta:{symbol:'SOXS',currency:'USD',exchangeTimezoneName:'America/New_York',dataGranularity:'1m'},
+   timestamp:[Date.parse(d+'T14:35Z')/1000],indicators:{quote:[{open:[42],high:[43],low:[41]}]}}]}};
+ assert.deepEqual(parseMinutes(j,'SOXS').get(d+' 09:35'),b(42,43,41));
+ assert.throws(()=>parseMinutes(j,'SOXL'),/non vérifiées/);
 });

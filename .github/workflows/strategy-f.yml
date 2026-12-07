@@ -33,15 +33,16 @@ jobs:
         run: |
           node --test tests/strategy-f-utils.test.cjs
           node scripts/refresh_strategy_f.mjs
-      - name: Publier uniquement une nouvelle clôture vérifiée
+      - name: Publier les signaux et rendements vérifiés
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- data/strategy-f.json data/strategy-f-history.json && test -z "$(git status --porcelain -- data/strategy-f.json data/strategy-f-history.json)"; then
             expected="$(node -p "require('./data/strategy-f.json').close_date")"
             served="$(curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f.json | jq -r .close_date || true)"
-            archived="$(curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f-history.json | jq -r .as_of || true)"
-            if [ "$expected" != "$served" ] || [ "$expected" != "$archived" ]; then
+            archived="$( (set -o pipefail; curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f-history.json | sha256sum | cut -d ' ' -f 1) || true)"
+            expected_history="$(sha256sum data/strategy-f-history.json | cut -d ' ' -f 1)"
+            if [ "$expected" != "$served" ] || [ "$expected_history" != "$archived" ]; then
               gh workflow run static.yml --ref main
             else
               echo "La clôture vérifiée est déjà en ligne."

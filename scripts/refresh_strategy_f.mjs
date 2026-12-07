@@ -1,7 +1,8 @@
 import {readFile, rename, writeFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
-import {TICKERS, calculate, expected, nowNY, session, yahooChart} from '../js/strategy-f-engine.mjs';
+import {TICKERS, calculate, expected, finitePrice, nowNY, session, shift, yahooChart} from '../js/strategy-f-engine.mjs';
 import {validPublicHistory, validPublicPlan} from '../js/strategy-f-public.mjs';
+import {fetchMinutes, simulate} from './strategy-f-returns.mjs';
 const SOURCE='Yahoo Finance';
 function parseSeries(responses){
   const market={};
@@ -43,9 +44,43 @@ export function projectHistory(market,plan,previous){
       }catch{break;}
     }
   }
-  const h={schema_version:1,as_of:plan.close_date,rows};
+  const h={schema_version:1,as_of:plan.close_date,rows:rows.map(({close_date,trade_date,signal,kind})=>({close_date,trade_date,signal,kind}))};
   if(!validPublicHistory(h))throw Error('Historique public non valide.');
   return h;
+}
+const terminal=new Set(['closed','unfilled','no_signal','corporate_action']);
+export async function addReturns(market,plan,history,previous,minutesLoader=fetchMinutes){
+  const stored=new Map((validPublicHistory(previous)?previous.rows:[]).map(row=>[row.close_date,row]));
+  const requests={SOXL:new Set(),SOXS:new Set()}, work=new Map();
+  for(const row of history.rows){
+    const old=stored.get(row.close_date);
+    if(old?.signal===row.signal&&terminal.has(old.simulation?.status))continue;
+    if(!row.signal)continue;
+    try{
+      const p=row.close_date===plan.close_date?plan:planAt(market,row.close_date,plan.calculated_at);
+      if(p.signal!==row.signal)continue; // Never invent an entry for a changed archived signal.
+      if(p.signal.startsWith('MOM')&&finitePrice(old?.entry_limit)&&!p.corporate_action) p.limit=old.entry_limit;
+      const symbol=p.signal.split('_')[1],actions=market[symbol].actions;
+      work.set(row.close_date,{p,symbol,actions});
+      if(row.trade_date<=history.as_of&&!p.corporate_action&&!actions.some(x=>x.d>=p.trade_date&&x.d<=p.exit.d)){
+        requests[symbol].add(p.trade_date);
+        if(p.exit.d<=history.as_of)requests[symbol].add(p.exit.d);
+      }
+    }catch{ /* The archived signal remains visible without a return. */ }
+  }
+  const intraday=await minutesLoader(requests,history.as_of);
+  const rows=history.rows.map(row=>{
+    const old=stored.get(row.close_date), input=work.get(row.close_date);
+    if(old?.signal===row.signal&&terminal.has(old.simulation?.status))
+      return {...row,entry_limit:old.entry_limit,simulation:old.simulation};
+    const entry_limit=input?.p.limit??old?.entry_limit??null;
+    const simulation=!row.signal?{status:'no_signal'}:input?
+      simulate(input.p,history.as_of,intraday[input.symbol],input.actions):{status:'unavailable'};
+    return {...row,entry_limit,simulation};
+  });
+  const output={...history,schema_version:2,rows};
+  if(!validPublicHistory(output))throw Error('Rendements publics non valides.');
+  return output;
 }
 async function readExisting(file){
   try{return JSON.parse(await readFile(file,'utf8'));}catch(e){if(e.code!=='ENOENT')throw e;return null;}
@@ -58,7 +93,8 @@ async function run(){
   const [old,history]=await Promise.all([readExisting(file),readExisting(historyFile)]);
   const same=validPublicPlan(old)&&old.close_date===date;
   if(validPublicPlan(old)&&old.close_date>date)throw Error('Clôture publiée en avance sur la séance attendue.');
-  if(same&&validPublicHistory(history)&&history.as_of===date){
+  if(same&&validPublicHistory(history)&&history.schema_version===2&&history.as_of===date&&
+    !history.rows.some(r=>r.simulation.status==='unavailable'&&r.trade_date>=shift(nowNY().d,-29))){
     console.log('Clôture et historique déjà confirmés : '+date);
     return;
   }
@@ -71,9 +107,9 @@ async function run(){
   })));
   const market=parseSeries(responses);
   const data=same?old:planAt(market,date,new Date().toISOString());
-  const nextHistory=projectHistory(market,data,history);
+  const nextHistory=await addReturns(market,data,projectHistory(market,data,history),history);
   if(!same)await save(file,data);
-  await save(historyFile,nextHistory);
+  if(JSON.stringify(history)!==JSON.stringify(nextHistory))await save(historyFile,nextHistory);
   console.log('Clôture publiée : '+data.close_date+'; prochaine séance : '+data.trade_date);
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)run().catch(e=>{console.error(e.message);process.exitCode=1});
