@@ -7,7 +7,7 @@ const fnbData=JSON.parse(fs.readFileSync(path.join(root,"data/fnb-analysis.json"
 const fnbOwn=require('../js/fnb-decision-utils.js').own(fnbData);
 const fnbDefaultBenchmarks=['VBAL','VGRO','VEQT',...(fnbData.results.VFV?['VFV']:[])],fnbDefaultChartCount=4+fnbDefaultBenchmarks.length;
 const fnbBeta=new Intl.NumberFormat("fr-CA",{minimumFractionDigits:2,maximumFractionDigits:2}).format(fnbData.pairwise.find(p=>p.portfolio==="10"&&p.comparable==="VBAL").beta_vs_comparable);
-const types = {".html":"text/html", ".js":"text/javascript", ".css":"text/css", ".json":"application/json", ".pdf":"application/pdf", ".png":"image/png"};
+const types = {".html":"text/html", ".js":"text/javascript", ".mjs":"text/javascript", ".css":"text/css", ".json":"application/json", ".pdf":"application/pdf", ".png":"image/png"};
 const server = http.createServer((req, res) => {
   const name = new URL(req.url, "http://localhost").pathname;
   const file = path.resolve(root, "." + (name === "/" ? "/index.html" : name));
@@ -34,9 +34,15 @@ async function check(browser, engine) {
   await page.evaluate(() => document.fonts.ready);
   const home = await page.locator("#kpis").boundingBox();
   assert.ok(home.y + home.height <= 900, "The desktop first screen includes news, sentiment, analyses and macro readings: " + (home.y + home.height));
-  assert.equal(await page.locator(".portal-nav a").count(), 8);
+  const navPages = await page.locator(".portal-nav a").evaluateAll(items=>items.map(item=>item.dataset.page));
+  assert.deepEqual(navPages,Object.keys(R.PAGES));
+  assert.equal(navPages[navPages.indexOf("analyses")+1],"strategie-f");
   assert.equal(await page.locator(".portal-nav a").last().getAttribute("data-page"), "dashboard"); await shot("home-petrol");
   assert.equal(await page.locator("#fundAnalysisFrame").getAttribute("src"), null, "The report is not loaded on Home");
+  await go("strategie-f");
+  await page.locator("#strategyFTitle").waitFor();
+  assert.equal(await page.locator("#fundAnalysisFrame").getAttribute("src"),null);
+  assert.equal(await page.locator("#page-strategie-f a[href*='chatgpt.site']").count(),0);
   await go("analyses");
   const fundReport = page.frameLocator("#fundAnalysisFrame");
   assert.equal(await page.locator("html").getAttribute("data-theme"), "petrol", "The new appearance is the default");
@@ -438,7 +444,7 @@ async function check(browser, engine) {
     await shot("fnb-mobile-"+width);
   }
   assert.deepEqual(errors, []);
-  console.log(engine + ": eight sections, compact home and complete dashboard, charts/periods/expansion, reports/archives, all portfolio views, keyboard/back/reload, fragment privacy and 375/320px layouts passed.");
+  console.log(engine + ": nine sections, compact home and complete dashboard, charts/periods/expansion, reports/archives, all portfolio views, keyboard/back/reload, fragment privacy and 375/320px layouts passed.");
   await context.close();
 }
 (async()=>{
