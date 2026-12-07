@@ -82,14 +82,16 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
     paint=key;detail.replaceChildren();summary.replaceChildren();
     updated.textContent='Dernière mise à jour du signal : '+refreshFormat.format(new Date(result.calculated_at))+' (heure du Québec)';
     snapshot.dataset.state=f==='current'?(result.signal?'active':'neutral'):'waiting';
-    if(f!=='current'){
+    const current=f==='current';
+    if(!current){
       summary.append(el('h3','Signal en attente','strategy-f-signal'));
-      status.textContent=f==='stale'?'Dernière clôture vérifiée : '+date(result.close_date)+'.':'Signal non confirmé pour la séance attendue.';
-      return;
+      status.textContent=f==='stale'?'Dernière clôture vérifiée : '+date(result.close_date)+'. Analyse de la clôture du '+date(expected(now()))+' à venir.':'Signal non confirmé pour la séance attendue.';
+      if(f!=='stale')return;
+    }else{
+      summary.append(el('h3',label(result.signal),'strategy-f-signal'),el('span',result.signal?(result.corporate_action?'SIGNAL · PRIX À VALIDER':'SIGNAL CONFIRMÉ'):'Pas de nouvelle entrée','sf-hero-badge'));
+      status.textContent='Pour la séance du '+date(result.trade_date)+' · Clôtures du '+date(result.close_date)+'.';
     }
-    summary.append(el('h3',label(result.signal),'strategy-f-signal'),el('span',result.signal?(result.corporate_action?'SIGNAL · PRIX À VALIDER':'SIGNAL CONFIRMÉ'):'Pas de nouvelle entrée','sf-hero-badge'));
-    status.textContent='Pour la séance du '+date(result.trade_date)+' · Clôtures du '+date(result.close_date)+'.';
-    if(result.signal){
+    if(current&&result.signal){
       const execution=el('section',undefined,'sf-execution');
       execution.append(el('h3','Plan de séance'));
       if(result.corporate_action){
@@ -116,15 +118,15 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
       x.append(el('dt',name),el('dd',Number.isFinite(value)?pct.format(value):'N/D'));metrics.append(x);
     }
     const section=el('section',undefined,'sf-rules-section'),heading=el('div',undefined,'sf-section-head');
-    heading.append(el('h3','Les quatre règles'),el('p','Conditions évaluées à la clôture.','meta'));
+    heading.append(el('h3','Les quatre règles'),el('p',current?'Conditions évaluées à la clôture.':'Lecture historique · clôture du '+date(result.close_date)+'.','meta'));
     const grid=el('div',undefined,'strategy-f-rules');
     for(const [i,rule] of ruleProgress(m).entries()){
       const row=el('article',undefined,'strategy-f-rule');
       const met=rule.conditions.filter(c=>c.met).length, selected=rule.id===result.signal, all=met===rule.conditions.length, close=rule.conditions.some(c=>c.near);
-      row.dataset.state=selected?'active':all?'met':close?'near':'neutral';
+      row.dataset.state=current&&selected?'active':all?'met':close?'near':'neutral';
       const head=el('div',undefined,'sf-rule-head'), name=el('div');
       name.append(el('span',String(i+1).padStart(2,'0')+' / '+(rule.id.startsWith('MOM')?'IMPULSION':'REBOND'),'sf-rule-index'),el('h4',label(rule.id)));
-      const badge=el('span',selected?'Retenu':all?'Bloqué par priorité':close?'Près d’un seuil':met+' / '+rule.conditions.length+' remplies','sf-rule-badge');head.append(name,badge);
+      const badge=el('span',selected?(current?'Retenu':'Retenu à cette clôture'):all?'Bloqué par priorité':close?'Près d’un seuil':met+' / '+rule.conditions.length+' remplies','sf-rule-badge');head.append(name,badge);
       const bar=el('div',undefined,'sf-rule-progress');bar.setAttribute('aria-hidden','true');
       const list=el('ul');
       for(const c of rule.conditions){
@@ -136,6 +138,7 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
       }
       row.append(head,bar,list);grid.append(row);
     }
+    if(!current)detail.append(el('p','Derniers chiffres vérifiés · '+date(result.close_date),'meta sf-last-metrics'));
     section.append(heading,grid);detail.append(metrics,section);
   }
   function drawHistory(){
