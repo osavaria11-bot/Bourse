@@ -10,7 +10,7 @@
     recherche: {label: "Recherche", tabs: {latest: "Recherche & suivi", archives: "Archives", forward: "Valorisation forward"}},
     immobilier: {label: "Immobilier", tabs: {latest: "Dernier briefing", archives: "Archives"}},
     polymarket: {label: "Polymarket", tabs: {overview: "Marchés suivis"}},
-    analyses: {label: "Analyse FNB", tabs: {overview: "Les 11 portefeuilles"}},
+    analyses: {label: "Analyse FNB", tabs: {overview: "Les 11 portefeuilles", "strategie-f": "Stratégie F"}},
     dashboard: {label: "Dashboard complet", navLabel: "Dashboard", tabs: {overview: "Tous les blocs"}},
   };
   const ALIASES = {portfolio: ["portefeuilles", "overview"], indicators: ["marches", "economy"], yieldCurves: ["marches", "rates"],

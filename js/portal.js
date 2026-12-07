@@ -395,7 +395,32 @@
   });
   window.addEventListener("resize", fitReport);
   new MutationObserver(syncReportTheme).observe(document.documentElement, {attributes: true, attributeFilter: ["data-theme"]});
-  fundAnalysis.append(fundHeading, fundFrame);
+  function strategyPrivateLink(label) {
+    const item = el("a", "button", label);
+    // Only the protected site address goes into SAVY. No private data or access token.
+    item.href = "https://strategie-f-journal.gentle-newt-9113.chatgpt.site";
+    item.target = "_blank";
+    item.rel = "noopener noreferrer";
+    return item;
+  }
+  const strategyShortcut = el("section", "strategy-f-card");
+  strategyShortcut.setAttribute("aria-labelledby", "strategyFShortcutTitle");
+  const strategyShortcutTitle = el("h3", "", "Stratégie F");
+  strategyShortcutTitle.id = "strategyFShortcutTitle";
+  strategyShortcut.append(strategyShortcutTitle,
+    el("p", "meta", "Signaux SOXL/SOXS et journal de transactions dans ton tableau privé."),
+    strategyPrivateLink("Ouvrir Stratégie F ↗"));
+  fundAnalysis.append(fundHeading, fundFrame, strategyShortcut);
+
+  const strategyPanel = pane("analyses", "strategie-f"), strategyCard = el("section", "strategy-f-card");
+  const strategyTitle = el("h2", "", "Stratégie F");
+  strategyTitle.id = "strategyFTitle";
+  strategyPanel.setAttribute("aria-labelledby", strategyTitle.id);
+  strategyCard.append(el("p", "eyebrow", "Tableau privé"), strategyTitle,
+    el("p", "", "Consulte le dernier signal SOXL/SOXS, le plan de séance et ton journal de transactions."),
+    strategyPrivateLink("Ouvrir le tableau privé ↗"),
+    el("p", "meta", "Vérification après chaque séance vers 18 h 30, heure du Québec. Contrôle de secours à 21 h 30. Aucun ordre automatique."));
+  strategyPanel.append(strategyCard);
 
   const dashboard = pane("dashboard", "overview"), dashboardMoves = [];
   dashboard.append(el("p", "eyebrow", "SAVY · Vue intégrale"), el("h2", "", "Dashboard complet"),
@@ -513,7 +538,7 @@
     document.title = "SAVY · " + R.PAGES[active.page].label;
     document.body.dataset.page = active.page;
     portfolio.classList.toggle("portfolio-analysis-view", active.page === "portefeuilles" && active.tab === "analysis");
-    if (active.page === "analyses") {const url=fundReportUrl();fundFullScreen.href=url;if(fundFrame.getAttribute("src")!==url)fundFrame.src=url;fitReport();}
+    if (active.page === "analyses" && active.tab === "overview") {const url=fundReportUrl();fundFullScreen.href=url;if(fundFrame.getAttribute("src")!==url)fundFrame.src=url;fitReport();}
     $("#portfolioManage").hidden = all || active.tab === "positions";
     syncIndicators(); syncMarkets();
     if (active.page === "accueil" && active.tab === "balados") loadPodcasts();

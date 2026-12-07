@@ -1,5 +1,12 @@
 "use strict";
 const test = require("node:test"), assert = require("node:assert/strict"), R = require("../js/portal-utils.js"), P = require("../js/portfolio-utils.js"), U = require("../js/macro-utils.js");
+test("Stratégie F is last under Analyse FNB and does not replace the default", () => {
+  assert.deepEqual(Object.keys(R.PAGES.analyses.tabs), ["overview", "strategie-f"]);
+  assert.deepEqual(R.route("#view=analyses"), {page:"analyses", tab:"overview"});
+  assert.deepEqual(R.route("#view=analyses&tab=strategie-f"), {page:"analyses", tab:"strategie-f"});
+  const url = new URL(R.address("https://example.test/Bourse/", "analyses", "strategie-f"));
+  assert.equal(url.hash, "#view=analyses&tab=strategie-f");
+});
 test("Forward valuation is the rightmost Research tab with a stable direct link", () => {
   assert.deepEqual(Object.keys(R.PAGES.recherche.tabs), ["latest", "archives", "forward"]);
   assert.equal(R.PAGES.recherche.tabs.forward, "Valorisation forward");
