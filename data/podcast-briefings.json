@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-06T13:00:15Z",
+  "checked_at": "2026-12-07T12:59:56Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -28,14 +28,17 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "NYT: Schumer Will Retire in 2028, Ford Hood Shooter Killed, More",
-        "published_date": "2026-12-06",
-        "url": "https://omny.fm/shows/bloomberg-news-now/nyt-schumer-will-retire-in-2028-ford-hood-shooter-killed-more",
-        "source_kind": "headlines",
-        "source_url": "https://omny.fm/shows/bloomberg-news-now/playlists/podcast.rss",
+        "title": "Tesla-SpaceX End Merger Talks, More Nvidia Pressure, More",
+        "published_date": "2026-12-07",
+        "url": "https://omny.fm/shows/bloomberg-news-now/tesla-spacex-end-merger-talks-more-nvidia-pressure-more",
+        "source_kind": "transcript",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/04962cfb-a596-4e80-a3d6-b51900d35cae/transcript?format=TextWithTimestamps&t=1796647901",
         "summary": [
-          "**Chuck Schumer ne se représenterait pas en 2028.** Le bulletin de 6 h 42, heure du Québec, reprend cette information du New York Times. Il s’agit du prochain renouvellement de son siège, pas d’une annonce de départ immédiat du Sénat.",
-          "**Le bulletin rapporte la mort de l’auteur de l’attaque de Fort Hood.** Le flux officiel ne fournit ni transcription ni notes détaillées. Les autres nouvelles et leur contexte n’ont donc pas pu être vérifiés à partir de la fiche publique."
+          "**Tesla et SpaceX mettent fin à leurs pourparlers de fusion.** Tesla dit que les comités spéciaux des deux sociétés n’ont pas réussi à s’entendre sur les modalités, notamment sur la valorisation. Au moment du bulletin de 7 h 51, heure du Québec, Tesla reculait de ==près de 8 %== en préouverture. SpaceX oscillait entre gains et pertes et variait peu à cet instant.",
+          "**Accenture relève le chef de ses activités dans les Amériques.** L’entreprise a congédié John Walsh pour une relation avec une employée qui n’avait pas été déclarée. Son prédécesseur, Manish Sharma, reprend le poste immédiatement. Bloomberg replace ce changement dans un contexte où les investisseurs s’interrogent déjà sur les effets de l’IA sur le modèle d’affaires du cabinet-conseil.",
+          "**Jensen Huang doit retourner au Congrès jeudi.** Le PDG de Nvidia est attendu devant la commission du renseignement de la Chambre, à huis clos. Le procureur général américain Todd Blanche dit ne pas disposer, à ce stade, de preuve d’un crime de Nvidia ou de son PDG. CBS rapporte séparément une enquête sur Alice Huang. Dans le bulletin, Nvidia reculait de 5,5 % avant l’ouverture.",
+          "**Les grandes technos dominent les échanges de nuit au lancement du 23 h.** Selon Bloomberg, Nvidia a été de loin le titre le plus actif, devant Micron, SanDisk et Anthropic. La journaliste dit que la liquidité est restée faible; elle ne présente pas l’activité de nuit comme équivalente à celle de la séance régulière.",
+          "**Blue Origin lève plus de 10 G$ US.** Bloomberg situe sa valorisation à plus de 140 G$ US après ce premier tour de financement mené par Coatue et le fondateur Jeff Bezos. Amazon, Nvidia et OpenAI ont aussi manifesté de l’intérêt, selon le bulletin."
         ]
       }
     },
@@ -48,13 +51,13 @@
         "title": "Huang Testimony Leads to National Security Concerns; Advent Calendar Craze",
         "published_date": "2026-12-06",
         "url": "https://omny.fm/shows/bloomberg-this-weekend/huang-testimony-leads-to-national-security-concerns-advent-calendar-craze",
-        "source_kind": "notes",
-        "source_url": "https://omny.fm/shows/bloomberg-this-weekend/huang-testimony-leads-to-national-security-concerns-advent-calendar-craze",
+        "source_kind": "transcript",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/32e4358e-44c4-4689-a16a-b5180110fb74/transcript?format=TextWithTimestamps&t=1796633763",
         "summary": [
           "**La CIA dit avoir alerté des responsables américains au sujet de la relation de Jensen Huang.** D’après Bloomberg, son directeur John Ratcliffe confirme que le renseignement avait relevé des préoccupations de sécurité nationale et en avait informé des décideurs. Donald Trump a minimisé l’affaire, tandis que des élus des deux partis continuent de questionner les activités de Nvidia en Chine. L’information communiquée par Ratcliffe ne constitue pas, en soi, une preuve de transfert de technologie.",
           "**Les contrôles d’exportation de puces restent en débat à Washington.** L’émission distingue les questions sur ce que Huang savait des débouchés de ses puces avancées et le débat plus large sur les règles qui encadrent leurs ventes à la Chine. L’émission cite aussi un budget de défense de 1 500 milliards $ US défendu par le Pentagone; il s’agit d’un montant proposé, pas d’une dépense approuvée.",
-          "**Des Bourses américaines se préparent à négocier 23 heures par jour, cinq jours par semaine.** Bloomberg situe le lancement prévu des séances de nuit au dimanche soir, notamment au Nasdaq et à NYSE Arca. Dans l’émission, Yiqin Shen examine ce changement sous l’angle des investisseurs et de la volatilité. Les notes publiques ne détaillent pas ses conclusions sur la qualité des prix pendant la nuit.",
-          "**Les marques transforment le calendrier de l’Avent en produit vedette des Fêtes.** Le segment remonte aux origines religieuses du calendrier, puis décrit son adoption comme format commercial. Les notes officielles ne précisent ni les chiffres de ventes ni les exemples discutés; les sujets de la chronique finale ne sont pas détaillés non plus."
+          "**La séance de nuit s’ouvre sur cinq Bourses américaines.** Avant le lancement, la journaliste Yiqin Shen cite une part d’environ 1 % du volume total pour les échanges de nuit sur les plateformes alternatives. Elle explique pourquoi les institutions se montrent prudentes : à faible volume, un petit ordre peut déplacer nettement le prix, et une rumeur peut circuler avant que l’entreprise ou les analystes puissent la vérifier.",
+          "**Les calendriers de l’Avent servent aussi de vitrine aux marques.** Felix Salmon cite Liberty of London, qui réunit des produits de beauté de différentes marques dans un même coffret. Il explique que les vidéos de déballage prolongent l’exposition de chaque produit et que certaines personnes achètent désormais ces coffrets pour elles-mêmes plutôt que pour les offrir."
         ]
       },
       "weekend_editions": {
@@ -75,13 +78,13 @@
           "title": "Huang Testimony Leads to National Security Concerns; Advent Calendar Craze",
           "published_date": "2026-12-06",
           "url": "https://omny.fm/shows/bloomberg-this-weekend/huang-testimony-leads-to-national-security-concerns-advent-calendar-craze",
-          "source_kind": "notes",
-          "source_url": "https://omny.fm/shows/bloomberg-this-weekend/huang-testimony-leads-to-national-security-concerns-advent-calendar-craze",
+          "source_kind": "transcript",
+          "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/32e4358e-44c4-4689-a16a-b5180110fb74/transcript?format=TextWithTimestamps&t=1796633763",
           "summary": [
             "**La CIA dit avoir alerté des responsables américains au sujet de la relation de Jensen Huang.** D’après Bloomberg, son directeur John Ratcliffe confirme que le renseignement avait relevé des préoccupations de sécurité nationale et en avait informé des décideurs. Donald Trump a minimisé l’affaire, tandis que des élus des deux partis continuent de questionner les activités de Nvidia en Chine. L’information communiquée par Ratcliffe ne constitue pas, en soi, une preuve de transfert de technologie.",
             "**Les contrôles d’exportation de puces restent en débat à Washington.** L’émission distingue les questions sur ce que Huang savait des débouchés de ses puces avancées et le débat plus large sur les règles qui encadrent leurs ventes à la Chine. L’émission cite aussi un budget de défense de 1 500 milliards $ US défendu par le Pentagone; il s’agit d’un montant proposé, pas d’une dépense approuvée.",
-            "**Des Bourses américaines se préparent à négocier 23 heures par jour, cinq jours par semaine.** Bloomberg situe le lancement prévu des séances de nuit au dimanche soir, notamment au Nasdaq et à NYSE Arca. Dans l’émission, Yiqin Shen examine ce changement sous l’angle des investisseurs et de la volatilité. Les notes publiques ne détaillent pas ses conclusions sur la qualité des prix pendant la nuit.",
-            "**Les marques transforment le calendrier de l’Avent en produit vedette des Fêtes.** Le segment remonte aux origines religieuses du calendrier, puis décrit son adoption comme format commercial. Les notes officielles ne précisent ni les chiffres de ventes ni les exemples discutés; les sujets de la chronique finale ne sont pas détaillés non plus."
+            "**La séance de nuit s’ouvre sur cinq Bourses américaines.** Avant le lancement, la journaliste Yiqin Shen cite une part d’environ 1 % du volume total pour les échanges de nuit sur les plateformes alternatives. Elle explique pourquoi les institutions se montrent prudentes : à faible volume, un petit ordre peut déplacer nettement le prix, et une rumeur peut circuler avant que l’entreprise ou les analystes puissent la vérifier.",
+            "**Les calendriers de l’Avent servent aussi de vitrine aux marques.** Felix Salmon cite Liberty of London, qui réunit des produits de beauté de différentes marques dans un même coffret. Il explique que les vidéos de déballage prolongent l’exposition de chaque produit et que certaines personnes achètent désormais ces coffrets pour elles-mêmes plutôt que pour les offrir."
           ]
         }
       }
@@ -90,18 +93,17 @@
       "id": "paul-arcand",
       "name": "La revue de presse de Paul Arcand",
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Le «boys club» du poste 39, le PDG de Nvidia se fait brasser au Sénat et El Niño jusqu’en mai",
-        "published_date": "2026-12-04",
-        "url": "https://www.985fm.ca/balados/328612/episode/820064/le-boys-club-du-poste-39-le-pdg-de-nvidia-se-fait-brasser-au-senat-et-el-nino-jusqu-en-mai",
+        "title": "Carney absent de la cérémonie de la tuerie de Polytechnique, les pharmaciens pourront-ils vraiment en faire plus et Assassinat de JFK: Mise à jour des complots",
+        "published_date": "2026-12-07",
+        "url": "https://baladoquebec.ca/lessentiel-de-paul-arcand/carney-absent-de-la-ceremonie-de-la-tuerie-de-polytechnique-les-pharmaciens-pourront-ils-vraiment-en-faire-plus-et-assas",
         "source_kind": "notes",
-        "source_url": "https://www.985fm.ca/balados/328612/episode/820064/le-boys-club-du-poste-39-le-pdg-de-nvidia-se-fait-brasser-au-senat-et-el-nino-jusqu-en-mai",
+        "source_url": "https://www.985fm.ca/balados/328612/episode/820397/%60%24%7Bpodcast.imageInfo%3F.banner%3F.path%7D_620x349.%24%7Bpodcast.imageInfo%3F.banner%3F.extension%7D%60=",
         "summary": [
-          "**Des documents d’enquête détaillent des allégations de racisme au poste 39.** Selon les documents cités dans la revue de presse, des policiers du SPVM à Montréal-Nord auraient conservé des mèches de cheveux et des photos dégradantes issues de leurs interventions. Ce sont des allégations rapportées dans les documents, pas des faits établis par un jugement.",
-          "**Jensen Huang reconnaît qu’il aurait dû faire preuve de plus de prudence.** Le PDG de Nvidia en a convenu sous les questions de sénateurs américains. Les notes du 98,5 ne donnent pas le détail de ses réponses.",
-          "**Un cocktail à 18 000 $ et des déplacements font l’objet de questions.** Le 98,5 mentionne une dépense de ==18 000 $== pour un cocktail dînatoire ainsi que des voyages en Afrique et à Monaco dans son volet sur les dépenses publiques. Les notes ne détaillent pas la ventilation des frais ni les réponses des organismes concernés.",
-          "**Les effets d’El Niño pourraient durer jusqu’en mai.** C’est l’horizon évoqué dans la revue de presse. Les notes ne donnent pas de prévision locale détaillée ni de scénario précis pour le Québec."
+          "**Mark Carney n’a pas assisté à la commémoration de Polytechnique à Montréal.** Selon le 98.5, plusieurs membres de son gouvernement étaient toutefois présents, tout comme le premier ministre du Québec, Paul Saint-Pierre Plamondon. La cérémonie a rendu hommage aux victimes de Polytechnique et aux victimes de féminicides.",
+          "**Les pharmaciens québécois obtiennent de nouveaux pouvoirs le 9 décembre.** L’Ordre confirme un élargissement de la prescription, de la prolongation d’ordonnances, de la substitution et de l’administration de médicaments. L’Ordre précise que cette évolution se fera progressivement. La revue de presse pose la question de la capacité des équipes à prendre en charge ces activités; les notes ne détaillent pas la réponse apportée à l’antenne.",
+          "**Des déchets contaminés dans l’est de Montréal et les théories entourant l’assassinat de JFK figurent aussi au programme.** Les notes de l’éditeur ne donnent pas de détails permettant de vérifier le tonnage, le lieu exact ni les éléments nouveaux discutés dans ces deux segments."
         ]
       }
     },
@@ -111,15 +113,17 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "The Stories Behind Years of Covering Warren Buffett",
-        "published_date": "2026-12-06",
-        "url": "https://www.youtube.com/watch?v=zZFQpsSIIY0",
-        "source_kind": "excerpts",
-        "source_url": "https://www.wsj.com/finance/investing/warren-will-call-you-how-wsj-got-to-know-buffett-over-decades-3bb7fde2",
+        "title": "The End of the Road for Netanyahu?",
+        "published_date": "2026-12-07",
+        "url": "https://www.wsj.com/podcasts/whats-news/the-end-of-the-road-for-netanyahu/ece165ee-2ac3-4e32-8234-c5313624e2fc",
+        "source_kind": "transcript",
+        "source_url": "https://www.wsj.com/podcasts/whats-news/the-end-of-the-road-for-netanyahu/ece165ee-2ac3-4e32-8234-c5313624e2fc",
         "summary": [
-          "**Le témoignage de 1991 sur Salomon Brothers a marqué un tournant dans la notoriété de Buffett.** Jason Zweig raconte qu’en plein scandale sur les adjudications de bons du Trésor, Buffett s’est excusé devant le Congrès et a expliqué les principes qu’il appliquait chez Berkshire Hathaway. Pour Zweig, cette intervention télévisée a fait connaître Buffett bien au-delà du milieu des placements.",
-          "**Les assemblées de Berkshire sont devenues un accès direct à Buffett et Charlie Munger.** Zweig, qui a interviewé Buffett pour la première fois en 2000, a été invité en 2008 à se joindre aux journalistes chargés de poser des questions lors de l’assemblée à Omaha. Le balado revient sur ce rôle et sur la façon dont les journalistes établissaient leurs faits, en dehors des réponses publiques.",
-          "**Buffett répondait aux questions de vérification, même après publication.** Karen Langley se souvient lui avoir envoyé des séries de questions détaillées pour vérifier un article et avoir reçu des réponses successives. Dans une autre anecdote, Buffett a envoyé une ancienne circulaire de procuration avec la page pertinente indiquée, alors que l’article était déjà paru. Krystal Hur, elle, a couvert le passage de la direction à Greg Abel. Le WSJ a publié cette table ronde en audio le 6 décembre; la fiche se fonde sur les extraits publics de la discussion."
+          "**Eisenkot a annoncé une coalition; Netanyahu n’a pas encore été remplacé.** Le vote à la Knesset reste le test décisif et l’opposition pourrait avoir besoin que des partis arabes ne votent pas contre elle. Sur l’Iran, Eisenkot dit ne pas voir de menace immédiate qui justifierait de nouvelles frappes. La correspondante du WSJ distingue cette position de celle défendue par Netanyahu.",
+          "**Chuck Schumer ne sollicitera pas de nouveau mandat en 2028.** Son départ ouvre deux courses distinctes : celle pour son siège de sénateur de New York, où Alexandria Ocasio-Cortez pourrait se présenter, et celle pour la direction du groupe démocrate au Sénat. Ocasio-Cortez n’a pas annoncé de candidature dans le bulletin.",
+          "**Des démocrates envisagent de relever ou de supprimer le plafond des cotisations de Social Security.** Pour 2027, les cotisations sont limitées aux premiers 192 300 $ US de revenus visés. Selon le journaliste fiscal du WSJ, abolir ce plafond sans bonifier les prestations au-delà de ce montant comblerait environ 58 % du manque à gagner à long terme. Rien n’est adopté.",
+          "**La première séance de nuit des grandes Bourses a suscité peu d’activité en Asie, selon le WSJ.** Le nouvel horaire permet de réagir sans attendre l’ouverture de 9 h 30 à New York. La journaliste souligne toutefois que plusieurs grandes institutions pourraient rester à l’écart au début, avec des écarts acheteur-vendeur plus larges la nuit.",
+          "**WPP prévoit une forte hausse des ventes publicitaires dans les services d’IA.** Le groupe estime que ce marché passerait de moins de 10 G$ US cette année à près de 23 G$ l’an prochain. Il prévoit aussi une baisse de près de 7 % de la publicité à la télévision traditionnelle cette année, contre une hausse de plus de 16 % en diffusion en continu. Ce sont des prévisions de WPP."
         ]
       }
     },
@@ -127,17 +131,18 @@
       "id": "ft-news-briefing",
       "name": "FT News Briefing",
       "show_url": "https://shows.acast.com/ftnewsbriefing",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "US senators eviscerate Jensen Huang over AI chip smuggling",
-        "published_date": "2026-12-04",
-        "url": "https://shows.acast.com/ftnewsbriefing/episodes/us-senators-eviscerate-jensen-huang-over-ai-chip-smuggling",
-        "source_kind": "transcript",
-        "source_url": "https://www.ft.com/content/37d70292-9f11-40a1-b698-1cb25ae45e73",
+        "title": "Gadi Eisenkot says he’s formed a new Israeli government",
+        "published_date": "2026-12-07",
+        "url": "https://shows.acast.com/ftnewsbriefing/episodes/ftnb-dec-7",
+        "source_kind": "excerpts",
+        "source_url": "https://podscan.fm/podcasts/ft-news-briefing/episodes/gadi-eisenkot-says-hes-formed-a-new-israeli-government-1",
         "summary": [
-          "**Huang dit avoir agi dans les limites autorisées par Washington.** Le PDG de Nvidia a défendu sa conduite devant le Sénat après des questions sur le client singapourien MegaSpeed. Selon le récit de Derek Brower, quand une dirigeante de MegaSpeed l’a interrogé au sujet d’une enquête à Singapour, Huang a demandé l’aide des avocats de Nvidia, qui ont ensuite contacté le département américain du Commerce. Elizabeth Warren lui a opposé ses assurances passées sur son suivi des puces. Le FT distingue ce que Huang soutient de ce que les sénateurs cherchent encore à établir.",
-          "**Les autorités américaines et britanniques pressent les organisations de moderniser leur chiffrement.** Le FT rapporte qu’OpenAI et Anthropic ont signalé aux autorités américaines des avancées susceptibles de fragiliser certaines protections actuelles. La NSA a demandé des changements immédiats à des responsables de systèmes de sécurité nationale; d’autres organismes américains et britanniques ont diffusé des avertissements plus larges. Le journaliste Tom Wilson dit que le message vise surtout à respecter les échéances de migration déjà fixées ou à établir un plan. L’épisode n’établit pas qu’un système précis a été compromis.",
-          "**Sebastian Mallaby gagne le prix du livre d’affaires du FT pour la deuxième fois.** « The Infinity Machine » retrace la naissance de DeepMind à travers son cofondateur Demis Hassabis et resitue le laboratoire face à OpenAI et à Anthropic. Andrew Hill indique que Mallaby a consacré plus de 30 heures d’entretiens à Hassabis. L’auteur avait déjà remporté le prix en 2016 avec sa biographie d’Alan Greenspan."
+          "**Eisenkot dit avoir conclu une entente pour former un gouvernement israélien.** Il a prévenu le président avant l’expiration de son mandat de négociation, mais la Knesset doit encore se prononcer. Le FT rappelle qu’Eisenkot a dit vouloir sévir contre les violences de colons en Cisjordanie et ne pas reprendre immédiatement les frappes américano-israéliennes contre l’Iran.",
+          "**Le réseau russe A7 a cherché à faire du Ghana un centre de paiements.** Selon le FT, le ministre ghanéen des Finances, le chef de la banque centrale et un conseiller présidentiel ont rencontré des dirigeants d’A7 à Moscou en juillet. La journaliste souligne le poids du Ghana dans la production d’or et voit ces démarches comme une façon, pour le Kremlin, de renforcer ses liens financiers avec certains pays africains. Le FT dit n’avoir reçu de réponse ni d’A7 ni des autorités sollicitées au Ghana et au Zimbabwe.",
+          "**Le commerce international dépend encore de documents papier.** Dans le reportage associé à l’épisode, le FT cite une estimation selon laquelle plus de 90 % du financement commercial traditionnel s’appuie encore sur le papier. Les documents à numériser comprennent les formulaires douaniers, les factures, les lettres de crédit et les connaissements. Ce segment est documenté par le reportage associé, pas par l’extrait de transcription accessible.",
+          "**La Premier League publie les motifs complets de la décision sur Manchester City.** La commission indépendante avait conclu à des violations des règles financières sur neuf saisons. La publication ajoute le détail des constatations, mais ne clôt pas le dossier : Manchester City nie toute faute et a interjeté appel. Ce volet est confirmé par les notes de l’épisode et le communiqué de la ligue."
         ]
       }
     },
@@ -164,19 +169,20 @@
       "id": "bloomberg-daybreak-us",
       "name": "Bloomberg Daybreak: US Edition",
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Jensen Huang's Dramatic Testimony; Tech Stocks Selloff on OpenAI Report",
-        "published_date": "2026-12-04",
-        "url": "https://open.spotify.com/episode/4xK9o0yZkgwG17z9wLYf6r",
+        "title": "Wall Street's 23-Hour Day Begins; Israeli Parliament Set to Vote",
+        "published_date": "2026-12-07",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/wall-streets-23-hour-day-begins-israeli-parliament-set-to-vote",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f5063b45-646f-48a4-b75f-b51600b167fd/transcript?format=TextWithTimestamps&t=1796384189",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a5147340-ebcd-45be-a719-b51900b1eaa5/transcript?format=TextWithTimestamps&t=1796644404",
         "summary": [
-          "**Huang nie que Nvidia ait sciemment fourni des puces visées par les restrictions.** Après trois heures devant la commission bancaire du Sénat, le PDG a reconnu qu’il aurait dû être plus prudent, compte tenu du rôle que Nvidia joue désormais dans la sécurité nationale. Le sénateur républicain Pete Ricketts veut entendre le conseil d’administration sous assignation. Il dit que les dirigeants de la commission appuient l’idée, mais qu’aucun vote n’a eu lieu pendant l’audience.",
-          "**Washington distingue les puces qu’il peut vendre de celles qu’il veut protéger.** Le représentant américain au Commerce, Jamieson Greer, appuie le resserrement des contrôles et une enquête sur les exportations en cause. Il dit vouloir maintenir le commerce avec la Chine pour les puces autorisées, tout en restreignant l’accès aux technologies les plus sensibles. NVIDIA, selon Bloomberg, offre aussi à certains employés une attribution exceptionnelle d’actions qui deviennent acquises après deux ans.",
-          "**OpenAI serait environ 20 % sous sa cible interne.** Selon les sources du Wall Street Journal citées par Bloomberg, le rythme annualisé des revenus a plafonné à ==50 milliards $ US== fin novembre. Ce chiffre n’est pas le revenu annuel encaissé. Le Journal lie une partie du ralentissement à un accueil plus faible que prévu pour le nouveau modèle. Au moment du bulletin, les contrats sur le Nasdaq perdaient environ 2,1 % et SoftBank, un investisseur d’OpenAI, reculait de 7 %.",
-          "**Le bitcoin est tombé à son plus bas en plus de deux ans.** Bloomberg situe son creux londonien près de 50 000 $ US et la valeur totale des cryptomonnaies sous les 2 000 milliards $ US. Selon Matt Hougan de Bitwise, les réseaux ont moins de temps qu’il ne pensait pour moderniser leur chiffrement. C’est l’évaluation de Hougan, pas la preuve qu’un réseau a été compromis.",
-          "**Le pétrole recule malgré les tensions dans le golfe Persique.** Bloomberg dit que les attentes d’une offre abondante dominaient, à l’heure du bulletin. Le WTI se négociait juste sous 83 $ US le baril et le Brent autour de 91 $ US, tous deux en baisse d’environ 2 %."
+          "**Les grandes Bourses américaines ouvrent une séance de nuit de 21 h à 4 h.** Lynn Martin, présidente du NYSE, dit que les investisseurs asiatiques et européens peuvent ainsi réagir à une nouvelle pendant leurs propres heures de travail. Bloomberg distingue cet accès plus long de la profondeur du marché : s’il y a peu d’ordres, une transaction peut déplacer davantage le prix.",
+          "**Gadi Eisenkot dit avoir rallié quatre partis, pas encore obtenu la confiance du Parlement.** L’ancien chef de l’armée a informé le président israélien qu’il avait conclu un accord de coalition. Bloomberg compte ==47 sièges== pour cette alliance. Un vote doit encore avoir lieu; le soutien extérieur de partis arabes pourrait être nécessaire.",
+          "**Anthropic s’oppose à une pause unilatérale de l’IA.** Dario Amodei dit qu’il faudrait un ralentissement mondial vérifiable, Chine comprise, pour justifier cette approche. À défaut, il défend un rythme de développement compatible avec les mesures de sûreté, plutôt qu’un arrêt complet de l’entraînement des modèles.",
+          "**LG Energy Solution rouvre la moitié de ses usines après une cyberattaque.** Le fabricant sud-coréen de batteries avait suspendu sa production mondiale. Bloomberg rappelle qu’il fournit notamment Tesla, Ford et GM. Le bulletin ne confirme pas que la production est revenue à la normale ou que les clients ont subi des ruptures d’approvisionnement.",
+          "**Le Brent remonte près de 93 $ US pendant que le diesel américain baisse à la pompe.** Bloomberg rapporte une remontée du brut après deux séances de baisse, sur fond d’inquiétudes pour l’approvisionnement du Golfe. Aux États-Unis, le diesel au détail est passé à 5,49 $ US le gallon, sous 5,50 $ pour la première fois depuis août.",
+          "**Bitcoin revient près de 48 000 $ US après être passé sous 41 000 $ samedi.** Bloomberg relève que des dirigeants du secteur ont cherché à rassurer les investisseurs sur la préparation aux risques que l’IA et le calcul quantique pourraient poser au chiffrement. Le rebond rapporté n’établit pas que ces risques sont éliminés."
         ]
       }
     }
