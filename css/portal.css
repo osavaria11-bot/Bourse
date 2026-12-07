@@ -105,10 +105,17 @@ body.savy-portal {font-family:var(--font-sans);font-size:14px;line-height:1.5}
 
 /* The FNB report loads only when its tab is opened and retains its own controls. */
 .portal-report-frame {display:block;width:100%;height:640px;border:0;border-radius:0;background:var(--bg)}
-#page-analyses .strategy-f-card {display:grid;justify-items:start;gap:10px;padding:clamp(14px,3vw,24px);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)}
-#page-analyses .strategy-f-card > p {margin:0}
-#page-analyses .strategy-f-card > .button {min-height:44px;max-width:100%}
-#panel-analyses-overview > .strategy-f-card {margin-top:18px}
+#page-strategie-f .strategy-f-card {display:grid;gap:9px;max-width:980px;padding:clamp(14px,3vw,26px);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)}
+.strategy-f-card p {margin:0}
+.strategy-f-detail {display:grid;gap:8px;min-width:0}
+.strategy-f-signal {font-size:clamp(21px,4vw,29px);color:var(--accent)}
+.strategy-f-rules {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px}
+.strategy-f-rule {min-width:0;padding:12px;border:1px solid var(--border);border-radius:var(--radius);overflow-wrap:anywhere}
+.strategy-f-rule h4 {margin:0 0 3px}
+.strategy-f-rule ul {margin:7px 0 0;padding-inline-start:18px;font-variant-numeric:tabular-nums}
+.strategy-f-detail input {max-width:145px;font:inherit;padding:6px;color:var(--text);background:var(--bg);border:1px solid var(--border);border-radius:4px}
+.strategy-f-note {margin-top:10px}
+@media(max-width:600px) {.strategy-f-rules {grid-template-columns:minmax(0,1fr)}}
 #panel-analyses-overview>.portal-section-heading {margin-top:0;margin-bottom:16px;align-items:center;flex-wrap:wrap}
 #panel-analyses-overview h2 {margin-top:3px;font-size:24px}
 @media(min-width:901px) and (max-width:1100px) {.portal-nav a {padding-left:6px;padding-right:6px;font-size:11px}}

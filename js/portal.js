@@ -12,6 +12,7 @@
     immobilier: '<path d="M4 21V7l8-4v18M12 10h8v11M7 8v2m0 3v2m0 3v2m9-7v2m0 3v2M2 21h20"/>',
     polymarket: '<path d="M4 20V10h4v10m4 0V4h4v16m4 0v-7M2 20h20"/>',
     analyses: '<path d="M3 3v18h18"/><circle cx="8" cy="15" r="2"/><circle cx="13" cy="9" r="2"/><circle cx="19" cy="5" r="2"/>',
+    "strategie-f": '<path d="M3 17l5-5 4 2 7-8m-4 0h4v4"/>',
     dashboard: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
   };
   function el(tag, className, text) {const node = document.createElement(tag); if (className) node.className = className; if (text !== undefined) node.textContent = text; return node;}
@@ -31,7 +32,7 @@
   $(".brand .eyebrow").textContent = "Dans la tête d’Olivier Savaria";
   $(".header-actions a[href='#portfolio']").remove();
   const nav = el("nav", "portal-nav"); nav.setAttribute("aria-label", "Navigation principale");
-  const mobileLabels = {portefeuilles: "Portef.", recherche: "Rech.", immobilier: "Immo.", polymarket: "Polym.", analyses: "FNB", dashboard: "Tout"};
+  const mobileLabels = {portefeuilles: "Portef.", recherche: "Rech.", immobilier: "Immo.", polymarket: "Polym.", analyses: "FNB", "strategie-f": "Strat. F", dashboard: "Tout"};
   for (const [id, config] of Object.entries(R.PAGES)) {
     const item = link("", id); item.dataset.page = id;
     const icon = el("span", "nav-icon"); icon.setAttribute("aria-hidden", "true");
@@ -395,32 +396,25 @@
   });
   window.addEventListener("resize", fitReport);
   new MutationObserver(syncReportTheme).observe(document.documentElement, {attributes: true, attributeFilter: ["data-theme"]});
-  function strategyPrivateLink(label) {
-    const item = el("a", "button", label);
-    // Only the protected site address goes into SAVY. No private data or access token.
-    item.href = "https://strategie-f-journal.gentle-newt-9113.chatgpt.site";
-    item.target = "_blank";
-    item.rel = "noopener noreferrer";
-    return item;
-  }
-  const strategyShortcut = el("section", "strategy-f-card");
-  strategyShortcut.setAttribute("aria-labelledby", "strategyFShortcutTitle");
-  const strategyShortcutTitle = el("h3", "", "Stratégie F");
-  strategyShortcutTitle.id = "strategyFShortcutTitle";
-  strategyShortcut.append(strategyShortcutTitle,
-    el("p", "meta", "Signaux SOXL/SOXS et journal de transactions dans ton tableau privé."),
-    strategyPrivateLink("Ouvrir Stratégie F ↗"));
-  fundAnalysis.append(fundHeading, fundFrame, strategyShortcut);
+  fundAnalysis.append(fundHeading, fundFrame);
 
-  const strategyPanel = pane("analyses", "strategie-f"), strategyCard = el("section", "strategy-f-card");
-  const strategyTitle = el("h2", "", "Stratégie F");
-  strategyTitle.id = "strategyFTitle";
-  strategyPanel.setAttribute("aria-labelledby", strategyTitle.id);
-  strategyCard.append(el("p", "eyebrow", "Tableau privé"), strategyTitle,
-    el("p", "", "Consulte le dernier signal SOXL/SOXS, le plan de séance et ton journal de transactions."),
-    strategyPrivateLink("Ouvrir le tableau privé ↗"),
-    el("p", "meta", "Vérification après chaque séance vers 18 h 30, heure du Québec. Contrôle de secours à 21 h 30. Aucun ordre automatique."));
-  strategyPanel.append(strategyCard);
+  const strategyPanel = pane("strategie-f", "overview");
+  const strategyLoading = el("p", "meta", "Chargement de Stratégie F…");
+  strategyLoading.setAttribute("role", "status");
+  strategyPanel.append(strategyLoading);
+  let strategyRefresh;
+  function refreshStrategy(){
+    strategyRefresh ??= import(new URL("js/strategy-f-public.mjs?v=20261207-public-f", document.baseURI).href)
+      .then(mod=>mod.mountStrategy(strategyPanel))
+      .catch(()=>{strategyRefresh=null;strategyLoading.textContent="Stratégie F est momentanément indisponible.";});
+    return strategyRefresh.then(refresh=>refresh?.());
+  }
+  document.addEventListener("visibilitychange",()=>{
+    if(!document.hidden && active.page==="strategie-f") refreshStrategy();
+  });
+  setInterval(()=>{
+    if(!document.hidden && active.page==="strategie-f") refreshStrategy();
+  }, 5*60*1000);
 
   const dashboard = pane("dashboard", "overview"), dashboardMoves = [];
   dashboard.append(el("p", "eyebrow", "SAVY · Vue intégrale"), el("h2", "", "Dashboard complet"),
@@ -542,6 +536,7 @@
     $("#portfolioManage").hidden = all || active.tab === "positions";
     syncIndicators(); syncMarkets();
     if (active.page === "accueil" && active.tab === "balados") loadPodcasts();
+    if (active.page === "strategie-f") refreshStrategy();
     window.scrollTo({top: 0, behavior: "instant"}); window.dispatchEvent(new Event("resize"));
     if (focus) {const panel = pane(active.page, active.tab); panel.tabIndex = -1; panel.focus({preventScroll: true});}
     document.dispatchEvent(new CustomEvent("savy:navigate", {detail: {...active}}));
@@ -566,6 +561,7 @@
   $("#refreshButton").addEventListener("click", async () => {
     archives();
     if (active.page === "accueil" && active.tab === "balados") loadPodcasts();
+    if (active.page === "strategie-f") refreshStrategy();
     fundFrame.contentWindow?.SavyFnbPerformance?.refresh();
     if (fundFrame.getAttribute("src")) {
       try {

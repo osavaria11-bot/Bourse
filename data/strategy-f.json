@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "close_date": "2026-12-04",
+  "trade_date": "2026-12-07",
+  "calculated_at": "2026-12-07T14:39:47.676Z",
+  "source": "Yahoo Finance",
+  "currency": "USD",
+  "signal": null,
+  "limit": null,
+  "corporate_action": null,
+  "cutoff": "15:55",
+  "exit": null,
+  "metrics": {
+    "soxx": 137.60000610351562,
+    "sma50": 160.81446624755858,
+    "ret1": -0.06585198063325115,
+    "ret2": -0.025219591004794872,
+    "soxl3": -0.1635646530655065,
+    "soxs3": 0.11885246768520075
+  }
+}

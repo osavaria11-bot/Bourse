@@ -10,7 +10,8 @@
     recherche: {label: "Recherche", tabs: {latest: "Recherche & suivi", archives: "Archives", forward: "Valorisation forward"}},
     immobilier: {label: "Immobilier", tabs: {latest: "Dernier briefing", archives: "Archives"}},
     polymarket: {label: "Polymarket", tabs: {overview: "Marchés suivis"}},
-    analyses: {label: "Analyse FNB", tabs: {overview: "Les 11 portefeuilles", "strategie-f": "Stratégie F"}},
+    analyses: {label: "Analyse FNB", tabs: {overview: "Les 11 portefeuilles"}},
+    "strategie-f": {label: "Stratégie F", tabs: {overview: "Signal et règles"}},
     dashboard: {label: "Dashboard complet", navLabel: "Dashboard", tabs: {overview: "Tous les blocs"}},
   };
   const ALIASES = {portfolio: ["portefeuilles", "overview"], indicators: ["marches", "economy"], yieldCurves: ["marches", "rates"],
@@ -21,7 +22,9 @@
     let page = alias?.[0] || params.get("view") || (Object.hasOwn(PAGES, value) ? value : null);
     if (!page && ["portfolio-key", "positions", "portfolio"].some(key => params.has(key))) page = "portefeuilles";
     if (!Object.hasOwn(PAGES, page)) page = "accueil";
-    const tabs = PAGES[page].tabs, requested = alias?.[1] || params.get("tab");
+    const requested = alias?.[1] || params.get("tab");
+    if (page === "analyses" && requested === "strategie-f") return {page: "strategie-f", tab: "overview"};
+    const tabs = PAGES[page].tabs;
     return {page, tab: Object.hasOwn(tabs, requested) ? requested : Object.keys(tabs)[0]};
   }
   function address(currentURL, page, tab) {
