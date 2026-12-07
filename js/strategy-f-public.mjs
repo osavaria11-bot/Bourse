@@ -1,5 +1,7 @@
 import {finitePrice, isIso, isSession, session, cutoff, flags, nowNY, tick, expected, ruleProgress} from './strategy-f-engine.mjs';
 
+import {mountCurve,validPublicCurve} from './strategy-f-chart.mjs';
+
 const keys=(object, names)=>object && typeof object==='object' && !Array.isArray(object) && Object.keys(object).length===names.length && names.every(key=>Object.hasOwn(object,key));
 const signalKeys=['MOM_SOXL','MOM_SOXS','REB_SOXL','REB_SOXS'];
 export function validPublicPlan(p){
@@ -49,7 +51,8 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
   const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
   const title=el('h2','Stratégie F'), status=el('p','Chargement du dernier signal…','sf-status');
   const intro=el('header',undefined,'sf-intro'), snapshot=el('section',undefined,'sf-hero'), detail=el('div',undefined,'strategy-f-detail');
-  const history=el('section',undefined,'sf-history');
+  const history=el('section',undefined,'sf-history'),curve=el('section',undefined,'sf-history sf-curve');
+  const displayCurve=mountCurve(curve);
   title.id='strategyFTitle';panel.setAttribute('aria-labelledby',title.id);status.setAttribute('role','status');
   const introLabel=el('div'), jump=el('button','Historique ↓','button quiet sf-jump');
   introLabel.append(el('p','SAVY / SEMI-CONDUCTEURS','eyebrow'),title);
@@ -57,15 +60,17 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
   history.tabIndex=-1;
   jump.addEventListener('click',()=>{history.scrollIntoView({block:'start'});history.focus({preventScroll:true});});
   intro.append(introLabel,jump);
-  snapshot.append(el('p','SIGNAL DE SÉANCE','sf-kicker'),el('div',undefined,'sf-summary'),status);
+  const updated=el('p',undefined,'sf-updated');
+  snapshot.append(el('p','SIGNAL DE SÉANCE','sf-kicker'),el('div',undefined,'sf-summary'),status,updated);
   history.setAttribute('aria-label','Historique des signaux');
-  panel.replaceChildren(intro,snapshot,detail,history,el('p','Clôtures régulières USD : Yahoo Finance · Vérifications vers 18 h 30 et 21 h 30 HE · Aucun ordre automatique.','meta strategy-f-note'));
+  panel.replaceChildren(intro,snapshot,detail,curve,history,el('p','Clôtures régulières USD : Yahoo Finance · Vérifications vers 18 h 30 et 21 h 30 HE · Aucun ordre automatique.','meta strategy-f-note'));
   const summary=snapshot.querySelector('.sf-summary');
   const usd=new Intl.NumberFormat('fr-CA',{style:'currency',currency:'USD',maximumFractionDigits:4});
   const pct=new Intl.NumberFormat('fr-CA',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:'exceptZero'});
   const plainDate=new Intl.DateTimeFormat('fr-CA',{dateStyle:'long',timeZone:'UTC'});
   const compactDate=new Intl.DateTimeFormat('fr-CA',{day:'numeric',month:'short',timeZone:'UTC'});
   const date=d=>plainDate.format(new Date(d+'T12:00:00Z'));
+  const refreshFormat=new Intl.DateTimeFormat('fr-CA',{day:'numeric',month:'long',hour:'numeric',minute:'2-digit',timeZone:'America/Toronto'});
   const time=t=>t.replace(':',' h ');
   const label=id=>id?.replace('_',' ')??'Aucun signal';
   const op={'<':'<','>':'>','<=':'≤','>=':'≥'};
@@ -75,14 +80,15 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
     const f=publicFreshness(result,now()), key=f+JSON.stringify(result);
     if(key===paint)return;
     paint=key;detail.replaceChildren();summary.replaceChildren();
+    updated.textContent='Dernière mise à jour du signal : '+refreshFormat.format(new Date(result.calculated_at))+' (heure du Québec)';
     snapshot.dataset.state=f==='current'?(result.signal?'active':'neutral'):'waiting';
     if(f!=='current'){
       summary.append(el('h3','Signal en attente','strategy-f-signal'));
       status.textContent=f==='stale'?'Dernière clôture vérifiée : '+date(result.close_date)+'.':'Signal non confirmé pour la séance attendue.';
       return;
     }
-    summary.append(el('h3',label(result.signal),'strategy-f-signal'),el('span',result.signal?'Règle déclenchée':'Pas de nouvelle entrée','sf-hero-badge'));
-    status.textContent='Séance du '+date(result.trade_date)+' · Clôtures du '+date(result.close_date)+'.';
+    summary.append(el('h3',label(result.signal),'strategy-f-signal'),el('span',result.signal?(result.corporate_action?'SIGNAL · PRIX À VALIDER':'SIGNAL CONFIRMÉ'):'Pas de nouvelle entrée','sf-hero-badge'));
+    status.textContent='Pour la séance du '+date(result.trade_date)+' · Clôtures du '+date(result.close_date)+'.';
     if(result.signal){
       const execution=el('section',undefined,'sf-execution');
       execution.append(el('h3','Plan de séance'));
@@ -175,8 +181,9 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
     inFlight=Promise.all([
       fetchValid(url,validPublicPlan).then(p=>{result=p;draw();}).catch(()=>{
         result=null;paint='';detail.replaceChildren();summary.replaceChildren(el('h3','Données indisponibles','strategy-f-signal'));
-        snapshot.dataset.state='waiting';status.textContent='Signal non vérifié. Aucun plan affiché.';
+        snapshot.dataset.state='waiting';updated.textContent='';status.textContent='Signal non vérifié. Aucun plan affiché.';
       }),
+      fetchValid(new URL('strategy-f-curve.json',url),validPublicCurve).then(displayCurve).catch(()=>displayCurve(null)),
       fetchValid(new URL('strategy-f-history.json',url),validPublicHistory).then(h=>{historyData=h;drawHistory();}).catch(()=>{historyData=null;drawHistory();})
     ]).finally(()=>{inFlight=null;});
     return inFlight;

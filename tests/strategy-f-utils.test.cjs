@@ -72,3 +72,30 @@ test('Returns use actual minute windows, not the closing price or unfilled signa
  assert.deepEqual(parseMinutes(j,'SOXS').get(d+' 09:35'),b(42,43,41));
  assert.throws(()=>parseMinutes(j,'SOXL'),/non vérifiées/);
 });
+test('Three-year return series uses known sessions, has a zero baseline, and rebases each period',async()=>{
+ const [e]=await modules;
+ const {monthsBefore,validPublicCurve,curvePeriod}=await import('../js/strategy-f-chart.mjs');
+ const {approximateFill}=await import('../scripts/strategy-f-curve.mjs');
+ assert.equal(monthsBefore('2026-03-31',1),'2026-02-28');
+ assert.equal(monthsBefore('2024-02-29',36),'2021-02-28');
+ assert.equal(e.isSession('2025-01-09'),false);
+ assert.equal(e.cutoff('2024-11-29'),'12:55');
+ const c=JSON.parse(read('data/strategy-f-curve.json','utf8'));
+ assert.ok(validPublicCurve(c));
+ assert.equal(c.series[0][1],100);
+ assert.equal(curvePeriod(c.series,36).points.length,c.series.length);
+ for(const m of [1,3,6,12,36]){
+   const p=curvePeriod(c.series,m);
+   assert.equal(p.points[0].value,0);
+   assert.equal(p.points.at(-1).d,c.as_of);
+   assert.ok(p.drawdown<=0);
+   assert.ok(p.points[0].d<=monthsBefore(c.as_of,m));
+ }
+ assert.equal(validPublicCurve({...c,account:{}}),false);
+ assert.equal(validPublicCurve({...c,series:c.series.filter((_,i)=>i!==10)}),false);
+ assert.equal(approximateFill({signal:'MOM_SOXL',base:50},{o:49,l:47,h:58,c:54,scale:1}),48.75);
+ assert.equal(approximateFill({signal:'MOM_SOXL',base:50},{o:45,l:44,h:58,c:54,scale:1}),45);
+ assert.equal(approximateFill({signal:'REB_SOXL'},{o:40,h:41.19,scale:1}),null);
+ assert.equal(approximateFill({signal:'REB_SOXS'},{o:40,h:41.2,scale:1}),41.2);
+ assert.equal(approximateFill({signal:'REB_SOXS'},{o:40,h:41.2,scale:1,action:true}),null);
+});

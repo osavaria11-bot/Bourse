@@ -3,6 +3,8 @@ import {pathToFileURL} from 'node:url';
 import {TICKERS, calculate, expected, finitePrice, nowNY, session, shift, yahooChart} from '../js/strategy-f-engine.mjs';
 import {validPublicHistory, validPublicPlan} from '../js/strategy-f-public.mjs';
 import {fetchMinutes, simulate} from './strategy-f-returns.mjs';
+import {parseCurveSeries, projectCurve} from './strategy-f-curve.mjs';
+import {validPublicCurve} from '../js/strategy-f-chart.mjs';
 const SOURCE='Yahoo Finance';
 function parseSeries(responses){
   const market={};
@@ -88,28 +90,42 @@ async function readExisting(file){
 async function save(file,object){
   const temp=new URL(file.href+'.tmp');await writeFile(temp,JSON.stringify(object,null,2)+'\n');await rename(temp,file);
 }
-async function run(){
-  const date=expected(),file=new URL('../data/strategy-f.json',import.meta.url),historyFile=new URL('../data/strategy-f-history.json',import.meta.url);
-  const [old,history]=await Promise.all([readExisting(file),readExisting(historyFile)]);
-  const same=validPublicPlan(old)&&old.close_date===date;
-  if(validPublicPlan(old)&&old.close_date>date)throw Error('Clôture publiée en avance sur la séance attendue.');
-  if(same&&validPublicHistory(history)&&history.schema_version===2&&history.as_of===date&&
-    !history.rows.some(r=>r.simulation.status==='unavailable'&&r.trade_date>=shift(nowNY().d,-29))){
-    console.log('Clôture et historique déjà confirmés : '+date);
-    return;
-  }
-  const responses=Object.fromEntries(await Promise.all(TICKERS.map(async ticker=>{
-    const res=await fetch('https://query1.finance.yahoo.com/v8/finance/chart/'+ticker+'?range=6mo&interval=1d&includePrePost=false&events=div%2Csplits',{
-      headers:{Accept:'application/json','User-Agent':'Mozilla/5.0'},signal:AbortSignal.timeout(10000)
+async function fetchDaily(range){
+  return Object.fromEntries(await Promise.all(TICKERS.map(async ticker=>{
+    const res=await fetch('https://query1.finance.yahoo.com/v8/finance/chart/'+ticker+'?range='+range+'&interval=1d&includePrePost=false&events=div%2Csplits',{
+      headers:{Accept:'application/json','User-Agent':'Mozilla/5.0'},signal:AbortSignal.timeout(range==='5y'?23000:12000)
     });
     if(!res.ok)throw Error('Source indisponible : '+ticker+' HTTP '+res.status);
     return [ticker,await res.json()];
   })));
+}
+async function run(){
+  const date=expected(),file=new URL('../data/strategy-f.json',import.meta.url),historyFile=new URL('../data/strategy-f-history.json',import.meta.url);
+  const curveFile=new URL('../data/strategy-f-curve.json',import.meta.url);
+  const [old,history,curve]=await Promise.all([readExisting(file),readExisting(historyFile),readExisting(curveFile)]);
+  const sameCurve=validPublicCurve(curve)&&curve.as_of===date;
+  const same=validPublicPlan(old)&&old.close_date===date;
+  if(validPublicPlan(old)&&old.close_date>date)throw Error('Clôture publiée en avance sur la séance attendue.');
+  if(same&&sameCurve&&validPublicHistory(history)&&history.schema_version===2&&history.as_of===date&&
+    !history.rows.some(r=>r.simulation.status==='unavailable'&&r.trade_date>=shift(nowNY().d,-29))){
+    console.log('Clôture et historique déjà confirmés : '+date);
+    return;
+  }
+  const long=!sameCurve?fetchDaily('5y').then(responses=>({responses}),error=>({error})):null;
+  const responses=await fetchDaily('6mo');
   const market=parseSeries(responses);
   const data=same?old:planAt(market,date,new Date().toISOString());
   const nextHistory=await addReturns(market,data,projectHistory(market,data,history),history);
   if(!same)await save(file,data);
   if(JSON.stringify(history)!==JSON.stringify(nextHistory))await save(historyFile,nextHistory);
+  if(!sameCurve){
+    try{
+      const attempt=await long;
+      if(attempt.error)throw attempt.error;
+      const nextCurve=projectCurve(parseCurveSeries(attempt.responses),date,new Date().toISOString());
+      await save(curveFile,nextCurve);
+    }catch(e){console.warn('Courbe historique conservée : '+e.message);}
+  }
   console.log('Clôture publiée : '+data.close_date+'; prochaine séance : '+data.trade_date);
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)run().catch(e=>{console.error(e.message);process.exitCode=1});
