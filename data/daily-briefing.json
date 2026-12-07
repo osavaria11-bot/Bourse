@@ -3,100 +3,80 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-05",
-  "generated_at": "2026-12-05T10:05:21.520Z",
-  "editorial_note": "L'emploi américain s'est nettement affaibli en novembre, tandis que l'emploi canadien a légèrement progressé sans effacer sa baisse sur un an. Les rendements obligataires ont reculé, mais les actions technologiques ont chuté sur des doutes propres à l'IA; le pétrole a aussi baissé sous le poids des stocks américains.",
+  "edition_date": "2026-12-07",
+  "generated_at": "2026-12-07T14:12:24.555Z",
+  "editorial_note": "Rattrapage du lundi matin, préparé avant l’ouverture régulière. La rupture des discussions Tesla–SpaceX est confirmée, les premières transactions de nuit ne remplacent pas la clôture officielle, et deux décisions de taux sont attendues mercredi.",
   "stories": [
     {
-      "topic": "États-Unis",
-      "title": "L'emploi américain recule de 6 000 postes, très loin du consensus",
-      "summary": "Les emplois non agricoles ont diminué de 6 000 en novembre, contre un gain de 90 000 attendu par les économistes interrogés par Reuters. Octobre a été révisé à +144 000, contre +165 000 initialement, et les deux mois précédents ont été abaissés de 78 000 au total. Le chômage a reculé de 4,1 % à 4,0 %, mais 178 000 personnes ont quitté la population active : cette baisse ne signale donc pas un marché du travail plus vigoureux. Les rendements à deux et dix ans ont reculé après la publication. Les données de swaps SOFR OIS et BlueGamma datées du 4 décembre maintiennent néanmoins une hausse de 25 points de base de la Fed le 9 décembre comme scénario entièrement intégré.",
-      "impact": "Ma lecture : la surprise réduit surtout le risque de hausses supplémentaires en 2027; elle ne suffit pas à annuler celle de décembre. La détente des taux soutient la duration et les multiples, mais la contraction de l'emploi affaiblit simultanément la trajectoire des revenus et de la demande. Cette lecture serait invalidée par un rebond rapide des embauches et de la participation, accompagné d'une accélération salariale.",
-      "source_label": "Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/pdf/empsit.pdf",
-      "published_date": "2026-12-04"
+      "topic": "Tesla et SpaceX",
+      "title": "Tesla et SpaceX abandonnent leur projet de rapprochement",
+      "summary": "SpaceX indique dans un document déposé à la SEC que les parties n’ont pas réussi à s’entendre sur le prix et d’autres conditions. Son conseil a dissous le comité spécial qui étudiait le rapprochement. SpaceX dit poursuivre sa stratégie de façon indépendante. Tesla reculait d’environ 8,5 % avant l’ouverture dans un relevé de Reuters; ce n’est pas une clôture.",
+      "impact": "Ma lecture : la baisse est compatible avec la disparition d’une prime liée au scénario de fusion, mais le cours seul ne permet pas de mesurer cette prime. Les deux sociétés doivent désormais être évaluées selon leurs propres résultats et besoins de financement, sauf reprise documentée des pourparlers.",
+      "source_label": "SpaceX · formulaire 8-K (SEC)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+      "published_date": "2026-12-07"
     },
     {
-      "topic": "Canada",
-      "title": "Le Canada ajoute 24 000 emplois, mais la participation explique une partie de la baisse du chômage",
-      "summary": "L'emploi a progressé de 24 000 en novembre, légèrement au-dessus du consensus de 20 000 rapporté par Reuters, après quatre mois sans gain net. Le chômage a reculé de 6,7 % à 6,4 %, mais Statistique Canada précise que 57 000 chômeurs ont cessé de chercher et que la participation a baissé à 64,7 %. Le secteur privé a ajouté 70 000 postes, tandis que le public en a perdu 27 000; sur douze mois, l'emploi total demeure inférieur de 12 000. Au Québec, l'emploi a augmenté de 16 000 et le chômage a baissé à 5,3 %, malgré une perte annuelle de 89 000 emplois. Les swaps CORRA OIS et BlueGamma du 4 décembre attribuent 92 % à une hausse de 25 points de base de la Banque du Canada le 9 décembre.",
-      "impact": "Ma lecture : la composition privée et la progression mensuelle réduisent le risque d'un affaissement immédiat, mais le recul annuel de l'emploi et de la participation limite la solidité du signal. Pour les taux canadiens et le dollar, le marché peut conserver une hausse en décembre tout en exigeant des preuves de reprise avant d'en prolonger la trajectoire. Un regain durable de l'emploi, des heures et des salaires invaliderait ce biais prudent.",
-      "source_label": "Statistique Canada",
-      "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-fra.htm",
-      "published_date": "2026-12-04"
+      "topic": "Heures de marché",
+      "title": "Le Nasdaq lance sa séance de nuit sans déplacer la clôture officielle",
+      "summary": "La séance élargie a démarré dimanche à 21 h, heure du Québec. Le nouveau bloc de nuit du Nasdaq va de 21 h à 3 h 55, avant la séance préouverture de 4 h. La séance régulière de 9 h 30 à 16 h demeure inchangée, tout comme la clôture de référence utilisée pour les indices et les valeurs liquidatives.",
+      "impact": "Ma lecture : on peut réagir plus tôt à une nouvelle, mais la disponibilité d’une cotation n’implique pas qu’un ordre de taille comparable s’exécutera au même coût qu’en séance régulière. Pour interpréter un mouvement de nuit, l’écart acheteur-vendeur et la profondeur disponible comptent autant que le dernier prix.",
+      "source_label": "Nasdaq · FAQ officielle 23/5",
+      "source_url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers",
+      "published_date": "2026-12-03"
     },
     {
-      "topic": "Actions",
-      "title": "Le Nasdaq perd 2,37 % malgré la baisse des taux : le risque IA redevient spécifique aux bénéfices",
-      "summary": "Le Nasdaq a clôturé vendredi à 24 186,78 points, en baisse de 2,37 %, tandis que le S&P 500 perdait 1,47 % et le Dow 0,77 %. Nvidia a pesé après un rapport évoquant un possible retard de son dépôt trimestriel, alors que le marché digérait aussi des informations selon lesquelles OpenAI serait sous ses objectifs de revenus du quatrième trimestre. Les rendements du Trésor ont baissé après l'emploi, mais ce soutien aux valorisations n'a pas compensé les interrogations sur la visibilité comptable, le rythme de monétisation et le rendement des investissements en puces et centres de données.",
-      "impact": "Ma lecture : la séance sépare le risque de taux du risque bénéficiaire. Une baisse des rendements aide les valeurs de croissance, mais elle ne résout ni les échéances de publication ni la preuve de rentabilité de l'IA. Les sociétés capables de convertir les dépenses d'infrastructure en flux de trésorerie récurrents devraient mieux résister; la thèse prudente serait invalidée par un dépôt ponctuel de Nvidia et des données vérifiables montrant une monétisation plus rapide.",
-      "source_label": "Reuters via MarketScreener",
-      "source_url": "https://ca.marketscreener.com/news/stocks-slip-on-nvidia-filing-delay-ce7851d2dc89f727",
-      "published_date": "2026-12-04"
-    },
-    {
-      "topic": "Énergie",
-      "title": "Le WTI clôture à 83,15 $ US : les stocks américains reprennent le dessus sur le risque géopolitique",
-      "summary": "Le WTI a terminé à 83,15 $ US le baril, en baisse de 1,43 %, et le Brent à 91,63 $, en recul de 1,4 %. Les deux références ont prolongé leur baisse après la hausse des stocks américains de brut et de produits, alors que les raffineries fonctionnent près de 98 % de leur capacité. Le faible rapport d'emploi a aussi nourri les doutes sur la demande. Les attaques contre les infrastructures et les navires dans le Golfe maintiennent toutefois une prime de risque, les chargements régionaux restant sous leur niveau d'avant-guerre.",
-      "impact": "Ma lecture : l'équilibre à court terme oppose une offre américaine abondante à un risque de rupture élevé dans le Golfe. Un WTI plus bas allège les coûts de transport et certaines pressions inflationnistes, mais pénalise le levier bénéficiaire des producteurs. Cette lecture serait invalidée par une interruption durable des exportations du Golfe ou, à l'inverse, par une accumulation persistante des stocks accompagnée d'un ralentissement marqué de la demande.",
-      "source_label": "Reuters via MarketScreener",
-      "source_url": "https://ca.marketscreener.com/news/oil-extends-decline-as-rising-us-supply-offsets-middle-east-disruptions-ce7851d2d98bfe2d",
-      "published_date": "2026-12-04"
+      "topic": "Taux Canada–États-Unis",
+      "title": "La Banque du Canada et la Fed se prononcent mercredi",
+      "summary": "La Banque du Canada publiera son taux directeur mercredi 9 décembre à 9 h 45, heure du Québec. La Réserve fédérale termine le même jour sa réunion des 8 et 9 décembre, accompagnée de nouvelles projections économiques. Aucune des deux décisions n’a encore été rendue.",
+      "impact": "Ma lecture : une trajectoire américaine plus restrictive que prévu tendrait à soutenir le dollar américain et à faire monter les taux courts, même si la décision du jour n’étonne pas. Un signal plus accommodant ferait plutôt l’inverse, sauf si le marché y voit surtout une détérioration de l’activité. Le dollar canadien dépendra de l’écart entre les deux messages, pas d’une annonce prise seule.",
+      "source_label": "Banque du Canada · calendrier officiel",
+      "source_url": "https://www.bankofcanada.ca/2026/12/interest-rate-announcement-december-9-2026/",
+      "published_date": "2026-12-03"
     }
   ],
   "fred_watch": [
     {
       "series_id": "DGS10",
-      "title": "Le 10 ans américain reste au-dessus de 5 %",
-      "explanation": "Le rendement du Trésor à 10 ans était de 5,08 % le 3 décembre, avant le rapport d'emploi, contre 5,07 % la veille. La baisse observée le 4 décembre n'est pas encore intégrée à cette série : le niveau publié maintient une pression élevée sur les multiples et le financement.",
+      "title": "Le taux américain à 10 ans reste au-dessus de 5 % dans SAVY",
+      "explanation": "Dernière observation affichée : 5,08 % le 3 décembre. C’est un niveau antérieur au rapport d’emploi du vendredi, pas une cotation du lundi. Il donne un point de comparaison pour la réaction aux projections de la Fed.",
       "observation_date": "2026-12-03",
       "source_url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
-      "series_id": "DFII10",
-      "title": "Le taux réel à 10 ans demeure très restrictif",
-      "explanation": "Le taux réel américain à 10 ans atteignait 2,95 % le 3 décembre, en hausse de 4 points de base sur un jour. Même si les rendements ont baissé après l'emploi, ce niveau réel élevé continue de relever le seuil de rentabilité des projets et de comprimer les actifs à longue duration.",
-      "observation_date": "2026-12-03",
-      "source_url": "https://fred.stlouisfed.org/series/DFII10"
-    },
-    {
       "series_id": "T10Y2Y",
-      "title": "La courbe 10 ans–2 ans reste légèrement positive",
-      "explanation": "L'écart entre le 10 ans et le 2 ans était de 0,22 point le 3 décembre, contre 0,21 la veille. La pente positive évite le signal classique d'inversion, mais l'emploi de novembre rappelle qu'une normalisation de la courbe peut aussi accompagner un ralentissement.",
+      "title": "La pente 10 ans–2 ans est positive",
+      "explanation": "Le 3 décembre, le 10 ans dépassait le 2 ans de 0,22 point. Une pente positive ne suffit pas à conclure que la croissance accélère : elle peut aussi augmenter lorsque les taux courts baissent plus vite.",
       "observation_date": "2026-12-03",
       "source_url": "https://fred.stlouisfed.org/series/T10Y2Y"
     },
     {
       "series_id": "BAMLH0A0HYM2",
-      "title": "Le crédit à haut rendement ne confirme pas encore un choc",
-      "explanation": "L'écart du haut rendement américain était de 3,48 points le 2 décembre, trois points de base de moins que la veille. Cette série précède la séance de vendredi : elle montre un crédit encore contenu, mais doit être vérifiée après la chute technologique et le rapport d'emploi.",
+      "title": "Le crédit spéculatif : un point de départ avant la Fed",
+      "explanation": "L’écart de rendement affiché dans SAVY était de 3,48 points le 2 décembre, contre 3,51 la veille. Ce relevé ne dit pas ce que le crédit a fait depuis; un nouvel écart plus large indiquerait que la pression ne se limite pas aux actions.",
       "observation_date": "2026-12-02",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-05",
-    "source_generated_at": "2026-12-05T10:05:21.520Z",
-    "intro": "Bonjour. Voici le briefing de marché du samedi 5 décembre, préparé vers cinq heures du matin à Toronto. La séance de vendredi a livré un message inhabituel : les rendements obligataires ont baissé après un rapport d'emploi américain très faible, mais les actions technologiques ont quand même reculé fortement. Au Canada, l'emploi a progressé, sans effacer la fragilité visible sur douze mois. On regarde ces écarts, puis le pétrole et les graphiques de taux.",
+    "edition_date": "2026-12-07",
+    "source_generated_at": "2026-12-07T14:12:24.555Z",
+    "intro": "Bonjour. Voici le briefing du lundi sept décembre, préparé en rattrapage avant l’ouverture régulière. D’abord, Tesla et SpaceX arrêtent leurs discussions. Ensuite, le Nasdaq a ouvert sa première séance de nuit. Et mercredi, les deux banques centrales nord-américaines prennent la parole.",
     "stories": [
       {
-        "title": "L'emploi américain recule de 6 000 postes, très loin du consensus",
-        "text": "Commençons par les États-Unis. L'économie a perdu six mille emplois en novembre, alors que le consensus Reuters en attendait quatre-vingt-dix mille de plus. Octobre a aussi été révisé à la baisse, et les deux mois précédents ont perdu soixante-dix-huit mille emplois dans les révisions. Le chômage recule quand même à quatre pour cent. Il faut toutefois lire ce chiffre avec prudence, parce que cent soixante-dix-huit mille personnes ont quitté la population active. Le recul du taux de chômage ne décrit donc pas un marché du travail qui accélère. Les rendements à deux ans et à dix ans ont baissé après la publication. Les données de swaps au 4 décembre maintiennent pourtant une hausse d'un quart de point de la Réserve fédérale le 9 décembre comme scénario entièrement intégré. Ma lecture : le rapport change surtout la trajectoire après décembre. Il rend de nouvelles hausses en 2027 plus difficiles à justifier. C'est positif pour les obligations et les valeurs sensibles aux taux, mais une croissance de l'emploi négative finit aussi par peser sur les revenus des ménages et les profits. La prochaine vérification sera la participation, les salaires et la révision de novembre."
+        "title": "Tesla et SpaceX abandonnent leur projet de rapprochement",
+        "text": "Commençons par Tesla. SpaceX a déclaré au régulateur américain que les deux parties ne se sont pas entendues sur le prix ni sur d’autres conditions. Le conseil de SpaceX a donc dissous le comité qui étudiait le projet. Pour l’instant, chacun poursuit son chemin. Reuters relevait une baisse d’environ huit et demi pour cent pour Tesla avant l’ouverture. Ce chiffre ne représente pas la clôture du jour. Ma lecture : le recul est cohérent avec un marché qui retire une partie de la valeur accordée à un éventuel rapprochement. Mais on ne peut pas isoler cette valeur à partir d’une seule cotation. Le point solide, c’est la fin des discussions actuelles, pas un nouveau prix juste pour l’action."
       },
       {
-        "title": "Le Canada ajoute 24 000 emplois, mais la participation explique une partie de la baisse du chômage",
-        "text": "Au Canada, le tableau est un peu meilleur sur le mois. L'emploi augmente de vingt-quatre mille en novembre, légèrement plus que les vingt mille attendus. Le secteur privé ajoute soixante-dix mille postes, tandis que le secteur public en retranche vingt-sept mille. Le chômage baisse à six virgule quatre pour cent. Là encore, la participation compte : cinquante-sept mille chômeurs ont cessé de chercher du travail. Sur douze mois, le nombre total de personnes en emploi est encore inférieur de douze mille. Au Québec, le mois ajoute seize mille emplois et le chômage baisse à cinq virgule trois pour cent, mais la province affiche encore quatre-vingt-neuf mille emplois de moins qu'un an plus tôt. Les swaps au 4 décembre attribuent quatre-vingt-douze pour cent à une hausse d'un quart de point de la Banque du Canada le 9 décembre. Ma lecture : le chiffre mensuel permet à la Banque de rester ferme, mais la baisse annuelle de l'emploi limite la durée probable du cycle de hausses. Pour le dollar canadien, la qualité de la reprise comptera plus qu'un seul mois."
+        "title": "Le Nasdaq lance sa séance de nuit sans déplacer la clôture officielle",
+        "text": "Le changement au Nasdaq, c’est qu’on peut maintenant négocier pendant une partie de la nuit directement sur la bourse. La première séance a commencé dimanche à neuf heures du soir, heure du Québec. En revanche, la référence de quatre heures de l’après-midi ne change pas. Ma lecture : un mouvement nocturne peut être le premier signal qu’une nouvelle compte, mais il ne nous dit pas combien de titres on peut réellement négocier à ce prix. Deux cours semblables peuvent cacher des coûts d’exécution différents si l’écart acheteur-vendeur est plus grand, ou si peu de titres sont offerts. C’est la différence entre voir un prix et pouvoir l’obtenir sur toute une transaction."
       },
       {
-        "title": "Le Nasdaq perd 2,37 % malgré la baisse des taux : le risque IA redevient spécifique aux bénéfices",
-        "text": "En actions, la baisse des taux n'a pas protégé la technologie. Le Nasdaq perd deux virgule trente-sept pour cent à la clôture. Le S&P 500 recule de un virgule quarante-sept pour cent et le Dow de zéro virgule soixante-dix-sept pour cent. Nvidia a pesé après un rapport évoquant un possible retard de son dépôt trimestriel. Le marché a aussi réagi à des informations selon lesquelles OpenAI serait sous ses objectifs de revenus du quatrième trimestre. Il faut distinguer deux mécanismes. Des taux plus bas augmentent la valeur actuelle des profits futurs. Mais ils ne répondent pas aux questions de gouvernance, de visibilité comptable et de rendement des dépenses massives dans les puces et les centres de données. Ma lecture : la séance remet la preuve de monétisation au centre du dossier IA. Les sociétés qui transforment déjà ces investissements en flux de trésorerie récurrents devraient être mieux protégées. Un dépôt ponctuel de Nvidia et des revenus plus solides chez les grands acheteurs d'infrastructure pourraient rapidement changer cette lecture."
-      },
-      {
-        "title": "Le WTI clôture à 83,15 $ US : les stocks américains reprennent le dessus sur le risque géopolitique",
-        "text": "Terminons avec le pétrole. Le West Texas Intermediate clôture à quatre-vingt-trois dollars quinze le baril, en baisse de un virgule quarante-trois pour cent. Le Brent termine à quatre-vingt-onze dollars soixante-trois. Les stocks américains de brut et de produits ont augmenté, tandis que les raffineries fonctionnent près de quatre-vingt-dix-huit pour cent de leur capacité. Le rapport d'emploi faible ajoute un doute sur la demande. Le risque géopolitique n'a toutefois pas disparu : les attaques contre les navires et les infrastructures dans le Golfe gardent une prime dans les prix. Ma lecture : l'offre américaine domine la séance, mais le marché reste exposé à une rupture soudaine des exportations régionales. Pour les consommateurs et les entreprises de transport, la baisse du brut réduit certains coûts. Pour les producteurs, elle enlève du levier aux profits. Les prochains stocks et les flux du Golfe décideront quel facteur domine."
+        "title": "La Banque du Canada et la Fed se prononcent mercredi",
+        "text": "Mercredi matin, la Banque du Canada rend sa décision. La Réserve fédérale conclut sa réunion le même jour et publie de nouvelles projections. Ce sont des rendez-vous, pas des résultats. Pour les marchés, ma lecture est qu’une surprise dans le message sur les prochains mois peut peser davantage que la décision immédiate. Si les États-Unis indiquent que les taux doivent rester plus élevés plus longtemps, les taux courts américains et le dollar américain pourraient monter. Un message plus souple pourrait faire l’inverse. Mais si cette souplesse s’explique par une économie plus faible, elle ne serait pas forcément une bonne nouvelle pour les profits. Pour le dollar canadien, comparez les deux annonces plutôt que de regarder seulement Ottawa ou Washington."
       }
     ],
-    "watch": "Dans les graphiques, le dix ans américain était encore à cinq virgule zéro huit pour cent le 3 décembre, et le taux réel à dix ans à deux virgule quatre-vingt-quinze pour cent. Ces observations précèdent le rapport d'emploi de vendredi, donc elles ne captent pas encore la détente de la séance. La courbe entre le dix ans et le deux ans reste légèrement positive, à zéro virgule vingt-deux point. Enfin, l'écart de crédit à haut rendement était encore contenu à trois virgule quarante-huit points le 2 décembre. Il faudra vérifier si le crédit confirme ou rejette le signal plus prudent donné par l'emploi et la technologie.",
-    "outro": "C'est tout pour cette édition. Les sources, les dates économiques et les graphiques complets sont disponibles dans le briefing écrit. La prochaine vérification portera sur les décisions de la Réserve fédérale et de la Banque du Canada le 9 décembre, puis sur la réaction du crédit et de la participation au marché du travail."
+    "watch": "Trois repères sur les graphiques de SAVY. Le dix ans américain affichait cinq virgule zéro huit pour cent le trois décembre. Le même jour, il dépassait le deux ans de vingt-deux points de base. Enfin, le crédit à haut rendement montrait un écart de trois virgule quarante-huit points le deux décembre. Ces mesures sont datées. Elles donnent un point de départ avant les décisions, pas une indication de ce qui se négocie ce matin.",
+    "outro": "C’est tout pour ce rattrapage. Vous retrouverez les documents officiels et les graphiques sous le briefing écrit dans SAVY."
   }
 }
