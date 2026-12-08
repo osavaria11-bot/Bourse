@@ -1,6 +1,6 @@
 import {readFile, rename, writeFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
-import {TICKERS, calculate, expected, finitePrice, nowNY, session, shift, yahooChart} from '../js/strategy-f-engine.mjs';
+import {TICKERS, calculate, cutoff, expected, finitePrice, nowNY, session, shift, yahooChart} from '../js/strategy-f-engine.mjs';
 import {validPublicHistory, validPublicPlan} from '../js/strategy-f-public.mjs';
 import {fetchMinutes, simulate} from './strategy-f-returns.mjs';
 import {parseCurveSeries, projectCurve} from './strategy-f-curve.mjs';
@@ -90,13 +90,58 @@ async function readExisting(file){
 async function save(file,object){
   const temp=new URL(file.href+'.tmp');await writeFile(temp,JSON.stringify(object,null,2)+'\n');await rename(temp,file);
 }
-async function fetchDaily(range){
+// A historical range sometimes leaves the latest daily close blank even when
+// Yahoo's bounded daily query has published the full regular-session bar.
+export function fillDailyClose(history, scoped, ticker, date, now=new Date()){
+  const r=history?.chart?.result?.[0], t=scoped?.chart?.result?.[0];
+  const validMeta=x=>x?.meta?.symbol===ticker&&x.meta.currency==='USD'&&x.meta.dataGranularity==='1d'&&x.meta.exchangeTimezoneName==='America/New_York';
+  const err=()=>Error('Clôture quotidienne ciblée non vérifiée : '+ticker+' '+date);
+  if(!validMeta(r)||!validMeta(t)||!Array.isArray(r.timestamp)||!Array.isArray(t.timestamp)||expected(now)!==date)throw err();
+  const q=r.indicators?.quote?.[0], aq=r.indicators?.adjclose?.[0]?.adjclose;
+  const sq=t.indicators?.quote?.[0], sa=t.indicators?.adjclose?.[0]?.adjclose;
+  const reg=t.meta.currentTradingPeriod?.regular, end=nowNY(new Date((reg?.end??0)*1000));
+  const closeTime=cutoff(date)==='12:55'?'13:00':'16:00';
+  if(end.d!==date||end.t!==closeTime||reg.end*1000>now.getTime()||t.meta.regularMarketTime!==reg.end||r.meta.regularMarketTime!==reg.end)throw err();
+  const ri=r.timestamp.map((v,i)=>[nowNY(new Date(v*1000)),i]).filter(([w])=>w.d===date&&w.t==='09:30');
+  const si=t.timestamp.map((v,i)=>[nowNY(new Date(v*1000)),i]).filter(([w])=>w.d===date&&(w.t==='09:30'||w.t===closeTime));
+  if(ri.length!==1||si.length!==1||!q||!aq||!sq||!sa)throw err();
+  const i=ri[0][1], j=si[0][1], keys=['open','high','low','close','volume'];
+  if(!keys.every(k=>Array.isArray(q[k])&&(k==='volume'?Number.isSafeInteger(sq[k]?.[j])&&sq[k][j]>0:finitePrice(sq[k]?.[j])))||!finitePrice(sa[j]))throw err();
+  const c=sq.close[j], l=sq.low[j], h=sq.high[j], o=sq.open[j];
+  if(l>Math.min(o,c)||h<Math.max(o,c)||![r.meta.regularMarketPrice,t.meta.regularMarketPrice].every(v=>finitePrice(v)&&Math.abs(v-c)<.005))throw err();
+  if(keys.some(k=>q[k][i]!=null&&Math.abs(q[k][i]-sq[k][j])>(k==='volume'?0:.005))||aq[i]!=null&&Math.abs(aq[i]-sa[j])>.005)throw err();
+  // Require the same corporate-action basis. Never splice across a split or distribution.
+  for(const kind of ['splits','dividends']){
+    const onDay=x=>Object.values(x.events?.[kind]??{}).some(e=>nowNY(new Date(e.date*1000)).d===date);
+    if(onDay(r)||onDay(t))throw err();
+  }
+  const output=structuredClone(history), out=output.chart.result[0].indicators;
+  for(const k of keys)out.quote[0][k][i]=sq[k][j];
+  out.adjclose[0].adjclose[i]=sa[j];
+  return output;
+}
+async function chart(ticker,host,window,timeout){
+  const r=await fetch('https://'+host+'.finance.yahoo.com/v8/finance/chart/'+ticker+'?'+window+'&interval=1d&includePrePost=false&events=div%2Csplits',{
+    headers:{Accept:'application/json','User-Agent':'Mozilla/5.0'},signal:AbortSignal.timeout(timeout)
+  });
+  if(!r.ok)throw Error('Source indisponible : '+ticker+' HTTP '+r.status);
+  return r.json();
+}
+async function fetchDaily(range,date){
+  const seconds=d=>Date.parse(d+'T00:00:00Z')/1000;
+  const scope='period1='+seconds(date)+'&period2='+(seconds(shift(date,1))+21*3600);
   return Object.fromEntries(await Promise.all(TICKERS.map(async ticker=>{
-    const res=await fetch('https://query1.finance.yahoo.com/v8/finance/chart/'+ticker+'?range='+range+'&interval=1d&includePrePost=false&events=div%2Csplits',{
-      headers:{Accept:'application/json','User-Agent':'Mozilla/5.0'},signal:AbortSignal.timeout(range==='5y'?23000:12000)
-    });
-    if(!res.ok)throw Error('Source indisponible : '+ticker+' HTTP '+res.status);
-    return [ticker,await res.json()];
+    const hosts=['query1','query2']; let lastError;
+    for(const host of hosts){
+      try{
+        const history=await chart(ticker,host,'range='+range,range==='5y'?23000:12000);
+        const row=yahooChart(history,ticker).rows.find(x=>x.d===date);
+        if(finitePrice(row?.c)&&finitePrice(row?.a))return [ticker,history];
+        const scoped=await chart(ticker,host,scope,12000);
+        return [ticker,fillDailyClose(history,scoped,ticker,date)];
+      }catch(error){lastError=error;}
+    }
+    throw lastError;
   })));
 }
 async function run(){
@@ -111,8 +156,8 @@ async function run(){
     console.log('Clôture et historique déjà confirmés : '+date);
     return;
   }
-  const long=!sameCurve?fetchDaily('5y').then(responses=>({responses}),error=>({error})):null;
-  const responses=await fetchDaily('6mo');
+  const long=!sameCurve?fetchDaily('5y',date).then(responses=>({responses}),error=>({error})):null;
+  const responses=await fetchDaily('6mo',date);
   const market=parseSeries(responses);
   let data=same?old:planAt(market,date,new Date().toISOString());
   if(same&&!Number.isFinite(old.metrics.ret3)){

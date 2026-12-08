@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "30 18,21 * * 1-5"
       timezone: "America/Toronto"
+  workflow_run:
+    workflows: ["Daily FNB performance"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:

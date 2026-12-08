@@ -104,3 +104,22 @@ test('Three-year return series uses known sessions, has a zero baseline, and reb
  assert.equal(approximateFill({signal:'REB_SOXS'},{o:40,h:41.2,scale:1}),41.2);
  assert.equal(approximateFill({signal:'REB_SOXS'},{o:40,h:41.2,scale:1,action:true}),null);
 });
+
+test('A missing range close can use a corroborated, dated regular-session daily bar',async()=>{
+ const [, , {fillDailyClose}]=await modules;
+ const date='2026-12-07', now=new Date('2026-12-08T01:30:00Z');
+ const start=Date.parse(date+'T14:30:00Z')/1000,end=Date.parse(date+'T21:00:00Z')/1000;
+ const data=blank=>({chart:{result:[{
+   meta:{symbol:'SOXX',currency:'USD',dataGranularity:'1d',exchangeTimezoneName:'America/New_York',regularMarketPrice:100,regularMarketTime:end,currentTradingPeriod:{regular:{start,end}}},
+   timestamp:[blank?start:end],indicators:{quote:[{open:[101],high:[102],low:[99],close:[blank?null:100],volume:[2000000]}],adjclose:[{adjclose:[blank?null:100]}]}
+ }]}});
+ const hist=data(true), scoped=data(false);
+ const augmented=fillDailyClose(hist,scoped,'SOXX',date,now).chart.result[0];
+ assert.equal(augmented.timestamp[0],start);assert.equal(augmented.indicators.quote[0].close[0],100);
+ assert.equal(hist.chart.result[0].indicators.quote[0].close[0],null);
+ assert.throws(()=>fillDailyClose(hist,scoped,'SOXX',date,new Date(date+'T21:01:00Z')),/non vérifiée/);
+ const conflict=data(false);conflict.chart.result[0].meta.regularMarketPrice=99;
+ assert.throws(()=>fillDailyClose(hist,conflict,'SOXX',date,now),/non vérifiée/);
+ const split=data(false);split.chart.result[0].events={splits:{now:{date:start,numerator:2,denominator:1}}};
+ assert.throws(()=>fillDailyClose(hist,split,'SOXX',date,now),/non vérifiée/);
+});

@@ -1,7 +1,17 @@
 {
   "schema_version": 2,
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "rows": [
+    {
+      "close_date": "2026-12-07",
+      "trade_date": "2026-12-08",
+      "signal": "MOM_SOXS",
+      "kind": "official",
+      "entry_limit": 51.12,
+      "simulation": {
+        "status": "pending"
+      }
+    },
     {
       "close_date": "2026-12-04",
       "trade_date": "2026-12-07",
@@ -19,7 +29,10 @@
       "kind": "reconstructed",
       "entry_limit": null,
       "simulation": {
-        "status": "pending"
+        "status": "closed",
+        "entry": 46.13,
+        "exit": 53.73,
+        "return_pct": 0.16475178842401905
       }
     },
     {
@@ -217,19 +230,6 @@
         "entry": 54.08,
         "exit": 62.83,
         "return_pct": 0.16179733727810652
-      }
-    },
-    {
-      "close_date": "2026-11-06",
-      "trade_date": "2026-11-09",
-      "signal": "MOM_SOXS",
-      "kind": "reconstructed",
-      "entry_limit": 69.17,
-      "simulation": {
-        "status": "closed",
-        "entry": 66.65,
-        "exit": 55.87,
-        "return_pct": -0.16174043510877734
       }
     }
   ]
