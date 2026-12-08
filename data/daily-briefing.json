@@ -3,80 +3,80 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-07",
-  "generated_at": "2026-12-07T14:12:24.555Z",
-  "editorial_note": "Rattrapage du lundi matin, préparé avant l’ouverture régulière. La rupture des discussions Tesla–SpaceX est confirmée, les premières transactions de nuit ne remplacent pas la clôture officielle, et deux décisions de taux sont attendues mercredi.",
+  "edition_date": "2026-12-08",
+  "generated_at": "2026-12-08T10:11:17.149Z",
+  "editorial_note": "Édition du matin préparée avant l’ouverture régulière. Les contrats à terme ne sont pas des clôtures. Les décisions canadienne et américaine de mercredi et l’IPC américain de jeudi restent à venir.",
   "stories": [
     {
-      "topic": "Tesla et SpaceX",
-      "title": "Tesla et SpaceX abandonnent leur projet de rapprochement",
-      "summary": "SpaceX indique dans un document déposé à la SEC que les parties n’ont pas réussi à s’entendre sur le prix et d’autres conditions. Son conseil a dissous le comité spécial qui étudiait le rapprochement. SpaceX dit poursuivre sa stratégie de façon indépendante. Tesla reculait d’environ 8,5 % avant l’ouverture dans un relevé de Reuters; ce n’est pas une clôture.",
-      "impact": "Ma lecture : la baisse est compatible avec la disparition d’une prime liée au scénario de fusion, mais le cours seul ne permet pas de mesurer cette prime. Les deux sociétés doivent désormais être évaluées selon leurs propres résultats et besoins de financement, sauf reprise documentée des pourparlers.",
-      "source_label": "SpaceX · formulaire 8-K (SEC)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+      "topic": "Actions américaines",
+      "title": "La tech tente de rebondir après le recul de Wall Street",
+      "summary": "Les contrats à terme sur le Nasdaq et le S&P 500 remontaient tôt mardi, avant l’ouverture régulière. Lundi, le Nasdaq Composite a perdu 1,5 % et le S&P 500 environ 1 %. Le rebond ne règle pas le problème propre à Nvidia : le groupe a déposé vendredi un avis de retard pour son rapport trimestriel et a indiqué que ses conclusions antérieures sur l’efficacité de certains contrôles ne devaient plus être utilisées. Il faut distinguer cette question de la demande de puces.",
+      "impact": "Ma lecture : une reprise avant l’ouverture n’efface ni le risque d’exécution chez Nvidia ni la sensibilité des valeurs d’IA aux taux. Le dépôt du rapport et la portée de la remise en ordre des contrôles comptent davantage qu’une première cotation positive. Le mouvement deviendrait plus convaincant si les gains s’élargissaient au-delà de quelques grandes capitalisations.",
+      "source_label": "Wall Street Journal",
+      "source_url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546",
+      "published_date": "2026-12-08"
+    },
+    {
+      "topic": "Inflation américaine",
+      "title": "Les ménages américains abaissent leurs attentes d’inflation à court terme",
+      "summary": "L’enquête de novembre de la Fed de New York, publiée lundi, ramène l’inflation médiane attendue à un an de 3,9 % à 3,5 %, et celle à trois ans de 3,3 % à 3,2 %. À cinq ans, elle reste à 3,0 %. Les ménages se montrent aussi plus pessimistes sur l’accès au crédit. Ce sont des attentes déclarées, et non des données de prix ou de dépenses déjà réalisées.",
+      "impact": "Ma lecture : la baisse à un an donne un signal favorable aux obligations, mais elle ne règle pas la question de la persistance des prix puisque l’horizon éloigné n’a pas bougé. Mercredi, la trajectoire des taux publiée par la Fed peut avoir plus d’effet sur le dollar et les multiples que la seule décision. L’inflation officielle américaine de jeudi permettra de vérifier si le signal se reflète dans les prix.",
+      "source_label": "Réserve fédérale de New York",
+      "source_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
       "published_date": "2026-12-07"
     },
     {
-      "topic": "Heures de marché",
-      "title": "Le Nasdaq lance sa séance de nuit sans déplacer la clôture officielle",
-      "summary": "La séance élargie a démarré dimanche à 21 h, heure du Québec. Le nouveau bloc de nuit du Nasdaq va de 21 h à 3 h 55, avant la séance préouverture de 4 h. La séance régulière de 9 h 30 à 16 h demeure inchangée, tout comme la clôture de référence utilisée pour les indices et les valeurs liquidatives.",
-      "impact": "Ma lecture : on peut réagir plus tôt à une nouvelle, mais la disponibilité d’une cotation n’implique pas qu’un ordre de taille comparable s’exécutera au même coût qu’en séance régulière. Pour interpréter un mouvement de nuit, l’écart acheteur-vendeur et la profondeur disponible comptent autant que le dernier prix.",
-      "source_label": "Nasdaq · FAQ officielle 23/5",
-      "source_url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers",
-      "published_date": "2026-12-03"
-    },
-    {
-      "topic": "Taux Canada–États-Unis",
-      "title": "La Banque du Canada et la Fed se prononcent mercredi",
-      "summary": "La Banque du Canada publiera son taux directeur mercredi 9 décembre à 9 h 45, heure du Québec. La Réserve fédérale termine le même jour sa réunion des 8 et 9 décembre, accompagnée de nouvelles projections économiques. Aucune des deux décisions n’a encore été rendue.",
-      "impact": "Ma lecture : une trajectoire américaine plus restrictive que prévu tendrait à soutenir le dollar américain et à faire monter les taux courts, même si la décision du jour n’étonne pas. Un signal plus accommodant ferait plutôt l’inverse, sauf si le marché y voit surtout une détérioration de l’activité. Le dollar canadien dépendra de l’écart entre les deux messages, pas d’une annonce prise seule.",
-      "source_label": "Banque du Canada · calendrier officiel",
-      "source_url": "https://www.bankofcanada.ca/2026/12/interest-rate-announcement-december-9-2026/",
-      "published_date": "2026-12-03"
+      "topic": "Banques centrales",
+      "title": "L’Australie maintient son taux à 4,85 % sans déclarer victoire sur l’inflation",
+      "summary": "La banque centrale australienne a laissé son taux directeur inchangé mardi à 4,85 %. Elle décrit une inflation encore généralisée, alimentée par les coûts des matières premières, les contraintes de capacité, la hausse de certains prix technologiques et les coûts du travail. Elle prévoit un retour vers le haut de sa cible de 2 % à 3 % seulement vers la fin de 2027.",
+      "impact": "Ma lecture : une pause ne signifie pas que des baisses sont proches. Si les coûts continuent de se transmettre aux prix, le financement peut rester cher même lorsque les banques centrales cessent de monter leurs taux. Le contraste à surveiller mercredi est entre les messages de la Banque du Canada, à 9 h 45 HE, et de la Fed, à 14 h HE : si la Fed est plus restrictive que prévu et que le Canada ne suit pas, le dollar américain pourrait se raffermir contre le dollar canadien.",
+      "source_label": "Reserve Bank of Australia",
+      "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+      "published_date": "2026-12-08"
     }
   ],
   "fred_watch": [
     {
       "series_id": "DGS10",
-      "title": "Le taux américain à 10 ans reste au-dessus de 5 % dans SAVY",
-      "explanation": "Dernière observation affichée : 5,08 % le 3 décembre. C’est un niveau antérieur au rapport d’emploi du vendredi, pas une cotation du lundi. Il donne un point de comparaison pour la réaction aux projections de la Fed.",
-      "observation_date": "2026-12-03",
+      "title": "États-Unis : le dix ans reste à 5,01 %",
+      "observation_date": "2026-12-07",
+      "explanation": "Le 7 décembre, le Treasury à dix ans affichait 5,01 %, comme le 4 décembre. Malgré la baisse des actions, ce taux de référence n’a pas reculé : les bénéfices éloignés dans le temps restent actualisés à un taux élevé.",
       "source_url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
-      "series_id": "T10Y2Y",
-      "title": "La pente 10 ans–2 ans est positive",
-      "explanation": "Le 3 décembre, le 10 ans dépassait le 2 ans de 0,22 point. Une pente positive ne suffit pas à conclure que la croissance accélère : elle peut aussi augmenter lorsque les taux courts baissent plus vite.",
-      "observation_date": "2026-12-03",
-      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y"
+      "series_id": "DFII10",
+      "title": "Le taux réel à dix ans bouge à peine",
+      "observation_date": "2026-12-07",
+      "explanation": "Le 7 décembre, le rendement réel à dix ans ressortait à 2,89 %, contre 2,90 % le 4. Ce taux, déjà corrigé de l’inflation, donne un repère pour évaluer la pression sur les valorisations, distinct du rendement nominal.",
+      "source_url": "https://fred.stlouisfed.org/series/DFII10"
     },
     {
       "series_id": "BAMLH0A0HYM2",
-      "title": "Le crédit spéculatif : un point de départ avant la Fed",
-      "explanation": "L’écart de rendement affiché dans SAVY était de 3,48 points le 2 décembre, contre 3,51 la veille. Ce relevé ne dit pas ce que le crédit a fait depuis; un nouvel écart plus large indiquerait que la pression ne se limite pas aux actions.",
-      "observation_date": "2026-12-02",
+      "title": "Crédit à haut rendement : écart plus large vendredi",
+      "observation_date": "2026-12-04",
+      "explanation": "Le 4 décembre, l’écart des obligations américaines à haut rendement atteignait 3,55 points de pourcentage, contre 3,48 la veille. Cette hausse de sept points de base indique une prime de crédit légèrement plus élevée; elle ne décrit pas encore la séance du 7 décembre.",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-07",
-    "source_generated_at": "2026-12-07T14:12:24.555Z",
-    "intro": "Bonjour. Voici le briefing du lundi sept décembre, préparé en rattrapage avant l’ouverture régulière. D’abord, Tesla et SpaceX arrêtent leurs discussions. Ensuite, le Nasdaq a ouvert sa première séance de nuit. Et mercredi, les deux banques centrales nord-américaines prennent la parole.",
+    "edition_date": "2026-12-08",
+    "source_generated_at": "2026-12-08T10:11:17.149Z",
+    "intro": "Bonjour. Voici le briefing du mardi huit décembre, préparé avant l’ouverture régulière. On regarde le rebond des contrats américains, le dernier sondage sur l’inflation et ce que la décision australienne nous apprend avant la journée des banques centrales de mercredi.",
     "stories": [
       {
-        "title": "Tesla et SpaceX abandonnent leur projet de rapprochement",
-        "text": "Commençons par Tesla. SpaceX a déclaré au régulateur américain que les deux parties ne se sont pas entendues sur le prix ni sur d’autres conditions. Le conseil de SpaceX a donc dissous le comité qui étudiait le projet. Pour l’instant, chacun poursuit son chemin. Reuters relevait une baisse d’environ huit et demi pour cent pour Tesla avant l’ouverture. Ce chiffre ne représente pas la clôture du jour. Ma lecture : le recul est cohérent avec un marché qui retire une partie de la valeur accordée à un éventuel rapprochement. Mais on ne peut pas isoler cette valeur à partir d’une seule cotation. Le point solide, c’est la fin des discussions actuelles, pas un nouveau prix juste pour l’action."
+        "title": "La tech tente de rebondir après le recul de Wall Street",
+        "text": "D’abord, un mot sur ce qu’on voit sur les écrans ce matin. Les contrats à terme remontent après une séance difficile lundi. Le Nasdaq Composite a perdu un et demi pour cent et le S et P cinq cents environ un pour cent. Les contrats, ce n’est pas la séance régulière, et une reprise avant l’ouverture ne dit pas où on va finir. Chez Nvidia, il y a aussi une distinction à faire. La société a annoncé un retard dans le dépôt de son rapport trimestriel et a retiré sa conclusion précédente sur l’efficacité de certains contrôles. Ça ne nous donne pas une nouvelle mesure de la demande de puces. Mais ça enlève de la visibilité sur l’entreprise elle-même. Ma lecture : je donnerais plus de poids au rapport final et à une reprise qui gagne d’autres secteurs qu’à la première hausse des contrats."
       },
       {
-        "title": "Le Nasdaq lance sa séance de nuit sans déplacer la clôture officielle",
-        "text": "Le changement au Nasdaq, c’est qu’on peut maintenant négocier pendant une partie de la nuit directement sur la bourse. La première séance a commencé dimanche à neuf heures du soir, heure du Québec. En revanche, la référence de quatre heures de l’après-midi ne change pas. Ma lecture : un mouvement nocturne peut être le premier signal qu’une nouvelle compte, mais il ne nous dit pas combien de titres on peut réellement négocier à ce prix. Deux cours semblables peuvent cacher des coûts d’exécution différents si l’écart acheteur-vendeur est plus grand, ou si peu de titres sont offerts. C’est la différence entre voir un prix et pouvoir l’obtenir sur toute une transaction."
+        "title": "Les ménages américains abaissent leurs attentes d’inflation à court terme",
+        "text": "Du côté des prix, l’enquête de la Réserve fédérale de New York donne un signal plus nuancé qu’il en a l’air. Les ménages prévoyaient trois virgule cinq pour cent d’inflation dans un an, contre trois virgule neuf auparavant. À cinq ans, ils disent toujours trois pour cent. Et l’accès au crédit leur paraît plus difficile. Ce n’est ni une baisse observée des prix ni une preuve que les dépenses ont chuté. Ça veut simplement dire que les anticipations à court terme se détendent, sans que la tendance de long terme soit encore réglée. Ma lecture : le vrai test pour les obligations américaines sera le message de mercredi sur le chemin des taux, puis les chiffres officiels de jeudi."
       },
       {
-        "title": "La Banque du Canada et la Fed se prononcent mercredi",
-        "text": "Mercredi matin, la Banque du Canada rend sa décision. La Réserve fédérale conclut sa réunion le même jour et publie de nouvelles projections. Ce sont des rendez-vous, pas des résultats. Pour les marchés, ma lecture est qu’une surprise dans le message sur les prochains mois peut peser davantage que la décision immédiate. Si les États-Unis indiquent que les taux doivent rester plus élevés plus longtemps, les taux courts américains et le dollar américain pourraient monter. Un message plus souple pourrait faire l’inverse. Mais si cette souplesse s’explique par une économie plus faible, elle ne serait pas forcément une bonne nouvelle pour les profits. Pour le dollar canadien, comparez les deux annonces plutôt que de regarder seulement Ottawa ou Washington."
+        "title": "L’Australie maintient son taux à 4,85 % sans déclarer victoire sur l’inflation",
+        "text": "En Australie, la banque centrale garde son taux à quatre virgule quatre-vingt-cinq pour cent. Pourtant, elle voit encore des pressions dans les coûts de production, les salaires et certains biens technologiques. Son scénario n’est pas un retour rapide de l’inflation dans sa cible. Ça illustre une chose : une pause n’annonce pas forcément une baisse. Demain, la Banque du Canada communique sa décision à neuf heures quarante-cinq, et la Réserve fédérale américaine à quatorze heures, heure du Québec. Si le message américain est plus restrictif que ce que les marchés attendent et que le ton canadien ne suit pas, le dollar américain pourrait reprendre du terrain contre le dollar canadien."
       }
     ],
-    "watch": "Trois repères sur les graphiques de SAVY. Le dix ans américain affichait cinq virgule zéro huit pour cent le trois décembre. Le même jour, il dépassait le deux ans de vingt-deux points de base. Enfin, le crédit à haut rendement montrait un écart de trois virgule quarante-huit points le deux décembre. Ces mesures sont datées. Elles donnent un point de départ avant les décisions, pas une indication de ce qui se négocie ce matin.",
-    "outro": "C’est tout pour ce rattrapage. Vous retrouverez les documents officiels et les graphiques sous le briefing écrit dans SAVY."
+    "watch": "Trois repères sur les graphiques. Lundi, le dix ans américain est resté à cinq virgule zéro un pour cent, même pendant le recul des actions. Le dix ans réel, une mesure qui tient compte de l’inflation, a à peine bougé à deux virgule quatre-vingt-neuf. Et vendredi, le dernier écart disponible sur les obligations américaines à haut rendement s’est élargi de sept points de base. Ce troisième chiffre n’inclut pas encore la séance de lundi.",
+    "outro": "Voilà pour ce matin. Tu trouveras les dates exactes et les liens vers les sources dans le briefing écrit de SAVY."
   }
 }

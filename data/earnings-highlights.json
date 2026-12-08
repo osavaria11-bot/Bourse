@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "reviewed_earnings_highlights",
-  "reviewed_at": "2026-12-07T14:13:48.268665+00:00",
+  "reviewed_at": "2026-12-08T10:11:42.028419+00:00",
   "reports": {
     "NFLX:2026-10-20": {
       "report_url": "https://www.marketbeat.com/earnings/reports/2026-10-20-netflix-inc-stock/",
@@ -1056,6 +1056,24 @@
         "Crédit commercial : les provisions sur prêts douteux sont montées à 99 M$ CA, contre 58 M$ au trimestre précédent. La banque attribue la hausse à trois dossiers de secteurs différents. À l’échelle du groupe, ces provisions ont pourtant reculé de 223 à 212 M$ : le total masque la hausse du commercial.",
         "Portefeuilles de la Banque Laurentienne : l’acquisition close le 1er novembre ajoute environ 6 G$ de dépôts de particuliers et 500 M$ de dépôts commerciaux. Pour le premier trimestre, la direction prévoit un effet d’environ −22 points de base sur le capital CET1 et une provision initiale de 35 M$ sur des prêts productifs, traitée comme élément particulier.",
         "Perspectives 2027 : la direction prévoit un ratio de provisions sur prêts douteux de 25 à 35 points de base, soit la même fourchette que l’an dernier. Elle vise un ratio CET1 d’environ 13 % en fin d’exercice tout en poursuivant les rachats, et une amélioration d’environ 125 points de base du ratio d’efficacité ajusté."
+      ]
+    },
+    "DSGX:2026-12-02": {
+      "source_url": "https://www.descartes.com/resources/news/descartes-announces-fiscal-2027-third-quarter-financial-results",
+      "report_url": null,
+      "messages": [
+        "Croissance — Les revenus du T3 atteignent 218,3 M$ US, en hausse de 16 %, avec 93 % provenant des services. Cette forte récurrence améliore la visibilité, tandis que l’expansion de 9 % sur le trimestre inclut l’effet des acquisitions.",
+        "Rentabilité — Le BAIIA ajusté progresse de 17 % à 99,9 M$ US et conserve une marge de 46 %. Le bénéfice d’exploitation monte de 16 %, mais la marge nette reste à 23 %, sous les 25 % du trimestre précédent.",
+        "Cash — Les flux de trésorerie d’exploitation augmentent de 14 % à 83,9 M$ US. La trésorerie tombe à 262,6 M$ après les acquisitions; la capacité d’autofinancement reste forte, mais la discipline d’intégration devient le principal contrôle à suivre."
+      ]
+    },
+    "EQB.TO:2026-12-02": {
+      "source_url": "https://eqb.investorroom.com/2026-12-02-EQB-reports-fourth-quarter-and-fiscal-2026-results-with-record-revenues-including-a-full-quarter-contribution-from-PC-Financial%2C-and-announces-dividend-increase",
+      "report_url": null,
+      "messages": [
+        "Intégration — Le premier trimestre complet de PC Financial porte les revenus ajustés à un record de 567,4 M$ CA, en hausse de 84 %, et la marge nette d’intérêt à 3,06 %, soit 65 points de base de plus sur le trimestre.",
+        "Risque — Le BPA ajusté atteint 2,87 $ et le rendement des capitaux propres ajusté 13,2 %, mais les provisions ajustées grimpent à 111,7 M$, soit +33 % sur le trimestre et +105 % sur un an. La qualité du crédit doit donc confirmer l’effet de diversification.",
+        "Capital — Le ratio CET1 demeure élevé à 13,5 %. EQB hausse le dividende de 3 % à 0,65 $ et a racheté 209 402 actions au T4; la vente de Bennington recentre les activités et entraîne une charge après impôt de 64,2 M$ exclue de l’ajusté."
       ]
     }
   }
