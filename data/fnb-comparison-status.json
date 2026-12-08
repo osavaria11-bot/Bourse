@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "status": "retrying",
-  "checked_at": "2026-12-08T03:32:25-05:00",
-  "as_of": "2026-12-04",
+  "status": "current",
+  "checked_at": "2026-12-08T05:13:42-05:00",
+  "as_of": "2026-12-07",
   "expected_session": "2026-12-07",
   "unavailable": [],
   "errors": {},
-  "message": "Clôture attendue du 2026-12-07 non encore intégrée; reprise automatique."
+  "message": "Toutes les clôtures attendues sont intégrées."
 }

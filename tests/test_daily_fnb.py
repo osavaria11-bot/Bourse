@@ -217,6 +217,24 @@ class PermanentTracking(unittest.TestCase):
         anchor = {"date": first, "close": 19.11, "price_source": "TMX Money"}
         def get():
             return F.corroborated_cboe_fidelity_pair(Client(), ticker, symbol, first, date, [first, date], anchor, daily)
+        # A provider can keep disagreeing with the already accepted close.
+        # The original issuer price and dated Cboe evidence remain usable.
+        previous_proof = {"source": "Cboe Canada", "source_url": F.cboe_quote_url(symbol),
+                          "date": first, "observed_at": "2026-10-20T06:00:00-04:00",
+                          "field": "prev_close", "state": "Closed", "symbol": ticker, "close": 19.41}
+        previous_daily = dict(daily[first])
+        daily[first].update(close=19.58, adjusted_close=19.58)
+        with self.assertRaisesRegex(ValueError, "Older issuer and daily close disagree"):
+            get()
+        previous_anchor = dict(anchor)
+        anchor.update(close=19.41, price_source=F.FIDELITY_MARKET_SOURCE, close_confirmation=previous_proof)
+        pair = get()
+        self.assertTrue(F.valid_fidelity_price(pair[date], date))
+        pair[date]["close_confirmation"]["older_archived_cboe"]["close"] = 19.40
+        self.assertFalse(F.valid_fidelity_price(pair[date], date))
+        anchor.update(previous_anchor)
+        anchor.pop("close_confirmation")
+        daily[first] = previous_daily
         quotes = self.quotes(date); quotes[ticker] = get()
         self.run_day(date, quotes)
         self.assertEqual(archive.read_bytes(), frozen)

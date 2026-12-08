@@ -254,8 +254,9 @@ def valid_cboe_close_confirmation(evidence, symbol, session, close):
 
 def corroborated_cboe_fidelity_pair(client, ticker, symbol, first, last, expected, anchor, daily, tmx=None):
     # Keep the archive fixed. One whole issuer window supplies continuity; the
-    # listing exchange confirms the new close, and daily Yahoo corroborates the
-    # older issuer observation if it disagrees with the archive.
+    # listing exchange confirms the new close. For the older observation,
+    # prefer the immutable, already corroborated issuer close; otherwise
+    # require Yahoo to corroborate the full window, as before.
     try:
         if (symbol != ticker + ".NE" or expected != [first, last] or first != anchor["date"]
                 or next_session(date.fromisoformat(first)).isoformat() != last):
@@ -277,7 +278,11 @@ def corroborated_cboe_fidelity_pair(client, ticker, symbol, first, last, expecte
             market[day] = value
         if set(market) != set(expected) or abs(market[last] - latest["close"]) > .0001:
             raise ValueError("Issuer history and dated market quote disagree")
-        if abs(market[first] - daily[first]["close"]) > .0001:
+        older_proof = anchor.get("close_confirmation")
+        anchored = (anchor.get("price_source") == FIDELITY_MARKET_SOURCE
+                    and abs(market[first] - anchor["close"]) <= .0001
+                    and valid_cboe_close_confirmation(older_proof, symbol, first, market[first]))
+        if not anchored and abs(market[first] - daily[first]["close"]) > .0001:
             raise ValueError("Older issuer and daily close disagree")
         q = client.json(cboe_quote_url(symbol))["data"]
         if (q.get("symb_name") != ticker or q.get("primary_listing_exchange") != "Cboe Canada"):
@@ -287,6 +292,8 @@ def corroborated_cboe_fidelity_pair(client, ticker, symbol, first, last, expecte
                     "observed_at": seen.isoformat(), "field": "prev_close", "state": q["state"],
                     "symbol": ticker, "close": float(q["prev_close"]), "window": [first, last],
                     "older_yahoo_close": daily[first]["close"], "older_fidelity_close": market[first]}
+        if anchored:
+            evidence["older_archived_cboe"] = {k: older_proof[k] for k in ("source", "source_url", "date", "observed_at", "field", "state", "symbol", "close")}
         if (seen > datetime.now(TZ) + timedelta(minutes=5)
                 or not valid_cboe_close_confirmation(evidence, symbol, last, market[last])):
             raise ValueError("Cboe previous close does not corroborate the target date")
@@ -312,7 +319,9 @@ def valid_fidelity_price(price, session):
             and price["source_url"] == fidelity_history_url(symbol.removesuffix(".NE"), first, last)
             and price["corporate_actions_source"] == "Yahoo Finance"
             and price["split"] == 1 and price["distribution"] == 0 and price["adjusted_close"] == price["close"]
-            and abs(evidence["older_fidelity_close"] - evidence["older_yahoo_close"]) <= .0001
+            and ((valid_cboe_close_confirmation(evidence["older_archived_cboe"], symbol, first, evidence["older_fidelity_close"])
+                  if "older_archived_cboe" in evidence
+                  else abs(evidence["older_fidelity_close"] - evidence["older_yahoo_close"]) <= .0001))
             and valid_cboe_close_confirmation(evidence, symbol, session, price["close"]))
     regular_minute = datetime.combine(date.fromisoformat(session), regular_close(date.fromisoformat(session)), TZ) - timedelta(minutes=1)
     return (symbol.endswith(".NE") and first <= session <= last
@@ -691,7 +700,7 @@ def run(root, now, sources=None):
         first = days[-1]["date"] if days else START
         required = {t for a in registry["accounts"] if a["launch_date"] <= last.isoformat() for t in a["weights"]}
         preferred_tmx = {t for t,p in (days[-1]["prices"].items() if days else []) if p.get("price_source") == "TMX Money"}
-        anchors = {t: {"date": days[-1]["date"], "close": p["close"], "price_source": p.get("price_source")} for t,p in days[-1]["prices"].items()} if days else {}
+        anchors = {t: {"date": days[-1]["date"], "close": p["close"], "price_source": p.get("price_source"), "close_confirmation": p.get("close_confirmation")} for t,p in days[-1]["prices"].items()} if days else {}
         quotes = sources if sources is not None else collect(read(root / "data/fnb-model.json"), required, first, last.isoformat(), preferred_tmx=preferred_tmx, anchors=anchors)
         while day <= last:
             record = make_day(day.isoformat(), registry, quotes, (additions or days or [None])[-1], now.isoformat(timespec="seconds"))
