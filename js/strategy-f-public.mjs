@@ -68,27 +68,8 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
   intro.append(introLabel,jump);
   const updated=el('p',undefined,'sf-updated');
   snapshot.append(el('p','SIGNAL DE SÉANCE','sf-kicker'),el('div',undefined,'sf-summary'),status,updated);
-  const alert=el('section',undefined,'sf-super-alert');
-  const alertState=el('p','Signal non vérifié','sf-super-state');
-  alertState.setAttribute('role','status');
-  alert.setAttribute('aria-labelledby','sfSuperTitle');
-  const alertTitle=el('h3','Super alerte · REB SOXS');
-  alertTitle.id='sfSuperTitle';
-  const alertStats=el('dl',undefined,'sf-super-stats');
-  for(const [name,value] of [['Trades gagnants','92,9 %'],['Moyenne par trade','+9,47 %'],['Pire trade','−7,26 %']]){
-    const cell=el('div');
-    cell.append(el('dt',name),el('dd',value));alertStats.append(cell);
-  }
-  alert.append(alertTitle,alertState,el('p','Active seulement si REB SOXS est le signal retenu et que SOXX a gagné au moins 2 % sur une séance.'),alertStats,
-    el('p','Simulation sur cours journaliers, 2023–2026 : 13 gains sur 14 trades exécutés, avant frais. Rendements du trade, pas du portefeuille. Petit échantillon, pas une probabilité de gain future.','sf-super-note'));
-  function drawAlert(plan,now){
-    const active=superAlertActive(plan,now);
-    alert.dataset.state=active?'active':'idle';
-    alertState.textContent=active?'ACTIVE · pour le '+date(plan.trade_date):
-      plan&&publicFreshness(plan,now)==='current'?'Non déclenchée':'Signal non vérifié';
-  }
   history.setAttribute('aria-label','Historique des signaux');
-  panel.replaceChildren(intro,snapshot,alert,detail,curve,history,el('p','Clôtures régulières USD : Yahoo Finance · Vérifications vers 18 h 30 et 21 h 30 HE · Aucun ordre automatique.','meta strategy-f-note'));
+  panel.replaceChildren(intro,snapshot,detail,curve,history,el('p','Clôtures régulières USD : Yahoo Finance · Vérifications vers 18 h 30 et 21 h 30 HE · Aucun ordre automatique.','meta strategy-f-note'));
   const summary=snapshot.querySelector('.sf-summary');
   const usd=new Intl.NumberFormat('fr-CA',{style:'currency',currency:'USD',maximumFractionDigits:4});
   const pct=new Intl.NumberFormat('fr-CA',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:'exceptZero'});
@@ -104,7 +85,7 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
     if(!result)return;
     const moment=now(), f=publicFreshness(result,moment), key=f+JSON.stringify(result);
     if(key===paint)return;
-    paint=key;drawAlert(result,moment);detail.replaceChildren();summary.replaceChildren();
+    paint=key;detail.replaceChildren();summary.replaceChildren();
     updated.textContent='Dernière mise à jour du signal : '+refreshFormat.format(new Date(result.calculated_at))+' (heure du Québec)';
     snapshot.dataset.state=f==='current'?(result.signal?'active':'neutral'):'waiting';
     const current=f==='current';
@@ -114,6 +95,7 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
       if(f!=='stale')return;
     }else{
       summary.append(el('h3',label(result.signal),'strategy-f-signal'),el('span',result.signal?(result.corporate_action?'SIGNAL · PRIX À VALIDER':'SIGNAL CONFIRMÉ'):'Pas de nouvelle entrée','sf-hero-badge'));
+      if(superAlertActive(result,moment))summary.append(el('span','Super alerte · SOXX ≥ +2 %','sf-hero-badge sf-super-badge'));
       status.textContent='Pour la séance du '+date(result.trade_date)+' · Clôtures du '+date(result.close_date)+'.';
     }
     if(current&&result.signal){
@@ -209,7 +191,7 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
     draw();
     inFlight=Promise.all([
       fetchValid(url,validPublicPlan).then(p=>{result=p;draw();}).catch(()=>{
-        result=null;paint='';drawAlert(null,now());detail.replaceChildren();summary.replaceChildren(el('h3','Données indisponibles','strategy-f-signal'));
+        result=null;paint='';detail.replaceChildren();summary.replaceChildren(el('h3','Données indisponibles','strategy-f-signal'));
         snapshot.dataset.state='waiting';updated.textContent='';status.textContent='Signal non vérifié. Aucun plan affiché.';
       }),
       fetchValid(new URL('strategy-f-curve.json',url),validPublicCurve).then(displayCurve).catch(()=>displayCurve(null)),
