@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "kind": "rate_odds",
-  "generated_at": "2026-12-07T14:22:50.169312+00:00",
+  "generated_at": "2026-12-08T00:56:05.982476+00:00",
   "decisions": [
     {
       "id": "fed",
       "label": "Fed",
       "meeting_date": "2026-12-09",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "hike": 100,
       "hold": 0,
       "cut": 0,
@@ -21,8 +21,8 @@
       "label": "Banque du Canada",
       "meeting_date": "2026-12-09",
       "as_of": "2026-12-07",
-      "hike": 94,
-      "hold": 6,
+      "hike": 100,
+      "hold": 0,
       "cut": 0,
       "source": "BlueGamma",
       "source_url": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-canada-interest-rate-forecast",
