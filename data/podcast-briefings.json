@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T12:59:56Z",
+  "checked_at": "2026-12-08T13:08:16Z",
   "shows": [
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Nvidia Shares Slide as Huang Faces Mounting Scrutiny",
-        "published_date": "2026-12-04",
-        "url": "https://www.youtube.com/watch?v=Sq9zdlfNrAA",
+        "title": "Tesla-SpaceX Merger Collapses, Nvidia Crisis Deepens",
+        "published_date": "2026-12-07",
+        "url": "https://www.youtube.com/watch?v=lcvZl6CdttI",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/9d92dbbf-9c03-49e4-b5c9-b51601274c30/transcript?format=TextWithTimestamps&t=1796407259",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d1e0a01a-20aa-4ba2-8072-b5190131d225/transcript?format=TextWithTimestamps&t=1796668824",
         "summary": [
-          "**Huang défend la vente de puces de génération précédente à la Chine.** Le PDG de Nvidia dit que son entreprise ne peut pas mettre fin seule aux détournements et réclame une collaboration avec Washington. Il maintient que MegaSpeed elle-même n’a pas détourné de puces, mais reconnaît que des sociétés affiliées pourraient l’avoir fait. Le sénateur Chris Coons rejette son argument commercial : à ses yeux, le contrôle des exportations de puces est l’un des rares leviers dont les États-Unis disposent pour conserver leur avance.",
-          "**Des sénateurs veulent savoir quand le conseil de Nvidia a été informé.** Le républicain Pete Ricketts veut établir à quel moment les administrateurs ont appris que des puces avaient pu être détournées et quelles mesures ils ont prises. Une convocation du conseil est envisagée, mais n’est pas présentée comme décidée. Bloomberg rapporte aussi que trois propositions sur le contrôle des exportations pourraient être intégrées au projet de loi annuel sur la défense. L’une empêcherait Nvidia de vendre ses puces Blackwell en Chine pendant ==au moins 18 mois==; ce n’est pas encore une loi.",
-          "**Le rythme annualisé des revenus d’OpenAI serait resté autour de 50 G$ US.** D’après le Wall Street Journal, cité par Bloomberg, ce rythme n’aurait pas progressé depuis la fin septembre et serait inférieur à l’objectif de l’entreprise. Le titre Nvidia est aussi sous pression après un reportage de Semafor sur un report de son dépôt trimestriel. Pour Marta Norton, d’Empower, le risque est que la monétisation tarde alors que les entreprises du secteur se financent entre elles et continuent d’émettre de la dette.",
-          "**Covenant lève 500 M$ US et atteint une valorisation de 4 G$ US.** La présidente Abby Denburg dit que ce financement, mené par Andreessen Horowitz, doit aider l’entreprise de défense à honorer des commandes existantes et à accroître sa capacité de production. Il s’agit d’un objectif annoncé, pas de livraisons déjà réalisées.",
-          "**AWS présente deux outils pour encadrer les agents d’IA.** Matt Garman dit que Greenlight sert à faire respecter les limites fixées aux agents, notamment sur leurs permissions et les données qu’ils peuvent partager. Continuum vise la détection et la correction de failles. Le PDG d’AWS dit que des clients utilisent déjà le service et distingue les incidents liés à des correctifs déployés rapidement des pannes qui n’ont pas de cause commune."
+          "**Tesla et SpaceX mettent fin aux pourparlers faute d’accord sur le prix.** Tesla invoque un désaccord sur la valorisation; SpaceX parle aussi des autres modalités. Jon McNeill, ancien président de Tesla, estime que la hausse récente de l’action Tesla rendait plus difficile le versement d’une prime à ses actionnaires. Il s’agit de son explication, pas d’un prix offert par SpaceX.",
+          "**Les activités chinoises de Tesla compliquaient l’évaluation, selon William Blair.** L’analyste Louie DiPalma estime que la Chine représente environ ==19 % du chiffre d’affaires de Tesla==. À son avis, les liens de SpaceX avec la défense américaine rendaient délicate l’intégration de ces activités. Il s’attend néanmoins à ce que les entreprises continuent de collaborer au développement de puces, même sans fusion.",
+          "**Nvidia avait reporté son rapport trimestriel.** Bloomberg indiquait lundi que le fabricant avait jusqu’à mercredi pour déposer son 10-Q et que Jensen Huang devait retourner devant la commission du renseignement de la Chambre jeudi, à huis clos. Lors de l’émission, le témoignage du directeur juridique Tim Teter n’avait pas encore été publié.",
+          "**Dario Amodei propose de ralentir le développement de l’IA sans l’arrêter unilatéralement.** Le PDG d’Anthropic préconise une coordination avec la Chine, des contrôles plus stricts sur les exportations de puces avancées et un encadrement fédéral. Sans accord international, il préconise un rythme plus prudent plutôt qu’un arrêt complet aux États-Unis.",
+          "**Bloomberg Intelligence prévoit un ralentissement des dépenses des fournisseurs infonuagiques spécialisés après 2027.** Mandeep Singh cite le financement plus difficile et les délais de permis qui retardent la mise en service de nouvelles capacités. Il prévoit que les grands fournisseurs infonuagiques résisteront mieux et que l’utilisation plus efficace des puces existantes modérera aussi les besoins."
         ]
       }
     },
@@ -28,17 +28,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Tesla-SpaceX End Merger Talks, More Nvidia Pressure, More",
-        "published_date": "2026-12-07",
-        "url": "https://omny.fm/shows/bloomberg-news-now/tesla-spacex-end-merger-talks-more-nvidia-pressure-more",
+        "title": "Mamdani Seeks Tax Hike on NY Rich, German Far Right Win, More",
+        "published_date": "2026-12-08",
+        "url": "https://omny.fm/shows/bloomberg-news-now/mamdani-seeks-tax-hike-on-ny-rich-german-far-right-win-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/04962cfb-a596-4e80-a3d6-b51900d35cae/transcript?format=TextWithTimestamps&t=1796647901",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a14e4028-1095-4d13-a993-b51a00cfcc6a/transcript?format=TextWithTimestamps&t=1796733487",
         "summary": [
-          "**Tesla et SpaceX mettent fin à leurs pourparlers de fusion.** Tesla dit que les comités spéciaux des deux sociétés n’ont pas réussi à s’entendre sur les modalités, notamment sur la valorisation. Au moment du bulletin de 7 h 51, heure du Québec, Tesla reculait de ==près de 8 %== en préouverture. SpaceX oscillait entre gains et pertes et variait peu à cet instant.",
-          "**Accenture relève le chef de ses activités dans les Amériques.** L’entreprise a congédié John Walsh pour une relation avec une employée qui n’avait pas été déclarée. Son prédécesseur, Manish Sharma, reprend le poste immédiatement. Bloomberg replace ce changement dans un contexte où les investisseurs s’interrogent déjà sur les effets de l’IA sur le modèle d’affaires du cabinet-conseil.",
-          "**Jensen Huang doit retourner au Congrès jeudi.** Le PDG de Nvidia est attendu devant la commission du renseignement de la Chambre, à huis clos. Le procureur général américain Todd Blanche dit ne pas disposer, à ce stade, de preuve d’un crime de Nvidia ou de son PDG. CBS rapporte séparément une enquête sur Alice Huang. Dans le bulletin, Nvidia reculait de 5,5 % avant l’ouverture.",
-          "**Les grandes technos dominent les échanges de nuit au lancement du 23 h.** Selon Bloomberg, Nvidia a été de loin le titre le plus actif, devant Micron, SanDisk et Anthropic. La journaliste dit que la liquidité est restée faible; elle ne présente pas l’activité de nuit comme équivalente à celle de la séance régulière.",
-          "**Blue Origin lève plus de 10 G$ US.** Bloomberg situe sa valorisation à plus de 140 G$ US après ce premier tour de financement mené par Coatue et le fondateur Jeff Bezos. Amazon, Nvidia et OpenAI ont aussi manifesté de l’intérêt, selon le bulletin."
+          "**Mamdani veut lever plus de 8 G$ US par année en nouveaux impôts.** Le maire de New York propose de relever le taux municipal de deux points pour les revenus entre 1 M$ et 2,5 M$ US, et de trois points au-delà. En cas d’adoption, le taux maximal combiné de la Ville et de l’État atteindrait ==17,8 %==, selon Bloomberg. Le plan est distinct de celui de la gouverneure Kathy Hochul, qui vise à financer les services de garde.",
+          "**L’AfD gagne le vote pour diriger la Saxe-Anhalt.** Le candidat Ulrich Siegmund a obtenu la majorité absolue au deuxième tour après avoir échoué au premier, selon le bulletin. Bloomberg présente ce résultat comme la première prise de contrôle d’un gouvernement régional allemand par l’extrême droite depuis la Seconde Guerre mondiale.",
+          "**L’Iran annonce un jour férié pour économiser le carburant.** Le bulletin rapporte que les bureaux gouvernementaux fermeront et que les cours passeront en ligne. Bloomberg attribue la pression sur l’approvisionnement au blocus américain des ports iraniens.",
+          "**Le sénateur Jack Reed demande des comptes sur le contrôle des exportations de Nvidia.** Il estime que les témoignages soulèvent la question de ce que la société aurait dû savoir sur ses ventes de puces. Le bulletin distingue ses soupçons d’un constat d’infraction et annonce une comparution de Howard Lutnick devant la commission bancaire du Sénat."
         ]
       }
     },
@@ -95,15 +94,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
       "status": "new",
       "episode": {
-        "title": "Carney absent de la cérémonie de la tuerie de Polytechnique, les pharmaciens pourront-ils vraiment en faire plus et Assassinat de JFK: Mise à jour des complots",
-        "published_date": "2026-12-07",
-        "url": "https://baladoquebec.ca/lessentiel-de-paul-arcand/carney-absent-de-la-ceremonie-de-la-tuerie-de-polytechnique-les-pharmaciens-pourront-ils-vraiment-en-faire-plus-et-assas",
+        "title": "Double défaite libérale à Montréal, baisse de 7 cents de la taxe sur l’essence et une nouvelle étude sur les maux de dos",
+        "published_date": "2026-12-08",
+        "url": "https://baladoquebec.ca/lessentiel-de-paul-arcand/double-defaite-liberale-a-montreal-baisse-de-7-cents-de-la-taxe-sur-lessence-et-une-nouvelle-etude-sur-les-maux-de-dos",
         "source_kind": "notes",
-        "source_url": "https://www.985fm.ca/balados/328612/episode/820397/%60%24%7Bpodcast.imageInfo%3F.banner%3F.path%7D_620x349.%24%7Bpodcast.imageInfo%3F.banner%3F.extension%7D%60=",
+        "source_url": "https://www.omnycontent.com/d/playlist/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/f2ec612e-be7d-4267-a990-ac2400f084ff/104dc898-cc96-47af-943a-ac2400f085fa/podcast.rss",
         "summary": [
-          "**Mark Carney n’a pas assisté à la commémoration de Polytechnique à Montréal.** Selon le 98.5, plusieurs membres de son gouvernement étaient toutefois présents, tout comme le premier ministre du Québec, Paul Saint-Pierre Plamondon. La cérémonie a rendu hommage aux victimes de Polytechnique et aux victimes de féminicides.",
-          "**Les pharmaciens québécois obtiennent de nouveaux pouvoirs le 9 décembre.** L’Ordre confirme un élargissement de la prescription, de la prolongation d’ordonnances, de la substitution et de l’administration de médicaments. L’Ordre précise que cette évolution se fera progressivement. La revue de presse pose la question de la capacité des équipes à prendre en charge ces activités; les notes ne détaillent pas la réponse apportée à l’antenne.",
-          "**Des déchets contaminés dans l’est de Montréal et les théories entourant l’assassinat de JFK figurent aussi au programme.** Les notes de l’éditeur ne donnent pas de détails permettant de vérifier le tonnage, le lieu exact ni les éléments nouveaux discutés dans ces deux segments."
+          "**Le NPD remporte Rosemont–La Petite-Patrie et Laurier–Sainte-Marie.** Dans Laurier–Sainte-Marie, Nimâ Machouf a battu Guy Cormier, ancien PDG de Desjardins, qui se présentait pour les libéraux. Les libéraux prennent Saint-Hyacinthe–Bagot–Acton au Bloc québécois et remportent deux autres partielles en Ontario. Les conservateurs conservent leur siège en Saskatchewan, selon la fiche de Cogeco.",
+          "**La revue rapporte une baisse de la taxe sur l’essence.** La baisse évoquée est de ==7 ¢==. Cogeco indique que plusieurs experts cités s’opposent à la mesure, mais ses notes ne donnent pas leurs arguments ni les dates d’application.",
+          "**Une nouvelle étude sur les maux de dos est mentionnée.** Les notes ne précisent ni le résultat de l'étude ni la population étudiée. Elles signalent aussi un volet judiciaire sur un procès lié au crime organisé, sans en résumer les échanges."
         ]
       }
     },
@@ -113,17 +112,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "The End of the Road for Netanyahu?",
-        "published_date": "2026-12-07",
-        "url": "https://www.wsj.com/podcasts/whats-news/the-end-of-the-road-for-netanyahu/ece165ee-2ac3-4e32-8234-c5313624e2fc",
+        "title": "Another Government Shutdown Looms",
+        "published_date": "2026-12-08",
+        "url": "https://www.wsj.com/podcasts/whats-news/another-government-shutdown-looms/078425bb-d8df-42ce-b9d8-ddc23dd87de5",
         "source_kind": "transcript",
-        "source_url": "https://www.wsj.com/podcasts/whats-news/the-end-of-the-road-for-netanyahu/ece165ee-2ac3-4e32-8234-c5313624e2fc",
+        "source_url": "https://www.wsj.com/podcasts/whats-news/another-government-shutdown-looms/078425bb-d8df-42ce-b9d8-ddc23dd87de5",
         "summary": [
-          "**Eisenkot a annoncé une coalition; Netanyahu n’a pas encore été remplacé.** Le vote à la Knesset reste le test décisif et l’opposition pourrait avoir besoin que des partis arabes ne votent pas contre elle. Sur l’Iran, Eisenkot dit ne pas voir de menace immédiate qui justifierait de nouvelles frappes. La correspondante du WSJ distingue cette position de celle défendue par Netanyahu.",
-          "**Chuck Schumer ne sollicitera pas de nouveau mandat en 2028.** Son départ ouvre deux courses distinctes : celle pour son siège de sénateur de New York, où Alexandria Ocasio-Cortez pourrait se présenter, et celle pour la direction du groupe démocrate au Sénat. Ocasio-Cortez n’a pas annoncé de candidature dans le bulletin.",
-          "**Des démocrates envisagent de relever ou de supprimer le plafond des cotisations de Social Security.** Pour 2027, les cotisations sont limitées aux premiers 192 300 $ US de revenus visés. Selon le journaliste fiscal du WSJ, abolir ce plafond sans bonifier les prestations au-delà de ce montant comblerait environ 58 % du manque à gagner à long terme. Rien n’est adopté.",
-          "**La première séance de nuit des grandes Bourses a suscité peu d’activité en Asie, selon le WSJ.** Le nouvel horaire permet de réagir sans attendre l’ouverture de 9 h 30 à New York. La journaliste souligne toutefois que plusieurs grandes institutions pourraient rester à l’écart au début, avec des écarts acheteur-vendeur plus larges la nuit.",
-          "**WPP prévoit une forte hausse des ventes publicitaires dans les services d’IA.** Le groupe estime que ce marché passerait de moins de 10 G$ US cette année à près de 23 G$ l’an prochain. Il prévoit aussi une baisse de près de 7 % de la publicité à la télévision traditionnelle cette année, contre une hausse de plus de 16 % en diffusion en continu. Ce sont des prévisions de WPP."
+          "**Le Pentagone prépare des coupes à l’aide à l’Ukraine si le financement fédéral expire.** Selon un projet de mémo obtenu par le WSJ, Pete Hegseth envisage de suspendre l’aide, y compris le partage de renseignements, et de retirer des troupes d’Europe si le Congrès ne vote pas un financement d’ici vendredi. Des aides parlementaires cités par le Journal jugent plus probable une prolongation limitée jusqu’en mars qu’un gros accord de fin d’année.",
+          "**GM et Ford cherchent à acheter des puces directement aux fabricants.** La pression vient de la mémoire DRAM, utilisée autant par les centres de données que par les systèmes d’infodivertissement et d’aide à la conduite. Des constructeurs revoient aussi la conception de leurs véhicules pour réduire le nombre de puces nécessaires. Le WSJ cite une estimation de ==300 $ US par véhicule neuf== en coûts supplémentaires l’an prochain.",
+          "**Les marchés s’attendent à une hausse de 0,25 point de la Fed mercredi.** Le Journal rapporte que les économistes anticipent une inflation annuelle de 3,7 % dans la publication de jeudi, alors que le dernier rapport sur l’emploi montrait des signes de faiblesse. Ce sont des prévisions, pas des chiffres publiés.",
+          "**Isar Aerospace ouvre une usine de lanceurs en Allemagne.** L’entreprise vise environ 40 lanceurs par an à pleine capacité, selon le Journal. Ses modèles sont conçus pour des charges plus petites que celles des lanceurs couramment employés par SpaceX. Le reportage explique que l’Europe cherche à réduire sa dépendance à des fournisseurs étrangers pour mettre ses satellites en orbite."
         ]
       }
     },
@@ -133,16 +131,15 @@
       "show_url": "https://shows.acast.com/ftnewsbriefing",
       "status": "new",
       "episode": {
-        "title": "Gadi Eisenkot says he’s formed a new Israeli government",
-        "published_date": "2026-12-07",
-        "url": "https://shows.acast.com/ftnewsbriefing/episodes/ftnb-dec-7",
+        "title": "Chinese chip smugglers look to Europe",
+        "published_date": "2026-12-08",
+        "url": "https://shows.acast.com/ftnewsbriefing/episodes/chinese-chip-smugglers-look-to-europe",
         "source_kind": "excerpts",
-        "source_url": "https://podscan.fm/podcasts/ft-news-briefing/episodes/gadi-eisenkot-says-hes-formed-a-new-israeli-government-1",
+        "source_url": "https://podscan.fm/podcasts/ft-news-briefing/episodes/chinese-chip-smugglers-look-to-europe-1",
         "summary": [
-          "**Eisenkot dit avoir conclu une entente pour former un gouvernement israélien.** Il a prévenu le président avant l’expiration de son mandat de négociation, mais la Knesset doit encore se prononcer. Le FT rappelle qu’Eisenkot a dit vouloir sévir contre les violences de colons en Cisjordanie et ne pas reprendre immédiatement les frappes américano-israéliennes contre l’Iran.",
-          "**Le réseau russe A7 a cherché à faire du Ghana un centre de paiements.** Selon le FT, le ministre ghanéen des Finances, le chef de la banque centrale et un conseiller présidentiel ont rencontré des dirigeants d’A7 à Moscou en juillet. La journaliste souligne le poids du Ghana dans la production d’or et voit ces démarches comme une façon, pour le Kremlin, de renforcer ses liens financiers avec certains pays africains. Le FT dit n’avoir reçu de réponse ni d’A7 ni des autorités sollicitées au Ghana et au Zimbabwe.",
-          "**Le commerce international dépend encore de documents papier.** Dans le reportage associé à l’épisode, le FT cite une estimation selon laquelle plus de 90 % du financement commercial traditionnel s’appuie encore sur le papier. Les documents à numériser comprennent les formulaires douaniers, les factures, les lettres de crédit et les connaissements. Ce segment est documenté par le reportage associé, pas par l’extrait de transcription accessible.",
-          "**La Premier League publie les motifs complets de la décision sur Manchester City.** La commission indépendante avait conclu à des violations des règles financières sur neuf saisons. La publication ajoute le détail des constatations, mais ne clôt pas le dossier : Manchester City nie toute faute et a interjeté appel. Ce volet est confirmé par les notes de l’épisode et le communiqué de la ligue."
+          "**Les contrôles américains sur les puces d’IA déplacent une partie du commerce illicite vers l’Europe, rapporte le FT.** Le journal établit un lien avec le resserrement de la surveillance des flux en Asie du Sud-Est et avec les efforts des entreprises chinoises pour sécuriser leur capacité de calcul. La description officielle confirme ce sujet; le détail de ce segment n’est pas couvert par l’extrait public.",
+          "**La prime aux actionnaires de Tesla a compliqué la fusion avec SpaceX.** Selon John Foley, de la rubrique Lex, SpaceX aurait vraisemblablement dû payer cette prime, sans garantie que les bénéfices de la fusion en couvrent le coût. Les comités n’ont pas trouvé de terrain d’entente sur la valorisation, et Tesla a davantage reculé en Bourse à l’annonce. Les deux sociétés collaborent déjà dans les puces et l’IA, sans être fusionnées.",
+          "**Wall Street étend ses horaires et l’OTAN alerte sur le chiffrement.** Dans les notes de l’émission, le FT signale le lancement des échanges nocturnes d’actions américaines et rapporte que Mark Rutte craint que des progrès en IA fragilisent le chiffrement de l’alliance. Les détails de ces deux segments n’étaient pas vérifiables dans l’extrait public."
         ]
       }
     },
@@ -171,18 +168,16 @@
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
       "status": "new",
       "episode": {
-        "title": "Wall Street's 23-Hour Day Begins; Israeli Parliament Set to Vote",
-        "published_date": "2026-12-07",
-        "url": "https://omny.fm/shows/bloomberg-daybreak/wall-streets-23-hour-day-begins-israeli-parliament-set-to-vote",
+        "title": "Mamdani Seeks $8 Billion Tax Hike; Nvidia Lawyer Contradicts Huang",
+        "published_date": "2026-12-08",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/mamdani-seeks-8-billion-tax-hike-nvidia-lawyer-contradicts-huang",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a5147340-ebcd-45be-a719-b51900b1eaa5/transcript?format=TextWithTimestamps&t=1796644404",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/771f1531-31c0-4b2c-84c9-b51a00af412a/transcript?format=TextWithTimestamps&t=1796726418",
         "summary": [
-          "**Les grandes Bourses américaines ouvrent une séance de nuit de 21 h à 4 h.** Lynn Martin, présidente du NYSE, dit que les investisseurs asiatiques et européens peuvent ainsi réagir à une nouvelle pendant leurs propres heures de travail. Bloomberg distingue cet accès plus long de la profondeur du marché : s’il y a peu d’ordres, une transaction peut déplacer davantage le prix.",
-          "**Gadi Eisenkot dit avoir rallié quatre partis, pas encore obtenu la confiance du Parlement.** L’ancien chef de l’armée a informé le président israélien qu’il avait conclu un accord de coalition. Bloomberg compte ==47 sièges== pour cette alliance. Un vote doit encore avoir lieu; le soutien extérieur de partis arabes pourrait être nécessaire.",
-          "**Anthropic s’oppose à une pause unilatérale de l’IA.** Dario Amodei dit qu’il faudrait un ralentissement mondial vérifiable, Chine comprise, pour justifier cette approche. À défaut, il défend un rythme de développement compatible avec les mesures de sûreté, plutôt qu’un arrêt complet de l’entraînement des modèles.",
-          "**LG Energy Solution rouvre la moitié de ses usines après une cyberattaque.** Le fabricant sud-coréen de batteries avait suspendu sa production mondiale. Bloomberg rappelle qu’il fournit notamment Tesla, Ford et GM. Le bulletin ne confirme pas que la production est revenue à la normale ou que les clients ont subi des ruptures d’approvisionnement.",
-          "**Le Brent remonte près de 93 $ US pendant que le diesel américain baisse à la pompe.** Bloomberg rapporte une remontée du brut après deux séances de baisse, sur fond d’inquiétudes pour l’approvisionnement du Golfe. Aux États-Unis, le diesel au détail est passé à 5,49 $ US le gallon, sous 5,50 $ pour la première fois depuis août.",
-          "**Bitcoin revient près de 48 000 $ US après être passé sous 41 000 $ samedi.** Bloomberg relève que des dirigeants du secteur ont cherché à rassurer les investisseurs sur la préparation aux risques que l’IA et le calcul quantique pourraient poser au chiffrement. Le rebond rapporté n’établit pas que ces risques sont éliminés."
+          "**Mamdani propose de faire passer le taux municipal maximal de 3,876 % à 6,876 %.** Le maire vise plus de 8 G$ US par année en recettes provenant des plus hauts revenus et des entreprises les plus rentables. Le plan touche aussi les sociétés financières, les fonds spéculatifs et les cabinets d’avocats. Le maire dit vouloir financer notamment la garde d’enfants, le logement et la gratuité des autobus. Une décision de la législature de l’État reste nécessaire.",
+          "**Tim Teter décrit un Huang très informé, mais dit lui-même avoir parfois été surpris par ce qu’il ignorait.** Le directeur juridique de Nvidia a aussi expliqué que d’autres dirigeants évitaient en général d’emporter leurs appareils personnels en Chine. Le contraste avec les réponses de Huang sur ses souvenirs et ses connaissances a ravivé les questions des élus, sans établir en soi une infraction.",
+          "**Nvidia gagne 2,7 % pendant la séance de nuit, selon Bloomberg.** Le bulletin fait état d’environ ==600 M$ US== échangés sur le titre au moment du relevé, lors de la deuxième séance prolongée. Nvidia avait déjà été l’action la plus négociée en valeur pendant la première séance de nuit. Ce chiffre décrit le portrait avant l’ouverture normale, pas la clôture.",
+          "**Le New York Times poursuit la division IA de SpaceX pour atteinte au droit d’auteur.** Le quotidien affirme que ses articles ont été utilisés sans permission pour développer et exploiter des produits d’IA générative. Daybreak indique que SpaceX n’avait pas répondu immédiatement à la demande de commentaires de Bloomberg."
         ]
       }
     }
