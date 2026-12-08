@@ -1,32 +1,37 @@
 {
   "schema_version": 1,
   "kind": "savy_finviz_performance",
-  "generated_at": "2026-12-05T01:50:47.150Z",
+  "generated_at": "2026-12-08T01:15:58.300Z",
   "currency": "USD",
   "return_basis": "price_return",
   "initial_capital": 10000,
   "launch_date": "2026-12-04",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "period_start": "2026-12-04",
   "dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
   ],
   "values": {
     "top5": [
+      10000,
       10000
     ],
     "others": [
+      10000,
       10000
     ],
     "spy": [
+      10000,
       10000
     ]
   },
-  "method_note": "Les quatre simulations partent en espèces à 10 000 USD à la clôture du 4 décembre 2026. Première exécution simulée prévue à la clôture du 7 décembre. Rendement de cours en USD hors dividendes, frais et impôts. L’historique précédent est archivé.",
+  "method_note": "Série ouverte à 10 000 USD par poche et pour SPY à la clôture du 4 décembre 2026. Première exécution simulée à la clôture du 7 décembre. Rendement de cours en USD hors dividendes, frais et impôts. L’historique précédent est archivé.",
   "rank_6_20": {
     "launch_date": "2026-12-04",
     "initial_capital": 10000,
     "values": [
+      10000,
       10000
     ]
   },
