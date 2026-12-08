@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "retrying",
-  "checked_at": "2026-12-08T17:26:09-05:00",
+  "checked_at": "2026-12-08T18:45:24-05:00",
   "expected_session": "2026-12-08",
   "message": "Clôtures incomplètes : dernier historique validé conservé. Reprise automatique.",
   "error": "Unconfirmed historical close revision: XMTM"
