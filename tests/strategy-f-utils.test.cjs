@@ -123,3 +123,15 @@ test('A missing range close can use a corroborated, dated regular-session daily 
  const split=data(false);split.chart.result[0].events={splits:{now:{date:start,numerator:2,denominator:1}}};
  assert.throws(()=>fillDailyClose(hist,split,'SOXX',date,now),/non vérifiée/);
 });
+
+test('super alert requires a fresh official REB SOXS selection and a +2% daily SOXX move', async()=>{
+  const {superAlertActive}=await import('../js/strategy-f-public.mjs');
+  const now=new Date('2026-12-08T15:00:00Z');
+  const plan={close_date:'2026-12-07',signal:'REB_SOXS',corporate_action:null,metrics:{ret1:.02}};
+  assert.equal(superAlertActive(plan,now),true);
+  assert.equal(superAlertActive({...plan,metrics:{ret1:.01999}},now),false);
+  assert.equal(superAlertActive({...plan,signal:'MOM_SOXL'},now),false);
+  assert.equal(superAlertActive({...plan,corporate_action:'splits'},now),false);
+  assert.equal(superAlertActive(plan,new Date('2026-12-08T22:00:00Z')),false);
+  assert.equal(superAlertActive(null,now),false);
+});

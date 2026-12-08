@@ -47,6 +47,12 @@ function validSimulation(row,asOf){
     s.status==='no_signal');
 }
 
+export function superAlertActive(plan,now){
+  return plan?.signal==='REB_SOXS' && plan.corporate_action===null &&
+    Number.isFinite(plan.metrics?.ret1) && plan.metrics.ret1>=0.02-1e-12 &&
+    publicFreshness(plan,now)==='current';
+}
+
 export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document.baseURI),now=()=>new Date()}={}){
   const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
   const title=el('h2','Stratégie F'), status=el('p','Chargement du dernier signal…','sf-status');
@@ -62,8 +68,27 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
   intro.append(introLabel,jump);
   const updated=el('p',undefined,'sf-updated');
   snapshot.append(el('p','SIGNAL DE SÉANCE','sf-kicker'),el('div',undefined,'sf-summary'),status,updated);
+  const alert=el('section',undefined,'sf-super-alert');
+  const alertState=el('p','Signal non vérifié','sf-super-state');
+  alertState.setAttribute('role','status');
+  alert.setAttribute('aria-labelledby','sfSuperTitle');
+  const alertTitle=el('h3','Super alerte · REB SOXS');
+  alertTitle.id='sfSuperTitle';
+  const alertStats=el('dl',undefined,'sf-super-stats');
+  for(const [name,value] of [['Trades gagnants','92,9 %'],['Moyenne par trade','+9,47 %'],['Pire trade','−7,26 %']]){
+    const cell=el('div');
+    cell.append(el('dt',name),el('dd',value));alertStats.append(cell);
+  }
+  alert.append(alertTitle,alertState,el('p','Active seulement si REB SOXS est le signal retenu et que SOXX a gagné au moins 2 % sur une séance.'),alertStats,
+    el('p','Simulation sur cours journaliers, 2023–2026 : 13 gains sur 14 trades exécutés, avant frais. Rendements du trade, pas du portefeuille. Petit échantillon, pas une probabilité de gain future.','sf-super-note'));
+  function drawAlert(plan,now){
+    const active=superAlertActive(plan,now);
+    alert.dataset.state=active?'active':'idle';
+    alertState.textContent=active?'ACTIVE · pour le '+date(plan.trade_date):
+      plan&&publicFreshness(plan,now)==='current'?'Non déclenchée':'Signal non vérifié';
+  }
   history.setAttribute('aria-label','Historique des signaux');
-  panel.replaceChildren(intro,snapshot,detail,curve,history,el('p','Clôtures régulières USD : Yahoo Finance · Vérifications vers 18 h 30 et 21 h 30 HE · Aucun ordre automatique.','meta strategy-f-note'));
+  panel.replaceChildren(intro,snapshot,alert,detail,curve,history,el('p','Clôtures régulières USD : Yahoo Finance · Vérifications vers 18 h 30 et 21 h 30 HE · Aucun ordre automatique.','meta strategy-f-note'));
   const summary=snapshot.querySelector('.sf-summary');
   const usd=new Intl.NumberFormat('fr-CA',{style:'currency',currency:'USD',maximumFractionDigits:4});
   const pct=new Intl.NumberFormat('fr-CA',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:'exceptZero'});
@@ -77,9 +102,9 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
   let result=null,inFlight=null,paint='',historyData=null,historyPaint='',expanded=false;
   function draw(){
     if(!result)return;
-    const f=publicFreshness(result,now()), key=f+JSON.stringify(result);
+    const moment=now(), f=publicFreshness(result,moment), key=f+JSON.stringify(result);
     if(key===paint)return;
-    paint=key;detail.replaceChildren();summary.replaceChildren();
+    paint=key;drawAlert(result,moment);detail.replaceChildren();summary.replaceChildren();
     updated.textContent='Dernière mise à jour du signal : '+refreshFormat.format(new Date(result.calculated_at))+' (heure du Québec)';
     snapshot.dataset.state=f==='current'?(result.signal?'active':'neutral'):'waiting';
     const current=f==='current';
@@ -184,7 +209,7 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
     draw();
     inFlight=Promise.all([
       fetchValid(url,validPublicPlan).then(p=>{result=p;draw();}).catch(()=>{
-        result=null;paint='';detail.replaceChildren();summary.replaceChildren(el('h3','Données indisponibles','strategy-f-signal'));
+        result=null;paint='';drawAlert(null,now());detail.replaceChildren();summary.replaceChildren(el('h3','Données indisponibles','strategy-f-signal'));
         snapshot.dataset.state='waiting';updated.textContent='';status.textContent='Signal non vérifié. Aucun plan affiché.';
       }),
       fetchValid(new URL('strategy-f-curve.json',url),validPublicCurve).then(displayCurve).catch(()=>displayCurve(null)),

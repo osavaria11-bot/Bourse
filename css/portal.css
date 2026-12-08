@@ -327,3 +327,15 @@ body.savy-portal {font-family:var(--font-sans);font-size:14px;line-height:1.5}
   .sf-metrics>div:nth-child(3) {border-inline-start:0}
   .sf-metrics>div:nth-child(n+3) {border-top:1px solid var(--border)}
 }
+
+/* Strategy F research overlay; does not replace the official signal. */
+.sf-super-alert {margin:14px 0;padding:clamp(14px,3vw,22px);border:1px solid #527069;border-radius:15px;background:#172d2a;color:#edf8f4}
+.sf-super-alert[data-state=active] {border:2px solid #f1ca78;background:#382b16;color:#fff4db}
+.sf-super-alert h3 {margin:0 0 8px;color:inherit}
+.sf-super-alert p {margin:8px 0;line-height:1.45}
+.sf-super-alert .sf-super-state {display:inline-block;margin:0;border:1px solid currentColor;border-radius:999px;padding:3px 9px;font-size:.78rem;font-weight:750}
+.sf-super-stats {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.sf-super-stats div {padding:8px;background:#ffffff14;border-radius:8px}
+.sf-super-stats dt {font-size:.78rem}
+.sf-super-stats dd {margin:3px 0 0;font-size:clamp(1rem,3.7vw,1.42rem);font-weight:800;font-variant-numeric:tabular-nums}
+.sf-super-alert .sf-super-note {font-size:.8rem;margin-bottom:0}
