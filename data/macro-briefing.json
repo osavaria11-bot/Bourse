@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T22:38:53.484833+00:00",
+  "generated_at": "2026-12-09T00:18:22.822820+00:00",
   "last_successful_update": "2026-12-07T17:40:04.789691+00:00",
   "update_status": "partial_data",
   "coverage": {
     "total": 42,
-    "fresh": 10,
-    "cached": 32,
+    "fresh": 7,
+    "cached": 35,
     "unavailable": 0
   },
   "data_provider": "FRED / Banque du Canada / Statistique Canada / Numerco / Fed de New York / U.S. Treasury",
@@ -43,7 +43,7 @@
       "previous_value": 0.22,
       "previous_date": "2026-12-07",
       "unit": "pt",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "DFEDTARU",
@@ -73,7 +73,7 @@
       "previous_value": 5.01,
       "previous_date": "2026-12-07",
       "unit": "%",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "DFII10",
@@ -83,7 +83,7 @@
       "previous_value": 2.89,
       "previous_date": "2026-12-07",
       "unit": "%",
-      "fetch_status": "fresh"
+      "fetch_status": "cached"
     },
     {
       "id": "CPIAUCSL",
