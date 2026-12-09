@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T13:08:16Z",
+  "checked_at": "2026-12-09T13:02:42Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -8,17 +8,17 @@
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
       "status": "new",
       "episode": {
-        "title": "Tesla-SpaceX Merger Collapses, Nvidia Crisis Deepens",
-        "published_date": "2026-12-07",
-        "url": "https://www.youtube.com/watch?v=lcvZl6CdttI",
+        "title": "Nvidia Faces New Questions Over China Chip Smuggling",
+        "published_date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=YqlVJeD2Us8",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d1e0a01a-20aa-4ba2-8072-b5190131d225/transcript?format=TextWithTimestamps&t=1796668824",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2e5fc5d9-2595-45c4-83dc-b51a013dfc97/transcript?format=TextWithTimestamps&t=1796758270",
         "summary": [
-          "**Tesla et SpaceX mettent fin aux pourparlers faute d’accord sur le prix.** Tesla invoque un désaccord sur la valorisation; SpaceX parle aussi des autres modalités. Jon McNeill, ancien président de Tesla, estime que la hausse récente de l’action Tesla rendait plus difficile le versement d’une prime à ses actionnaires. Il s’agit de son explication, pas d’un prix offert par SpaceX.",
-          "**Les activités chinoises de Tesla compliquaient l’évaluation, selon William Blair.** L’analyste Louie DiPalma estime que la Chine représente environ ==19 % du chiffre d’affaires de Tesla==. À son avis, les liens de SpaceX avec la défense américaine rendaient délicate l’intégration de ces activités. Il s’attend néanmoins à ce que les entreprises continuent de collaborer au développement de puces, même sans fusion.",
-          "**Nvidia avait reporté son rapport trimestriel.** Bloomberg indiquait lundi que le fabricant avait jusqu’à mercredi pour déposer son 10-Q et que Jensen Huang devait retourner devant la commission du renseignement de la Chambre jeudi, à huis clos. Lors de l’émission, le témoignage du directeur juridique Tim Teter n’avait pas encore été publié.",
-          "**Dario Amodei propose de ralentir le développement de l’IA sans l’arrêter unilatéralement.** Le PDG d’Anthropic préconise une coordination avec la Chine, des contrôles plus stricts sur les exportations de puces avancées et un encadrement fédéral. Sans accord international, il préconise un rythme plus prudent plutôt qu’un arrêt complet aux États-Unis.",
-          "**Bloomberg Intelligence prévoit un ralentissement des dépenses des fournisseurs infonuagiques spécialisés après 2027.** Mandeep Singh cite le financement plus difficile et les délais de permis qui retardent la mise en service de nouvelles capacités. Il prévoit que les grands fournisseurs infonuagiques résisteront mieux et que l’utilisation plus efficace des puces existantes modérera aussi les besoins."
+          "**Huang et son directeur juridique divergent sur Megaspeed.** Tim Teeter dit avoir bloqué les ventes en octobre 2025 et informé rapidement Jensen Huang, sans objection de sa part. Huang dit l’avoir appris plus tard et se rappeler peu de détails. La chronologie des ministères américains de la Justice et du Commerce situe l’inscription sur la liste de non-vente en juin. Le désaccord porte notamment sur le moment où la direction a su que ce client soulevait des inquiétudes.",
+          "**Un nouvel accusé s’ajoute au dossier des serveurs Nvidia.** Le ministère américain de la Justice accuse Shuwei « Sam » Shao d’avoir participé à un détournement présumé de serveurs intégrant des puces Nvidia vers la Chine, notamment pour Megaspeed et ses clients. Le dossier porte sur environ ==2,5 milliards $ US==. Il s’agit d’allégations, pas de conclusions judiciaires.",
+          "**Microsoft propose des limites légales pour les capacités d’IA les plus dangereuses.** Brad Smith demande aussi des évaluations des modèles les plus puissants par les autorités, une vérification de l’identité des clients, la modernisation des systèmes critiques comme ceux des banques et une coordination internationale. C’est un plan proposé par Microsoft, pas une loi adoptée.",
+          "**Amazon dit stocker 40 % plus de marchandises dans la même superficie.** Ty Brady, d’Amazon Robotics, compare ses installations robotisées à un entrepôt manuel. Il attribue aussi à la robotique une baisse de plus de 40 % du taux de blessures consignées sur six ans. Interrogé sur les besoins futurs de main-d’œuvre, il n’a pas donné de cible d’effectifs.",
+          "**Sequoia attribue d’abord l’échec des discussions Tesla–SpaceX à la difficulté de fixer le ratio d’échange.** Shaun Maguire souligne qu’il s’agit de son avis d’investisseur dans SpaceX, sans information interne sur la négociation. Il juge qu’un regroupement pourrait être avantageux à long terme, même si les comités des deux sociétés ont arrêté les pourparlers."
         ]
       }
     },
@@ -28,16 +28,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Mamdani Seeks Tax Hike on NY Rich, German Far Right Win, More",
-        "published_date": "2026-12-08",
-        "url": "https://omny.fm/shows/bloomberg-news-now/mamdani-seeks-tax-hike-on-ny-rich-german-far-right-win-more",
+        "title": "Nvidia Latest, House GOP Offers Stopgap to Avert Shutdown, More",
+        "published_date": "2026-12-09",
+        "url": "https://omny.fm/shows/bloomberg-news-now/nvidia-latest-house-gop-offers-stopgap-to-avert-shutdown-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a14e4028-1095-4d13-a993-b51a00cfcc6a/transcript?format=TextWithTimestamps&t=1796733487",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d1268ac3-5a73-4df6-8e93-b51b00d28746/transcript?format=TextWithTimestamps&t=1796820484",
         "summary": [
-          "**Mamdani veut lever plus de 8 G$ US par année en nouveaux impôts.** Le maire de New York propose de relever le taux municipal de deux points pour les revenus entre 1 M$ et 2,5 M$ US, et de trois points au-delà. En cas d’adoption, le taux maximal combiné de la Ville et de l’État atteindrait ==17,8 %==, selon Bloomberg. Le plan est distinct de celui de la gouverneure Kathy Hochul, qui vise à financer les services de garde.",
-          "**L’AfD gagne le vote pour diriger la Saxe-Anhalt.** Le candidat Ulrich Siegmund a obtenu la majorité absolue au deuxième tour après avoir échoué au premier, selon le bulletin. Bloomberg présente ce résultat comme la première prise de contrôle d’un gouvernement régional allemand par l’extrême droite depuis la Seconde Guerre mondiale.",
-          "**L’Iran annonce un jour férié pour économiser le carburant.** Le bulletin rapporte que les bureaux gouvernementaux fermeront et que les cours passeront en ligne. Bloomberg attribue la pression sur l’approvisionnement au blocus américain des ports iraniens.",
-          "**Le sénateur Jack Reed demande des comptes sur le contrôle des exportations de Nvidia.** Il estime que les témoignages soulèvent la question de ce que la société aurait dû savoir sur ses ventes de puces. Le bulletin distingue ses soupçons d’un constat d’infraction et annonce une comparution de Howard Lutnick devant la commission bancaire du Sénat."
+          "**Nvidia doit déposer son rapport trimestriel auprès de la SEC.** Le 10‑Q est attendu mercredi après un report lié à des faiblesses importantes dans les contrôles internes. Un nouveau retard pourrait compliquer l’émission d’actions ou de dette, selon Bloomberg. Dans le dossier des serveurs, Nvidia dit coopérer et Megaspeed conteste tout acte fautif. Les deux sociétés ne sont pas inculpées dans ce dossier.",
+          "**Les républicains proposent de financer l’État fédéral jusqu’au 19 mars.** Le texte de la Chambre maintiendrait les dépenses au niveau actuel, sans les restrictions sur les opérations en Iran réclamées par les démocrates. Le Sénat n’a pas donné son accord.",
+          "**Les contrats Nasdaq reculent de 1 % avant la décision de la Fed.** À 7 h 48 au Québec, les contrats S&P 500 cèdent 0,6 % et ceux du Dow 0,5 %. Le taux américain à dix ans est à ==4,97 %==. Le bulletin rapporte qu’une hausse du taux directeur est attendue, alors que Donald Trump réclame une baisse. Ce ne sont pas les cours de clôture ni une décision déjà annoncée."
         ]
       }
     },
@@ -94,15 +93,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
       "status": "new",
       "episode": {
-        "title": "Double défaite libérale à Montréal, baisse de 7 cents de la taxe sur l’essence et une nouvelle étude sur les maux de dos",
-        "published_date": "2026-12-08",
-        "url": "https://baladoquebec.ca/lessentiel-de-paul-arcand/double-defaite-liberale-a-montreal-baisse-de-7-cents-de-la-taxe-sur-lessence-et-une-nouvelle-etude-sur-les-maux-de-dos",
+        "title": "La police débarque chez Medusa, beaucoup de logements disponibles à Montréal et l’IA est une machine, pas un être humain",
+        "published_date": "2026-12-09",
+        "url": "https://www.985fm.ca/balados/328612/episode/820971/la-police-debarque-chez-medusa-beaucoup-de-logements-disponibles-a-montreal-et-l-ia-est-une-machine-pas-un-etre-humain",
         "source_kind": "notes",
-        "source_url": "https://www.omnycontent.com/d/playlist/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/f2ec612e-be7d-4267-a990-ac2400f084ff/104dc898-cc96-47af-943a-ac2400f085fa/podcast.rss",
+        "source_url": "https://www.985fm.ca/balados/328612/episode/820971/la-police-debarque-chez-medusa-beaucoup-de-logements-disponibles-a-montreal-et-l-ia-est-une-machine-pas-un-etre-humain",
         "summary": [
-          "**Le NPD remporte Rosemont–La Petite-Patrie et Laurier–Sainte-Marie.** Dans Laurier–Sainte-Marie, Nimâ Machouf a battu Guy Cormier, ancien PDG de Desjardins, qui se présentait pour les libéraux. Les libéraux prennent Saint-Hyacinthe–Bagot–Acton au Bloc québécois et remportent deux autres partielles en Ontario. Les conservateurs conservent leur siège en Saskatchewan, selon la fiche de Cogeco.",
-          "**La revue rapporte une baisse de la taxe sur l’essence.** La baisse évoquée est de ==7 ¢==. Cogeco indique que plusieurs experts cités s’opposent à la mesure, mais ses notes ne donnent pas leurs arguments ni les dates d’application.",
-          "**Une nouvelle étude sur les maux de dos est mentionnée.** Les notes ne précisent ni le résultat de l'étude ni la population étudiée. Elles signalent aussi un volet judiciaire sur un procès lié au crime organisé, sans en résumer les échanges."
+          "**Le SPVM perquisitionne la bijouterie Medusa.** L’enquête sur du blanchiment présumé est ouverte depuis près de trois ans. Des policiers ont aussi visé plusieurs unités dans un même immeuble et une résidence à Québec. Revenu Québec et l’Agence des services frontaliers du Canada mènent leurs propres enquêtes sur le commerce visé. Les soupçons ne constituent pas des conclusions judiciaires.",
+          "**Plus de logements sont disponibles à Montréal, sans retour aux loyers d’avant.** Selon la SCHL, le taux d’inoccupation des immeubles destinés à la location atteint ==5,0 %== dans le Grand Montréal, un sommet en près de 30 ans. Un deux chambres coûte en moyenne 1 391 $ par mois, en hausse de 3,4 %, contre 1 590 $ quand le locataire change. Les logements neufs, souvent plus chers, ont davantage d’unités vacantes.",
+          "**Une action collective porte sur des accès à des dossiers médicaux.** La revue aborde les consultations de dossiers par des employés en dehors des soins. La Cour supérieure a autorisé une action visant les accès non autorisés et sans motif valable découverts depuis le 3 novembre 2022. À ce stade, elle n’a pas tranché la responsabilité de Santé Québec.",
+          "**L’épisode distingue les réponses d’une IA de celles d’une personne.** Les notes du 98,5 ne précisent pas les exemples ni les arguments de ce passage; la transcription n’a pas été trouvée."
         ]
       }
     },
@@ -112,16 +112,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "Another Government Shutdown Looms",
-        "published_date": "2026-12-08",
-        "url": "https://www.wsj.com/podcasts/whats-news/another-government-shutdown-looms/078425bb-d8df-42ce-b9d8-ddc23dd87de5",
+        "title": "It’s Fed Day. Don’t Hold Your Breath",
+        "published_date": "2026-12-09",
+        "url": "https://www.wsj.com/podcasts/whats-news/its-fed-day-dont-hold-your-breath/05bc4e51-0c22-448e-bdf4-454057406677",
         "source_kind": "transcript",
-        "source_url": "https://www.wsj.com/podcasts/whats-news/another-government-shutdown-looms/078425bb-d8df-42ce-b9d8-ddc23dd87de5",
+        "source_url": "https://www.wsj.com/podcasts/whats-news/its-fed-day-dont-hold-your-breath/05bc4e51-0c22-448e-bdf4-454057406677",
         "summary": [
-          "**Le Pentagone prépare des coupes à l’aide à l’Ukraine si le financement fédéral expire.** Selon un projet de mémo obtenu par le WSJ, Pete Hegseth envisage de suspendre l’aide, y compris le partage de renseignements, et de retirer des troupes d’Europe si le Congrès ne vote pas un financement d’ici vendredi. Des aides parlementaires cités par le Journal jugent plus probable une prolongation limitée jusqu’en mars qu’un gros accord de fin d’année.",
-          "**GM et Ford cherchent à acheter des puces directement aux fabricants.** La pression vient de la mémoire DRAM, utilisée autant par les centres de données que par les systèmes d’infodivertissement et d’aide à la conduite. Des constructeurs revoient aussi la conception de leurs véhicules pour réduire le nombre de puces nécessaires. Le WSJ cite une estimation de ==300 $ US par véhicule neuf== en coûts supplémentaires l’an prochain.",
-          "**Les marchés s’attendent à une hausse de 0,25 point de la Fed mercredi.** Le Journal rapporte que les économistes anticipent une inflation annuelle de 3,7 % dans la publication de jeudi, alors que le dernier rapport sur l’emploi montrait des signes de faiblesse. Ce sont des prévisions, pas des chiffres publiés.",
-          "**Isar Aerospace ouvre une usine de lanceurs en Allemagne.** L’entreprise vise environ 40 lanceurs par an à pleine capacité, selon le Journal. Ses modèles sont conçus pour des charges plus petites que celles des lanceurs couramment employés par SpaceX. Le reportage explique que l’Europe cherche à réduire sa dépendance à des fournisseurs étrangers pour mettre ses satellites en orbite."
+          "**La Fed devrait relever son taux de 25 points de base.** Avant la décision de 14 h, les marchés monétaires intégraient près de 80 points de base de hausse d’ici juin, donc environ trois hausses d’un quart de point en incluant celle attendue mercredi. Kevin Warsh devait s’expliquer à 14 h 30. Les nouvelles projections des membres de la Fed n’étaient pas encore publiées au moment de l’épisode.",
+          "**La Cour suprême américaine examine les expulsions vers des pays tiers.** Les juges entendent des arguments sur le droit des personnes d’être informées de leur destination et de contester leur renvoi. L’administration veut limiter ce contrôle et présente ces expulsions comme une solution quand le retour dans le pays d’origine n’est pas possible. L’audience ne constitue pas une décision.",
+          "**Elizabeth Warren veut soumettre le développement de l’IA à des inspections.** Selon le projet de discours obtenu par le WSJ, la sénatrice propose aussi de limiter l’exportation de capacités sensibles et d’interdire aux systèmes de s’améliorer eux-mêmes en boucle. Il s’agit de propositions, pas de nouvelles règles.",
+          "**L’OCDE prévoit une baisse de 24 % des engagements étrangers dans les secteurs stratégiques.** Les annonces reculent de plus de 30 % pour les centres de données, alors qu’elles progressent d’environ 35 % pour les semi-conducteurs et de 20 % pour les batteries. Ces pourcentages portent sur les investissements annoncés, pas sur les sommes réellement dépensées."
         ]
       }
     },
@@ -131,15 +131,16 @@
       "show_url": "https://shows.acast.com/ftnewsbriefing",
       "status": "new",
       "episode": {
-        "title": "Chinese chip smugglers look to Europe",
-        "published_date": "2026-12-08",
-        "url": "https://shows.acast.com/ftnewsbriefing/episodes/chinese-chip-smugglers-look-to-europe",
+        "title": "Trump media group’s bitcoin bet unravels",
+        "published_date": "2026-12-09",
+        "url": "https://shows.acast.com/ftnewsbriefing/episodes/trump-media-groups-bitcoin-bet-unravels",
         "source_kind": "excerpts",
-        "source_url": "https://podscan.fm/podcasts/ft-news-briefing/episodes/chinese-chip-smugglers-look-to-europe-1",
+        "source_url": "https://www.ft.com/content/075a9ddc-3daf-4fa4-a7cf-67d72680edfb",
         "summary": [
-          "**Les contrôles américains sur les puces d’IA déplacent une partie du commerce illicite vers l’Europe, rapporte le FT.** Le journal établit un lien avec le resserrement de la surveillance des flux en Asie du Sud-Est et avec les efforts des entreprises chinoises pour sécuriser leur capacité de calcul. La description officielle confirme ce sujet; le détail de ce segment n’est pas couvert par l’extrait public.",
-          "**La prime aux actionnaires de Tesla a compliqué la fusion avec SpaceX.** Selon John Foley, de la rubrique Lex, SpaceX aurait vraisemblablement dû payer cette prime, sans garantie que les bénéfices de la fusion en couvrent le coût. Les comités n’ont pas trouvé de terrain d’entente sur la valorisation, et Tesla a davantage reculé en Bourse à l’annonce. Les deux sociétés collaborent déjà dans les puces et l’IA, sans être fusionnées.",
-          "**Wall Street étend ses horaires et l’OTAN alerte sur le chiffrement.** Dans les notes de l’émission, le FT signale le lancement des échanges nocturnes d’actions américaines et rapporte que Mark Rutte craint que des progrès en IA fragilisent le chiffrement de l’alliance. Les détails de ces deux segments n’étaient pas vérifiables dans l’extrait public."
+          "**Trump Media emprunte 450 millions $ US après la baisse du bitcoin.** D’après le FT, le groupe utilise cet emprunt pour rembourser des obligations qui avaient financé son pari de ==2,5 milliards $ US==. Le recul du bitcoin a entraîné des demandes de garanties supplémentaires. Trump Media conteste la présentation du FT et soutient que son bilan reste solide et qu’elle avait prévu ces appels de marge.",
+          "**L’AfD prend la tête de la Saxe-Anhalt.** Ulrich Siegmund a prêté serment mardi. Selon le FT, c’est la première fois depuis l’époque nazie que l’extrême droite dirige un État allemand. L’AfD était à trois sièges de la majorité; la correspondante du FT rapporte que cinq voix sont venues de l’extérieur du parti. Le programme touche entre autres l’audiovisuel public, l’éducation et l’immigration.",
+          "**Singapour : des entreprises américaines ont économisé au moins 11,6 milliards $ US d’impôt.** Le FT et l’organisme FACT ont analysé les déclarations des sociétés et attribuent environ 6 milliards $ US à Micron. Le taux d’imposition nominal est de 17 % à Singapour, contre 21 % aux États-Unis. L’embauche et la recherche locales peuvent donner droit à des incitatifs supplémentaires.",
+          "**Les autorités américaines disent que des acteurs étrangers ciblent les laboratoires d’IA.** Le FT ne rapporte pas d’intrusion réussie dans ce passage. Les autorités ont aussi nié avoir demandé à OpenAI ou à Anthropic de ralentir leurs recherches en cryptographie. Résumé fondé sur les passages accessibles et les articles du FT; le reste de l’épisode n’a pas été vérifié intégralement."
         ]
       }
     },
@@ -168,16 +169,17 @@
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
       "status": "new",
       "episode": {
-        "title": "Mamdani Seeks $8 Billion Tax Hike; Nvidia Lawyer Contradicts Huang",
-        "published_date": "2026-12-08",
-        "url": "https://omny.fm/shows/bloomberg-daybreak/mamdani-seeks-8-billion-tax-hike-nvidia-lawyer-contradicts-huang",
+        "title": "DOJ Sharpens Focus on Nvidia; House Aims to Avert Shutdown",
+        "published_date": "2026-12-09",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/doj-sharpens-focus-on-nvidia-house-aims-to-avert-shutdown",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/771f1531-31c0-4b2c-84c9-b51a00af412a/transcript?format=TextWithTimestamps&t=1796726418",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/111f748c-e039-4b09-bb50-b51b00b0fdc6/transcript?format=TextWithTimestamps&t=1796813541",
         "summary": [
-          "**Mamdani propose de faire passer le taux municipal maximal de 3,876 % à 6,876 %.** Le maire vise plus de 8 G$ US par année en recettes provenant des plus hauts revenus et des entreprises les plus rentables. Le plan touche aussi les sociétés financières, les fonds spéculatifs et les cabinets d’avocats. Le maire dit vouloir financer notamment la garde d’enfants, le logement et la gratuité des autobus. Une décision de la législature de l’État reste nécessaire.",
-          "**Tim Teter décrit un Huang très informé, mais dit lui-même avoir parfois été surpris par ce qu’il ignorait.** Le directeur juridique de Nvidia a aussi expliqué que d’autres dirigeants évitaient en général d’emporter leurs appareils personnels en Chine. Le contraste avec les réponses de Huang sur ses souvenirs et ses connaissances a ravivé les questions des élus, sans établir en soi une infraction.",
-          "**Nvidia gagne 2,7 % pendant la séance de nuit, selon Bloomberg.** Le bulletin fait état d’environ ==600 M$ US== échangés sur le titre au moment du relevé, lors de la deuxième séance prolongée. Nvidia avait déjà été l’action la plus négociée en valeur pendant la première séance de nuit. Ce chiffre décrit le portrait avant l’ouverture normale, pas la clôture.",
-          "**Le New York Times poursuit la division IA de SpaceX pour atteinte au droit d’auteur.** Le quotidien affirme que ses articles ont été utilisés sans permission pour développer et exploiter des produits d’IA générative. Daybreak indique que SpaceX n’avait pas répondu immédiatement à la demande de commentaires de Bloomberg."
+          "**Le dossier Nvidia porte sur 2,5 milliards $ US de serveurs et de technologies sensibles.** C’est le montant évoqué par les procureurs pour le détournement présumé vers la Chine, pas une amende ou une vente reconnue par Nvidia. Nvidia dit coopérer et n’est pas inculpée. L’épisode distingue l’enquête de la vérification des clients et des contrôles propres à Nvidia.",
+          "**Nvidia attend encore le dépôt détaillé du trimestre, pas de nouveaux résultats.** Bloomberg distingue le formulaire 10‑Q, retardé par l’examen des contrôles internes, des chiffres et de la conférence déjà publiés. Le retard ne correspond pas à l’annonce d’une baisse des prévisions.",
+          "**Citi prévoit une hausse de 25 points de base.** Veronica Clark juge la hausse très probable avant la décision de 14 h au Québec. Elle s’attend aussi à ce que la projection médiane des membres indique au moins une autre hausse en 2027. Selon elle, les demandes de baisse de Donald Trump devraient peu peser sur cette réunion. Ce sont les prévisions d’une économiste, pas un engagement de la Fed.",
+          "**New York : Mamdani propose plus de 8 milliards $ US par an en nouveaux impôts.** La hausse viserait certains contribuables et entreprises à hauts revenus afin de financer des services publics. Ce n’est pas adopté. À Washington, le projet républicain de financement temporaire va jusqu’au 19 mars et attend encore l’accord du Sénat.",
+          "**Mémoire informatique.** Le diffuseur annonce un segment sur les fabricants de mémoire; ce passage n’apparaît pas dans la transcription liée au flux et n’a pas été vérifié."
         ]
       }
     }
