@@ -1,0 +1,752 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "recorded_at": "2026-12-09T00:58:23-05:00",
+  "previous_sha256": "2a88676aede1b6bfc6fce9f7d8fc38efc91d56e4837825104e99dd02de67902f",
+  "prices": {
+    "CGL.C": {
+      "close": 44.70000076293945,
+      "adjusted_close": 44.70000076293945,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "CGL-C.TO",
+      "source_url": "https://finance.yahoo.com/quote/CGL-C.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "FBAL": {
+      "close": 15.42,
+      "adjusted_close": 15.42,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "FBAL.NE",
+      "source_url": "https://money.tmx.com/en/quote/FBAL%3ACC",
+      "price_source": "TMX Money",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "FCIV": {
+      "close": 53.31999969482422,
+      "adjusted_close": 53.31999969482422,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "FCIV.TO",
+      "source_url": "https://finance.yahoo.com/quote/FCIV.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "FCMO": {
+      "close": 21.85,
+      "adjusted_close": 21.85,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "FCMO.NE",
+      "source_url": "https://money.tmx.com/en/quote/FCMO%3ACC",
+      "price_source": "TMX Money",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "FCUL": {
+      "close": 60.3,
+      "adjusted_close": 60.3,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "FCUL.NE",
+      "source_url": "https://money.tmx.com/en/quote/FCUL%3ACC",
+      "price_source": "TMX Money",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "FCUQ": {
+      "close": 74.57,
+      "adjusted_close": 74.57,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "FCUQ.TO",
+      "source_url": "https://money.tmx.com/en/quote/FCUQ",
+      "price_source": "TMX Money",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "FCUV": {
+      "close": 26.270000457763672,
+      "adjusted_close": 26.270000457763672,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "FCUV.TO",
+      "source_url": "https://finance.yahoo.com/quote/FCUV.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "FEQT": {
+      "close": 18.69,
+      "adjusted_close": 18.69,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "FEQT.NE",
+      "source_url": "https://money.tmx.com/en/quote/FEQT%3ACC",
+      "price_source": "TMX Money",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "FGRO": {
+      "close": 18.83,
+      "adjusted_close": 18.83,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "FGRO.NE",
+      "source_url": "https://money.tmx.com/en/quote/FGRO%3ACC",
+      "price_source": "TMX Money",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "FINN": {
+      "close": 32.32,
+      "adjusted_close": 32.32,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "FINN.NE",
+      "source_url": "https://money.tmx.com/en/quote/FINN%3ACC",
+      "price_source": "TMX Money",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "HXQ": {
+      "close": 109.52999877929688,
+      "adjusted_close": 109.52999877929688,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "HXQ.TO",
+      "source_url": "https://finance.yahoo.com/quote/HXQ.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "RUD": {
+      "close": 30.43000030517578,
+      "adjusted_close": 30.43000030517578,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "RUD.TO",
+      "source_url": "https://finance.yahoo.com/quote/RUD.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "VBAL": {
+      "close": 38.880001068115234,
+      "adjusted_close": 38.880001068115234,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "VBAL.TO",
+      "source_url": "https://finance.yahoo.com/quote/VBAL.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "VCN": {
+      "close": 72.04000091552734,
+      "adjusted_close": 72.04000091552734,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "VCN.TO",
+      "source_url": "https://finance.yahoo.com/quote/VCN.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "VDY": {
+      "close": 75.66000366210938,
+      "adjusted_close": 75.66000366210938,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "VDY.TO",
+      "source_url": "https://finance.yahoo.com/quote/VDY.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "VEE": {
+      "close": 46.11,
+      "adjusted_close": 46.11,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "VEE.TO",
+      "source_url": "https://money.tmx.com/en/quote/VEE",
+      "price_source": "TMX Money",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "VEQT": {
+      "close": 60.08000183105469,
+      "adjusted_close": 60.08000183105469,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "VEQT.TO",
+      "source_url": "https://finance.yahoo.com/quote/VEQT.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "VFV": {
+      "close": 183.77000427246094,
+      "adjusted_close": 183.77000427246094,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "VFV.TO",
+      "source_url": "https://finance.yahoo.com/quote/VFV.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "VGRO": {
+      "close": 46.40999984741211,
+      "adjusted_close": 46.40999984741211,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "VGRO.TO",
+      "source_url": "https://finance.yahoo.com/quote/VGRO.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "VMO": {
+      "close": 84.41000366210938,
+      "adjusted_close": 84.41000366210938,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "VMO.TO",
+      "source_url": "https://finance.yahoo.com/quote/VMO.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "VVL": {
+      "close": 74.91999816894531,
+      "adjusted_close": 74.91999816894531,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "VVL.TO",
+      "source_url": "https://finance.yahoo.com/quote/VVL.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "XBM": {
+      "close": 27.260000228881836,
+      "adjusted_close": 27.260000228881836,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "XBM.TO",
+      "source_url": "https://finance.yahoo.com/quote/XBM.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "XCHP": {
+      "close": 97.2699966430664,
+      "adjusted_close": 97.2699966430664,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "XCHP.TO",
+      "source_url": "https://finance.yahoo.com/quote/XCHP.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "XEF": {
+      "close": 50.689998626708984,
+      "adjusted_close": 50.689998626708984,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "XEF.TO",
+      "source_url": "https://finance.yahoo.com/quote/XEF.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "XEG": {
+      "close": 27.91,
+      "adjusted_close": 27.91,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "XEG.TO",
+      "source_url": "https://money.tmx.com/en/quote/XEG",
+      "price_source": "TMX Money",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "XGD": {
+      "close": 52.470001220703125,
+      "adjusted_close": 52.470001220703125,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "XGD.TO",
+      "source_url": "https://finance.yahoo.com/quote/XGD.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "XIC": {
+      "close": 56.70000076293945,
+      "adjusted_close": 56.70000076293945,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "XIC.TO",
+      "source_url": "https://finance.yahoo.com/quote/XIC.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "XIT": {
+      "close": 76.56999969482422,
+      "adjusted_close": 76.56999969482422,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "XIT.TO",
+      "source_url": "https://finance.yahoo.com/quote/XIT.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "XMI": {
+      "close": 52.15999984741211,
+      "adjusted_close": 52.15999984741211,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "XMI.TO",
+      "source_url": "https://finance.yahoo.com/quote/XMI.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "XMTM": {
+      "close": 45.66999816894531,
+      "adjusted_close": 45.66999816894531,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "XMTM.TO",
+      "source_url": "https://finance.yahoo.com/quote/XMTM.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "XMV": {
+      "close": 63.0,
+      "adjusted_close": 63.0,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "XMV.TO",
+      "source_url": "https://finance.yahoo.com/quote/XMV.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "XSU": {
+      "close": 50.40999984741211,
+      "adjusted_close": 50.40999984741211,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "XSU.TO",
+      "source_url": "https://finance.yahoo.com/quote/XSU.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "ZEB": {
+      "close": 71.38999938964844,
+      "adjusted_close": 71.38999938964844,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "ZEB.TO",
+      "source_url": "https://finance.yahoo.com/quote/ZEB.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "ZEM": {
+      "close": 29.989999771118164,
+      "adjusted_close": 29.989999771118164,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "ZEM.TO",
+      "source_url": "https://finance.yahoo.com/quote/ZEM.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "ZEO": {
+      "close": 110.76000213623047,
+      "adjusted_close": 110.76000213623047,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "ZEO.TO",
+      "source_url": "https://finance.yahoo.com/quote/ZEO.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "ZLB": {
+      "close": 64.0999984741211,
+      "adjusted_close": 64.0999984741211,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "ZLB.TO",
+      "source_url": "https://finance.yahoo.com/quote/ZLB.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "ZLU": {
+      "close": 69.55000305175781,
+      "adjusted_close": 69.55000305175781,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "ZLU.TO",
+      "source_url": "https://finance.yahoo.com/quote/ZLU.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "ZNQ": {
+      "close": 122.9800033569336,
+      "adjusted_close": 122.9800033569336,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "ZNQ.TO",
+      "source_url": "https://finance.yahoo.com/quote/ZNQ.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    },
+    "ZUQ": {
+      "close": 112.72000122070312,
+      "adjusted_close": 112.72000122070312,
+      "distribution": 0.0,
+      "split": 1.0,
+      "symbol": "ZUQ.TO",
+      "source_url": "https://finance.yahoo.com/quote/ZUQ.TO/history/",
+      "price_source": "Yahoo Finance",
+      "corporate_actions_source": "Yahoo Finance"
+    }
+  },
+  "accounts": {
+    "savy-1": {
+      "value": 9737.196206009898,
+      "units": {
+        "FCMO": 21.56101718349179,
+        "FCUQ": 25.903380391141045,
+        "FEQT": 208.6593627585057,
+        "FINN": 30.18412217808268,
+        "VDY": 32.50169795144511
+      }
+    },
+    "savy-2": {
+      "value": 10025.736360720648,
+      "units": {
+        "FCIV": 18.79699221163596,
+        "FCUL": 34.42340882144498,
+        "FEQT": 130.41210172406605,
+        "FINN": 45.276183267124026,
+        "VDY": 13.000679180578045,
+        "VEE": 10.162601468425821,
+        "ZLB": 24.879747507412688
+      }
+    },
+    "savy-3": {
+      "value": 10070.611020480477,
+      "units": {
+        "FCIV": 31.954886759781136,
+        "FCUL": 60.240965437528715,
+        "FEQT": 78.24726103443963,
+        "VDY": 7.800407508346827,
+        "VEE": 30.487804405277462,
+        "ZLB": 19.90379800593015
+      }
+    },
+    "savy-4": {
+      "value": 9995.018579690985,
+      "units": {
+        "CGL.C": 10.264832876159621,
+        "FCIV": 18.79699221163596,
+        "FCUL": 25.817556616083735,
+        "FEQT": 130.41210172406605,
+        "FINN": 30.18412217808268,
+        "VDY": 13.000679180578045,
+        "VEE": 10.162601468425821,
+        "XMI": 9.91473323367566,
+        "ZLB": 24.879747507412688
+      }
+    },
+    "savy-5": {
+      "value": 9871.789518935293,
+      "units": {
+        "CGL.C": 10.264832876159621,
+        "FCIV": 18.79699221163596,
+        "FCUL": 17.21170441072249,
+        "FEQT": 130.41210172406605,
+        "FINN": 30.18412217808268,
+        "VDY": 13.000679180578045,
+        "VEE": 10.162601468425821,
+        "ZLB": 24.879747507412688,
+        "ZNQ": 7.422802783097992
+      }
+    },
+    "savy-6": {
+      "value": 9811.498525156023,
+      "units": {
+        "CGL.C": 10.264832876159621,
+        "FCIV": 19.924811744334118,
+        "RUD": 33.149921899442724,
+        "VDY": 6.890359965706364,
+        "XMI": 21.0192344553924,
+        "ZEO": 9.206183825073898,
+        "ZLB": 34.99751149376051,
+        "ZNQ": 19.521971319547717
+      }
+    },
+    "savy-7": {
+      "value": 9803.40843330248,
+      "units": {
+        "CGL.C": 10.264832876159621,
+        "FCIV": 23.87218010877767,
+        "FINN": 57.349832138357094,
+        "RUD": 59.98557296089636,
+        "VDY": 21.971147815176895,
+        "XMI": 23.00218110212753,
+        "ZEB": 11.46963667604833,
+        "ZEO": 6.426958519391213
+      }
+    },
+    "savy-8": {
+      "value": 9645.701650322051,
+      "units": {
+        "FEQT": 208.6593627585057,
+        "FINN": 30.18412217808268,
+        "VCN": 34.23719686294161,
+        "VEE": 10.162601468425821,
+        "VMO": 15.858232457189468,
+        "XEF": 9.798158180690619
+      }
+    },
+    "savy-9": {
+      "value": 9551.813190992043,
+      "units": {
+        "FEQT": 182.57694241369248,
+        "FINN": 45.276183267124026,
+        "VCN": 20.542318117764964,
+        "VEE": 10.162601468425821,
+        "VMO": 26.43038742864911,
+        "XEF": 9.798158180690619
+      }
+    },
+    "savy-10": {
+      "value": 9751.103830093361,
+      "units": {
+        "CGL.C": 10.264832876159621,
+        "FBAL": 448.43050313622007,
+        "VDY": 13.000679180578045,
+        "ZEO": 4.342539540129198,
+        "ZNQ": 7.422802783097992
+      }
+    },
+    "savy-11": {
+      "value": 9801.911401336327,
+      "units": {
+        "CGL.C": 10.264832876159621,
+        "FGRO": 306.1753949062806,
+        "FINN": 33.20253439589095,
+        "VDY": 20.801086688924872,
+        "XMI": 17.846519820616187
+      }
+    },
+    "FEQT": {
+      "value": 9749.608724891179,
+      "units": {
+        "FEQT": 521.6484068962642
+      }
+    },
+    "VEQT": {
+      "value": 9709.114543311147,
+      "units": {
+        "VEQT": 161.60309999013037
+      }
+    },
+    "VGRO": {
+      "value": 9789.074034334852,
+      "units": {
+        "VGRO": 210.92596566514973
+      }
+    },
+    "VBAL": {
+      "value": 9885.583335370166,
+      "units": {
+        "VBAL": 254.25882365721304
+      }
+    },
+    "proposal-2026-10": {
+      "value": 10037.211423147655,
+      "units": {
+        "FCUL": 33.39070655680163,
+        "FCUQ": 8.548115529076545,
+        "VDY": 12.740665596966485,
+        "VEE": 17.2764224963239,
+        "XMI": 50.96172882109289,
+        "ZEO": 4.342539540129198,
+        "ZLB": 22.55763774005417,
+        "ZNQ": 8.46199517273171
+      }
+    },
+    "robust-2026-10-1": {
+      "value": 9761.080627157928,
+      "units": {
+        "CGL.C": 10.33057818671051,
+        "FCIV": 51.19950197342381,
+        "FCMO": 95.00874967356017,
+        "FINN": 44.0609379471052,
+        "VEE": 10.663155485499606,
+        "XMV": 33.31064026754519,
+        "ZEO": 4.325633842382077
+      }
+    },
+    "robust-2026-10-2": {
+      "value": 9722.0136711843,
+      "units": {
+        "CGL.C": 10.33057818671051,
+        "FCIV": 35.83965138139666,
+        "FCMO": 66.50612477149213,
+        "FCUQ": 3.099173553719009,
+        "FINN": 30.842656562973644,
+        "VCN": 11.369789269464796,
+        "VEE": 11.12795799691656,
+        "VFV": 5.432533146893161,
+        "XEF": 10.520163271712562,
+        "XMV": 23.317448187281627,
+        "ZEO": 3.0279436896674534
+      }
+    },
+    "robust-2026-10-3": {
+      "value": 9695.969033868549,
+      "units": {
+        "CGL.C": 10.33057818671051,
+        "FCIV": 25.599750986711904,
+        "FCMO": 47.50437483678009,
+        "FCUQ": 5.1652892561983474,
+        "FINN": 22.0304689735526,
+        "VCN": 18.949648782441326,
+        "VEE": 11.437826337861196,
+        "VFV": 9.054221911488602,
+        "XEF": 17.533605452854268,
+        "XMV": 16.655320133772594,
+        "ZEO": 2.1628169211910384
+      }
+    },
+    "recommended-2026-10-sp500-surperformance": {
+      "value": 9716.724375296053,
+      "units": {
+        "VCN": 6.869075336051294,
+        "VDY": 24.140846592305287,
+        "VEE": 13.795986578070641,
+        "XEF": 23.790642995072883,
+        "ZNQ": 26.68903474370668,
+        "ZUQ": 20.147989987448263
+      }
+    },
+    "recommended-2026-10-sp500-sharpe-or": {
+      "value": 9747.118778648814,
+      "units": {
+        "CGL.C": 10.6997647099928,
+        "VDY": 11.556788262273807,
+        "VEE": 13.16889627906743,
+        "XEF": 22.60111084531924,
+        "ZEO": 4.323389480354788,
+        "ZLB": 14.36734693877551,
+        "ZNQ": 26.68903474370668,
+        "ZUQ": 17.384327644037217
+      }
+    },
+    "recommended-2026-10-sp500-noyau-veqt": {
+      "value": 9684.540979677933,
+      "units": {
+        "VDY": 16.43632108412275,
+        "VEE": 10.660535083054585,
+        "VEQT": 32.738582337608264,
+        "VVL": 3.3602149848483713,
+        "XEF": 16.25693937996647,
+        "ZEO": 4.323389480354788,
+        "ZNQ": 26.68903474370668,
+        "ZUQ": 10.16314539189868
+      }
+    },
+    "VFV": {
+      "value": 9704.283097157966,
+      "units": {
+        "VFV": 52.806676125284355
+      }
+    },
+    "prospective-2026-10-perspectives": {
+      "value": 9599.768579935402,
+      "units": {
+        "FINN": 45.509710001983734,
+        "VCN": 16.1312368473778,
+        "VEE": 11.342154864047428,
+        "VMO": 15.959308020537378,
+        "XEF": 17.75147902281452,
+        "XIT": 12.099213327744291,
+        "XSU": 56.04947634176295,
+        "ZNQ": 3.6182721751054694
+      }
+    },
+    "prospective-2026-10-hybride": {
+      "value": 9649.917755707886,
+      "units": {
+        "HXQ": 16.524787222858997,
+        "VFV": 7.794637190657473,
+        "XEF": 14.095535908189172,
+        "XIC": 29.25900362033009,
+        "XIT": 6.614551893048644,
+        "ZEB": 13.200983293586845,
+        "ZLB": 5.05050496261777,
+        "ZLU": 3.829950121117731,
+        "ZUQ": 17.699115044247787
+      }
+    },
+    "prospective-2026-10-multifactoriel": {
+      "value": 9670.596814266104,
+      "units": {
+        "FCIV": 3.9410716074197203,
+        "FCMO": 19.573727902569413,
+        "FINN": 44.88330587025098,
+        "HXQ": 8.345852132757068,
+        "VDY": 14.020839071955587,
+        "VVL": 10.06711409395973,
+        "XEF": 6.068911293803671,
+        "XIT": 8.659049750900044,
+        "ZEB": 13.200983293586845,
+        "ZEO": 3.757427392752475,
+        "ZUQ": 22.38938053097345
+      }
+    },
+    "proposal-2026-11": {
+      "value": 9871.004446413453,
+      "units": {
+        "FCMO": 52.88673424416042,
+        "FEQT": 80.65366367949395,
+        "FINN": 34.225264467952705,
+        "VDY": 35.68487213409818,
+        "VEE": 12.80136577071333,
+        "XMI": 39.09304155522136,
+        "ZUQ": 6.853887503969363
+      }
+    },
+    "prospective-2026-11-valeur-fcuv": {
+      "value": 9846.797106726592,
+      "units": {
+        "FCUV": 55.18518518518518,
+        "FINN": 62.421972534332085,
+        "VDY": 17.35841143104233,
+        "XBM": 26.57807275286611,
+        "XCHP": 4.975124378109452,
+        "XEG": 18.142235474927396,
+        "XGD": 3.5906642237080897,
+        "XMTM": 19.09090909090909,
+        "ZEB": 5.959475397552471,
+        "ZEM": 62.21198328539744
+      }
+    },
+    "prospective-2026-11-momentum-fcmo": {
+      "value": 9876.07257476497,
+      "units": {
+        "FCMO": 68.7757909215956,
+        "FINN": 62.421972534332085,
+        "VDY": 21.2738425809015,
+        "XBM": 26.57807275286611,
+        "XCHP": 4.975124378109452,
+        "XEG": 18.142235474927396,
+        "XGD": 2.333931745410258,
+        "XMTM": 12.727272727272727,
+        "ZEB": 6.886504903838411,
+        "ZEM": 61.224491487216525
+      }
+    },
+    "proposal-2026-12": {
+      "value": 9971.05016866366,
+      "units": {
+        "FCIV": 11.372110494798386,
+        "FINN": 39.2156862745098,
+        "RUD": 44.122384336963215,
+        "VDY": 35.78975113987505,
+        "VEE": 12.959422137242404,
+        "XMI": 39.116964056450435,
+        "ZEB": 2.8192838048630238,
+        "ZUQ": 10.713031519355637
+      }
+    }
+  },
+  "sha256": "7b8c5a89a9d40f0be89bdf0679584e8d3d2d32e51654a7f365fd1c6fd71da34f"
+}
