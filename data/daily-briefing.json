@@ -3,80 +3,80 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-08",
-  "generated_at": "2026-12-08T10:11:17.149Z",
-  "editorial_note": "Édition du matin préparée avant l’ouverture régulière. Les contrats à terme ne sont pas des clôtures. Les décisions canadienne et américaine de mercredi et l’IPC américain de jeudi restent à venir.",
+  "edition_date": "2026-12-09",
+  "generated_at": "2026-12-09T13:25:31.197Z",
+  "editorial_note": "Édition du matin, préparée à 8 h 25 (Québec), avant les décisions monétaires. Les scénarios de taux sont des attentes de marché, pas les décisions.",
   "stories": [
     {
-      "topic": "Actions américaines",
-      "title": "La tech tente de rebondir après le recul de Wall Street",
-      "summary": "Les contrats à terme sur le Nasdaq et le S&P 500 remontaient tôt mardi, avant l’ouverture régulière. Lundi, le Nasdaq Composite a perdu 1,5 % et le S&P 500 environ 1 %. Le rebond ne règle pas le problème propre à Nvidia : le groupe a déposé vendredi un avis de retard pour son rapport trimestriel et a indiqué que ses conclusions antérieures sur l’efficacité de certains contrôles ne devaient plus être utilisées. Il faut distinguer cette question de la demande de puces.",
-      "impact": "Ma lecture : une reprise avant l’ouverture n’efface ni le risque d’exécution chez Nvidia ni la sensibilité des valeurs d’IA aux taux. Le dépôt du rapport et la portée de la remise en ordre des contrôles comptent davantage qu’une première cotation positive. Le mouvement deviendrait plus convaincant si les gains s’élargissaient au-delà de quelques grandes capitalisations.",
-      "source_label": "Wall Street Journal",
-      "source_url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546",
-      "published_date": "2026-12-08"
-    },
-    {
-      "topic": "Inflation américaine",
-      "title": "Les ménages américains abaissent leurs attentes d’inflation à court terme",
-      "summary": "L’enquête de novembre de la Fed de New York, publiée lundi, ramène l’inflation médiane attendue à un an de 3,9 % à 3,5 %, et celle à trois ans de 3,3 % à 3,2 %. À cinq ans, elle reste à 3,0 %. Les ménages se montrent aussi plus pessimistes sur l’accès au crédit. Ce sont des attentes déclarées, et non des données de prix ou de dépenses déjà réalisées.",
-      "impact": "Ma lecture : la baisse à un an donne un signal favorable aux obligations, mais elle ne règle pas la question de la persistance des prix puisque l’horizon éloigné n’a pas bougé. Mercredi, la trajectoire des taux publiée par la Fed peut avoir plus d’effet sur le dollar et les multiples que la seule décision. L’inflation officielle américaine de jeudi permettra de vérifier si le signal se reflète dans les prix.",
-      "source_label": "Réserve fédérale de New York",
-      "source_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
-      "published_date": "2026-12-07"
-    },
-    {
       "topic": "Banques centrales",
-      "title": "L’Australie maintient son taux à 4,85 % sans déclarer victoire sur l’inflation",
-      "summary": "La banque centrale australienne a laissé son taux directeur inchangé mardi à 4,85 %. Elle décrit une inflation encore généralisée, alimentée par les coûts des matières premières, les contraintes de capacité, la hausse de certains prix technologiques et les coûts du travail. Elle prévoit un retour vers le haut de sa cible de 2 % à 3 % seulement vers la fin de 2027.",
-      "impact": "Ma lecture : une pause ne signifie pas que des baisses sont proches. Si les coûts continuent de se transmettre aux prix, le financement peut rester cher même lorsque les banques centrales cessent de monter leurs taux. Le contraste à surveiller mercredi est entre les messages de la Banque du Canada, à 9 h 45 HE, et de la Fed, à 14 h HE : si la Fed est plus restrictive que prévu et que le Canada ne suit pas, le dollar américain pourrait se raffermir contre le dollar canadien.",
-      "source_label": "Reserve Bank of Australia",
-      "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+      "title": "La Fed et la Banque du Canada décident le même jour",
+      "summary": "Les investisseurs s’attendent à une hausse d’un quart de point dans les deux pays. Au Canada, ce serait de 2,50 % à 2,75 % si le scénario dominant se confirme à 9 h 45. Aux États-Unis, la fourchette passerait à 4,00–4,25 % dans ce même scénario. La décision de la Fed arrive à 14 h, avec ses nouvelles projections; Kevin Warsh s’expliquera à 14 h 30. Les contrats sur le TSX reculaient de 0,08 % à 5 h 42 selon Reuters, avant l’ouverture. Les deux décisions étaient toujours à venir à la rédaction.",
+      "impact": "Ma lecture : c’est le nombre de hausses que les banques centrales laissent entrevoir qui peut surprendre, plus que le quart de point déjà largement attendu. Si la Fed indique une trajectoire plus haute que ce qu’intègrent les marchés, les rendements à court terme et le dollar américain pourraient monter, ce qui comprimerait les multiples des sociétés dont les profits sont attendus loin dans le temps. Si Ottawa se montre plus ferme que la Fed, le dollar canadien pourrait au contraire se raffermir. Un ton moins ferme des deux côtés ferait le chemin inverse sur les obligations, sauf si les banques signalent une nette détérioration de la demande.",
+      "source_label": "Reuters · marchés canadiens",
+      "source_url": "https://www.reuters.com/markets/europe/tsx-futures-little-changed-ahead-fed-boc-rate-calls-2026-12-09/",
+      "published_date": "2026-12-09"
+    },
+    {
+      "topic": "Semi-conducteurs",
+      "title": "Nvidia doit répondre sur ses contrôles et le dossier Megaspeed",
+      "summary": "Le ministère américain de la Justice a dévoilé mardi une mise en accusation élargie visant trois personnes pour le détournement présumé vers la Chine de serveurs équipés de puces Nvidia. Les procureurs évaluent à environ 2,5 milliards $ US la valeur des serveurs visés. Ce n’est pas une amende, et Nvidia n’est pas inculpée dans ce dossier. Séparément, Nvidia a indiqué à la SEC que des faiblesses importantes de contrôle ont retardé le dépôt du rapport trimestriel 10-Q. L’entreprise dit que ces faiblesses n’ont pas faussé ses états consolidés déjà publiés. Le dépôt détaillé est attendu mercredi; c’est distinct des résultats déjà communiqués.",
+      "impact": "Ma lecture : deux risques différents peuvent se refléter dans le prix de Nvidia. Un rapport complet aiderait à circonscrire le risque comptable. Des exigences plus fortes sur l’identité des utilisateurs finaux pourraient, elles, allonger les délais ou limiter certaines ventes, même si la demande mondiale pour les puces demeure élevée. Le montant de l’acte d’accusation ne mesure pas une perte de revenus pour le fabricant.",
+      "source_label": "Département américain de la Justice · mise en accusation",
+      "source_url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
       "published_date": "2026-12-08"
+    },
+    {
+      "topic": "Budget américain",
+      "title": "Washington prépare deux projets pour éviter une fermeture",
+      "summary": "La Chambre prévoit voter mercredi pour prolonger une grande partie du financement fédéral jusqu’au 19 mars 2027. Le Sénat travaille sur son propre texte, qui vise la même date mais ajoute notamment 12,5 milliards $ US pour l’administration de l’aviation civile. Certaines dépenses feraient l’objet d’une autorisation annuelle. Sans texte commun adopté et signé d’ici l’expiration de vendredi à minuit, des services fédéraux pourraient suspendre leurs activités. À l’heure de rédaction, l’accord n’était pas fait.",
+      "impact": "Ma lecture : la difficulté ne tient pas à la date proposée au printemps, mais à la capacité des deux chambres d’adopter le même texte à temps. Une fermeture brève affecterait d’abord certains services et paiements; si elle dure, elle peut aussi retarder la publication d’indicateurs. Ce serait une complication pour l’interprétation des prochaines décisions de la Fed, pas un défaut de paiement de la dette américaine.",
+      "source_label": "Reuters · financement fédéral",
+      "source_url": "https://www.reuters.com/legal/transactional/us-house-tees-up-vote-avert-shutdown-senate-pursues-different-approach-2026-12-09/",
+      "published_date": "2026-12-09"
     }
   ],
   "fred_watch": [
     {
       "series_id": "DGS10",
-      "title": "États-Unis : le dix ans reste à 5,01 %",
-      "observation_date": "2026-12-07",
-      "explanation": "Le 7 décembre, le Treasury à dix ans affichait 5,01 %, comme le 4 décembre. Malgré la baisse des actions, ce taux de référence n’a pas reculé : les bénéfices éloignés dans le temps restent actualisés à un taux élevé.",
+      "title": "Trésor américain à dix ans",
+      "explanation": "Le 8 décembre, le dix ans était à 5,01 %, inchangé par rapport au 7. C’est un repère pour les emprunts de longue durée; il ne suit pas automatiquement le taux directeur.",
+      "observation_date": "2026-12-08",
       "source_url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
-      "series_id": "DFII10",
-      "title": "Le taux réel à dix ans bouge à peine",
-      "observation_date": "2026-12-07",
-      "explanation": "Le 7 décembre, le rendement réel à dix ans ressortait à 2,89 %, contre 2,90 % le 4. Ce taux, déjà corrigé de l’inflation, donne un repère pour évaluer la pression sur les valorisations, distinct du rendement nominal.",
-      "source_url": "https://fred.stlouisfed.org/series/DFII10"
+      "series_id": "T10Y2Y",
+      "title": "Écart dix ans moins deux ans",
+      "explanation": "Le 8 décembre, l’écart s’est resserré à 0,18 point contre 0,22 la veille. Avec le dix ans inchangé, le mouvement provient du deux ans. C’est cohérent avec une pression plus forte sur les échéances proches; le chiffre seul ne dit pas pourquoi.",
+      "observation_date": "2026-12-08",
+      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y"
     },
     {
-      "series_id": "BAMLH0A0HYM2",
-      "title": "Crédit à haut rendement : écart plus large vendredi",
-      "observation_date": "2026-12-04",
-      "explanation": "Le 4 décembre, l’écart des obligations américaines à haut rendement atteignait 3,55 points de pourcentage, contre 3,48 la veille. Cette hausse de sept points de base indique une prime de crédit légèrement plus élevée; elle ne décrit pas encore la séance du 7 décembre.",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+      "series_id": "DFII10",
+      "title": "Rendement réel américain à dix ans",
+      "explanation": "Le 8 décembre, le dix ans indexé à l’inflation rapportait 2,88 % en termes réels, contre 2,89 % le 7. À taux nominal stable, la baisse d’un point de base du taux réel est faible; elle ne suffit pas à conclure à un changement de régime.",
+      "observation_date": "2026-12-08",
+      "source_url": "https://fred.stlouisfed.org/series/DFII10"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-08",
-    "source_generated_at": "2026-12-08T10:11:17.149Z",
-    "intro": "Bonjour. Voici le briefing du mardi huit décembre, préparé avant l’ouverture régulière. On regarde le rebond des contrats américains, le dernier sondage sur l’inflation et ce que la décision australienne nous apprend avant la journée des banques centrales de mercredi.",
+    "edition_date": "2026-12-09",
+    "source_generated_at": "2026-12-09T13:25:31.197Z",
+    "intro": "Bonjour. Voici les nouvelles qui comptent, le mercredi neuf décembre. Ce briefing est préparé à 8 h 25, heure du Québec, avant les décisions de la Banque du Canada et de la Réserve fédérale. Les taux, Nvidia et le financement du gouvernement américain sont au programme.",
     "stories": [
       {
-        "title": "La tech tente de rebondir après le recul de Wall Street",
-        "text": "D’abord, un mot sur ce qu’on voit sur les écrans ce matin. Les contrats à terme remontent après une séance difficile lundi. Le Nasdaq Composite a perdu un et demi pour cent et le S et P cinq cents environ un pour cent. Les contrats, ce n’est pas la séance régulière, et une reprise avant l’ouverture ne dit pas où on va finir. Chez Nvidia, il y a aussi une distinction à faire. La société a annoncé un retard dans le dépôt de son rapport trimestriel et a retiré sa conclusion précédente sur l’efficacité de certains contrôles. Ça ne nous donne pas une nouvelle mesure de la demande de puces. Mais ça enlève de la visibilité sur l’entreprise elle-même. Ma lecture : je donnerais plus de poids au rapport final et à une reprise qui gagne d’autres secteurs qu’à la première hausse des contrats."
+        "title": "La Fed et la Banque du Canada décident le même jour",
+        "text": "On commence au Canada, où la banque centrale annoncera son taux à neuf heures quarante-cinq. Le scénario le plus attendu est une hausse d’un quart de point, à deux virgule soixante-quinze pour cent. Ensuite, à deux heures cet après-midi, c’est au tour de la Réserve fédérale américaine. Là aussi, un quart de point est largement attendu. La fourchette irait alors de quatre à quatre virgule vingt-cinq pour cent. Mais retenez la différence entre ce que la banque annonce aujourd’hui et la suite qu’elle laisse entrevoir. Ma lecture : s’il y a surtout une surprise sur le nombre de hausses à venir, ça peut bouger davantage le rendement des obligations et le dollar que la décision elle-même. Un message américain plus ferme pèserait particulièrement sur les entreprises technologiques valorisées en fonction de profits lointains. Au Canada, une banque centrale plus ferme que sa voisine pourrait soutenir notre dollar, ce qui amortirait en dollars canadiens une partie d’une hausse des titres américains non couverts."
       },
       {
-        "title": "Les ménages américains abaissent leurs attentes d’inflation à court terme",
-        "text": "Du côté des prix, l’enquête de la Réserve fédérale de New York donne un signal plus nuancé qu’il en a l’air. Les ménages prévoyaient trois virgule cinq pour cent d’inflation dans un an, contre trois virgule neuf auparavant. À cinq ans, ils disent toujours trois pour cent. Et l’accès au crédit leur paraît plus difficile. Ce n’est ni une baisse observée des prix ni une preuve que les dépenses ont chuté. Ça veut simplement dire que les anticipations à court terme se détendent, sans que la tendance de long terme soit encore réglée. Ma lecture : le vrai test pour les obligations américaines sera le message de mercredi sur le chemin des taux, puis les chiffres officiels de jeudi."
+        "title": "Nvidia doit répondre sur ses contrôles et le dossier Megaspeed",
+        "text": "Sur les puces, il faut séparer deux dossiers. Les procureurs américains accusent trois personnes d’avoir participé au détournement de serveurs équipés de puces Nvidia vers la Chine. Deux milliards et demi de dollars américains, c’est la valeur approximative des serveurs visés. Ce n’est pas une sanction envers Nvidia, qui n’est pas inculpée dans ce dossier. L’autre affaire porte sur les contrôles internes de l’entreprise. Nvidia a expliqué au régulateur boursier américain que ces faiblesses avaient retardé le rapport détaillé du dernier trimestre. Elle dit qu’elles n’ont pas entraîné d’erreur dans les états financiers déjà publiés. Ma lecture : l’arrivée du rapport pourrait réduire l’incertitude comptable, mais elle ne règle pas la question de la vérification des clients. Pour les fabricants de puces, des contrôles plus stricts peuvent retarder des ventes même si les centres de données continuent de commander."
       },
       {
-        "title": "L’Australie maintient son taux à 4,85 % sans déclarer victoire sur l’inflation",
-        "text": "En Australie, la banque centrale garde son taux à quatre virgule quatre-vingt-cinq pour cent. Pourtant, elle voit encore des pressions dans les coûts de production, les salaires et certains biens technologiques. Son scénario n’est pas un retour rapide de l’inflation dans sa cible. Ça illustre une chose : une pause n’annonce pas forcément une baisse. Demain, la Banque du Canada communique sa décision à neuf heures quarante-cinq, et la Réserve fédérale américaine à quatorze heures, heure du Québec. Si le message américain est plus restrictif que ce que les marchés attendent et que le ton canadien ne suit pas, le dollar américain pourrait reprendre du terrain contre le dollar canadien."
+        "title": "Washington prépare deux projets pour éviter une fermeture",
+        "text": "À Washington, les deux chambres veulent financer l’essentiel de l’État jusqu’au dix-neuf mars, mais pas avec le même projet de loi. Le Sénat veut notamment ajouter du financement pour l’aviation civile. La Chambre doit voter mercredi et les négociations restent ouvertes. L’échéance actuelle est vendredi à minuit. Ma lecture : une fermeture serait d’abord un problème de fonctionnement pour les organismes concernés. Si elle se prolongeait, elle pourrait également compliquer le calendrier de publication des données économiques. Ce n’est pas la même chose qu’un défaut sur la dette américaine."
       }
     ],
-    "watch": "Trois repères sur les graphiques. Lundi, le dix ans américain est resté à cinq virgule zéro un pour cent, même pendant le recul des actions. Le dix ans réel, une mesure qui tient compte de l’inflation, a à peine bougé à deux virgule quatre-vingt-neuf. Et vendredi, le dernier écart disponible sur les obligations américaines à haut rendement s’est élargi de sept points de base. Ce troisième chiffre n’inclut pas encore la séance de lundi.",
-    "outro": "Voilà pour ce matin. Tu trouveras les dates exactes et les liens vers les sources dans le briefing écrit de SAVY."
+    "watch": "Trois repères dans les graphiques. Le huit décembre, le rendement américain à dix ans est resté à cinq virgule zéro un pour cent. L’écart entre le dix ans et le deux ans a rétréci de quatre points de base, signe que le mouvement de la veille se situe du côté des échéances plus courtes. Le taux réel à dix ans, lui, était de deux virgule quatre-vingt-huit pour cent. Sa variation d’un seul point de base ne suffit pas à établir une nouvelle tendance.",
+    "outro": "Les sources et les graphiques sont dans l’édition écrite de SAVY. Bonne journée."
   }
 }

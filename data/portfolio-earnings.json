@@ -2524,12 +2524,41 @@
             "currency": null,
             "source_url": "https://finance.yahoo.com/calendar/earnings/?symbol=GRGD.TO&size=100"
           },
-          "messages": [],
+          "messages": [
+            {
+              "text": "Perspectives : Groupe Dynamite relève la croissance annuelle attendue des ventes à 28–29 %, contre 25–27 %, et la marge de BAIIA ajusté à 40,25–40,75 %, contre 39,50–40,50 %. La fourchette des ventes comparables se resserre à 12–13 %, contre 12–14 %; les ouvertures prévues restent à 24–26.",
+              "language": "fr",
+              "source_url": "https://www.newswire.ca/fr/news-releases/groupe-dynamite-annonce-de-solides-resultats-au-troisieme-trimestre-de-l-exercice-2026-tandis-que-l-elevation-de-ses-marques-et-de-son-modele-immobilier-continue-de-stimuler-la-croissance-861002851.html",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Productivité : 7 nouvelles boutiques Garage ce trimestre, dont 5 aux États-Unis. Les ventes par pied carré progressent de 25,1 % à 1 112 $ CA. La direction attribue une partie de la performance à la redistribution des stocks vers les boutiques où la demande est la plus forte, afin de préserver le prix régulier.",
+              "language": "fr",
+              "source_url": "https://www.newswire.ca/fr/news-releases/groupe-dynamite-annonce-de-solides-resultats-au-troisieme-trimestre-de-l-exercice-2026-tandis-que-l-elevation-de-ses-marques-et-de-son-modele-immobilier-continue-de-stimuler-la-croissance-861002851.html",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Rentabilité : la marge brute monte à 67,3 %, en hausse de 120 points de base hors remboursements de droits de douane. La marge de BAIIA ajusté atteint 43,2 %, en hausse de 300 points de base; la hausse des ventes a aussi fait reculer le poids des frais ajustés dans les revenus.",
+              "language": "fr",
+              "source_url": "https://www.newswire.ca/fr/news-releases/groupe-dynamite-annonce-de-solides-resultats-au-troisieme-trimestre-de-l-exercice-2026-tandis-que-l-elevation-de-ses-marques-et-de-son-modele-immobilier-continue-de-stimuler-la-croissance-861002851.html",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Capital : 150,6 M$ CA de flux de trésorerie disponibles au trimestre. Après avoir terminé son programme de rachats, le groupe déclare un dividende spécial de 2,05 $ CA par action. Le levier net atteint 0,77 fois, contre 0,45 un an auparavant.",
+              "language": "fr",
+              "source_url": "https://www.newswire.ca/fr/news-releases/groupe-dynamite-annonce-de-solides-resultats-au-troisieme-trimestre-de-l-exercice-2026-tandis-que-l-elevation-de-ses-marques-et-de-son-modele-immobilier-continue-de-stimuler-la-croissance-861002851.html",
+              "kind": "reviewed_summary"
+            }
+          ],
           "report_url": null,
           "sources": [
             {
               "label": "Yahoo Finance · calendrier et BPA",
               "url": "https://finance.yahoo.com/calendar/earnings/?symbol=GRGD.TO&size=100"
+            },
+            {
+              "label": "Source des messages clés",
+              "url": "https://www.newswire.ca/fr/news-releases/groupe-dynamite-annonce-de-solides-resultats-au-troisieme-trimestre-de-l-exercice-2026-tandis-que-l-elevation-de-ses-marques-et-de-son-modele-immobilier-continue-de-stimuler-la-croissance-861002851.html"
             }
           ]
         }
@@ -3081,12 +3110,41 @@
             "currency": null,
             "source_url": "https://finance.yahoo.com/calendar/earnings/?symbol=LULU&size=100"
           },
-          "messages": [],
+          "messages": [
+            {
+              "text": "Demande : les ventes comparables reculent de 19 % dans les Amériques. À l’international, elles sont stables en dollars publiés et baissent de 4 % à taux de change constants. Meghan Frank cite la faiblesse du week-end du Vendredi fou et du Cyberlundi dans la révision des perspectives.",
+              "language": "fr",
+              "source_url": "https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Marge : le remboursement de 85,5 M$ US de droits de douane a ajouté 3,6 points à la marge brute et opérationnelle. Malgré ce soutien, la marge opérationnelle publiée tombe à 11,4 %, en baisse de 5,6 points sur un an. Le bénéfice dilué publié inclut aussi 0,56 $ US par action de remboursements et d’intérêts après impôt.",
+              "language": "fr",
+              "source_url": "https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Perspectives : Lululemon prévoit une baisse des ventes de 14 à 17 % au quatrième trimestre et un bénéfice dilué de 3,03 à 3,29 $ US par action, ou de 3,26 à 3,48 $ US hors coûts liés à la chaussure. La société prévoit quitter cette catégorie au premier semestre 2027; les charges estimées sont de 30 à 35 M$ US.",
+              "language": "fr",
+              "source_url": "https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Capital : la société a racheté 280 M$ US d’actions au trimestre et son conseil a relevé l’autorisation de rachat de 1 G$ US. Il restait environ 1,3 G$ US autorisé le 8 décembre; ce montant ne constitue pas un engagement de rachat.",
+              "language": "fr",
+              "source_url": "https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350",
+              "kind": "reviewed_summary"
+            }
+          ],
           "report_url": null,
           "sources": [
             {
               "label": "Yahoo Finance · calendrier et BPA",
               "url": "https://finance.yahoo.com/calendar/earnings/?symbol=LULU&size=100"
+            },
+            {
+              "label": "Source des messages clés",
+              "url": "https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350"
             }
           ]
         }
@@ -6205,5 +6263,5 @@
     }
   },
   "errors": {},
-  "analysis_reviewed_at": "2026-12-08T10:11:42.028419+00:00"
+  "analysis_reviewed_at": "2026-12-09T13:25:31.197Z"
 }
