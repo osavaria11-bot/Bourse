@@ -33,11 +33,11 @@ test('Public strategy uses NY market dates, the same four rules, and adjusted da
   assert.equal(e.expected(new Date('2026-12-25T23:30Z')),'2026-12-24');
   assert.equal(e.expected(new Date('2026-12-24T18:15Z')),'2026-12-24');
   assert.equal(e.cutoff('2026-12-24'),'12:55');
-  assert.ok(v.validPublicPlan(JSON.parse(read('data/strategy-f.json','utf8'))));
+  assert.ok(v.validPublicPlan(JSON.parse(read('data/strategy-f-archive-plan.json','utf8'))));
 });
 test('Public history contains only consecutive, labeled market signals and no personal records',async()=>{
  const [e,v]=await modules;
- const plan=JSON.parse(read('data/strategy-f.json','utf8')), h=JSON.parse(read('data/strategy-f-history.json','utf8'));
+ const plan=JSON.parse(read('data/strategy-f-archive-plan.json','utf8')), h=JSON.parse(read('data/strategy-f-archive-history.json','utf8'));
  assert.ok(v.validPublicHistory(h));
  assert.equal(h.rows.length,20);
  assert.equal(h.as_of,plan.close_date);
@@ -85,7 +85,7 @@ test('Three-year return series uses known sessions, has a zero baseline, and reb
  assert.equal(monthsBefore('2024-02-29',36),'2021-02-28');
  assert.equal(e.isSession('2025-01-09'),false);
  assert.equal(e.cutoff('2024-11-29'),'12:55');
- const c=JSON.parse(read('data/strategy-f-curve.json','utf8'));
+ const c=JSON.parse(read('data/strategy-f-archive-curve.json','utf8'));
  assert.ok(validPublicCurve(c));
  assert.equal(c.series[0][1],100);
  assert.equal(curvePeriod(c.series,36).points.length,c.series.length);

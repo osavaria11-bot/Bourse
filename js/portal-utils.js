@@ -11,7 +11,7 @@
     immobilier: {label: "Immobilier", tabs: {latest: "Dernier briefing", archives: "Archives"}},
     polymarket: {label: "Polymarket", tabs: {overview: "Marchés suivis"}},
     analyses: {label: "Analyse FNB", tabs: {overview: "Les 11 portefeuilles"}},
-    "strategie-f": {label: "Stratégie F", tabs: {overview: "Signal et règles"}},
+    "strategie-f": {label: "Stratégie K", tabs: {overview: "Signal et règles"}},
     dashboard: {label: "Dashboard complet", navLabel: "Dashboard", tabs: {overview: "Tous les blocs"}},
   };
   const ALIASES = {portfolio: ["portefeuilles", "overview"], indicators: ["marches", "economy"], yieldCurves: ["marches", "rates"],
@@ -21,9 +21,10 @@
     const alias = Object.hasOwn(ALIASES, value) ? ALIASES[value] : null;
     let page = alias?.[0] || params.get("view") || (Object.hasOwn(PAGES, value) ? value : null);
     if (!page && ["portfolio-key", "positions", "portfolio"].some(key => params.has(key))) page = "portefeuilles";
+    if (page === "strategie-k") page = "strategie-f";
     if (!Object.hasOwn(PAGES, page)) page = "accueil";
     const requested = alias?.[1] || params.get("tab");
-    if (page === "analyses" && requested === "strategie-f") return {page: "strategie-f", tab: "overview"};
+    if (page === "analyses" && ["strategie-f", "strategie-k"].includes(requested)) return {page: "strategie-f", tab: "overview"};
     const tabs = PAGES[page].tabs;
     return {page, tab: Object.hasOwn(tabs, requested) ? requested : Object.keys(tabs)[0]};
   }

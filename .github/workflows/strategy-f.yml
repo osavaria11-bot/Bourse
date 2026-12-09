@@ -1,4 +1,4 @@
-name: Stratégie F publique
+name: Stratégie K publique
 
 on:
   schedule:
@@ -35,15 +35,15 @@ jobs:
           node-version: "24"
       - name: Vérifier la stratégie, puis calculer à partir des clôtures USD
         run: |
-          node --test tests/strategy-f-utils.test.cjs
-          node scripts/refresh_strategy_f.mjs
+          node --test tests/strategy-k-utils.test.cjs
+          node scripts/refresh_strategy_k.mjs
       - name: Publier les signaux et rendements vérifiés
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- data/strategy-f.json data/strategy-f-history.json data/strategy-f-curve.json && test -z "$(git status --porcelain -- data/strategy-f.json data/strategy-f-history.json data/strategy-f-curve.json)"; then
-            expected="$(node -p "require('./data/strategy-f.json').close_date")"
-            served="$(curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f.json | jq -r .close_date || true)"
+            expected="$(sha256sum data/strategy-f.json | cut -d ' ' -f 1)"
+            served="$( (set -o pipefail; curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f.json | sha256sum | cut -d ' ' -f 1) || true)"
             archived="$( (set -o pipefail; curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f-history.json | sha256sum | cut -d ' ' -f 1) || true)"
             expected_history="$(sha256sum data/strategy-f-history.json | cut -d ' ' -f 1)"
             published_curve="$( (set -o pipefail; curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f-curve.json | sha256sum | cut -d ' ' -f 1) || true)"
@@ -58,7 +58,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- data/strategy-f.json data/strategy-f-history.json data/strategy-f-curve.json
-          git commit -m "Mettre à jour la Stratégie F publique"
+          git commit -m "Mettre à jour la Stratégie K publique"
           git pull --rebase origin main
           git push origin HEAD:main
           gh workflow run static.yml --ref main

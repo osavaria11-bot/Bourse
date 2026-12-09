@@ -41,6 +41,11 @@ async function check(browser, engine) {
   assert.equal(await page.locator("#fundAnalysisFrame").getAttribute("src"), null, "The report is not loaded on Home");
   await go("strategie-f");
   await page.locator("#strategyFTitle").waitFor();
+  assert.equal(await page.locator("#strategyFTitle").textContent(),"Stratégie K");
+  await page.getByText("Les quatre règles",{exact:true}).waitFor();
+  await page.getByText("Backtests de K",{exact:true}).waitFor();
+  await page.getByText("Archives · ancienne stratégie F",{exact:true}).click();
+  await page.getByText(/Historique des signaux F/).waitFor();
   assert.equal(await page.locator("#fundAnalysisFrame").getAttribute("src"),null);
   assert.equal(await page.locator("#page-strategie-f a[href*='chatgpt.site']").count(),0);
   await go("analyses");

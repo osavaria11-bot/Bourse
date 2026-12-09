@@ -1,12 +1,14 @@
 "use strict";
 const test = require("node:test"), assert = require("node:assert/strict"), R = require("../js/portal-utils.js"), P = require("../js/portfolio-utils.js"), U = require("../js/macro-utils.js");
-test("Stratégie F follows Analyse FNB as a standalone view and preserves the old bookmark", () => {
+test("Stratégie K follows Analyse FNB as a standalone view and preserves the old bookmark", () => {
   const pages=Object.keys(R.PAGES);
   assert.equal(pages[pages.indexOf("analyses")+1],"strategie-f");
   assert.deepEqual(Object.keys(R.PAGES.analyses.tabs), ["overview"]);
   assert.deepEqual(R.route("#view=analyses"), {page:"analyses",tab:"overview"});
   assert.deepEqual(R.route("#view=analyses&tab=strategie-f"), {page:"strategie-f",tab:"overview"});
   assert.deepEqual(R.route("#view=strategie-f"), {page:"strategie-f",tab:"overview"});
+  assert.deepEqual(R.route("#view=strategie-k"), {page:"strategie-f",tab:"overview"});
+  assert.equal(R.PAGES["strategie-f"].label,"Stratégie K");
 });
 test("Forward valuation is the rightmost Research tab with a stable direct link", () => {
   assert.deepEqual(Object.keys(R.PAGES.recherche.tabs), ["latest", "archives", "forward"]);

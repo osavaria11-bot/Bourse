@@ -330,3 +330,13 @@ body.savy-portal {font-family:var(--font-sans);font-size:14px;line-height:1.5}
 
 /* Strategy F research overlay; does not replace the official signal. */
 .sf-hero[data-state=active] .sf-super-badge {background:#382b16;color:#fff4db;border-color:#f1ca78;letter-spacing:normal}
+
+/* Version K uses the established F bookmark and layout, with a separate F archive. */
+.sf-k-order p {margin:5px 0;font-size:13px;line-height:1.42}
+.sf-k-order input {max-width:100%}
+.sf-k-order output {display:block;font-size:12px;margin-top:4px}
+.sf-k-routine,.sf-k-archive {margin-top:13px}
+.sf-k-routine summary,.sf-k-study summary,.sf-k-archive summary {cursor:pointer;font-weight:650}
+.sf-k-routine p,.sf-k-archive p {line-height:1.5}
+.sf-table-wrap {max-width:100%;overflow-x:auto}
+.sf-table-wrap th,.sf-table-wrap td {white-space:normal;overflow-wrap:anywhere}

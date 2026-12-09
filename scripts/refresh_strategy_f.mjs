@@ -179,4 +179,5 @@ async function run(){
   }
   console.log('Clôture publiée : '+data.close_date+'; prochaine séance : '+data.trade_date);
 }
-if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)run().catch(e=>{console.error(e.message);process.exitCode=1});
+// Archive-only following K adoption. Do not execute against the active feed.
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){console.error("F est archivée. Utiliser refresh_strategy_k.mjs.");process.exitCode=1;}

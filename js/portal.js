@@ -32,7 +32,7 @@
   $(".brand .eyebrow").textContent = "Dans la tête d’Olivier Savaria";
   $(".header-actions a[href='#portfolio']").remove();
   const nav = el("nav", "portal-nav"); nav.setAttribute("aria-label", "Navigation principale");
-  const mobileLabels = {portefeuilles: "Portef.", recherche: "Rech.", immobilier: "Immo.", polymarket: "Polym.", analyses: "FNB", "strategie-f": "Strat. F", dashboard: "Tout"};
+  const mobileLabels = {portefeuilles: "Portef.", recherche: "Rech.", immobilier: "Immo.", polymarket: "Polym.", analyses: "FNB", "strategie-f": "Strat. K", dashboard: "Tout"};
   for (const [id, config] of Object.entries(R.PAGES)) {
     const item = link("", id); item.dataset.page = id;
     const icon = el("span", "nav-icon"); icon.setAttribute("aria-hidden", "true");
@@ -399,14 +399,14 @@
   fundAnalysis.append(fundHeading, fundFrame);
 
   const strategyPanel = pane("strategie-f", "overview");
-  const strategyLoading = el("p", "meta", "Chargement de Stratégie F…");
+  const strategyLoading = el("p", "meta", "Chargement de Stratégie K…");
   strategyLoading.setAttribute("role", "status");
   strategyPanel.append(strategyLoading);
   let strategyRefresh;
   function refreshStrategy(){
-    strategyRefresh ??= import(new URL("js/strategy-f-public.mjs?v=20261208-f-super-inline", document.baseURI).href)
+    strategyRefresh ??= import(new URL("js/strategy-k-public.mjs?v=20261209-k", document.baseURI).href)
       .then(mod=>mod.mountStrategy(strategyPanel))
-      .catch(()=>{strategyRefresh=null;strategyLoading.textContent="Stratégie F est momentanément indisponible.";});
+      .catch(()=>{strategyRefresh=null;strategyLoading.textContent="Stratégie K est momentanément indisponible.";});
     return strategyRefresh.then(refresh=>refresh?.());
   }
   document.addEventListener("visibilitychange",()=>{

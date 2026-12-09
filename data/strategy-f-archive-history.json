@@ -1,0 +1,236 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-08",
+  "rows": [
+    {
+      "close_date": "2026-12-08",
+      "trade_date": "2026-12-09",
+      "signal": "MOM_SOXS",
+      "kind": "official",
+      "entry_limit": 52.17,
+      "simulation": {
+        "status": "pending"
+      }
+    },
+    {
+      "close_date": "2026-12-07",
+      "trade_date": "2026-12-08",
+      "signal": "MOM_SOXS",
+      "kind": "official",
+      "entry_limit": 51.12,
+      "simulation": {
+        "status": "closed",
+        "entry": 50.7741,
+        "exit": 53.45,
+        "return_pct": 0.05270206660482413
+      }
+    },
+    {
+      "close_date": "2026-12-04",
+      "trade_date": "2026-12-07",
+      "signal": null,
+      "kind": "official",
+      "entry_limit": null,
+      "simulation": {
+        "status": "no_signal"
+      }
+    },
+    {
+      "close_date": "2026-12-03",
+      "trade_date": "2026-12-04",
+      "signal": "REB_SOXS",
+      "kind": "reconstructed",
+      "entry_limit": null,
+      "simulation": {
+        "status": "closed",
+        "entry": 46.13,
+        "exit": 53.73,
+        "return_pct": 0.16475178842401905
+      }
+    },
+    {
+      "close_date": "2026-12-02",
+      "trade_date": "2026-12-03",
+      "signal": null,
+      "kind": "reconstructed",
+      "entry_limit": null,
+      "simulation": {
+        "status": "no_signal"
+      }
+    },
+    {
+      "close_date": "2026-12-01",
+      "trade_date": "2026-12-02",
+      "signal": "MOM_SOXL",
+      "kind": "reconstructed",
+      "entry_limit": 44.52,
+      "simulation": {
+        "status": "closed",
+        "entry": 42.8001,
+        "exit": 43.75,
+        "return_pct": 0.02219387337880052
+      }
+    },
+    {
+      "close_date": "2026-11-30",
+      "trade_date": "2026-12-01",
+      "signal": "MOM_SOXL",
+      "kind": "reconstructed",
+      "entry_limit": 38.6,
+      "simulation": {
+        "status": "unfilled"
+      }
+    },
+    {
+      "close_date": "2026-11-27",
+      "trade_date": "2026-11-30",
+      "signal": "MOM_SOXL",
+      "kind": "reconstructed",
+      "entry_limit": 35.65,
+      "simulation": {
+        "status": "unfilled"
+      }
+    },
+    {
+      "close_date": "2026-11-25",
+      "trade_date": "2026-11-27",
+      "signal": "MOM_SOXS",
+      "kind": "reconstructed",
+      "entry_limit": 60.57,
+      "simulation": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "close_date": "2026-11-24",
+      "trade_date": "2026-11-25",
+      "signal": "MOM_SOXL",
+      "kind": "reconstructed",
+      "entry_limit": 31.78,
+      "simulation": {
+        "status": "closed",
+        "entry": 25.13,
+        "exit": 33.465,
+        "return_pct": 0.3316752884998013
+      }
+    },
+    {
+      "close_date": "2026-11-23",
+      "trade_date": "2026-11-24",
+      "signal": "REB_SOXS",
+      "kind": "reconstructed",
+      "entry_limit": null,
+      "simulation": {
+        "status": "closed",
+        "entry": 57.29,
+        "exit": 75.1375,
+        "return_pct": 0.3115290626636411
+      }
+    },
+    {
+      "close_date": "2026-11-20",
+      "trade_date": "2026-11-23",
+      "signal": "MOM_SOXS",
+      "kind": "reconstructed",
+      "entry_limit": 81.08,
+      "simulation": {
+        "status": "closed",
+        "entry": 52.4764,
+        "exit": 51.24,
+        "return_pct": -0.023561067451273288
+      }
+    },
+    {
+      "close_date": "2026-11-19",
+      "trade_date": "2026-11-20",
+      "signal": null,
+      "kind": "reconstructed",
+      "entry_limit": null,
+      "simulation": {
+        "status": "no_signal"
+      }
+    },
+    {
+      "close_date": "2026-11-18",
+      "trade_date": "2026-11-19",
+      "signal": null,
+      "kind": "reconstructed",
+      "entry_limit": null,
+      "simulation": {
+        "status": "no_signal"
+      }
+    },
+    {
+      "close_date": "2026-11-17",
+      "trade_date": "2026-11-18",
+      "signal": "MOM_SOXS",
+      "kind": "reconstructed",
+      "entry_limit": 57.3,
+      "simulation": {
+        "status": "closed",
+        "entry": 57.3,
+        "exit": 58.74,
+        "return_pct": 0.025130890052356136
+      }
+    },
+    {
+      "close_date": "2026-11-16",
+      "trade_date": "2026-11-17",
+      "signal": "MOM_SOXS",
+      "kind": "reconstructed",
+      "entry_limit": 57.7,
+      "simulation": {
+        "status": "closed",
+        "entry": 57.7,
+        "exit": 61.25,
+        "return_pct": 0.0615251299826689
+      }
+    },
+    {
+      "close_date": "2026-11-13",
+      "trade_date": "2026-11-16",
+      "signal": null,
+      "kind": "reconstructed",
+      "entry_limit": null,
+      "simulation": {
+        "status": "no_signal"
+      }
+    },
+    {
+      "close_date": "2026-11-12",
+      "trade_date": "2026-11-13",
+      "signal": "MOM_SOXL",
+      "kind": "reconstructed",
+      "entry_limit": 63.89,
+      "simulation": {
+        "status": "closed",
+        "entry": 63.19,
+        "exit": 48.8669,
+        "return_pct": -0.22666719417629366
+      }
+    },
+    {
+      "close_date": "2026-11-11",
+      "trade_date": "2026-11-12",
+      "signal": "MOM_SOXL",
+      "kind": "reconstructed",
+      "entry_limit": 64.37,
+      "simulation": {
+        "status": "closed",
+        "entry": 62.425,
+        "exit": 63.19,
+        "return_pct": 0.01225470564677611
+      }
+    },
+    {
+      "close_date": "2026-11-10",
+      "trade_date": "2026-11-11",
+      "signal": "MOM_SOXL",
+      "kind": "reconstructed",
+      "entry_limit": 54.65,
+      "simulation": {
+        "status": "unfilled"
+      }
+    }
+  ]
+}
