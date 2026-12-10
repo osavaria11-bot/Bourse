@@ -126,3 +126,38 @@ test('K latest 20 preserve completed simulations across no-signal sessions; igno
  assert.equal(k.validRecentTrades(live),true);
  assert.equal(live.as_of,publicData('strategy-f-history.json').as_of);
 });
+test('K daily rollover advances the plan, history and latest-trades feed across a closed trade',async()=>{
+ const [k,e,runner]=await Promise.all([engine,calendar,import('../scripts/refresh_strategy_k.mjs')]);
+ const s='2026-12-10',firstTrade='2026-12-11',exitDate='2026-12-14',last='2026-12-15';
+ const dates=[s];while(dates.length<52)dates.unshift(e.session(dates[0],-1));
+ dates.push(firstTrade,exitDate,last);
+ const closes=boom=>Object.fromEntries(k.TICKERS.map(t=>[t,dates.map(d=>{
+  const v=t==='SOXX'?(boom&&d>=firstTrade?104:100):50;
+  return {d,c:v,a:v};
+ })]));
+ const market=boom=>Object.fromEntries(Object.entries(closes(boom)).map(([t,rows])=>[t,{rows,actions:[]}]));
+ const stamped=d=>d+'T22:30:00Z';
+ const initial=runner.planAt(market(false),d,stamped(d));
+ const seed={schema_version:3,strategy_version:'K',as_of:d,rows:[{plan:initial,results:[]}]};
+ const day1=runner.planAt(market(false),s,stamped(s));
+ assert.equal(day1.signal,null);
+ const h1=await runner.projectHistory(market(false),day1,seed,async()=>({}));
+ let feed=k.collectRecentTrades(h1,k.collectRecentTrades(seed));
+ assert.equal(h1.as_of,s);assert.equal(feed.as_of,s);assert.deepEqual(feed.trades,[]);
+ const day2=runner.planAt(market(true),firstTrade,stamped(firstTrade));
+ assert.equal(day2.signal,'MOM_SOXL');
+ const h2=await runner.projectHistory(market(true),day2,h1,async()=>({}));
+ feed=k.collectRecentTrades(h2,feed);
+ assert.equal(h2.rows[0].results[0].status,'pending');assert.deepEqual(feed.trades,[]);
+ const bars=new Map([[exitDate+' 09:35',{open:48,high:48,low:48}],
+  [last+' 09:30',{open:52,high:52,low:52}]]);
+ const day3=runner.planAt(market(true),last,stamped(last));
+ const h3=await runner.projectHistory(market(true),day3,h2,async requests=>{
+  assert.ok(requests.SOXL.has(exitDate));assert.ok(requests.SOXL.has(last));return {SOXL:bars};
+ });
+ feed=k.collectRecentTrades(h3,feed);
+ assert.equal(h3.as_of,last);assert.equal(feed.as_of,last);
+ assert.deepEqual(feed.trades,[{signal:'MOM_SOXL',entry_date:exitDate,exit_date:last,entry:48,exit:52,
+  return_pct:52/48-1,exit_type:'MOO'}]);
+ assert.deepEqual(k.collectRecentTrades(h3,feed),feed);
+});

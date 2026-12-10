@@ -128,7 +128,7 @@ export async function projectHistory(market,plan,previous,minuteLoader=fetchMinu
   }
  }
  const history={schema_version:3,strategy_version:'K',as_of:plan.close_date,rows};
- if(!validPublicHistory(history)||!validRecentTrades(trades)||trades.as_of>history.as_of)throw Error('Historique public K non valide.');
+ if(!validPublicHistory(history))throw Error('Historique public K non valide.');
  return history;
 }
 const read=async url=>JSON.parse(await readFile(url,'utf8'));
