@@ -132,3 +132,39 @@ export function validPublicHistory(h){
   (i===0||r.plan.close_date<h.rows[i-1].plan.close_date)&&Array.isArray(r.results)&&r.results.length===r.plan.orders.length&&
   r.results.every((s,j)=>validResult(s,r.plan.orders[j],h.as_of,r.plan.trade_date)));
 }
+
+export const RECENT_TRADES_LIMIT=20;
+const tradeKey=t=>t.entry_date+'/'+t.signal;
+const byMostRecent=(a,b)=>b.exit_date.localeCompare(a.exit_date)||b.entry_date.localeCompare(a.entry_date)||IDS.indexOf(a.signal)-IDS.indexOf(b.signal);
+export function validRecentTrades(feed){
+ if(!keys(feed,['schema_version','strategy_version','as_of','trades'])||feed.schema_version!==1||
+    feed.strategy_version!==STRATEGY_VERSION||!isIso(feed.as_of)||feed.as_of<VERSION_DATE||
+    !isSession(feed.as_of)||!Array.isArray(feed.trades)||feed.trades.length>RECENT_TRADES_LIMIT)return false;
+ const seen=new Set();
+ return feed.trades.every((t,i)=>{
+  if(!keys(t,['signal','entry_date','exit_date','entry','exit','return_pct','exit_type'])||!IDS.includes(t.signal)||
+     !isIso(t.entry_date)||!isIso(t.exit_date)||t.entry_date<=VERSION_DATE||t.exit_date>feed.as_of||
+     !isSession(t.entry_date)||!isSession(t.exit_date)||!finitePrice(t.entry)||!finitePrice(t.exit)||
+     t.return_pct!==t.exit/t.entry-1||(i&&byMostRecent(feed.trades[i-1],t)>0)||seen.has(tradeKey(t)))return false;
+  seen.add(tradeKey(t));
+  return t.signal==='MOM_SOXS'?t.exit_date===t.entry_date&&['MOC','STOP_LOSS'].includes(t.exit_type):
+   t.exit_type==='MOO'&&t.exit_date===session(t.entry_date,1);
+ });
+}
+export function collectRecentTrades(history,previous=null){
+ if(!validPublicHistory(history)||!history.as_of)throw Error('Historique K non vérifié.');
+ if(previous!==null&&(!validRecentTrades(previous)||previous.as_of>history.as_of))throw Error('Registre des transactions K non vérifié.');
+ const rows=new Map((previous?.trades??[]).map(t=>[tradeKey(t),t]));
+ for(const {plan,results} of history.rows)for(const [i,o] of plan.orders.entries()){
+  const r=results[i];
+  if(r.status!=='closed'||!['primary','conditional'].includes(o.mode))continue;
+  const t={signal:o.id,entry_date:plan.trade_date,exit_date:r.exit_type==='STOP_LOSS'?plan.trade_date:o.exit.date,
+   entry:r.entry,exit:r.exit,return_pct:r.return_pct,exit_type:r.exit_type};
+  const key=tradeKey(t);
+  if(!rows.has(key))rows.set(key,t);
+ }
+ const feed={schema_version:1,strategy_version:STRATEGY_VERSION,as_of:history.as_of,
+  trades:[...rows.values()].sort(byMostRecent).slice(0,RECENT_TRADES_LIMIT)};
+ if(!validRecentTrades(feed))throw Error('Transactions publiques K non valides.');
+ return feed;
+}

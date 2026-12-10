@@ -41,14 +41,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- data/strategy-f.json data/strategy-f-history.json data/strategy-f-curve.json && test -z "$(git status --porcelain -- data/strategy-f.json data/strategy-f-history.json data/strategy-f-curve.json)"; then
+          if git diff --quiet -- data/strategy-f.json data/strategy-f-history.json data/strategy-k-trades.json && test -z "$(git status --porcelain -- data/strategy-f.json data/strategy-f-history.json data/strategy-k-trades.json)"; then
             expected="$(sha256sum data/strategy-f.json | cut -d ' ' -f 1)"
             served="$( (set -o pipefail; curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f.json | sha256sum | cut -d ' ' -f 1) || true)"
             archived="$( (set -o pipefail; curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f-history.json | sha256sum | cut -d ' ' -f 1) || true)"
             expected_history="$(sha256sum data/strategy-f-history.json | cut -d ' ' -f 1)"
-            published_curve="$( (set -o pipefail; curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-f-curve.json | sha256sum | cut -d ' ' -f 1) || true)"
-            expected_curve="$(sha256sum data/strategy-f-curve.json | cut -d ' ' -f 1)"
-            if [ "$expected" != "$served" ] || [ "$expected_history" != "$archived" ] || [ "$expected_curve" != "$published_curve" ]; then
+            published_trades="$( (set -o pipefail; curl -fsSL --max-time 12 https://osavaria11-bot.github.io/Bourse/data/strategy-k-trades.json | sha256sum | cut -d ' ' -f 1) || true)"
+            expected_trades="$(sha256sum data/strategy-k-trades.json | cut -d ' ' -f 1)"
+            if [ "$expected" != "$served" ] || [ "$expected_history" != "$archived" ] || [ "$expected_trades" != "$published_trades" ]; then
               gh workflow run static.yml --ref main
             else
               echo "La clôture vérifiée est déjà en ligne."
@@ -57,7 +57,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/strategy-f.json data/strategy-f-history.json data/strategy-f-curve.json
+          git add -- data/strategy-f.json data/strategy-f-history.json data/strategy-k-trades.json
           git commit -m "Mettre à jour la Stratégie K publique"
           git pull --rebase origin main
           git push origin HEAD:main

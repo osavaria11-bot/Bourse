@@ -93,3 +93,36 @@ test('MOM SOXS stop derives from actual entry; missing pre-exit minutes do not i
  for(let m=9*60+36;m<16*60;m++)bars.set(day+' '+String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'),{open:47,low:46,high:48});
  assert.deepEqual(simulate(plan,day,{SOXS:bars},market),[{status:'closed',entry:47.5,exit:41,return_pct:41/47.5-1,exit_type:'MOC'}]);
 });
+test('K latest 20 preserve completed simulations across no-signal sessions; ignore virtual and open orders',async()=>{
+ const [k,e]=await Promise.all([engine,calendar]);
+ const days=['2026-12-09'];while(days.length<76)days.push(e.session(days.at(-1),1));
+ const trade=(i,signal='MOM_SOXL')=>({signal,entry_date:days[i],exit_date:days[i+1],entry:10,exit:12,return_pct:12/10-1,exit_type:'MOO'});
+ const prior={schema_version:1,strategy_version:'K',as_of:days[23],trades:Array.from({length:20},(_,i)=>trade(22-i))};
+ const rowsForDay=(j,virt=false)=>{
+  const ds=days.slice(j-50,j+1);
+  const data=Object.fromEntries(k.TICKERS.map(t=>[t,ds.map((d,i)=>{
+   const v=t==='SOXX'?(i===50?104:i===44&&virt?94:100):50;
+   return {d,c:v,a:v};
+  })]));
+  return k.calculate(data,days[j],days[j]+'T22:30:00Z');
+ };
+ const executed=rowsForDay(56), virtual=rowsForDay(57,true), pending=rowsForDay(60);
+ assert.equal(virtual.orders[0]?.mode,'virtual');
+ const history={schema_version:3,strategy_version:'K',as_of:pending.close_date,rows:[
+  {plan:pending,results:[{status:'pending'}]},
+  {plan:virtual,results:[{status:'virtual_confirmed'}]},
+  {plan:executed,results:[{status:'closed',entry:10,exit:12,return_pct:12/10-1,exit_type:'MOO'}]},
+ ]};
+ assert.equal(k.validPublicHistory(history),true);
+ const current=k.collectRecentTrades(history,prior);
+ assert.equal(k.validRecentTrades(current),true);
+ assert.equal(current.as_of,days[60]);assert.equal(current.trades.length,20);
+ assert.deepEqual(current.trades[0],trade(57));assert.deepEqual(current.trades.at(-1),trade(4));
+ assert.deepEqual(k.collectRecentTrades(history,current),current);
+ assert.equal(k.validRecentTrades({...current,trades:[current.trades[0],current.trades[0]]}),false);
+ assert.equal(k.validRecentTrades({...current, strategy_version:'F'}),false);
+ assert.equal(k.validRecentTrades({...current,trades:[{...current.trades[0],journal_account:1}]}),false);
+ const live=publicData('strategy-k-trades.json');
+ assert.equal(k.validRecentTrades(live),true);
+ assert.equal(live.as_of,publicData('strategy-f-history.json').as_of);
+});

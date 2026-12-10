@@ -1,7 +1,7 @@
 import {readFile,rename,writeFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {cutoff,expected,finitePrice,nowNY,session,shift,yahooChart} from '../js/strategy-f-engine.mjs';
-import {TICKERS,VERSION_DATE,calculate,validPublicHistory,validPublicPlan} from '../js/strategy-k-engine.mjs';
+import {TICKERS,VERSION_DATE,calculate,collectRecentTrades,validRecentTrades,validPublicHistory,validPublicPlan} from '../js/strategy-k-engine.mjs';
 import {fillDailyClose} from './refresh_strategy_f.mjs';
 import {fetchMinutes} from './strategy-f-returns.mjs';
 
@@ -128,7 +128,7 @@ export async function projectHistory(market,plan,previous,minuteLoader=fetchMinu
   }
  }
  const history={schema_version:3,strategy_version:'K',as_of:plan.close_date,rows};
- if(!validPublicHistory(history))throw Error('Historique public K non valide.');
+ if(!validPublicHistory(history)||!validRecentTrades(trades)||trades.as_of>history.as_of)throw Error('Historique public K non valide.');
  return history;
 }
 const read=async url=>JSON.parse(await readFile(url,'utf8'));
@@ -136,19 +136,23 @@ async function save(url,value){const temp=new URL(url.href+'.tmp');await writeFi
 export async function refresh(now=new Date(),from=fetchDaily){
  const d=expected(now);
  if(d<VERSION_DATE){console.log('K : première clôture autorisée le '+VERSION_DATE);return;}
- const f=new URL('../data/strategy-f.json',import.meta.url),h=new URL('../data/strategy-f-history.json',import.meta.url);
- const [old,history]=await Promise.all([read(f),read(h)]);
- if(!validPublicPlan(old)||!validPublicHistory(history))throw Error('Versions publiques en place non reconnues; aucun écrasement.');
+ const f=new URL('../data/strategy-f.json',import.meta.url),h=new URL('../data/strategy-f-history.json',import.meta.url), t=new URL('../data/strategy-k-trades.json',import.meta.url);
+ const [old,history,trades]=await Promise.all([read(f),read(h),read(t)]);
+ if(!validPublicPlan(old)||!validPublicHistory(history)||!validRecentTrades(trades)||trades.as_of>history.as_of)throw Error('Versions publiques en place non reconnues; aucun écrasement.');
  if(old.close_date>d)throw Error('Clôture publique en avance sur le calendrier.');
  if(old.close_date===d&&history.as_of===d&&!history.rows.some(r=>r.plan.trade_date<=d&&r.results.some(s=>s.status==='unavailable'))){
+  const recovered=collectRecentTrades(history,trades);
+  if(JSON.stringify(trades)!==JSON.stringify(recovered))await save(t,recovered);
   console.log('Clôture K vérifiée : '+d);return;
  }
  const market=parseSeries(await from(d,now));
  const plan=old.close_date===d?old:planAt(market,d,now.toISOString());
  const next=await projectHistory(market,plan,history);
  if(next.rows[0].plan.close_date!==plan.close_date)throw Error('Clôtures K désalignées.');
+ const recent=collectRecentTrades(next,trades);
  if(old!==plan)await save(f,plan);
  if(JSON.stringify(history)!==JSON.stringify(next))await save(h,next);
+ if(JSON.stringify(trades)!==JSON.stringify(recent))await save(t,recent);
  console.log('K : clôture '+plan.close_date+'; séance '+plan.trade_date+'; '+(plan.signal??'aucun signal'));
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)refresh().catch(e=>{console.error(e.message);process.exitCode=1});

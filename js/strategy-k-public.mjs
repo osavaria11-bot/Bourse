@@ -1,6 +1,4 @@
-import {IDS,VERSION_DATE,publicFreshness,rebThreshold,ruleProgress,validPublicHistory,validPublicPlan} from './strategy-k-engine.mjs';
-import {validPublicHistory as validArchiveF} from './strategy-f-public.mjs';
-import {mountCurve,validPublicCurve} from './strategy-f-chart.mjs';
+import {IDS,publicFreshness,rebThreshold,ruleProgress,validRecentTrades,validPublicPlan} from './strategy-k-engine.mjs';
 
 const add=(tag,text,cls)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el;};
 const label=id=>id?.replace('_',' ')??'Aucun signal';
@@ -13,17 +11,12 @@ const p=x=>percent.format(x);
 const tm=t=>t.replace(':',' h ');
 const op={'<':'<','>':'>','<=':'≤','>=':'≥'};
 const modes={primary:'Retenu',virtual:'Virtuel · 0 %',conditional:'Conditionnel',blocked_opposite:'Bloqué · sens opposé',blocked_capital:'Bloqué · capital utilisé',corporate_action:'Prix non vérifié'};
-const reasons={pending:'En attente',unavailable:'Données minute insuffisantes',unfilled:'Seuil non atteint',blocked_opposite:'Signal de sens opposé',blocked_capital:'Capital déjà alloué',blocked_mom:'MOM non exécuté',corporate_action:'Opération sur le FNB',virtual_confirmed:'Validé sans achat'};
 const config={
  MOM_SOXL:['SOXX sur 2 séances ≥ +3,5 %','0 % si SOXX a gagné de +5 % inclus à +10 % exclu sur les cinq séances précédant le signal; 50 % sinon.','LIMIT −2,5 % · sortie MOO le lendemain'],
  MOM_SOXS:['SOXX sur 2 séances ≤ −4 %','100 % si SOXX était de −6 % inclus à −3 % exclu sous sa MM50 la veille; 0 % sinon.','LIMIT −2,5 % · sortie MOC même jour · stop-loss −8 %'],
  REB_SOXL:['SOXX > MM50, baisse d’au moins 0,6 % sur une séance et SOXL négatif sur trois séances.','100 % à moins de +5 % au-dessus de la MM50 au signal; 50 % à partir de +5 %.','BUY STOP MARKET +3 % · sortie MOO le lendemain'],
  REB_SOXS:['SOXX < MM50, hausse d’au moins 1,2 % sur une séance et SOXS négatif sur trois séances.','100 % si SOXX fait moins bien que QQQ sur trois séances; 50 % sinon.','BUY STOP MARKET +3 % · sortie MOO le lendemain'],
 };
-const stats=[
- ['CAGR','37,11 %','61,46 %'],['Sharpe','1,49','1,79'],['Sortino','2,65','3,56'],['Calmar','1,86','3,08'],
- ['Drawdown maximal','−19,98 %','−19,97 %'],['Trades gagnants','64,26 %','65,4 %'],['Profit factor','2,97','3,68'],
-];
 function table(headers,rows){
  const wrap=add('div',undefined,'table-wrap sf-table-wrap'),t=add('table'),head=add('thead'),tr=add('tr'),body=add('tbody');
  for(const x of headers){const h=add('th',x);h.scope='col';tr.append(h);}
@@ -39,43 +32,22 @@ function table(headers,rows){
  t.append(head,body);wrap.append(t);return wrap;
 }
 export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document.baseURI),now=()=>new Date()}={}){
- const title=add('h2','Stratégie K'), intro=add('header',undefined,'sf-intro'), group=add('div'), jump=add('button','Historique ↓','button quiet sf-jump');
+ const title=add('h2','Stratégie K'), intro=add('header',undefined,'sf-intro'), group=add('div'), jump=add('button','Transactions ↓','button quiet sf-jump');
  title.id='strategyFTitle';panel.setAttribute('aria-labelledby',title.id);
  group.append(add('p','SAVY / SEMI-CONDUCTEURS · K · 9 DÉC. 2026','eyebrow'),title);
  intro.append(group,jump);
  const snapshot=add('section',undefined,'sf-hero'), summary=add('div',undefined,'sf-summary'), status=add('p','Vérification du dernier signal…','sf-status'), updated=add('p',undefined,'sf-updated');
  status.setAttribute('role','status');snapshot.append(add('p','SIGNAL DE SÉANCE','sf-kicker'),summary,status,updated);
- const detail=add('div',undefined,'strategy-f-detail'), history=add('section',undefined,'sf-history'), study=add('section',undefined,'sf-history sf-k-study'), archive=add('details',undefined,'sf-history sf-k-archive');
+ const detail=add('div',undefined,'strategy-f-detail'), history=add('section',undefined,'sf-history');
  history.tabIndex=-1;
  jump.type='button';jump.addEventListener('click',()=>{history.scrollIntoView({block:'start'});history.focus({preventScroll:true});});
- study.append(add('h3','Backtests de K'),add('p','Résultats historiques fournis, avec hypothèses d’exécution différentes. Ni rendement réel ni garantie.','meta'),table(['Indicateur','QuantConnect','Muse'],stats));
- const studyNote=add('details');
- studyNote.append(add('summary','Simulation conditionnelle à trois ans · Muse'),
-  add('p','Doubler : 93,3 % · Tripler : 74,0 % · Terminer en perte : 0,1 % · Drawdown médian : 19,0 %. Probabilités du scénario historique de base uniquement, pas des prévisions.'));
- study.append(studyNote,add('p','Courbe de K non publiée : aucune série de valeurs de portefeuille vérifiée.','meta'));
- const archiveRows=add('div'),curve=add('section',undefined,'sf-curve');
- archive.append(add('summary','Archives · ancienne stratégie F'),add('p','Règles et rendements de l’ancienne version F. Ces données ne sont pas des résultats de K.','meta'),archiveRows,curve);
- const displayArchiveCurve=mountCurve(curve);
- panel.replaceChildren(intro,snapshot,detail,history,study,archive,add('p','USD · Clôtures ajustées pour les signaux; cours du FNB pour les niveaux d’ordre. Vérifications vers 18 h 30 et 21 h 30 HE. Aucun ordre transmis.','meta strategy-f-note'));
- let result=null,historyData=null,inFlight=null,lastKey='',pastLoading=null;
+ panel.replaceChildren(intro,snapshot,detail,history,add('p','USD · Clôtures ajustées pour les signaux; cours du FNB pour les niveaux d’ordre. Vérifications vers 18 h 30 et 21 h 30 HE. Aucun ordre transmis.','meta strategy-f-note'));
+ let result=null,tradeFeed=null,inFlight=null,lastKey='';
  async function get(path,validate){
   const r=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(9000)});
   if(!r.ok)throw Error('HTTP '+r.status);
   const value=await r.json();if(!validate(value))throw Error('Format non vérifié');return value;
  }
- function drawArchive(h){
-  archiveRows.replaceChildren();
-  if(!h){archiveRows.append(add('p','Historique F momentanément indisponible.','meta'));return;}
-  archiveRows.append(add('p','Historique des signaux F · clôture du '+date(h.as_of),'meta'),
-   table(['Séance F','Signal F','Rendement simulé du FNB'],h.rows.map(r=>[date(r.trade_date),label(r.signal),r.simulation?.status==='closed'?p(r.simulation.return_pct):r.simulation?.status==='unfilled'?'Seuil non atteint':r.signal?'N/D':'—'])));
- }
- archive.addEventListener('toggle',()=>{
-  if(!archive.open||pastLoading)return;
-  pastLoading=Promise.all([
-   get(new URL('strategy-f-archive-history.json',url),validArchiveF).then(drawArchive,()=>drawArchive(null)),
-   get(new URL('strategy-f-archive-curve.json',url),validPublicCurve).then(displayArchiveCurve,()=>displayArchiveCurve(null)),
-  ]);
- });
  function showOrder(order,plan){
   const card=add('article',undefined,'strategy-f-rule sf-k-order'),title=add('h4',label(order.id)+' · '+modes[order.mode]);
   card.append(title);
@@ -164,23 +136,24 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
   section.append(heading,grid,operation);detail.append(section);
  }
  function drawHistory(){
-  history.replaceChildren(add('h3','Historique des signaux K'));
-  if(!historyData||!result||historyData.as_of!==result.close_date){history.append(add('p','Historique non confirmé pour cette clôture.','meta'));return;}
-  if(!historyData.rows.length){history.append(add('p','Les séances K s’ajouteront après publication.','meta'));return;}
-  const rows=historyData.rows.flatMap(({plan,results})=>plan.orders.length?plan.orders.map((o,i)=>{
-   const sim=results[i],msg=sim.status==='closed'?p(sim.return_pct)+(sim.exit_type==='STOP_LOSS'?' · stop':''):reasons[sim.status];
-   return [date(plan.trade_date),label(o.id),o.allocation_cap_pct+' %',msg];
-  }):[[date(plan.trade_date),'Aucun signal','—','—']]);
-  history.append(table(['Séance','Signal','Capital max.','Simulation'],rows),
-   add('p','Historique depuis le passage à K. Les rendements sont bruts pour le FNB, avant frais, et ne représentent pas ceux du portefeuille. Les minutes et les ouvertures/clôtures quotidiennes estiment les fills; pour un REB conditionnel, la simulation attend la minute suivante.','meta'));
+  history.replaceChildren(add('h3','20 dernières transactions K'));
+  if(!tradeFeed){history.append(add('p','Transactions K momentanément indisponibles.','meta'));return;}
+  history.append(add('p','Suivi simulé depuis le passage à K · Au '+date(tradeFeed.as_of)+'. Aucun ordre réel.','meta'));
+  if(!tradeFeed.trades.length){history.append(add('p','Aucune transaction K clôturée.'));return;}
+  const rows=tradeFeed.trades.map(t=>[
+   date(t.entry_date),label(t.signal),dollars.format(t.entry),date(t.exit_date),
+   dollars.format(t.exit)+(t.exit_type==='STOP_LOSS'?' · stop':''),p(t.return_pct),
+  ]);
+  history.append(table(['Date d’entrée','Signal','Prix d’entrée','Date de sortie','Prix de sortie','Rendement du FNB'],rows),
+   add('p','Rendements bruts du FNB, avant frais, calculés sur les prix simulés.','meta'));
  }
  return async function refresh(){
   if(inFlight)return inFlight;
   draw();
   inFlight=Promise.all([
    get(url,validPublicPlan).catch(()=>null),
-   get(new URL('strategy-f-history.json',url),validPublicHistory).catch(()=>null),
-  ]).then(([plan,h])=>{result=plan;historyData=h;draw();drawHistory();}).finally(()=>{inFlight=null;});
+   get(new URL('strategy-k-trades.json',url),validRecentTrades).catch(()=>null),
+  ]).then(([plan,t])=>{result=plan;tradeFeed=t;draw();drawHistory();}).finally(()=>{inFlight=null;});
   return inFlight;
  };
 }

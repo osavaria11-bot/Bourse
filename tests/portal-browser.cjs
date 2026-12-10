@@ -43,9 +43,11 @@ async function check(browser, engine) {
   await page.locator("#strategyFTitle").waitFor();
   assert.equal(await page.locator("#strategyFTitle").textContent(),"Stratégie K");
   await page.getByText("Les quatre règles",{exact:true}).waitFor();
-  await page.getByText("Backtests de K",{exact:true}).waitFor();
-  await page.getByText("Archives · ancienne stratégie F",{exact:true}).click();
-  await page.getByText(/Historique des signaux F/).waitFor();
+  await page.getByRole("button",{name:"Transactions ↓"}).click();
+  await page.getByRole("heading",{name:"20 dernières transactions K"}).waitFor();
+  await page.getByText(/Suivi simulé depuis le passage à K/).waitFor();
+  assert.equal(await page.getByText("Backtests de K",{exact:true}).count(),0);
+  assert.equal(await page.getByText("Archives · ancienne stratégie F",{exact:true}).count(),0);
   assert.equal(await page.locator("#fundAnalysisFrame").getAttribute("src"),null);
   assert.equal(await page.locator("#page-strategie-f a[href*='chatgpt.site']").count(),0);
   await go("analyses");
