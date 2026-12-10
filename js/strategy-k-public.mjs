@@ -9,6 +9,25 @@ const dollars=new Intl.NumberFormat('fr-CA',{style:'currency',currency:'USD',max
 const date=x=>dateFmt.format(new Date(x+'T12:00Z'));
 const p=x=>percent.format(x);
 const tm=t=>t.replace(':',' h ');
+const isoDate=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;
+export function validYahooSignals(feed){
+ if(!isoDate(feed?.as_of)||!Array.isArray(feed.rows)||feed.rows.length!==20)return false;
+ const unique=new Set();
+ return feed.rows.every((r,i)=>{
+  if(!r||!IDS.includes(r.signal)||!isoDate(r.signal_date)||!isoDate(r.trade_date)||
+   !(r.signal_date<r.trade_date&&r.trade_date<=feed.as_of)||![50,100].includes(r.allocation_pct)||
+   (i&&r.signal_date>feed.rows[i-1].signal_date))return false;
+  const key=r.signal_date+'/'+r.signal;
+  if(unique.has(key))return false;
+  unique.add(key);
+  const price=x=>Number.isFinite(x)&&x>0;
+  if(r.status==='blocked_opposite')return r.resolution===null;
+  if(![1,5].includes(r.resolution))return false;
+  if(r.status==='unfilled')return price(r.limit);
+  return r.status==='closed'&&price(r.entry)&&price(r.exit)&&r.return_pct===r.exit/r.entry-1&&
+   isoDate(r.exit_date)&&r.exit_date>=r.trade_date&&r.exit_date<=feed.as_of&&['MOO','MOC','STOP_LOSS'].includes(r.exit_type);
+ });
+}
 const op={'<':'<','>':'>','<=':'≤','>=':'≥'};
 const modes={primary:'Retenu',virtual:'Virtuel · 0 %',conditional:'Conditionnel',blocked_opposite:'Bloqué · sens opposé',blocked_capital:'Bloqué · capital utilisé',corporate_action:'Prix non vérifié'};
 const config={
@@ -39,9 +58,10 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
  const snapshot=add('section',undefined,'sf-hero'), summary=add('div',undefined,'sf-summary'), status=add('p','Vérification du dernier signal…','sf-status'), updated=add('p',undefined,'sf-updated');
  status.setAttribute('role','status');snapshot.append(add('p','SIGNAL DE SÉANCE','sf-kicker'),summary,status,updated);
  const detail=add('div',undefined,'strategy-f-detail'), history=add('section',undefined,'sf-history');
+ const yahoo=add('section',undefined,'sf-history');
  history.tabIndex=-1;
  jump.type='button';jump.addEventListener('click',()=>{history.scrollIntoView({block:'start'});history.focus({preventScroll:true});});
- panel.replaceChildren(intro,snapshot,detail,history,add('p','USD · Clôtures ajustées pour les signaux; cours du FNB pour les niveaux d’ordre. Vérifications vers 18 h 30 et 21 h 30 HE. Aucun ordre transmis.','meta strategy-f-note'));
+ panel.replaceChildren(intro,snapshot,detail,history,yahoo,add('p','USD · Clôtures ajustées pour les signaux; cours du FNB pour les niveaux d’ordre. Vérifications vers 18 h 30 et 21 h 30 HE. Aucun ordre transmis.','meta strategy-f-note'));
  let result=null,tradeFeed=null,inFlight=null,lastKey='';
  async function get(path,validate){
   const r=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(9000)});
@@ -135,6 +155,21 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
    add('p','Les heures d’exécution, les types MOO et MOC et leurs délais d’envoi ne sont pas interchangeables. Vérifier l’acceptation et l’exécution chez le courtier. Aucun take-profit.'));
   section.append(heading,grid,operation);detail.append(section);
  }
+ function drawYahoo(feed){
+  yahoo.replaceChildren(add('h3','20 derniers signaux K · Simulation Yahoo'));
+  if(!feed){yahoo.append(add('p','Simulation historique momentanément indisponible.','meta'));return;}
+  const note=add('p','Relevé au '+date(feed.as_of)+'. Allocations à 0 % exclues. Aucun ordre réel. Source : ','meta');
+  const link=add('a','Yahoo Finance');
+  link.href='https://finance.yahoo.com/quote/SOXL/history/';
+  note.append(link,'. Bougies de 1 min à partir du 10 nov., 5 min avant. Rendements sur les montants investis, avant frais.');
+  const rows=feed.rows.map(r=>[
+   date(r.signal_date),label(r.signal),date(r.trade_date),
+   r.status==='closed'?dollars.format(r.entry)+' → '+dollars.format(r.exit)+' · '+date(r.exit_date):
+    r.status==='unfilled'?'Limite non atteinte · '+dollars.format(r.limit):'Bloqué par MOM',
+   r.status==='closed'?p(Math.abs(r.return_pct)<.00005?0:r.return_pct):'–',
+  ]);
+  yahoo.append(note,table(['Date du signal','Règle','Séance','Résultat ou prix simulés','Rendement'],rows));
+ }
  function drawHistory(){
   history.replaceChildren(add('h3','20 dernières transactions K'));
   if(!tradeFeed){history.append(add('p','Transactions K momentanément indisponibles.','meta'));return;}
@@ -153,7 +188,8 @@ export function mountStrategy(panel,{url=new URL('data/strategy-f.json',document
   inFlight=Promise.all([
    get(url,validPublicPlan).catch(()=>null),
    get(new URL('strategy-k-trades.json',url),validRecentTrades).catch(()=>null),
-  ]).then(([plan,t])=>{result=plan;tradeFeed=t;draw();drawHistory();}).finally(()=>{inFlight=null;});
+   get(new URL('strategy-k-yahoo-signals.json',url),validYahooSignals).catch(()=>null),
+  ]).then(([plan,t,backfill])=>{result=plan;tradeFeed=t;draw();drawHistory();drawYahoo(backfill);}).finally(()=>{inFlight=null;});
   return inFlight;
  };
 }

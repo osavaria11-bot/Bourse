@@ -161,3 +161,14 @@ test('K daily rollover advances the plan, history and latest-trades feed across 
   return_pct:52/48-1,exit_type:'MOO'}]);
  assert.deepEqual(k.collectRecentTrades(h3,feed),feed);
 });
+
+test('K Yahoo snapshot has 20 nonzero signals, separate from prospective trades', async () => {
+ const {validYahooSignals}=await import('../js/strategy-k-public.mjs');
+ const feed=JSON.parse(require('node:fs').readFileSync(require('node:path').join(__dirname,'../data/strategy-k-yahoo-signals.json'),'utf8'));
+ assert.equal(validYahooSignals(feed),true);
+ assert.equal(feed.rows.filter(r=>r.status==='closed').length,10);
+ assert.equal(feed.rows.filter(r=>r.status==='blocked_opposite').length,6);
+ assert.equal(feed.rows.filter(r=>r.status==='unfilled').length,4);
+ assert.equal(validYahooSignals({...feed,rows:[{...feed.rows[0],allocation_pct:0},...feed.rows.slice(1)]}),false);
+ assert.equal(validYahooSignals({...feed,rows:[feed.rows[0],...feed.rows.slice(0,19)]}),false);
+});
