@@ -481,7 +481,7 @@ def migrate_previous(definitions: list[dict], legacy: dict | None) -> dict | Non
     return {"series": migrated, "last_successful_update": legacy.get("last_successful_update")}
 
 def retain_verified_on_unchanged_observations(previous: dict | None, candidate: dict) -> dict:
-    """Retain verified evidence when an unchanged collection only partially succeeds."""
+    """Keep recent verification for unchanged series during a partial collection."""
     if not previous or previous.get("schema_version") != candidate.get("schema_version"):
         return candidate
     try:
@@ -493,9 +493,7 @@ def retain_verified_on_unchanged_observations(previous: dict | None, candidate: 
     fields = ("date", "value", "previous_date", "previous_value", "unit", "transform", "provider", "history")
     def observations(snapshot):
         return {p["id"]: tuple(p.get(field) for field in fields) for p in snapshot["series"]}
-    # Actual new observations, historical revisions, or new series still publish normally.
-    if observations(previous) != observations(candidate):
-        return candidate
+    old_observed, new_observed = observations(previous), observations(candidate)
     old = {p["id"]: p for p in previous["series"]}
     def recent(point):
         if point.get("fetch_status") != "fresh":
@@ -506,15 +504,15 @@ def retain_verified_on_unchanged_observations(previous: dict | None, candidate: 
         except (KeyError, ValueError, TypeError):
             return False
     downgraded = {p["id"] for p in candidate["series"] if p.get("fetch_status") != "fresh"
-                  and old[p["id"]].get("fetch_status") == "fresh"}
-    retained = {sid for sid in downgraded if recent(old[sid])}
+                  and old.get(p["id"], {}).get("fetch_status") == "fresh"}
+    retained = {sid for sid in downgraded if recent(old[sid]) and old_observed[sid] == new_observed[sid]}
     if not retained:
         return candidate
     # Leave original per-series timestamps intact. Failed rechecks are logged,
     # not relabelled as successful, and successful new verifications are retained.
-    improved = any(p.get("fetch_status") == "fresh" and old[p["id"]].get("fetch_status") != "fresh"
+    improved = any(p.get("fetch_status") == "fresh" and old.get(p["id"], {}).get("fetch_status") != "fresh"
                    for p in candidate["series"])
-    if not improved and retained == downgraded:
+    if not improved and retained == downgraded and old_observed == new_observed:
         return previous
     points = [old[p["id"]] if p["id"] in retained else p for p in candidate["series"]]
     counts = {status: sum(p.get("fetch_status") == status for p in points)
@@ -545,7 +543,7 @@ def main() -> None:
         dataset = enrich(dataset, datetime.now(timezone.utc), fetch_text, previous)
     result = retain_verified_on_unchanged_observations(previous, dataset)
     if result is not dataset:
-        print("::warning::Tentative partielle sans nouvelle observation; vérifications antérieures conservées.")
+        print("::warning::Tentative partielle : preuves récentes conservées pour les séries inchangées.")
     briefing = build_briefing(result)
     # Validate both documents before replacing either previous file.
     json.dumps(result, allow_nan=False)

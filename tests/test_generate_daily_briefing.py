@@ -399,6 +399,20 @@ class SnapshotPublicationTests(unittest.TestCase):
         self.assertEqual(result["generated_at"], later)
 
 
+    def test_new_observation_does_not_discard_other_recent_verifications(self):
+        fresh = {**point(), "id": "A", "fetch_status": "fresh", "last_successful_fetch": NOW.isoformat()}
+        other = {**fresh, "id": "B"}
+        prior = {"schema_version": 2, "generated_at": NOW.isoformat(), "series": [fresh, other], "errors": []}
+        later = "2026-10-11T12:00:00+00:00"
+        new = {**other, "date": "2026-10-11", "last_successful_fetch": later}
+        candidate = {**prior, "generated_at": later, "series": [{**fresh, "fetch_status": "cached"}, new],
+                     "errors": [{"id": "A", "message": "Timed out"}]}
+        merged = generator.retain_verified_on_unchanged_observations(prior, candidate)
+        self.assertEqual(merged["series"], [fresh, new])
+        self.assertEqual(merged["coverage"]["fresh"], 2)
+
+
+
 if __name__ == "__main__":
     unittest.main()
 
