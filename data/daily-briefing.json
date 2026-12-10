@@ -3,35 +3,44 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-09",
-  "generated_at": "2026-12-09T13:25:31.197Z",
-  "editorial_note": "Édition du matin, préparée à 8 h 25 (Québec), avant les décisions monétaires. Les scénarios de taux sont des attentes de marché, pas les décisions.",
+  "edition_date": "2026-12-10",
+  "generated_at": "2026-12-10T10:08:23.673Z",
+  "editorial_note": "Édition du matin, préparée vers 5 h (Québec), après les décisions monétaires et les résultats publiés après la clôture du 9 décembre.",
   "stories": [
     {
-      "topic": "Banques centrales",
-      "title": "La Fed et la Banque du Canada décident le même jour",
-      "summary": "Les investisseurs s’attendent à une hausse d’un quart de point dans les deux pays. Au Canada, ce serait de 2,50 % à 2,75 % si le scénario dominant se confirme à 9 h 45. Aux États-Unis, la fourchette passerait à 4,00–4,25 % dans ce même scénario. La décision de la Fed arrive à 14 h, avec ses nouvelles projections; Kevin Warsh s’expliquera à 14 h 30. Les contrats sur le TSX reculaient de 0,08 % à 5 h 42 selon Reuters, avant l’ouverture. Les deux décisions étaient toujours à venir à la rédaction.",
-      "impact": "Ma lecture : c’est le nombre de hausses que les banques centrales laissent entrevoir qui peut surprendre, plus que le quart de point déjà largement attendu. Si la Fed indique une trajectoire plus haute que ce qu’intègrent les marchés, les rendements à court terme et le dollar américain pourraient monter, ce qui comprimerait les multiples des sociétés dont les profits sont attendus loin dans le temps. Si Ottawa se montre plus ferme que la Fed, le dollar canadien pourrait au contraire se raffermir. Un ton moins ferme des deux côtés ferait le chemin inverse sur les obligations, sauf si les banques signalent une nette détérioration de la demande.",
-      "source_label": "Reuters · marchés canadiens",
-      "source_url": "https://www.reuters.com/markets/europe/tsx-futures-little-changed-ahead-fed-boc-rate-calls-2026-12-09/",
+      "topic": "Réserve fédérale",
+      "title": "La Fed relève ses taux et garde deux hausses possibles pour 2027",
+      "summary": "La Réserve fédérale a relevé mercredi sa fourchette cible de 25 points de base, à 4,00–4,25 %, par un vote unanime. Elle justifie ce deuxième resserrement de 2026 par une activité robuste et une inflation encore élevée. Ses projections indiquent encore environ un demi-point de hausse d’ici la fin de 2027. La réaction a toutefois été moins dure que le message : le S&P 500 a fini près de l’équilibre, le Nasdaq a gagné environ 0,2 % et le rendement du Trésor à dix ans a reculé à 4,93 %. Les marchés ont donc séparé une trajectoire officielle plus haute de l’absence d’une surprise immédiate plus forte.",
+      "impact": "Ma lecture : le coût du capital reste un frein aux multiples élevés, mais la baisse des rendements longs montre que les investisseurs ne lisent pas la décision comme une accélération incontrôlée de l’inflation. Les banques et les placements à courte échéance conservent un soutien de revenu; les sociétés de croissance restent sensibles à toute révision supplémentaire de la trajectoire 2027. Cette lecture serait invalidée si les prochaines données d’inflation ou d’emploi forçaient le marché à intégrer plus que les deux hausses signalées.",
+      "source_label": "Reuters · marchés après la Fed",
+      "source_url": "https://ca.marketscreener.com/news/instant-view-fed-unanimously-raises-rates-by-a-quarter-point-ce7850dbda8df220",
+      "published_date": "2026-12-09"
+    },
+    {
+      "topic": "Banque du Canada",
+      "title": "La Banque du Canada monte à 2,75 %, mais le dollar canadien recule",
+      "summary": "La Banque du Canada a aussi relevé son taux directeur de 25 points de base, à 2,75 %, soit une deuxième hausse consécutive. Tiff Macklem explique que l’économie a progressé à un rythme de 2,4 % pendant les trois premiers trimestres de 2026, davantage qu’estimé auparavant, et que les pressions de coûts pourraient encore se transmettre aux prix. La Banque situe maintenant son taux au milieu de sa zone neutre et a retiré le langage d’octobre qui évoquait explicitement d’autres hausses. Le dollar canadien a reculé de 0,5 % à environ 1,4325 $ CA par dollar américain et les rendements obligataires ont baissé, signe que le marché a surtout retenu ce ton moins ferme sur la suite.",
+      "impact": "Ma lecture : la hausse renchérit immédiatement les taux variables et ralentit le soulagement attendu pour les ménages, mais le signal de pause possible limite la pression sur les obligations canadiennes. Un dollar plus faible augmente le coût des importations et la valeur en dollars canadiens des actifs américains non couverts. La prochaine vérification est le 27 janvier 2027 : les swaps CORRA évaluent actuellement une nouvelle hausse à 44 %, contre 56 % pour un maintien; ces probabilités peuvent changer avec l’inflation et l’activité.",
+      "source_label": "Reuters · dollar canadien et taux",
+      "source_url": "https://ca.marketscreener.com/news/canadian-dollar-hits-two-week-low-as-investors-bet-on-boc-rate-hike-pause-ce7850dbdb8ef227",
       "published_date": "2026-12-09"
     },
     {
       "topic": "Semi-conducteurs",
-      "title": "Nvidia doit répondre sur ses contrôles et le dossier Megaspeed",
-      "summary": "Le ministère américain de la Justice a dévoilé mardi une mise en accusation élargie visant trois personnes pour le détournement présumé vers la Chine de serveurs équipés de puces Nvidia. Les procureurs évaluent à environ 2,5 milliards $ US la valeur des serveurs visés. Ce n’est pas une amende, et Nvidia n’est pas inculpée dans ce dossier. Séparément, Nvidia a indiqué à la SEC que des faiblesses importantes de contrôle ont retardé le dépôt du rapport trimestriel 10-Q. L’entreprise dit que ces faiblesses n’ont pas faussé ses états consolidés déjà publiés. Le dépôt détaillé est attendu mercredi; c’est distinct des résultats déjà communiqués.",
-      "impact": "Ma lecture : deux risques différents peuvent se refléter dans le prix de Nvidia. Un rapport complet aiderait à circonscrire le risque comptable. Des exigences plus fortes sur l’identité des utilisateurs finaux pourraient, elles, allonger les délais ou limiter certaines ventes, même si la demande mondiale pour les puces demeure élevée. Le montant de l’acte d’accusation ne mesure pas une perte de revenus pour le fabricant.",
-      "source_label": "Département américain de la Justice · mise en accusation",
-      "source_url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-      "published_date": "2026-12-08"
+      "title": "Broadcom relève sa cible IA malgré un risque de concentration",
+      "summary": "Broadcom a publié un BPA ajusté de 3,91 $ US, contre 3,81 $ attendu selon LSEG, et des revenus de 35,44 G$ US, supérieurs au consensus de 34,88 G$. Les revenus de semi-conducteurs liés à l’intelligence artificielle ont atteint 22,3 G$ US, en hausse de 245 %. La direction prévoit 26 G$ US au premier trimestre et relève sa cible de revenus IA pour 2027 de 115 à 125 G$ US. Elle vise environ 38,7 G$ US de revenus au prochain trimestre, contre 37,21 G$ attendu. L’action gagnait environ 3 % après la clôture.",
+      "impact": "Ma lecture : Broadcom confirme que les puces sur mesure et le réseautage deviennent une deuxième voie majeure pour financer l’infrastructure d’IA. Le pouvoir de négociation est soutenu par une demande qui excède encore l’offre, mais la croissance dépend d’un petit nombre de grands laboratoires et fournisseurs infonuagiques. Une réduction des commandes, un retard de capacité électrique ou une migration moins rapide vers les processeurs sur mesure invaliderait une partie de la prime accordée à cette trajectoire.",
+      "source_label": "Reuters · résultats Broadcom",
+      "source_url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+      "published_date": "2026-12-09"
     },
     {
-      "topic": "Budget américain",
-      "title": "Washington prépare deux projets pour éviter une fermeture",
-      "summary": "La Chambre prévoit voter mercredi pour prolonger une grande partie du financement fédéral jusqu’au 19 mars 2027. Le Sénat travaille sur son propre texte, qui vise la même date mais ajoute notamment 12,5 milliards $ US pour l’administration de l’aviation civile. Certaines dépenses feraient l’objet d’une autorisation annuelle. Sans texte commun adopté et signé d’ici l’expiration de vendredi à minuit, des services fédéraux pourraient suspendre leurs activités. À l’heure de rédaction, l’accord n’était pas fait.",
-      "impact": "Ma lecture : la difficulté ne tient pas à la date proposée au printemps, mais à la capacité des deux chambres d’adopter le même texte à temps. Une fermeture brève affecterait d’abord certains services et paiements; si elle dure, elle peut aussi retarder la publication d’indicateurs. Ce serait une complication pour l’interprétation des prochaines décisions de la Fed, pas un défaut de paiement de la dette américaine.",
-      "source_label": "Reuters · financement fédéral",
-      "source_url": "https://www.reuters.com/legal/transactional/us-house-tees-up-vote-avert-shutdown-senate-pursues-different-approach-2026-12-09/",
+      "topic": "Logiciels",
+      "title": "Adobe bat le trimestre, mais sa croissance 2027 déçoit",
+      "summary": "Adobe a déclaré 6,87 G$ US de revenus au quatrième trimestre, contre 6,83 G$ attendu, et un BPA ajusté de 6,38 $ US, cinq cents au-dessus du consensus. Le flux de trésorerie opérationnel a atteint 2,80 G$ US. La société prévoit toutefois de 27,9 à 28,1 G$ US de revenus en 2027, sous l’estimation d’environ 29 G$ US. Elle s’attend à une croissance d’environ 3 % du revenu récurrent annuel, avec des revenus de créativité à peu près stables, malgré des revenus de produits conçus d’abord pour l’IA qui ont plus que triplé en 2026 à plus de 450 M$ US. L’action perdait plus de 6 % après séance, après une baisse de 5,66 % en séance régulière.",
+      "impact": "Ma lecture : le trimestre démontre encore la rentabilité du modèle d’abonnement, mais la guidance montre que l’IA ne compense pas encore le ralentissement du cœur créatif à l’échelle du groupe. Le risque est double : cannibalisation par des outils génératifs moins chers et dépenses accrues pour repositionner les produits. Une accélération du revenu récurrent ou une monétisation IA plus rapide que la cible de 3 % atténuerait ce diagnostic.",
+      "source_label": "Adobe · communiqué trimestriel",
+      "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf",
       "published_date": "2026-12-09"
     }
   ],
@@ -39,44 +48,55 @@
     {
       "series_id": "DGS10",
       "title": "Trésor américain à dix ans",
-      "explanation": "Le 8 décembre, le dix ans était à 5,01 %, inchangé par rapport au 7. C’est un repère pour les emprunts de longue durée; il ne suit pas automatiquement le taux directeur.",
-      "observation_date": "2026-12-08",
+      "explanation": "Le 9 décembre, le rendement à dix ans a reculé de 5,01 % à 4,92 %. Cette baisse après la hausse de la Fed indique que le marché n’a pas ajouté une prime de taux longue; elle ne signifie pas que le taux directeur a baissé.",
+      "observation_date": "2026-12-09",
       "source_url": "https://fred.stlouisfed.org/series/DGS10"
-    },
-    {
-      "series_id": "T10Y2Y",
-      "title": "Écart dix ans moins deux ans",
-      "explanation": "Le 8 décembre, l’écart s’est resserré à 0,18 point contre 0,22 la veille. Avec le dix ans inchangé, le mouvement provient du deux ans. C’est cohérent avec une pression plus forte sur les échéances proches; le chiffre seul ne dit pas pourquoi.",
-      "observation_date": "2026-12-08",
-      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y"
     },
     {
       "series_id": "DFII10",
       "title": "Rendement réel américain à dix ans",
-      "explanation": "Le 8 décembre, le dix ans indexé à l’inflation rapportait 2,88 % en termes réels, contre 2,89 % le 7. À taux nominal stable, la baisse d’un point de base du taux réel est faible; elle ne suffit pas à conclure à un changement de régime.",
-      "observation_date": "2026-12-08",
+      "explanation": "Le 9 décembre, le rendement réel à dix ans a baissé de 2,88 % à 2,81 %. Le taux d’actualisation réel demeure élevé pour les actifs de longue durée, même si le recul de sept points de base a soutenu les valorisations après la décision.",
+      "observation_date": "2026-12-09",
       "source_url": "https://fred.stlouisfed.org/series/DFII10"
+    },
+    {
+      "series_id": "T10Y2Y",
+      "title": "Écart dix ans moins deux ans",
+      "explanation": "Le 9 décembre, l’écart s’est resserré de 0,18 à 0,14 point. La courbe reste positive, mais son aplatissement est cohérent avec une politique plus ferme sur les échéances courtes et une détente du dix ans.",
+      "observation_date": "2026-12-09",
+      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y"
+    },
+    {
+      "series_id": "BAMLH0A0HYM2",
+      "title": "Écart de crédit à haut rendement",
+      "explanation": "Le 8 décembre, l’écart à haut rendement était de 3,60 %, contre 3,63 % le 7. Le risque de crédit n’avait donc pas encore montré de stress additionnel avant les décisions du 9 décembre; cette série est décalée d’une séance.",
+      "observation_date": "2026-12-08",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-09",
-    "source_generated_at": "2026-12-09T13:25:31.197Z",
-    "intro": "Bonjour. Voici les nouvelles qui comptent, le mercredi neuf décembre. Ce briefing est préparé à 8 h 25, heure du Québec, avant les décisions de la Banque du Canada et de la Réserve fédérale. Les taux, Nvidia et le financement du gouvernement américain sont au programme.",
+    "edition_date": "2026-12-10",
+    "source_generated_at": "2026-12-10T10:08:23.673Z",
+    "intro": "Bonjour. Voici les nouvelles qui comptent, le jeudi dix décembre, préparées vers cinq heures du matin au Québec. Les décisions de taux sont maintenant connues. On revient sur la Réserve fédérale, la Banque du Canada, puis sur les résultats de Broadcom et d’Adobe.",
     "stories": [
       {
-        "title": "La Fed et la Banque du Canada décident le même jour",
-        "text": "On commence au Canada, où la banque centrale annoncera son taux à neuf heures quarante-cinq. Le scénario le plus attendu est une hausse d’un quart de point, à deux virgule soixante-quinze pour cent. Ensuite, à deux heures cet après-midi, c’est au tour de la Réserve fédérale américaine. Là aussi, un quart de point est largement attendu. La fourchette irait alors de quatre à quatre virgule vingt-cinq pour cent. Mais retenez la différence entre ce que la banque annonce aujourd’hui et la suite qu’elle laisse entrevoir. Ma lecture : s’il y a surtout une surprise sur le nombre de hausses à venir, ça peut bouger davantage le rendement des obligations et le dollar que la décision elle-même. Un message américain plus ferme pèserait particulièrement sur les entreprises technologiques valorisées en fonction de profits lointains. Au Canada, une banque centrale plus ferme que sa voisine pourrait soutenir notre dollar, ce qui amortirait en dollars canadiens une partie d’une hausse des titres américains non couverts."
+        "title": "La Fed relève ses taux et garde deux hausses possibles pour 2027",
+        "text": "On commence aux États-Unis. La Réserve fédérale a relevé sa fourchette de taux d’un quart de point, à quatre pour cent jusqu’à quatre virgule vingt-cinq pour cent. Le vote a été unanime. La Fed dit que l’activité reste solide et que l’inflation demeure trop élevée. Surtout, ses projections laissent encore entrevoir environ deux hausses d’un quart de point en 2027. C’est un message plus ferme pour la suite. Pourtant, le rendement à dix ans a baissé vers quatre virgule quatre-vingt-treize pour cent, le S&P 500 a fini près de l’équilibre et le Nasdaq a légèrement progressé. Ma lecture : le marché avait déjà intégré la hausse immédiate et n’a pas vu de nouvelle accélération du risque inflationniste. Mais les entreprises très valorisées restent exposées si les prochaines données forcent les investisseurs à prévoir plus de deux hausses. À court terme, les placements de trésorerie et les banques conservent un soutien de revenu, tandis que le coût du financement demeure élevé pour l’immobilier, le crédit et les sociétés de croissance."
       },
       {
-        "title": "Nvidia doit répondre sur ses contrôles et le dossier Megaspeed",
-        "text": "Sur les puces, il faut séparer deux dossiers. Les procureurs américains accusent trois personnes d’avoir participé au détournement de serveurs équipés de puces Nvidia vers la Chine. Deux milliards et demi de dollars américains, c’est la valeur approximative des serveurs visés. Ce n’est pas une sanction envers Nvidia, qui n’est pas inculpée dans ce dossier. L’autre affaire porte sur les contrôles internes de l’entreprise. Nvidia a expliqué au régulateur boursier américain que ces faiblesses avaient retardé le rapport détaillé du dernier trimestre. Elle dit qu’elles n’ont pas entraîné d’erreur dans les états financiers déjà publiés. Ma lecture : l’arrivée du rapport pourrait réduire l’incertitude comptable, mais elle ne règle pas la question de la vérification des clients. Pour les fabricants de puces, des contrôles plus stricts peuvent retarder des ventes même si les centres de données continuent de commander."
+        "title": "La Banque du Canada monte à 2,75 %, mais le dollar canadien recule",
+        "text": "Au Canada, la banque centrale a elle aussi monté son taux d’un quart de point, à deux virgule soixante-quinze pour cent. C’est la deuxième hausse de suite. Tiff Macklem explique que l’économie a été plus forte qu’on le croyait et que les coûts d’énergie, les tarifs commerciaux, les investissements en intelligence artificielle et la faiblesse du dollar peuvent encore se transmettre aux prix. Mais le message sur la suite est plus prudent. Le taux se trouve maintenant au milieu de la zone neutre, et la Banque n’a pas répété le langage d’octobre qui ouvrait clairement la porte à d’autres hausses. Le dollar canadien a donc reculé d’environ un demi pour cent, à près d’un dollar quarante-trois cents canadiens pour un dollar américain, tandis que les rendements obligataires ont baissé. Ma lecture : les emprunteurs à taux variable subissent bien la hausse d’aujourd’hui, mais le marché voit davantage une pause possible qu’un long cycle de resserrement. Les swaps CORRA donnent quarante-quatre pour cent à une autre hausse en janvier et cinquante-six pour cent à un maintien. Ce ne sont pas des certitudes."
       },
       {
-        "title": "Washington prépare deux projets pour éviter une fermeture",
-        "text": "À Washington, les deux chambres veulent financer l’essentiel de l’État jusqu’au dix-neuf mars, mais pas avec le même projet de loi. Le Sénat veut notamment ajouter du financement pour l’aviation civile. La Chambre doit voter mercredi et les négociations restent ouvertes. L’échéance actuelle est vendredi à minuit. Ma lecture : une fermeture serait d’abord un problème de fonctionnement pour les organismes concernés. Si elle se prolongeait, elle pourrait également compliquer le calendrier de publication des données économiques. Ce n’est pas la même chose qu’un défaut sur la dette américaine."
+        "title": "Broadcom relève sa cible IA malgré un risque de concentration",
+        "text": "Broadcom a livré le meilleur signal d’entreprise de la soirée. Le bénéfice ajusté et les revenus ont dépassé les attentes. Surtout, les ventes de semi-conducteurs pour l’intelligence artificielle ont atteint vingt-deux milliards trois cents millions de dollars américains, en hausse de deux cent quarante-cinq pour cent. La direction prévoit vingt-six milliards au prochain trimestre et porte sa cible annuelle de revenus liés à l’IA à cent vingt-cinq milliards. L’action gagnait environ trois pour cent après la clôture. Ma lecture : Broadcom montre que les puces sur mesure et les réseaux qui les relient prennent une place majeure à côté des processeurs standards. Le risque est la concentration. Quelques grands laboratoires et fournisseurs infonuagiques portent une grande partie de la demande. Si leurs commandes ralentissent ou si les contraintes d’électricité retardent les centres de données, les prévisions élevées deviendraient plus difficiles à atteindre."
+      },
+      {
+        "title": "Adobe bat le trimestre, mais sa croissance 2027 déçoit",
+        "text": "Adobe offre le contraste. Le trimestre a dépassé les attentes, avec six milliards huit cent soixante-dix millions de dollars américains de revenus et un bénéfice ajusté de six dollars trente-huit par action. La génération de trésorerie reste forte. Mais la direction prévoit entre vingt-sept milliards neuf cents millions et vingt-huit milliards cent millions de revenus en 2027, sous l’estimation d’environ vingt-neuf milliards. Le revenu récurrent annuel ne progresserait que d’environ trois pour cent, et la créativité serait à peu près stable. L’action perdait plus de six pour cent après la clôture. Ma lecture : les nouveaux produits d’intelligence artificielle progressent rapidement, mais ils partent encore d’une petite base et ne compensent pas le ralentissement du cœur créatif. Le débat porte maintenant sur la capacité d’Adobe à monétiser l’IA sans diluer ses abonnements existants, tout en continuant d’investir."
       }
     ],
-    "watch": "Trois repères dans les graphiques. Le huit décembre, le rendement américain à dix ans est resté à cinq virgule zéro un pour cent. L’écart entre le dix ans et le deux ans a rétréci de quatre points de base, signe que le mouvement de la veille se situe du côté des échéances plus courtes. Le taux réel à dix ans, lui, était de deux virgule quatre-vingt-huit pour cent. Sa variation d’un seul point de base ne suffit pas à établir une nouvelle tendance.",
-    "outro": "Les sources et les graphiques sont dans l’édition écrite de SAVY. Bonne journée."
+    "watch": "Quatre repères dans les graphiques. Le neuf décembre, le rendement nominal américain à dix ans est tombé à quatre virgule quatre-vingt-douze pour cent et le rendement réel à deux virgule quatre-vingt-un pour cent. L’écart entre le dix ans et le deux ans s’est aplati à quatorze points de base. L’écart de crédit à haut rendement était encore à trois virgule soixante pour cent le huit décembre; cette dernière série précède donc la décision de la Fed d’une séance.",
+    "outro": "Les sources, les dates exactes et les graphiques sont dans l’édition écrite de SAVY. Bonne journée."
   }
 }

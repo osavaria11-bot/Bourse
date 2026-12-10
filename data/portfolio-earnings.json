@@ -121,12 +121,41 @@
             "currency": null,
             "source_url": "https://finance.yahoo.com/calendar/earnings/?symbol=ADBE&size=100"
           },
-          "messages": [],
+          "messages": [
+            {
+              "text": "Perspectives : Adobe prévoit de 27,90 à 28,10 G$ US de revenus en 2027 et une croissance d’environ 3 % de l’ARR de sortie. Les revenus de créativité seraient stables, ceux de productivité progresseraient dans le haut de la plage à un chiffre et le CXO dans le bas de la plage à deux chiffres.",
+              "language": "fr",
+              "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Mix : les revenus d’abonnement du T4 augmentent de 12 % à 6,65 G$ US. La créativité croît de 6 %, contre 14 % pour la productivité et 20 % pour l’orchestration de l’expérience client; ce décalage explique pourquoi l’IA doit élargir la croissance au-delà des outils créatifs historiques.",
+              "language": "fr",
+              "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "IA et exécution : les revenus des offres conçues d’abord pour l’IA ont plus que triplé en 2026, à plus de 450 M$ US. La direction réorganise aussi ses catégories et son approche commerciale; la transition peut améliorer la monétisation, mais ajoute un risque d’exécution à court terme.",
+              "language": "fr",
+              "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Trésorerie : le flux opérationnel atteint 2,80 G$ US au trimestre et 10,45 G$ sur l’exercice; 8,2 millions d’actions ont été rachetées au T4. La cible d’environ 11 G$ de flux opérationnel en 2027 doit financer les priorités IA tout en préservant la discipline financière.",
+              "language": "fr",
+              "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf",
+              "kind": "reviewed_summary"
+            }
+          ],
           "report_url": null,
           "sources": [
             {
               "label": "Yahoo Finance · calendrier et BPA",
               "url": "https://finance.yahoo.com/calendar/earnings/?symbol=ADBE&size=100"
+            },
+            {
+              "label": "Source des messages clés",
+              "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf"
             }
           ]
         }
@@ -515,12 +544,41 @@
             "currency": null,
             "source_url": "https://finance.yahoo.com/calendar/earnings/?symbol=AVGO&size=100"
           },
-          "messages": [],
+          "messages": [
+            {
+              "text": "IA : les revenus de semi-conducteurs IA du T4 atteignent 22,3 G$ US, en hausse de 245 %. Broadcom prévoit 26 G$ au T1 2027 et a relevé sa cible annuelle IA de 115 à 125 G$; la direction dit que la demande de calcul de ses grands clients dépasse encore l’offre.",
+              "language": "fr",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Perspectives : le groupe vise environ 38,7 G$ US de revenus au T1 2027 et une marge opérationnelle non conforme aux PCGR d’environ 66 %. Le consensus LSEG était de 37,21 G$; l’écart repose surtout sur la conversion plus rapide du carnet IA en revenus.",
+              "language": "fr",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Trésorerie et capital : Broadcom a généré 13,3 G$ US de flux disponible au T4, soit 38 % des revenus, après 0,9 G$ d’investissements. Le dividende trimestriel augmente de 11 % à 0,72 $ US par action, ce qui confirme la capacité de l’activité logicielle et des puces à financer les retours de capital.",
+              "language": "fr",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Risque : quatre grands clients de modèles de pointe devraient recevoir des processeurs sur mesure à fort volume en 2027. Cette proximité crée des contrats difficiles à remplacer, mais concentre aussi la croissance; un report de capacité, d’électricité ou de commandes aurait un effet disproportionné.",
+              "language": "fr",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+              "kind": "reviewed_summary"
+            }
+          ],
           "report_url": null,
           "sources": [
             {
               "label": "Yahoo Finance · calendrier et BPA",
               "url": "https://finance.yahoo.com/calendar/earnings/?symbol=AVGO&size=100"
+            },
+            {
+              "label": "Source des messages clés",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
             }
           ]
         }
@@ -6263,5 +6321,5 @@
     }
   },
   "errors": {},
-  "analysis_reviewed_at": "2026-12-09T13:25:31.197Z"
+  "analysis_reviewed_at": "2026-12-10T10:08:23.673Z"
 }
