@@ -89,6 +89,48 @@ def policy_value(text, today):
     return {"value": rate, "decision_date": announced.isoformat(), "effective_date": effective.isoformat(), "source_url": POLICY_URL}
 
 
+def refresh_lagging_policy(point, decision, today, stamp, fetcher):
+    """Append dated Valet observations only if they corroborate the decision."""
+    old_day = date.fromisoformat(point["date"])
+    effective_day = date.fromisoformat(decision["effective_date"])
+    if not old_day < effective_day <= today:
+        return False
+    query = urlencode({"start_date": old_day.isoformat(), "end_date": today.isoformat()})
+    url = "https://www.bankofcanada.ca/valet/observations/V39079/json?" + query
+    payload = json.loads(fetcher(url))
+    history = dict(point["history"])
+    incoming = {}
+    for row in payload["observations"]:
+        day = date.fromisoformat(row["d"])
+        if day < old_day:
+            continue  # Valet can include an earlier observation.
+        raw = row.get("V39079", {}).get("v")
+        if raw in (None, ""):
+            continue
+        value = float(raw)
+        if day > today or day.weekday() >= 5 or not math.isfinite(value) or not 0 <= value <= 30:
+            raise ValueError("Invalid dated Valet policy observation")
+        day = day.isoformat()
+        if (day in history and history[day] != value) or (day in incoming and incoming[day] != value):
+            raise ValueError("Valet contradicts accepted dated policy history")
+        incoming[day] = value
+    if not incoming:
+        return False
+    last = max(incoming)
+    if (last < decision["effective_date"] or
+        abs(incoming[last] - decision["value"]) >= .000001 or
+        any(abs(v-decision["value"]) >= .000001 for d,v in incoming.items() if d >= decision["effective_date"])):
+        return False
+    history.update(incoming)
+    previous_day, previous_value = sorted((d,v) for d,v in history.items() if v is not None)[-2]
+    value = incoming[last]
+    point.update(date=last, value=value, history=sorted([d,v] for d,v in history.items()),
+                 previous_date=previous_day, previous_value=previous_value, change=round(value-previous_value,6),
+                 fetch_status="fresh", last_successful_fetch=stamp)
+    point.pop("error", None)
+    return True
+
+
 def accepted_primary(point, now):
     """Validate a previously published primary snapshot before reusing it."""
     try:
@@ -169,7 +211,13 @@ def enrich(dataset, now, fetcher, previous=None):
         p.pop("error", None)
     if policy and "policy" in sources:
         current = sources["policy"]
-        if abs(current["value"] - (policy.get("value") or 0)) < .000001:
+        matches = abs(current["value"] - (policy.get("value") or 0)) < .000001
+        if not matches:
+            try:
+                matches = refresh_lagging_policy(policy, current, today, stamp, fetcher)
+            except (OSError, ValueError, KeyError, TypeError, IndexError) as exc:
+                errors["policy_valet"] = str(exc)[:180]
+        if matches:
             policy["current_policy"] = {**current, "verified_at": stamp}
         else:
             errors["policy"] = "Current decision and daily Canadian rate disagree; no current-rate label published"

@@ -119,6 +119,21 @@ class InterestRateTests(unittest.TestCase):
         self.assertEqual(rates.policy_value(html, date(2026, 10, 20))["value"], 2)
         self.assertEqual(rates.policy_value(html, date(2026, 10, 20))["effective_date"], "2026-10-20")
 
+    def test_confirmed_new_policy_is_appended_from_dated_valet(self):
+        announced = POLICY.replace("</table>", "<tr><td>October 16, 2026</td><td>2.50</td><td>+0.25</td></tr></table>")
+        def fetch_valet(url):
+            if url == rates.POLICY_URL: return announced
+            if "/valet/observations/V39079/" in url:
+                return '{"observations":[{"d":"2026-10-16","V39079":{"v":"2.25"}},{"d":"2026-10-19","V39079":{"v":"2.50"}}]}'
+            return fetch(url)
+        after = rates.enrich(fixture(), NOW, fetch_valet)
+        point = after["series"][-2]
+        self.assertEqual((point["date"], point["value"], point["previous_date"], point["change"]),
+                         ("2026-10-19",2.5,"2026-10-16",.25))
+        self.assertEqual(point["current_policy"]["effective_date"],"2026-10-17")
+        self.assertEqual(point["history"][:-1], fixture()["series"][-2]["history"])
+        self.assertEqual(after["series"][-1], fixture()["series"][-1])
+
     def test_policy_disagreement_never_claims_an_old_value_is_current(self):
         after = rates.enrich(fixture(), NOW, lambda url: POLICY.replace("2.25", "2.50") if url == rates.POLICY_URL else fetch(url))
         self.assertNotIn("current_policy", after["series"][-2])
