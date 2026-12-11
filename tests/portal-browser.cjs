@@ -77,9 +77,18 @@ async function check(browser, engine) {
   assert.equal(await simulation.locator('tbody tr').count(),20);
   assert.equal(await simulation.getByText('Non exécuté · Limite non retouchée',{exact:true}).count(),1);
 
-  await page.getByText("Archive : 20 derniers signaux de l’ancienne K", {exact:true}).click();
-  await page.getByText(/Ancienne K uniquement/).waitFor();
-  assert.equal(await page.locator("#strategie-k-archive tbody tr").count(),20);
+  assert.equal(await page.locator("#strategie-k-archive").count(),0);
+  const indicators=page.locator("#strategie-k-h4-indicateurs");
+  assert.equal(await indicators.getByRole("heading",{name:"Indicateurs de séance"}).count(),1);
+  assert.equal(await indicators.locator("dt").count(),11);
+  assert.equal(await indicators.getByText("SOXX · 3 séances",{exact:true}).count(),1);
+  const format=new Intl.NumberFormat("fr-CA",{style:"percent",minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:"exceptZero"});
+  const history=JSON.parse(fs.readFileSync(path.join(root,"data/strategy-k-h4-prudent.json"),"utf8"));
+  for(const [i,row] of [...history.rows].reverse().entries()){
+    const values=await simulation.locator("tbody tr").nth(i).locator("td").allTextContents();
+    const gross=row.status==="closed"?row.exit/row.entry-1:null;
+    assert.deepEqual(values.slice(-2),gross===null?["—","—"]:[format.format(gross),format.format(gross*row.allocation_pct/100)]);
+  }
   assert.equal(await page.getByText("Backtests de K",{exact:true}).count(),0);
   assert.equal(await page.getByText("Archives · ancienne stratégie F",{exact:true}).count(),0);
   assert.equal(await page.locator("#fundAnalysisFrame").getAttribute("src"),null);

@@ -1,5 +1,3 @@
-import {validYahooSignals} from './strategy-k-public.mjs';
-
 const el=(tag,text,cls)=>{
  const n=document.createElement(tag);
  if(text!==undefined)n.textContent=text;
@@ -221,29 +219,9 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  history.id='strategy-k-h4-trades';history.tabIndex=-1;
  history.append(el('h3','20 dernières transactions K-H4'),
   el('p','Aucune transaction K-H4 validée dans SAVY. Les résultats de l’ancienne stratégie K ne sont pas mélangés au suivi paper.','meta'));
- const archive=el('details',undefined,'sf-k-routine'),archiveBody=el('div');
- archive.append(el('summary','Archive : 20 derniers signaux de l’ancienne K'),archiveBody);
- const legacy=el('section',undefined,'sf-history');legacy.id='strategie-k-archive';legacy.append(archive);
  jump.type='button';jump.addEventListener('click',()=>{history.scrollIntoView({block:'start'});history.focus({preventScroll:true});});
  detail.append(section);
- panel.replaceChildren(intro,monitor,sessionArea,indicators,detail,history,historicalSimulation(),legacy,el('p','Les signaux théoriques, les ordres autorisés ou soumis, les simulations et les transactions confirmées par un courtier sont distincts. Aucun ordre transmis depuis SAVY.','meta strategy-f-note'));
- let loaded=false;
- archive.addEventListener('toggle',async()=>{
-  if(!archive.open||loaded)return;
-  loaded=true;archiveBody.replaceChildren(el('p','Chargement de l’archive…','meta'));
-  try{
-   const r=await fetch(new URL('data/strategy-k-yahoo-signals.json',document.baseURI));
-   if(!r.ok)throw Error('Archive indisponible');
-   const feed=await r.json();if(!validYahooSignals(feed))throw Error('Format inattendu');
-   const money=new Intl.NumberFormat('fr-CA',{style:'currency',currency:'USD'}), pct=new Intl.NumberFormat('fr-CA',{style:'percent',maximumFractionDigits:2,signDisplay:'exceptZero'});
-   archiveBody.replaceChildren(el('p','Ancienne K uniquement · Simulation Yahoo Finance au '+feed.as_of+'. Rendements bruts du montant investi.','meta'),
-    table(['Séance','Signal','Résultat simulé','Rendement'],feed.rows.map(row=>[
-     row.trade_date,row.signal.replace('_',' '),
-     row.status==='closed'?money.format(row.entry)+' → '+money.format(row.exit):row.status==='unfilled'?'Prix limite non atteint':'Priorité MOM opposée',
-     row.status==='closed'?pct.format(row.return_pct):'–',
-    ])));
-  }catch{loaded=false;archiveBody.replaceChildren(el('p','Archive momentanément indisponible.','meta'));}
- });
+ panel.replaceChildren(intro,monitor,sessionArea,indicators,detail,history,historicalSimulation(),el('p','Les signaux théoriques, les ordres autorisés ou soumis, les simulations et les transactions confirmées par un courtier sont distincts. Aucun ordre transmis depuis SAVY.','meta strategy-f-note'));
  let saved=null,pending=null;
  function draw(session,asOf){
   const known=validSnapshot(session,asOf), evaluated=known?ruleProgress(session.metrics):null;
