@@ -36,6 +36,61 @@ function table(headers,rows){
  }
  t.append(head,body);wrap.append(t);return wrap;
 }
+const simulationDates=new Intl.DateTimeFormat('fr-CA',{day:'numeric',month:'short',timeZone:'UTC'});
+const simulationPrice=new Intl.NumberFormat('fr-CA',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:2});
+const simulationPct=new Intl.NumberFormat('fr-CA',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:'exceptZero'});
+const renderDay=(date,time)=>simulationDates.format(new Date(date+'T12:00Z'))+(time?' · '+time.replace(':',' h '):'');
+const isoDay=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;
+export function validPrudentHistory(data){
+ if(data?.strategy!=='K-H4'||data.method!=='conservative_0935'||data.simulated!==true||
+    data.fee_bps_per_side!==10||!isoDay(data.as_of)||!isoDay(data.edition)||data.edition<data.as_of||
+    !Number.isFinite(data.compound_net_pct)||data.rows?.length!==20||!Array.isArray(data.rows))return false;
+ const counts={daily:0,'1m':0,'5m':0};
+ let closed=0,skipped=0;
+ const pos=n=>Number.isFinite(n)&&n>0;
+ const time=t=>typeof t==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(t);
+ for(const [i,r] of data.rows.entries()){
+  if(!r||r.id!==i+1||!rules.some(([name])=>name===r.rule)||!isoDay(r.signal_date)||!isoDay(r.entry_date)||
+     r.signal_date>=r.entry_date||r.entry_date>data.as_of||![50,100].includes(r.allocation_pct)||
+     (i>0&&r.entry_date<data.rows[i-1].entry_date)||!Object.hasOwn(counts,r.resolution))return false;
+  if(r.status==='unfilled'){
+   if(!r.reason||r.entry!=null||r.exit!=null||r.net_pct!=null)return false;
+   skipped++;continue;
+  }
+  if(r.status!=='closed'||!isoDay(r.exit_date)||r.exit_date<r.entry_date||r.exit_date>data.as_of||
+     !pos(r.entry)||!pos(r.exit)||!Number.isFinite(r.net_pct)||
+     Math.abs((r.exit/r.entry*0.999/1.001-1)*100-r.net_pct)>.02)return false;
+  if(r.resolution==='daily'?(r.entry_time!==null||r.exit_time!==null):
+    (!time(r.entry_time)||!time(r.exit_time)||r.entry_time<(r.resolution==='5m'?'09:35':'09:31')))return false;
+  closed++;counts[r.resolution]++;
+ }
+ return closed===19&&skipped===1&&counts['1m']===6&&counts['5m']===10&&counts.daily===3;
+}
+function historicalSimulation(){
+ const box=el('section',undefined,'sf-history'), title=el('h3','Historique simulé · K-H4'), body=el('div');
+ box.id='strategie-k-h4-historique';
+ box.append(title,el('p','Version prudente · Distincte du registre paper.','meta'),body);
+ body.append(el('p','Chargement de la simulation…','meta'));
+ fetch(new URL('data/strategy-k-h4-prudent.json?v=20261211',document.baseURI))
+  .then(r=>{if(!r.ok)throw Error('Historique indisponible');return r.json();})
+  .then(feed=>{
+   if(!validPrudentHistory(feed))throw Error('Historique non vérifié');
+   const summary=el('p');summary.append(el('strong','19 trades simulés · 1 ordre non exécuté'), ' · ',
+    el('strong',simulationPct.format(feed.compound_net_pct/100)),' net composé sur le capital simulé.');
+   const basis={'1m':'1 min','5m':'5 min','daily':'Quotidien'};
+   const rows=[...feed.rows].reverse().map(r=>[
+    renderDay(r.entry_date,r.entry_time),r.rule,r.allocation_pct+' %',
+    r.status==='closed'?simulationPrice.format(r.entry)+' → '+simulationPrice.format(r.exit):'Non exécuté · '+r.reason,
+    r.status==='closed'?renderDay(r.exit_date,r.exit_time):'—',
+    r.status==='closed'?simulationPct.format(r.net_pct/100):'—',basis[r.resolution],
+   ]);
+   body.replaceChildren(summary,
+    el('p','Données au '+renderDay(feed.as_of)+' '+feed.as_of.slice(0,4)+' · 6 trades en 1 min, 10 en 5 min et 3 approximations quotidiennes. En 5 min, la première barre admissible commence à 9 h 35.','meta'),
+    table(['Séance d’entrée · HE','Règle','Allocation','Prix d’entrée → sortie (USD)','Sortie · HE','Net du trade','Données'],rows),
+    el('p','Simulation historique Muse sur données de marché Yahoo. Frais supposés : 10 points de base de chaque côté. Le net par trade est calculé sur le montant investi. Aucun ordre réel ni confirmation du courtier.','meta'));
+  }).catch(()=>body.replaceChildren(el('p','Historique simulé momentanément indisponible.','meta')));
+ return box;
+}
 export function eligiblePaperTrades(session,now=new Date()){
  if(session?.strategy_version!=='K-H4'||session.mode!=='paper'||session.status!=='verified'||
     !Array.isArray(session.trades)||!/^\d{4}-\d{2}-\d{2}$/.test(session.trade_date??'')||
@@ -114,10 +169,10 @@ export function mountStrategy(panel,{paperSession=()=>null,now=()=>new Date()}={
   el('p','Aucune transaction K-H4 validée dans SAVY. Les résultats de l’ancienne stratégie K ne sont pas mélangés au suivi paper.','meta'));
  const archive=el('details',undefined,'sf-k-routine'),archiveBody=el('div');
  archive.append(el('summary','Archive : 20 derniers signaux de l’ancienne K'),archiveBody);
- history.append(archive);
+ const legacy=el('section',undefined,'sf-history');legacy.id='strategie-k-archive';legacy.append(archive);
  jump.type='button';jump.addEventListener('click',()=>{history.scrollIntoView({block:'start'});history.focus({preventScroll:true});});
  detail.append(section);
- panel.replaceChildren(intro,monitor,sessionArea,detail,history,el('p','Les signaux théoriques, les ordres autorisés ou soumis, les simulations et les transactions confirmées par un courtier sont distincts. Aucun ordre transmis depuis SAVY.','meta strategy-f-note'));
+ panel.replaceChildren(intro,monitor,sessionArea,detail,history,historicalSimulation(),legacy,el('p','Les signaux théoriques, les ordres autorisés ou soumis, les simulations et les transactions confirmées par un courtier sont distincts. Aucun ordre transmis depuis SAVY.','meta strategy-f-note'));
  let loaded=false;
  archive.addEventListener('toggle',async()=>{
   if(!archive.open||loaded)return;

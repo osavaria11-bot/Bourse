@@ -14,3 +14,17 @@ test('K-H4 only shows the session plan for verified, current paper entries with 
  }
  assert.deepEqual(eligiblePaperTrades(verified,now),[trade]);
 });
+
+test('the prudent history is separate from paper, with 19 simulations and one unfilled trade',async()=>{
+ const {validPrudentHistory}=await import('../js/strategy-k-h4-public.mjs');
+ const feed=require('../data/strategy-k-h4-prudent.json');
+ assert.ok(validPrudentHistory(feed));
+ assert.equal(feed.compound_net_pct,69.75);
+ assert.equal(feed.rows[3].status,'unfilled');
+ assert.deepEqual(feed.rows.slice(0,3).map(x=>x.resolution),['daily','daily','daily']);
+ assert.equal(feed.rows[4].entry,147.78);
+ assert.equal(feed.rows[13].net_pct,14.27);
+ assert.equal(feed.rows.at(-1).entry_date,'2026-12-04');
+ const invalid=structuredClone(feed);invalid.rows[4].entry_time='09:30';
+ assert.equal(validPrudentHistory(invalid),false);
+});

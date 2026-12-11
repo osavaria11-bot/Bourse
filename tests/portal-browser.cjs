@@ -47,7 +47,7 @@ async function check(browser, engine) {
   assert.equal(await page.getByRole("heading",{name:"Horaire de séance"}).count(),0);
   assert.equal(await page.getByText("PLAN DE SÉANCE · K-H4",{exact:true}).count(),0);
   const plan=await page.evaluate(async()=>{
-    const {mountStrategy}=await import(new URL('js/strategy-k-h4-public.mjs?v=20261211-k-h4-plan',document.baseURI));
+    const {mountStrategy}=await import(new URL('js/strategy-k-h4-public.mjs?v=20261211-k-h4-prudent',document.baseURI));
     const panel=document.createElement('div');
     const paper={strategy_version:'K-H4',status:'verified',mode:'paper',trade_date:'2026-12-11',
       verified_at:'2026-12-10T22:00:00Z',valid_until:'2026-12-11T20:55:00Z',
@@ -68,9 +68,14 @@ async function check(browser, engine) {
   await page.getByRole("button",{name:"Transactions ↓"}).click();
   await page.getByRole("heading",{name:"20 dernières transactions K-H4"}).waitFor();
   await page.getByText(/Aucune transaction K-H4 validée/).waitFor();
+  const simulation=page.locator('#strategie-k-h4-historique');
+  await simulation.getByText('19 trades simulés · 1 ordre non exécuté',{exact:true}).waitFor();
+  assert.equal(await simulation.locator('tbody tr').count(),20);
+  assert.equal(await simulation.getByText('Non exécuté · Limite non retouchée',{exact:true}).count(),1);
+
   await page.getByText("Archive : 20 derniers signaux de l’ancienne K", {exact:true}).click();
   await page.getByText(/Ancienne K uniquement/).waitFor();
-  assert.equal(await page.locator("#strategy-k-h4-trades tbody tr").count(),20);
+  assert.equal(await page.locator("#strategie-k-archive tbody tr").count(),20);
   assert.equal(await page.getByText("Backtests de K",{exact:true}).count(),0);
   assert.equal(await page.getByText("Archives · ancienne stratégie F",{exact:true}).count(),0);
   assert.equal(await page.locator("#fundAnalysisFrame").getAttribute("src"),null);
