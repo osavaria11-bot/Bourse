@@ -8,7 +8,7 @@ test("Stratégie K follows Analyse FNB as a standalone view and preserves the ol
   assert.deepEqual(R.route("#view=analyses&tab=strategie-f"), {page:"strategie-f",tab:"overview"});
   assert.deepEqual(R.route("#view=strategie-f"), {page:"strategie-f",tab:"overview"});
   assert.deepEqual(R.route("#view=strategie-k"), {page:"strategie-f",tab:"overview"});
-  assert.equal(R.PAGES["strategie-f"].label,"Stratégie K");
+  assert.equal(R.PAGES["strategie-f"].label,"Stratégie K-H4");
 });
 test("Forward valuation is the rightmost Research tab with a stable direct link", () => {
   assert.deepEqual(Object.keys(R.PAGES.recherche.tabs), ["latest", "archives", "forward"]);

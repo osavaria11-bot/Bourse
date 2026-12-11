@@ -41,11 +41,14 @@ async function check(browser, engine) {
   assert.equal(await page.locator("#fundAnalysisFrame").getAttribute("src"), null, "The report is not loaded on Home");
   await go("strategie-f");
   await page.locator("#strategyFTitle").waitFor();
-  assert.equal(await page.locator("#strategyFTitle").textContent(),"Stratégie K");
+  assert.equal(await page.locator("#strategyFTitle").textContent(),"Stratégie K-H4");
   await page.getByText("Les quatre règles",{exact:true}).waitFor();
   await page.getByRole("button",{name:"Transactions ↓"}).click();
-  await page.getByRole("heading",{name:"20 dernières transactions K"}).waitFor();
-  await page.getByText(/Suivi simulé depuis le passage à K/).waitFor();
+  await page.getByRole("heading",{name:"20 dernières transactions K-H4"}).waitFor();
+  await page.getByText(/Aucune transaction K-H4 validée/).waitFor();
+  await page.getByText("Archive : 20 derniers signaux de l’ancienne K", {exact:true}).click();
+  await page.getByText(/Ancienne K uniquement/).waitFor();
+  assert.equal(await page.locator("#strategy-k-h4-trades tbody tr").count(),20);
   assert.equal(await page.getByText("Backtests de K",{exact:true}).count(),0);
   assert.equal(await page.getByText("Archives · ancienne stratégie F",{exact:true}).count(),0);
   assert.equal(await page.locator("#fundAnalysisFrame").getAttribute("src"),null);

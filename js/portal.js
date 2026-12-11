@@ -399,14 +399,14 @@
   fundAnalysis.append(fundHeading, fundFrame);
 
   const strategyPanel = pane("strategie-f", "overview");
-  const strategyLoading = el("p", "meta", "Chargement de Stratégie K…");
+  const strategyLoading = el("p", "meta", "Chargement de Stratégie K-H4…");
   strategyLoading.setAttribute("role", "status");
   strategyPanel.append(strategyLoading);
   let strategyRefresh;
   function refreshStrategy(){
-    strategyRefresh ??= import(new URL("js/strategy-k-public.mjs?v=20261210-k-yahoo-signals", document.baseURI).href)
+    strategyRefresh ??= import(new URL("js/strategy-k-h4-public.mjs?v=20261211-k-h4", document.baseURI).href)
       .then(mod=>mod.mountStrategy(strategyPanel))
-      .catch(()=>{strategyRefresh=null;strategyLoading.textContent="Stratégie K est momentanément indisponible.";});
+      .catch(()=>{strategyRefresh=null;strategyLoading.textContent="Stratégie K-H4 est momentanément indisponible.";});
     return strategyRefresh.then(refresh=>refresh?.());
   }
   document.addEventListener("visibilitychange",()=>{
