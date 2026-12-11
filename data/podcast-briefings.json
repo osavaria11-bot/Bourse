@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T13:00:40Z",
+  "checked_at": "2026-12-11T13:03:57Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -8,17 +8,17 @@
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
       "status": "new",
       "episode": {
-        "title": "Nvidia's China Chip Scandal Deepens",
-        "published_date": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=SIKDV-KwcHo",
+        "title": "Nvidia Warns of Potentially 'Material' Fines",
+        "published_date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=V8TsK6Wjtv4",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/096b5cdc-2569-488a-9356-b51b0130c88c/transcript?format=TextWithTimestamps&t=1796841957",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a1c29a9d-a70c-4bea-9422-b51c012ea828/transcript?format=TextWithTimestamps&t=1796927648",
         "summary": [
-          "**Megaspeed nie avoir mandaté Shuwei « Sam » Shao.** Le ministère américain de la Justice l’accuse d’avoir aidé à détourner vers la Chine des serveurs équipés de puces Nvidia pour le compte de Megaspeed. L’entreprise singapourienne dit ne l’avoir ni employé ni autorisé et mène sa propre enquête. L’émission a été diffusée avant le dépôt du rapport trimestriel retardé de Nvidia.",
-          "**Le Congrès envisage aussi des restrictions sur les machines de fabrication.** Les textes discutés porteraient notamment sur la localisation des puces et les ventes de certaines machines d’ASML. Juan Londoño, du Cato Institute, défend des règles plus claires, mais fait valoir qu’un manque d’effectifs pour traiter les permis pourrait retarder des ventes. Rui Ma distingue les laboratoires chinois, qui veulent les puces Nvidia, de Pékin, qui cherche à développer ses propres fournisseurs.",
-          "**Nscale renonce à acheter Anyscale pour 1,65 G$ US.** Selon Bloomberg, le spécialiste des centres de données avait reporté son entrée en Bourse et attendait un soutien au crédit de Nvidia pour obtenir un financement relais. Nscale a ralenti les embauches et exige l’approbation de sa direction financière pour davantage de paiements.",
-          "**F.L.Putnam a réduit sa position dans Nvidia.** Ellen Hazen dit que la demande de puces demeure forte, mais observe un ralentissement de la croissance des dépenses d’IA et des signes de faiblesse dans certains prix de location de puces ou d’utilisation des modèles. Selon elle, un crédit plus cher touche surtout les petits fournisseurs d’infrastructure.",
-          "**Moins d’un grand client de NexusOne sur dix avait mis l’IA en production, selon Anu Jain.** Au sujet de Broadcom, l’analyste Kunjan Sobhani dit avoir abaissé certaines prévisions d’unités à cause du manque de terrains, d’électricité et de bâtiments prêts. Selon lui, les grands clients de Broadcom ont un meilleur accès au financement. Les résultats n’étaient pas encore publiés."
+          "**Nvidia dit s’exposer à des amendes importantes.** Dans son rapport trimestriel 10‑Q déposé en retard, Nvidia relève un risque lié à de possibles violations des restrictions américaines à l’exportation. Le signalement vise des livraisons liées à Taïwan et à ==un seul client non identifié==. Bloomberg souligne que le document ne permet pas de savoir si le client est basé à Taïwan ou s’il a reçu des puces expédiées de là. Aucun montant d’amende n’a été annoncé. Nvidia dit aussi ne pas demander de nouveaux permis pour certaines puces plus avancées destinées à la Chine.",
+          "**Jensen Huang doit de nouveau répondre de ses contrôles au Congrès.** Au moment de l’émission, le comité du renseignement de la Chambre s’apprête à l’interroger à huis clos sur les mesures prises par Nvidia pour prévenir les détournements de puces et les risques pour la sécurité nationale. La teneur des réponses n’était pas encore connue. La gestionnaire Joanne Feeney distingue le risque d’une amende ponctuelle du risque d’un durcissement durable des contrôles. Elle maintient que le carnet de commandes, la feuille de route et l’offre encore limitée soutiennent son scénario pour Nvidia.",
+          "**Nscale met en pause un centre de données destiné à Anthropic.** Le site de Virginie-Occidentale devait accueillir des centaines de milliers de puces Nvidia. Selon Bloomberg, le fournisseur de services infonuagiques manque de liquidités et les discussions sur une garantie de Nvidia traînent. Cette garantie aurait facilité l’emprunt nécessaire à la construction : un engagement de crédit n’était pas encore acquis. En Arizona, le projet Colossus 3 de SpaceX, annoncé à 50 G$ US, a franchi une étape de zonage, mais il lui faut encore d’autres autorisations.",
+          "**Les prêteurs examinent le locataire autant que le bâtiment.** Mike Van Konynenburg, d’Eastdil Secured, estime que l’électricité, les permis et un bail de longue durée avec un client solvable déterminent quels projets peuvent réellement être financés. Il cite un taux d’inoccupation d’environ 0,6 % pour expliquer pourquoi il ne voit pas de surcapacité immobilière, même s’il n’exclut pas des excès dans les dépenses des entreprises. Il signale aussi des coûts de financement et de construction plus élevés.",
+          "**Rivian promet la conduite mains libres supervisée sur les R1 de 2025 et après.** Le PDG RJ Scaringe l’annonce pour ces véhicules avec le matériel déjà installé, ainsi que pour tous les R2. Le conducteur devra toujours surveiller la route. Le stationnement et la sortie d’un garage ne sont pas encore inclus dans la version présentée. Une génération de matériel avec des processeurs conçus par Rivian et un lidar doit permettre d’ajouter des fonctions."
         ]
       }
     },
@@ -28,16 +28,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Nvidia's Huang Back Before Lawmakers, Israeli Parliament to Vote, More",
-        "published_date": "2026-12-10",
-        "url": "https://omny.fm/shows/bloomberg-news-now/nvidias-huang-back-before-lawmakers-israeli-parliament-to-vote-more",
+        "title": "Tech Rout Loses Steam, Oil Plummets on Growth Worries, More",
+        "published_date": "2026-12-11",
+        "url": "https://omny.fm/shows/bloomberg-news-now/tech-rout-loses-steam-oil-plummets-on-growth-worries-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/9cd200a6-10bd-496e-8d62-b51c00d1227d/transcript?format=TextWithTimestamps&t=1796906717",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/fbd928b0-8da3-468a-9cb0-b51d00d37c4d/transcript?format=TextWithTimestamps&t=1796993986",
         "summary": [
-          "**Jensen Huang retourne au Congrès à huis clos.** La commission du renseignement de la Chambre devrait l’interroger sur les mesures prises par Nvidia pour empêcher le détournement de puces avancées vers la Chine, ainsi que sur son habilitation de sécurité et ses communications. Selon Bloomberg, une transcription publique exigerait un vote de déclassification et des caviardages. Le rapport trimestriel tardif de Nvidia reconnaît que certains conflits d’intérêts n’ont pas été déclarés et que des signalements n’ont pas été remontés.",
-          "**Un financement de trois mois est bloqué au Sénat.** Les démocrates ont bloqué un texte adopté à la Chambre qui financerait l’administration sans restriction liée à la guerre en Iran. Les républicains du Sénat défendent un texte plus large avec de l’aide agricole et des crédits de défense. Sans accord, la paralysie commencerait samedi matin, selon le bulletin.",
-          "**Gadi Eisenkot soumet sa coalition au vote.** Le Parlement israélien doit décider si l’ancien chef d’état-major a rassemblé assez d’appuis pour former un gouvernement et remplacer Benjamin Netanyahu. Le bulletin a été diffusé avant le résultat.",
-          "**Le Nasdaq recule avant l’ouverture.** Bloomberg rapporte que les contrats à terme perdaient ==0,9 %== après que Nscale a annoncé la suspension d’un projet de centre de données. C’est le mouvement observé à l’heure du bulletin, pas le rendement de la séance régulière."
+          "**Les contrats américains se stabilisent après le recul de jeudi.** Les trois grands indices de Wall Street ont perdu plus de 3 % selon Bloomberg. À 8 h, les contrats sur le S&P 500 reprennent environ 0,1 % et ceux sur le Nasdaq environ 0,3 % : ce ne sont pas les rendements de la séance. Le Nasdaq 100 reste à environ trois points de pourcentage d’un recul de 20 % depuis son sommet.",
+          "**Le pétrole recule d’environ 5 %.** Le Brent revient un peu au-dessus de ==85 $ US== après avoir brièvement franchi ce seuil à la baisse. Le WTI tourne autour de 78 $ US. Bloomberg évoque les préoccupations sur la croissance. Will Kennedy ajoute que le remplacement de Benyamin Nétanyahou par Gadi Eisenkot peut aussi modifier la perception des risques d’une reprise des hostilités avec l’Iran; c’est une lecture de marché, pas un engagement du nouveau premier ministre.",
+          "**Des accès à des comptes de retraite ont été interrompus.** Bloomberg rapporte que Principal Financial a mis certains systèmes hors ligne après un incident de sécurité, empêchant temporairement des employés de clients comme American Express et McCormick de consulter leurs régimes. Huntington Bancshares confirme une enquête sur un incident distinct; l’étendue de celui-ci n’est pas confirmée.",
+          "**Goldman Sachs envisage de réduire son recrutement junior.** Des sources de Bloomberg disent que la banque a discuté d’une réduction d’au moins 10 %, en touchant notamment les embauches provenant d’autres établissements et le nombre de places dans son programme de stages d’été 2028. Le bulletin ne présente pas cette réduction comme une décision arrêtée."
         ]
       }
     },
@@ -94,16 +94,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
       "status": "new",
       "episode": {
-        "title": "Interdiction de vendre des boissons énergisantes aux moins de 16 ans, Medusa et les Hells et les critiques de Dune 3",
-        "published_date": "2026-12-10",
-        "url": "https://www.985fm.ca/balados/328612/episode/821270/interdiction-de-vendre-des-boissons-energisantes-aux-moins-de-16-ans-medusa-et-les-hells-et-les-critiques-de-dune-3",
+        "title": "Les chiffres flous du ministre Marceau, des gicleurs au-dessus d’une piscine et un verre de vin n’améliore pas votre santé cardiaque",
+        "published_date": "2026-12-11",
+        "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/les-chiffres-flous-du-ministre-marceau-des-gicleurs-au-dessus-d-une-piscine-et-un-verre-de-vin-n-am-liore-pas-votre-sant-cardiaque",
         "source_kind": "notes",
-        "source_url": "https://www.985fm.ca/balados/328612/episode/821270/interdiction-de-vendre-des-boissons-energisantes-aux-moins-de-16-ans-medusa-et-les-hells-et-les-critiques-de-dune-3",
+        "source_url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/les-chiffres-flous-du-ministre-marceau-des-gicleurs-au-dessus-d-une-piscine-et-un-verre-de-vin-n-am-liore-pas-votre-sant-cardiaque",
         "summary": [
-          "**Boissons énergisantes : la vente aux moins de 16 ans est interdite à compter du 11 décembre.** C’est la date d’entrée en vigueur indiquée dans les notes de l’émission. Elles ne précisent pas les modalités d’application.",
-          "**Nicolas Marceau doit présenter la première mise à jour économique du gouvernement péquiste depuis l’élection du 5 octobre.** La revue met en regard le coût des engagements électoraux et les milliards nécessaires pour remettre les infrastructures en état. L’épisode précède le dépôt : il ne donne pas de mesures budgétaires confirmées.",
-          "**Julien Duguay nie avoir blanchi de l’argent pour les Hells Angels.** Il s’agit du démenti de l’entrepreneur de Medusa, pas d’une conclusion de l’enquête.",
-          "**Les premières critiques de Dune 3 sont parues.** Les notes officielles signalent leur publication, mais ne résument pas le verdict des critiques sur le film de Denis Villeneuve."
+          "**Québec repousse le retour à l’équilibre budgétaire à 2029‑2030.** Les notes de Cogeco indiquent que le ministre Nicolas Marceau prévoit des économies de ==plus de 7 G$== sur cinq ans. Il s’agit d’un objectif, pas d’économies déjà réalisées. La mise à jour du ministère prévoit un déficit de 8 G$ pour 2026‑2027 après les versements au Fonds des générations. Québec attribue le report d’un an à l’harmonisation avec la mégadéduction fiscale fédérale pour les investissements des entreprises.",
+          "**La taxe sur l’essence et le diesel doit baisser de 7 ¢ le litre.** Le ministère fixe la période de réduction du ==21 décembre 2026 au 31 décembre 2027==. Les notes du balado mentionnent aussi un plafond de 3 % pour la hausse des tarifs en garderie et le retour de subventions pour les véhicules électriques. Elles ne précisent pas les modalités de ces deux mesures.",
+          "**Granby doit installer des gicleurs au-dessus d’une piscine, selon Cogeco.** Le diffuseur signale également un sujet sur le renseignement canadien à l’étranger et un segment qui remet en cause l’idée qu’un verre de vin protège le cœur. Sans transcription du balado, les notes ne permettent pas de préciser les motifs de l’exigence à Granby, les modalités du projet canadien ou les études citées sur l’alcool."
         ]
       }
     },
@@ -113,16 +112,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "Nvidia’s Disclosure Day",
-        "published_date": "2026-12-10",
-        "url": "https://podcasts.apple.com/ca/podcast/nvidias-disclosure-day/id152016440?i=1000806758717",
+        "title": "Markets’ Freaky Friday",
+        "published_date": "2026-12-11",
+        "url": "https://podcasts.apple.com/ca/podcast/markets-freaky-friday/id152016440?i=1000806950618",
         "source_kind": "notes",
-        "source_url": "https://podcasts.apple.com/ca/podcast/nvidias-disclosure-day/id152016440?i=1000806758717",
+        "source_url": "https://podcasts.apple.com/ca/podcast/markets-freaky-friday/id152016440?i=1000806950618",
         "summary": [
-          "**Nvidia divulgue de nouvelles enquêtes et poursuites.** Selon le WSJ, le rapport trimestriel déposé à la date limite prolongée indique que Nvidia avait reçu dès décembre 2025 une assignation d’un grand jury au sujet de Megaspeed. Les autorités enquêtent sur un présumé détournement de puces par ce client singapourien. Nvidia dit avoir remis des documents et continuer de coopérer.",
-          "**Jensen Huang a renoncé à 189 M$ US en attributions d’actions, selon le WSJ.** Il les a abandonnées en quittant brièvement ses fonctions. À son retour, il a accepté un salaire de 1 $ US par an, sans nouveaux incitatifs en espèces ou en actions jusqu’à l’exercice 2028. Les notes signalent une discussion sur le financement de sociétés d’IA par Nvidia, sans en donner le détail.",
-          "**Washington enquête sur JBS et National Beef.** Le département de l’Agriculture examine leur conformité à une loi sur la concurrence visant les transformateurs de viande, alors que les prix du bœuf atteignent des records. Le WSJ ne rapporte pas d’accusation précise contre les deux entreprises, qui disent vouloir coopérer.",
-          "**New York veut encadrer les livraisons d’Amazon.** Le maire et le conseil municipal se sont entendus sur un texte qui resserrerait les règles de sécurité et la protection des livreurs. Le recours à certains sous-traitants autonomes resterait permis. Le vote est prévu le 17 décembre; Amazon soutient que le projet pourrait faire monter les prix."
+          "**Le recul des actions américaines s’étend aux marchés étrangers.** L’édition du matin du Wall Street Journal revient sur les ventes qui ont suivi la baisse de Wall Street jeudi. Les investisseurs réévaluent la perspective de taux plus élevés à mesure que les chiffres d’inflation et les indications de la Fed arrivent. Les notes de l’émission ne détaillent pas tous les chiffres ni les propos de Joe Stonor sur le positionnement des investisseurs.",
+          "**Le Sénat doit voter sur un financement jusqu’en mars.** Le WSJ rapporte que le chef de la majorité, John Thune, a renoncé au projet de loi plus large et privilégie le texte temporaire déjà adopté à la Chambre. Ce texte écarterait la fermeture immédiate des services fédéraux s’il est adopté, mais ne règle pas les désaccords sur le projet de loi agricole et le financement lié à l’Iran. Le vote du Sénat demeure à venir dans l’édition du matin.",
+          "**Donald Trump dit avoir parlé à Xi Jinping avant le G20 de Miami.** D’après le reportage du WSJ lié à l’épisode, Trump dit avoir offert ses condoléances après la mort d’un ressortissant chinois à New York. Les deux dirigeants doivent se rencontrer pour la quatrième fois cette année. Le quotidien cite les semi-conducteurs avancés et les terres rares parmi les dossiers encore disputés; l’appel ne constitue pas une annonce d’accord sur ces sujets."
         ]
       }
     },
@@ -132,15 +130,15 @@
       "show_url": "https://shows.acast.com/ftnewsbriefing",
       "status": "new",
       "episode": {
-        "title": "285 days of war: How the plan to topple Iran’s regime fell apart",
-        "published_date": "2026-12-10",
-        "url": "https://shows.acast.com/ftnewsbriefing/episodes/285-days-of-war-how-the-plan-to-topple-irans-regime-fell-apa",
+        "title": "Israel ousts Netanyahu as prime minister",
+        "published_date": "2026-12-11",
+        "url": "https://shows.acast.com/ftnewsbriefing/episodes/israel-ousts-netanyahu-as-prime-minister",
         "source_kind": "excerpts",
-        "source_url": "https://www.audioscrape.com/podcast/ft-news-briefing/episode/285-days-of-war-how-the-plan-to-topple-irans-regime-fell-apart-78800",
+        "source_url": "https://www.ft.com/content/d86f6bee-456a-4453-8cf3-60d6508182f8",
         "summary": [
-          "**Le projet de changement de régime en Iran a échoué, selon l’enquête du FT.** Les notes de l’épisode indiquent que le projet devait s’appuyer sur des opposants kurdes iraniens et donnent une place centrale au Kurdistan irakien. Le segment complet sur les raisons de l’échec n’est pas accessible dans l’extrait public.",
-          "**La Fed relève son taux de 25 points de base.** Le vote du 9 décembre a été unanime, malgré la demande de baisse de Donald Trump. Claire Jones, du FT, explique que la banque centrale privilégie de petits pas plutôt qu’une intervention d’urgence et que d’autres hausses en 2027 restent possibles, sans être acquises. Elle souligne que cette décision ne facilite pas l’accès au crédit hypothécaire.",
-          "**L’UE envisage un contrôle humain sur les licenciements.** Le dernier segment aborde un projet qui encadrerait les algorithmes de recrutement, d’évaluation du rendement et de congédiement. Les notes accessibles permettent de vérifier le sujet, mais pas les modalités détaillées. Il ne s’agit pas d’une règle déjà adoptée."
+          "**Gadi Eisenkot remplace Benyamin Nétanyahou après un vote de confiance.** Le FT rapporte qu’Eisenkot a réuni les appuis nécessaires à la formation d’un nouveau gouvernement. Selon un extrait de l’épisode, il entend donner suite au plan de reconstruction de Gaza proposé par l’administration Trump, contrairement à son prédécesseur. Il s’agit d’une position annoncée, pas d’une reconstruction déjà engagée.",
+          "**L’inflation américaine reste à 3,7 % et les actions reculent.** Le FT rapporte une baisse des actions et une hausse du dollar après les indications de la Fed sur de nouvelles hausses de taux. L’édition indique aussi que les autorités assouplissent des exigences de fonds propres imposées à des banques américaines après la crise de 2008. Les notes publiques ne permettent pas d’attribuer au balado un chiffre sur l’effet de cet assouplissement pour les banques.",
+          "**Narendra Modi cherche à conclure plusieurs dossiers commerciaux pendant sa tournée.** Dans le reportage du FT lié à l’épisode, des responsables disent que l’Inde vise une annonce samedi sur la ==conclusion des négociations== d’un partenariat économique avec le Canada. Le Conseil de l’UE a déjà autorisé la signature de l’accord européen. Le dossier américain demeure moins avancé avant le G20 de Miami; le FT distingue ces trois étapes plutôt que de présenter trois accords comme signés."
         ]
       }
     },
@@ -169,16 +167,16 @@
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
       "status": "new",
       "episode": {
-        "title": "Nvidia Warns of ‘Material’ Fines; Warsh Shrugs Off Trump",
-        "published_date": "2026-12-10",
-        "url": "https://omny.fm/shows/bloomberg-daybreak/nvidia-warns-of-material-fines-warsh-shrugs-off-trump",
+        "title": "Tech Rout Continues on Wall Street; Nvidia's New Chip Controls",
+        "published_date": "2026-12-11",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/tech-rout-continues-on-wall-street-nvidias-new-chip-controls",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/9c3f300c-4978-4f41-b6fa-b51c00b13251/transcript?format=TextWithTimestamps&t=1796899694",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/864f3fa7-f6b4-4f00-a283-b51d00b242c4/transcript?format=TextWithTimestamps&t=1796986305",
         "summary": [
-          "**Nvidia n’exclut pas des amendes importantes.** Dans son rapport trimestriel déposé en retard, le fabricant dit examiner certaines livraisons à un client non nommé à Taïwan. Des produits étaient soumis aux contrôles américains des exportations. Aucune sanction n’est annoncée. Selon Bloomberg, l’ensemble des clients établis à Taïwan comptait pour environ ==30,3 G$ US==, soit près du quart du chiffre d’affaires du trimestre.",
-          "**La Fed relève son taux d’un quart de point.** Le comité a voté à l’unanimité le 9 décembre pour porter la fourchette à ==4,00–4,25 %==, alors que Donald Trump demandait une baisse. Kevin Warsh juge l’inflation encore trop élevée et insiste sur son coût pour les ménages. Il dit que Trump ne lui a pas écrit personnellement, mais que d’autres gouverneurs ont reçu des courriels.",
-          "**Deux dossiers de centres de données avancent.** En Arizona, une commission locale a autorisé l’usage du terrain pour un projet de SpaceX évalué à 50 G$ US. Au Sénat, Josh Hawley propose plutôt une pause d’un an pour les nouveaux projets, sauf s’ils satisfont à cinq conditions. Il veut notamment que les exploitants paient leurs services publics, consultent les collectivités, dédommagent les propriétaires fonciers, divulguent les incitatifs fiscaux et renoncent aux ententes de confidentialité. C’est encore un projet de loi.",
-          "**La Chambre adopte des limites à l’achat d’actions individuelles.** Le texte, adopté par 296 voix contre 126 selon le bulletin, vise le président, les élus du Congrès et les juges de la Cour suprême. La Chambre avait rejeté une mesure plus stricte; le Sénat n’a pas encore approuvé le texte."
+          "**Jensen Huang veut que Nvidia reste propriétaire des ordinateurs livrés à certains fournisseurs infonuagiques étrangers.** Il a présenté le projet devant des élus américains afin de réduire les risques de détournement de puces vers la Chine. Selon Bloomberg, la mesure vise surtout les fournisseurs régionaux plutôt que les plus grands exploitants de centres de données. Ce serait un changement du modèle commercial de Nvidia, pas encore un dispositif déployé. Le démocrate Jason Crow a contesté la crédibilité de certaines réponses et annonce que l’examen se poursuivra.",
+          "**Le Texas retarde 18 projets liés à l’IA.** Bloomberg chiffre la demande électrique prévue des projets à environ ==11 gigawatts==. La décision de l’exploitant du réseau suit un audit demandé par le gouverneur Greg Abbott. Les projets n’ont pas été nommés. Dans l’entretien vers 10 min 20, Patrick Armstrong, de Plurimi Wealth, distingue les petits fournisseurs exposés au coût de la dette des grands groupes, qui, selon lui, continuent d’investir.",
+          "**Les valeurs bancaires prolongent la baisse au-delà de la technologie.** Le KBW Bank Index a perdu 3 % jeudi et clôturé à ==plus de 21 %== sous son sommet de la mi-août, selon le bulletin. Les 24 composantes ont reculé, dont les plus grandes banques américaines. En Asie, les principaux indices exposés aux puces à Taïwan et en Corée du Sud ont reculé de plus de 5 % selon Bloomberg.",
+          "**La Knesset approuve le gouvernement Eisenkot par 58 voix contre 50.** Bloomberg rapporte 12 abstentions et confirme que Nétanyahou demeure chef de l’opposition. Eisenkot a parlé à Donald Trump après le vote; selon le compte rendu cité dans l’émission, les deux ont réaffirmé l’alliance entre leurs pays."
         ]
       }
     }
