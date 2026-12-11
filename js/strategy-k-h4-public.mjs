@@ -126,6 +126,45 @@ function sessionIndicators(session){
   }
   box.append(row);
  }
+ const progress=ruleProgress(m), above=m.soxx/m.sma50-1;
+ const inRange=(v,min,max)=>v>=min-eps&&v<max-eps;
+ const comparisons=[
+  ['MOM SOXL', [
+   ['SOXX · 2 séances',m.ret2,'≥ +3,50 %'],
+   ['Allocation · SOXX 5 séances à T−1',m.prior_ret5,'0 % si de +5 % à moins de +10 %; sinon 50 %',inRange(m.prior_ret5,.05,.10)?0:50],
+  ]],
+  ['MOM SOXS', [
+   ['SOXX · 2 séances',m.ret2,'≤ −4,00 %'],
+   ['Allocation · SOXX vs MM50 à T−1',m.prior_vs50,'100 % si de −6 % à moins de −3 %; sinon 0 %',inRange(m.prior_vs50,-.06,-.03)?100:0],
+  ]],
+  ['REB SOXL', [
+   ['SOXX vs MM50',above,'> 0 %'],
+   ['SOXX · 1 séance',m.ret1,'≤ −0,60 %'],
+   ['SOXL · 3 séances',m.soxl3,'< 0 %'],
+   ['Allocation · SOXX vs MM50',above,'100 % si au-dessus et à moins de +5 %; sinon 50 %',above>eps?(above<.05-eps?100:50):null],
+  ]],
+  ['REB SOXS', [
+   ['SOXX vs MM50',above,'< 0 %'],
+   ['SOXX · 1 séance',m.ret1,'≥ +1,20 %'],
+   ['SOXS · 3 séances',m.soxs3,'< 0 %'],
+   ['Allocation · SOXX − QQQ à T−1',m.prior_rs3,'100 % si < 0 %; sinon 50 %',m.prior_rs3< -eps?100:50],
+  ]],
+ ];
+ const summary=el('div',undefined,'strategy-f-rules');summary.id='strategie-k-h4-chiffres-regles';
+ box.append(el('h3','Valeurs et seuils des quatre règles'),summary);
+ for(const [name,rows] of comparisons){
+  const checks=progress[name], met=checks.filter(c=>c.met).length;
+  const card=el('article',undefined,'strategy-f-rule');card.dataset.state=met===checks.length?'active':checks.some(c=>c.near)?'near':'neutral';
+  card.append(el('h4',name+' · '+met+'/'+checks.length));
+  for(const [i,[label,value,threshold,allocation]] of rows.entries()){
+   const check=checks[i];
+   const tag=check?(check.met?'✓ ':check.near?'≈ ':'○ '):'';
+   card.append(line(tag+label,percent(value)+' · '+threshold,'meta'));
+   if(allocation!=null)card.append(el('p','Allocation si signal : '+allocation+' %','meta'));
+  }
+  if(name==='REB SOXS')card.append(line('Super alerte',percent(m.ret1)+' · ≥ +2 % avec les 3 conditions remplies','meta'));
+  summary.append(card);
+ }
  return box;
 }
 function validSnapshot(session,now){
@@ -172,7 +211,8 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  const sessionArea=el('div');
  sessionArea.id='strategie-k-h4-plan';
  sessionArea.hidden=true;
- const indicators=el('div');indicators.id='strategie-k-h4-indicateurs';indicators.hidden=true;
+ const indicators=el('div');indicators.id='strategie-k-h4-indicateurs';
+ indicators.append(el('p','Chargement des indicateurs de séance…','meta'));
  let shownIndicators=null;
  const monitor=el('p','Suivi paper · Calcul automatique non activé','meta');
  monitor.id='strategy-k-h4-monitor';
@@ -221,7 +261,7 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
   el('p','Aucune transaction K-H4 validée dans SAVY. Les résultats de l’ancienne stratégie K ne sont pas mélangés au suivi paper.','meta'));
  jump.type='button';jump.addEventListener('click',()=>{history.scrollIntoView({block:'start'});history.focus({preventScroll:true});});
  detail.append(section);
- panel.replaceChildren(intro,monitor,sessionArea,indicators,detail,history,historicalSimulation(),el('p','Les signaux théoriques, les ordres autorisés ou soumis, les simulations et les transactions confirmées par un courtier sont distincts. Aucun ordre transmis depuis SAVY.','meta strategy-f-note'));
+ panel.replaceChildren(intro,monitor,indicators,sessionArea,detail,history,historicalSimulation(),el('p','Les signaux théoriques, les ordres autorisés ou soumis, les simulations et les transactions confirmées par un courtier sont distincts. Aucun ordre transmis depuis SAVY.','meta strategy-f-note'));
  let saved=null,pending=null;
  function draw(session,asOf){
   const known=validSnapshot(session,asOf), evaluated=known?ruleProgress(session.metrics):null;
@@ -263,10 +303,11 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
   if(paperSession){draw(paperSession(),now());return;}
   draw(saved,now());
   if(pending)return pending;
-  pending=fetch(new URL('data/strategy-k-h4-session.json',document.baseURI),{cache:'no-store'})
+  pending=fetch(new URL('data/strategy-k-h4-session.json?v=20261211-k-h4-chiffres',document.baseURI),{cache:'no-store'})
    .then(r=>r.ok?r.json():null).then(feed=>{
-    if(validSnapshot(feed,now())){saved=feed;draw(saved,now());}
-   }).catch(()=>{}).finally(()=>{pending=null;});
+    if(!validSnapshot(feed,now()))throw Error('Relevé non vérifié');
+    saved=feed;draw(saved,now());
+   }).catch(()=>{if(!saved)indicators.replaceChildren(el('p','Indicateurs indisponibles : aucun relevé vérifié à afficher.','meta'));}).finally(()=>{pending=null;});
   return pending;
  };
 }
