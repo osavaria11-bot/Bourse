@@ -32545,7 +32545,7 @@
   "weights_signature": "83a3e61d97f254b90397446e02127e4bb17300f920948bc8492ba7360058d6ea",
   "shape_estimators": "bias_corrected_fisher",
   "status": "stale",
-  "error": "Latest completed session missing from daily VaR sample",
+  "error": "Insufficient common daily coverage: 236/803",
   "results": {
     "prospective-2026-10-perspectives": {
       "weights": {
