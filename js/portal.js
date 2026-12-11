@@ -404,7 +404,7 @@
   strategyPanel.append(strategyLoading);
   let strategyRefresh;
   function refreshStrategy(){
-    strategyRefresh ??= import(new URL("js/strategy-k-h4-public.mjs?v=20261211-k-h4-puces", document.baseURI).href)
+    strategyRefresh ??= import(new URL("js/strategy-k-h4-public.mjs?v=20261211-k-h4-plan", document.baseURI).href)
       .then(mod=>mod.mountStrategy(strategyPanel))
       .catch(()=>{strategyRefresh=null;strategyLoading.textContent="Stratégie K-H4 est momentanément indisponible.";});
     return strategyRefresh.then(refresh=>refresh?.());

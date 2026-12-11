@@ -43,6 +43,23 @@ export function eligiblePaperTrades(session,now=new Date()){
  return session.trades.filter(t=>rules.some(([name])=>name===t?.rule)&&
     [50,100].includes(t.allocation_pct)&&['eligible','active','simulated_fill'].includes(t.status));
 }
+const tradeStates={eligible:'Entrée admissible',active:'Ordre paper actif',simulated_fill:'Exécution simulée'};
+function sessionTradeCard(trade){
+ const [name,conditions,,entry,exit]=rules.find(([name])=>name===trade.rule);
+ const card=el('article',undefined,'strategy-f-rule sf-k-order'),head=el('div',undefined,'sf-rule-head');
+ card.dataset.state='active';
+ head.append(el('h4',name),el('span',tradeStates[trade.status],'sf-rule-badge'));
+ const list=el('ul');
+ for(const condition of conditions){
+  const row=el('li'),check=el('span','✓','sf-condition-icon');
+  check.setAttribute('aria-hidden','true');row.dataset.state='met';
+  row.append(check,el('strong',condition));list.append(row);
+ }
+ card.append(head,list,line('Allocation paper',trade.allocation_pct+' % du capital; plafonnée au capital disponible.'),
+  line('Entrée',entry),line('Sortie',exit));
+ if(name==='REB SOXL')card.append(line('Protection du capital','Quantité calculée avec le STOP majoré de 5 %, sans modifier le seuil STOP.','meta'));
+ return card;
+}
 export function mountStrategy(panel,{paperSession=()=>null,now=()=>new Date()}={}){
  const intro=el('header',undefined,'sf-intro'), group=el('div'),title=el('h2','Stratégie K-H4');
  const jump=el('button','Transactions ↓','button quiet sf-jump');
@@ -127,6 +144,9 @@ export function mountStrategy(panel,{paperSession=()=>null,now=()=>new Date()}={
   summary.append(el('h3',trades.map(t=>t.rule).join(' / '),'strategy-f-signal'),el('span','PAPER UNIQUEMENT','sf-hero-badge'));
   hero.append(el('p','PLAN DE SÉANCE · K-H4','sf-kicker'),summary,
    el('p','Séance du '+session.trade_date+' · Aucun ordre transmis au courtier.','sf-status'));
-  sessionArea.replaceChildren(hero,routine);
+  const execution=el('section',undefined,'sf-execution'),plans=el('div',undefined,'strategy-f-rules');
+  for(const trade of trades)plans.append(sessionTradeCard(trade));
+  execution.append(el('h3','Règles du trade'),plans);
+  sessionArea.replaceChildren(hero,execution,routine);
  };
 }

@@ -46,6 +46,24 @@ async function check(browser, engine) {
   assert.equal(await page.locator("#panel-strategie-f-overview .sf-condition-icon").count(),8);
   assert.equal(await page.getByRole("heading",{name:"Horaire de séance"}).count(),0);
   assert.equal(await page.getByText("PLAN DE SÉANCE · K-H4",{exact:true}).count(),0);
+  const plan=await page.evaluate(async()=>{
+    const {mountStrategy}=await import(new URL('js/strategy-k-h4-public.mjs?v=20261211-k-h4-plan',document.baseURI));
+    const panel=document.createElement('div');
+    const paper={strategy_version:'K-H4',status:'verified',mode:'paper',trade_date:'2026-12-11',
+      verified_at:'2026-12-10T22:00:00Z',valid_until:'2026-12-11T20:55:00Z',
+      trades:[{rule:'REB SOXL',allocation_pct:50,status:'eligible'}]};
+    const refresh=mountStrategy(panel,{paperSession:()=>paper,now:()=>new Date('2026-12-11T14:30:00Z')});
+    refresh();
+    const order=panel.querySelector('.sf-execution .sf-k-order');
+    const result={title:order.querySelector('h4').textContent,checks:order.querySelectorAll('li[data-state="met"]').length,text:order.textContent};
+    paper.trades=[];refresh();result.hidden=!panel.querySelector('.sf-execution');
+    return result;
+  });
+  assert.equal(plan.title,'REB SOXL');
+  assert.equal(plan.checks,3);
+  assert.match(plan.text,/50 %.*STOP MARKET.*9 h 45.*5 %/);
+  assert.ok(plan.hidden);
+
 
   await page.getByRole("button",{name:"Transactions ↓"}).click();
   await page.getByRole("heading",{name:"20 dernières transactions K-H4"}).waitFor();
