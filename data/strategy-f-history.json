@@ -1,8 +1,38 @@
 {
   "schema_version": 3,
   "strategy_version": "K",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "rows": [
+    {
+      "plan": {
+        "schema_version": 3,
+        "strategy_version": "K",
+        "version_date": "2026-12-09",
+        "status": "verified",
+        "close_date": "2026-12-10",
+        "trade_date": "2026-12-11",
+        "calculated_at": "2026-12-11T03:07:48.505Z",
+        "source": "Yahoo Finance",
+        "currency": "USD",
+        "cutoff": "15:55",
+        "signal": null,
+        "orders": [],
+        "metrics": {
+          "soxx": 128.74000549316406,
+          "sma50": 156.22613342285158,
+          "ret1": -0.05023974478254678,
+          "ret2": -0.016876605624906005,
+          "ret3": -0.023661421983510622,
+          "soxl3": -0.08393288648622932,
+          "soxs3": 0.045194561568407954,
+          "prior_ret5": -0.039742139875400206,
+          "prior_vs50": -0.13904946854365974,
+          "qqq3": -0.01794584892035822
+        },
+        "super_alert": false
+      },
+      "results": []
+    },
     {
       "plan": {
         "schema_version": 3,
