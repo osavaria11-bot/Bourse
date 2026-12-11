@@ -7,10 +7,10 @@ const el=(tag,text,cls)=>{
  return n;
 };
 const rules=[
- ['MOM SOXL','SOXX sur 2 séances ≥ +3,5 %.','0 % si SOXX sur les 5 séances jusqu’à T−1 est dans [+5 %, +10 %); 50 % autrement.','LIMIT : clôture précédente de SOXL × 0,975.','9 h 45 à la séance suivante. Aucun stop-loss.'],
- ['MOM SOXS','SOXX sur 2 séances ≤ −4 %.','100 % si SOXX est à une distance de sa MM50 dans [−6 %, −3 %) à T−1; 0 % autrement.','LIMIT : clôture précédente de SOXS × 0,975.','15 h 55 le jour même. Stop-loss MARKET à −8 % du prix exécuté, actif uniquement après l’achat.'],
- ['REB SOXL','SOXX > MM50; SOXX sur 1 séance ≤ −0,6 %; SOXL sur 3 séances < 0 %.','100 % si SOXX est à moins de +5 % au-dessus de sa MM50; 50 % à partir de +5 %.','STOP MARKET : ouverture officielle de SOXL × 1,03.','9 h 45 à la séance suivante. Aucun stop-loss.'],
- ['REB SOXS','SOXX < MM50; SOXX sur 1 séance ≥ +1,2 %; SOXS sur 3 séances < 0 %.','100 % si SOXX sous-performe QQQ sur 3 séances jusqu’à T−1; 50 % autrement.','STOP MARKET : ouverture officielle de SOXS × 1,03.','9 h 45 à la séance suivante. Aucun stop-loss.'],
+ ['MOM SOXL',['SOXX sur 2 séances ≥ +3,5 %'],'0 % si SOXX sur les 5 séances jusqu’à T−1 est dans [+5 %, +10 %); 50 % autrement.','LIMIT : clôture précédente de SOXL × 0,975.','9 h 45 à la séance suivante. Aucun stop-loss.'],
+ ['MOM SOXS',['SOXX sur 2 séances ≤ −4 %'],'100 % si SOXX est à une distance de sa MM50 dans [−6 %, −3 %) à T−1; 0 % autrement.','LIMIT : clôture précédente de SOXS × 0,975.','15 h 55 le jour même. Stop-loss MARKET à −8 % du prix exécuté, actif uniquement après l’achat.'],
+ ['REB SOXL',['SOXX au-dessus de sa MM50','SOXX sur 1 séance ≤ −0,6 %','SOXL sur 3 séances < 0 %'],'100 % si SOXX est à moins de +5 % au-dessus de sa MM50; 50 % à partir de +5 %.','STOP MARKET : ouverture officielle de SOXL × 1,03.','9 h 45 à la séance suivante. Aucun stop-loss.'],
+ ['REB SOXS',['SOXX sous sa MM50','SOXX sur 1 séance ≥ +1,2 %','SOXS sur 3 séances < 0 %'],'100 % si SOXX sous-performe QQQ sur 3 séances jusqu’à T−1; 50 % autrement.','STOP MARKET : ouverture officielle de SOXS × 1,03.','9 h 45 à la séance suivante. Aucun stop-loss.'],
 ];
 const schedule=[
  ['9 h 30','Relever les cours officiels d’ouverture de SOXL et SOXS.'],
@@ -36,20 +36,24 @@ function table(headers,rows){
  }
  t.append(head,body);wrap.append(t);return wrap;
 }
-export function mountStrategy(panel){
+export function eligiblePaperTrades(session,now=new Date()){
+ if(session?.strategy_version!=='K-H4'||session.mode!=='paper'||session.status!=='verified'||
+    !Array.isArray(session.trades)||!/^\d{4}-\d{2}-\d{2}$/.test(session.trade_date??'')||
+    !(Date.parse(session.verified_at)<=+now&&+now<Date.parse(session.valid_until)))return [];
+ return session.trades.filter(t=>rules.some(([name])=>name===t?.rule)&&
+    [50,100].includes(t.allocation_pct)&&['eligible','active','simulated_fill'].includes(t.status));
+}
+export function mountStrategy(panel,{paperSession=()=>null,now=()=>new Date()}={}){
  const intro=el('header',undefined,'sf-intro'), group=el('div'),title=el('h2','Stratégie K-H4');
  const jump=el('button','Transactions ↓','button quiet sf-jump');
  title.id='strategyFTitle';panel.setAttribute('aria-labelledby',title.id);
  group.append(el('p','SAVY / SEMI-CONDUCTEURS · 11 DÉC. 2026','eyebrow'),title);
  intro.append(group,jump);
 
- const hero=el('section',undefined,'sf-hero'),summary=el('div',undefined,'sf-summary');
- hero.dataset.state='waiting';
- summary.append(el('h3','Signal non publié','strategy-f-signal'),el('span','PAPER UNIQUEMENT','sf-hero-badge'));
- hero.append(el('p','SIGNAL DE SÉANCE · K-H4','sf-kicker'),summary,
-  el('p','Aucune clôture validée pour K-H4 dans SAVY. Aucun ordre ni niveau d’achat affiché.','sf-status'),
-  el('p','Version officielle du 11 décembre 2026 · Paramètres gelés.','sf-updated'));
-
+ const sessionArea=el('div');
+ sessionArea.hidden=true;
+ const monitor=el('p','Suivi paper · Calcul automatique non activé','meta');
+ monitor.id='strategy-k-h4-monitor';
  const detail=el('div',undefined,'strategy-f-detail'), section=el('section',undefined,'sf-rules-section');
  const heading=el('div',undefined,'sf-section-head'),grid=el('div',undefined,'strategy-f-rules');
  heading.append(el('h3','Les quatre règles'),el('p','Signal à la clôture (T), entrée à la séance suivante.','meta'));
@@ -57,7 +61,15 @@ export function mountStrategy(panel){
   const row=el('article',undefined,'strategy-f-rule'), head=el('div',undefined,'sf-rule-head'),label=el('div');
   label.append(el('span',('0'+(i+1))+' / '+(i<2?'IMPULSION':'REBOND'),'sf-rule-index'),el('h4',name));
   head.append(label,el('span','Non évalué','sf-rule-badge'));
-  row.append(head,line('Signal',signal),line('Allocation',allocation,'meta'),line('Entrée',entry,'meta'),line('Sortie',exit,'meta'));
+  const dots=el('div',undefined,'sf-rule-progress'), conditions=el('ul');
+  dots.setAttribute('aria-hidden','true');
+  for(const test of signal){
+   dots.append(el('span'));
+   const item=el('li'),dot=el('span','○','sf-condition-icon');
+   dot.setAttribute('aria-hidden','true');
+   item.append(dot,el('strong',test));conditions.append(item);
+  }
+  row.append(head,dots,conditions,line('Allocation',allocation,'meta'),line('Entrée',entry,'meta'),line('Sortie',exit,'meta'));
   if(i===2)row.append(line('Protection du capital', 'Quantité = arrondi inférieur du capital alloué disponible ÷ (prix STOP × 1,05). Le prix STOP ne change pas.','meta'));
   if(i===3)row.append(line('Super alerte', 'SOXX ≥ +2 % sur une séance si les autres conditions sont remplies. Informative; ne change pas l’allocation.','meta'));
   grid.append(row);
@@ -87,8 +99,8 @@ export function mountStrategy(panel){
  archive.append(el('summary','Archive : 20 derniers signaux de l’ancienne K'),archiveBody);
  history.append(archive);
  jump.type='button';jump.addEventListener('click',()=>{history.scrollIntoView({block:'start'});history.focus({preventScroll:true});});
- detail.append(section,routine);
- panel.replaceChildren(intro,hero,detail,history,el('p','Les signaux théoriques, les ordres autorisés ou soumis, les simulations et les transactions confirmées par un courtier sont distincts. Aucun ordre transmis depuis SAVY.','meta strategy-f-note'));
+ detail.append(section);
+ panel.replaceChildren(intro,monitor,sessionArea,detail,history,el('p','Les signaux théoriques, les ordres autorisés ou soumis, les simulations et les transactions confirmées par un courtier sont distincts. Aucun ordre transmis depuis SAVY.','meta strategy-f-note'));
  let loaded=false;
  archive.addEventListener('toggle',async()=>{
   if(!archive.open||loaded)return;
@@ -106,5 +118,15 @@ export function mountStrategy(panel){
     ])));
   }catch{loaded=false;archiveBody.replaceChildren(el('p','Archive momentanément indisponible.','meta'));}
  });
- return ()=>{};
+ return ()=>{
+  const session=paperSession(), trades=eligiblePaperTrades(session,now());
+  sessionArea.hidden=!trades.length;
+  if(!trades.length){sessionArea.replaceChildren();return;}
+  const hero=el('section',undefined,'sf-hero'),summary=el('div',undefined,'sf-summary');
+  hero.dataset.state='active';
+  summary.append(el('h3',trades.map(t=>t.rule).join(' / '),'strategy-f-signal'),el('span','PAPER UNIQUEMENT','sf-hero-badge'));
+  hero.append(el('p','PLAN DE SÉANCE · K-H4','sf-kicker'),summary,
+   el('p','Séance du '+session.trade_date+' · Aucun ordre transmis au courtier.','sf-status'));
+  sessionArea.replaceChildren(hero,routine);
+ };
 }

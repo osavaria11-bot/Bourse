@@ -43,6 +43,10 @@ async function check(browser, engine) {
   await page.locator("#strategyFTitle").waitFor();
   assert.equal(await page.locator("#strategyFTitle").textContent(),"Stratégie K-H4");
   await page.getByText("Les quatre règles",{exact:true}).waitFor();
+  assert.equal(await page.locator("#panel-strategie-f-overview .sf-condition-icon").count(),8);
+  assert.equal(await page.getByRole("heading",{name:"Horaire de séance"}).count(),0);
+  assert.equal(await page.getByText("PLAN DE SÉANCE · K-H4",{exact:true}).count(),0);
+
   await page.getByRole("button",{name:"Transactions ↓"}).click();
   await page.getByRole("heading",{name:"20 dernières transactions K-H4"}).waitFor();
   await page.getByText(/Aucune transaction K-H4 validée/).waitFor();
