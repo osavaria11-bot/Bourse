@@ -43,37 +43,50 @@ async function check(browser, engine) {
   await page.locator("#strategyFTitle").waitFor();
   assert.equal(await page.locator("#strategyFTitle").textContent(),"Stratégie K-H4");
   await page.getByText("Les quatre règles",{exact:true}).waitFor();
-  assert.equal(await page.locator("#panel-strategie-f-overview .sf-condition-icon").count(),8);
+  assert.equal(await page.locator("#panel-strategie-f-overview .kh4-check-icon").count(),8);
   await page.getByText('2 / 3 validées',{exact:true}).waitFor();
   await page.getByText('1 / 3 validée',{exact:true}).waitFor();
   assert.equal(await page.locator("#panel-strategie-f-overview li[data-state='met']").count(),3);
 
-  assert.equal(await page.getByRole("heading",{name:"Horaire de séance"}).count(),0);
-  assert.equal(await page.getByText("PLAN DE SÉANCE · K-H4",{exact:true}).count(),0);
+  assert.equal(await page.getByText("Horaire de séance",{exact:true}).count(),0);
+  assert.equal(await page.getByRole("heading",{name:"Plan de séance"}).count(),0);
+  const rebound=page.locator('#strategie-k-h4-regles article').filter({has:page.getByRole('heading',{name:'REB SOXL',exact:true})});
+  await rebound.getByText('Seuil ≤ −0,60 %',{exact:true}).waitFor();
+  await rebound.getByText('Paramètres d’ordre').click();
+  await rebound.getByText('Protection du capital',{exact:true}).waitFor();
+  await rebound.getByText('Paramètres d’ordre').click();
   const plan=await page.evaluate(async()=>{
-    const {mountStrategy}=await import(new URL('js/strategy-k-h4-public.mjs?v=20261211-k-h4-progress',document.baseURI));
+    const {mountStrategy}=await import(new URL('js/strategy-k-h4-public.mjs',document.baseURI));
+    const snapshot=await fetch(new URL('data/strategy-k-h4-session.json',document.baseURI)).then(r=>r.json());
     const panel=document.createElement('div');
-    const paper={strategy_version:'K-H4',status:'verified',mode:'paper',trade_date:'2026-12-11',
+    const paper={...snapshot,
       verified_at:'2026-12-10T22:00:00Z',valid_until:'2026-12-11T20:55:00Z',
+      metrics:{...snapshot.metrics,soxx:101,sma50:100,ret1:-.008},
       trades:[{rule:'REB SOXL',allocation_pct:50,status:'eligible'}]};
     const refresh=mountStrategy(panel,{paperSession:()=>paper,now:()=>new Date('2026-12-11T14:30:00Z')});
     refresh();
-    const order=panel.querySelector('.sf-execution .sf-k-order');
-    const result={title:order.querySelector('h4').textContent,checks:order.querySelectorAll('li[data-state="met"]').length,text:order.textContent};
-    paper.trades=[];refresh();result.hidden=!panel.querySelector('.sf-execution');
+    const order=panel.querySelector('.kh4-execution .kh4-order');
+    const result={title:order.querySelector('h4').textContent,checks:order.querySelectorAll('li[data-state="met"]').length,text:order.textContent,
+      planFirst:panel.querySelector('#strategie-k-h4-plan').nextElementSibling.id==='strategie-k-h4-indicateurs'};
+    paper.trades=[];refresh();result.hidden=!panel.querySelector('.kh4-execution');
     return result;
   });
   assert.equal(plan.title,'REB SOXL');
   assert.equal(plan.checks,3);
   assert.match(plan.text,/50 %.*STOP MARKET.*9 h 45.*5 %/);
-  assert.ok(plan.hidden);
+  assert.ok(plan.planFirst&&plan.hidden);
 
 
-  await page.getByRole("button",{name:"Transactions ↓"}).click();
-  await page.getByRole("heading",{name:"20 dernières transactions K-H4"}).waitFor();
+  await page.getByRole("button",{name:"Transactions",exact:true}).click();
+  await page.getByRole("heading",{name:"Historique simulé K-H4"}).waitFor();
   await page.getByText(/Aucune transaction K-H4 validée/).waitFor();
   const simulation=page.locator('#strategie-k-h4-historique');
-  await simulation.getByText('19 trades simulés · 1 ordre non exécuté',{exact:true}).waitFor();
+  assert.equal(await simulation.evaluate(node=>node===document.activeElement),true);
+  await simulation.getByText('Version prudente',{exact:true}).waitFor();
+  const format=new Intl.NumberFormat("fr-CA",{style:"percent",minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:"exceptZero"});
+  const history=JSON.parse(fs.readFileSync(path.join(root,"data/strategy-k-h4-prudent.json"),"utf8"));
+  await simulation.locator('.kh4-history-stats').waitFor();
+  assert.deepEqual(await simulation.locator('.kh4-history-stats dd').allTextContents(),[format.format(history.compound_net_pct/100),'19','1']);
   assert.equal(await simulation.locator('tbody tr').count(),20);
   assert.equal(await simulation.getByText('Non exécuté · Limite non retouchée',{exact:true}).count(),1);
 
@@ -82,8 +95,6 @@ async function check(browser, engine) {
   assert.equal(await indicators.getByRole("heading",{name:"Indicateurs de séance"}).count(),1);
   assert.equal(await indicators.locator("dt").count(),11);
   assert.equal(await indicators.getByText("SOXX · 3 séances",{exact:true}).count(),1);
-  const format=new Intl.NumberFormat("fr-CA",{style:"percent",minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:"exceptZero"});
-  const history=JSON.parse(fs.readFileSync(path.join(root,"data/strategy-k-h4-prudent.json"),"utf8"));
   for(const [i,row] of [...history.rows].reverse().entries()){
     const values=await simulation.locator("tbody tr").nth(i).locator("td").allTextContents();
     const gross=row.status==="closed"?row.exit/row.entry-1:null;
