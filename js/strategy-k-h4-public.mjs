@@ -76,17 +76,17 @@ function historicalSimulation(){
   .then(feed=>{
    if(!validPrudentHistory(feed))throw Error('Historique non vérifié');
    const summary=el('p');summary.append(el('strong','19 trades simulés · 1 ordre non exécuté'), ' · ',
-    el('strong',simulationPct.format(feed.compound_net_pct/100)),' net composé sur le capital simulé.');
+    el('strong',simulationPct.format(feed.compound_net_pct/100)),' de rendement historique composé après frais simulés.');
    const rows=[...feed.rows].reverse().map(r=>[
     renderDay(r.entry_date,r.entry_time),r.rule,r.allocation_pct+' %',
     r.status==='closed'?simulationPrice.format(r.entry)+' → '+simulationPrice.format(r.exit):'Non exécuté · '+r.reason,
     r.status==='closed'?renderDay(r.exit_date,r.exit_time):'—',
     r.status==='closed'?simulationPct.format(r.exit/r.entry-1):'—',
-    r.status==='closed'?simulationPct.format(r.net_pct/100):'—',
+    r.status==='closed'?simulationPct.format((r.exit/r.entry-1)*r.allocation_pct/100):'—',
    ]);
    body.replaceChildren(summary,
-    el('p','Simulation au '+renderDay(feed.as_of)+' '+feed.as_of.slice(0,4)+' (Yahoo Finance, intrajournalier et estimations quotidiennes). Rendements sur le montant investi; le net comprend des frais simulés de 0,10 % à l’achat et à la vente.','meta'),
-    table(['Séance d’entrée · HE','Règle','Allocation','Prix d’entrée → sortie (USD)','Sortie · HE','Brut du trade','Net du trade'],rows));
+    el('p','Simulation au '+renderDay(feed.as_of)+' '+feed.as_of.slice(0,4)+' (Yahoo Finance, intrajournalier et estimations quotidiennes). Brut : rendement du trade. Net : brut × allocation, avant frais.','meta'),
+    table(['Séance d’entrée · HE','Règle','Allocation','Prix d’entrée → sortie (USD)','Sortie · HE','Brut du trade','Net portefeuille'],rows));
   }).catch(()=>body.replaceChildren(el('p','Historique simulé momentanément indisponible.','meta')));
  return box;
 }
@@ -106,6 +106,29 @@ export function ruleProgress(m){
   const met=operator==='ge'?delta>=-eps:operator==='le'?delta<=eps:operator==='gt'?delta>eps:delta<-eps;
   return {value,met,near:!met&&Math.abs(delta)<=near+eps};
  })]));
+}
+function sessionIndicators(session){
+ const m=session.metrics, box=el('section',undefined,'sf-history');
+ const time=new Intl.DateTimeFormat('fr-CA',{timeZone:'America/Toronto',day:'numeric',month:'short',hour:'numeric',minute:'2-digit',hourCycle:'h23'}).format(new Date(session.verified_at));
+ const percent=(v)=>Number.isFinite(v)?simulationPct.format(v):'N/D';
+ const price=(v)=>simulationPrice.format(v);
+ box.append(el('h3','Indicateurs de séance'),
+  el('p','Clôture du '+renderDay(session.close_date)+' '+session.close_date.slice(0,4)+' · Vérifié le '+time+' (Québec)','meta'));
+ const groups=[
+  [['SOXX · 1 séance',m.ret1],['SOXX · 2 séances',m.ret2],['SOXX · 3 séances',m.ret3],['SOXX · 5 séances à T−1',m.prior_ret5]],
+  [['Clôture SOXX',m.soxx,price],['MM50 SOXX',m.sma50,price],['SOXX vs MM50',m.soxx/m.sma50-1],['SOXX vs MM50 à T−1',m.prior_vs50]],
+  [['SOXL · 3 séances',m.soxl3],['SOXS · 3 séances',m.soxs3],['SOXX − QQQ · 3 séances à T−1',m.prior_rs3]],
+ ];
+ for(const group of groups){
+  const row=el('dl',undefined,'sf-metrics');
+  for(const [label,value,format=percent] of group){
+   const cell=el('div');
+   if(format===percent&&Number.isFinite(value)&&value!==0)cell.dataset.tone=value>0?'up':'down';
+   cell.append(el('dt',label),el('dd',format(value)));row.append(cell);
+  }
+  box.append(row);
+ }
+ return box;
 }
 function validSnapshot(session,now){
  return session?.strategy_version==='K-H4'&&session.mode==='paper'&&session.status==='verified'&&
@@ -151,6 +174,8 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  const sessionArea=el('div');
  sessionArea.id='strategie-k-h4-plan';
  sessionArea.hidden=true;
+ const indicators=el('div');indicators.id='strategie-k-h4-indicateurs';indicators.hidden=true;
+ let shownIndicators=null;
  const monitor=el('p','Suivi paper · Calcul automatique non activé','meta');
  monitor.id='strategy-k-h4-monitor';
  const detail=el('div',undefined,'strategy-f-detail'), section=el('section',undefined,'sf-rules-section');
@@ -201,7 +226,7 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  const legacy=el('section',undefined,'sf-history');legacy.id='strategie-k-archive';legacy.append(archive);
  jump.type='button';jump.addEventListener('click',()=>{history.scrollIntoView({block:'start'});history.focus({preventScroll:true});});
  detail.append(section);
- panel.replaceChildren(intro,monitor,sessionArea,detail,history,historicalSimulation(),legacy,el('p','Les signaux théoriques, les ordres autorisés ou soumis, les simulations et les transactions confirmées par un courtier sont distincts. Aucun ordre transmis depuis SAVY.','meta strategy-f-note'));
+ panel.replaceChildren(intro,monitor,sessionArea,indicators,detail,history,historicalSimulation(),legacy,el('p','Les signaux théoriques, les ordres autorisés ou soumis, les simulations et les transactions confirmées par un courtier sont distincts. Aucun ordre transmis depuis SAVY.','meta strategy-f-note'));
  let loaded=false;
  archive.addEventListener('toggle',async()=>{
   if(!archive.open||loaded)return;
@@ -224,6 +249,7 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
   const known=validSnapshot(session,asOf), evaluated=known?ruleProgress(session.metrics):null;
   const current=known&&+asOf<Date.parse(session.valid_until);
   if(known){
+   if(shownIndicators!==session){indicators.replaceChildren(sessionIndicators(session));indicators.hidden=false;shownIndicators=session;}
    const when=renderDay(session.close_date)+' '+session.close_date.slice(0,4);
    const status=current?(session.trades.length?'Séance paper publiée':'Aucune entrée paper validée'):'Dernière clôture évaluée; plan périmé';
    monitor.textContent=status+' · Clôture du '+when+' · Évaluation ponctuelle, sans automatisation.';
