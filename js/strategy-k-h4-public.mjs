@@ -77,17 +77,16 @@ function historicalSimulation(){
    if(!validPrudentHistory(feed))throw Error('Historique non vérifié');
    const summary=el('p');summary.append(el('strong','19 trades simulés · 1 ordre non exécuté'), ' · ',
     el('strong',simulationPct.format(feed.compound_net_pct/100)),' net composé sur le capital simulé.');
-   const basis={'1m':'1 min','5m':'5 min','daily':'Quotidien'};
    const rows=[...feed.rows].reverse().map(r=>[
     renderDay(r.entry_date,r.entry_time),r.rule,r.allocation_pct+' %',
     r.status==='closed'?simulationPrice.format(r.entry)+' → '+simulationPrice.format(r.exit):'Non exécuté · '+r.reason,
     r.status==='closed'?renderDay(r.exit_date,r.exit_time):'—',
-    r.status==='closed'?simulationPct.format(r.net_pct/100):'—',basis[r.resolution],
+    r.status==='closed'?simulationPct.format(r.exit/r.entry-1):'—',
+    r.status==='closed'?simulationPct.format(r.net_pct/100):'—',
    ]);
    body.replaceChildren(summary,
-    el('p','Données au '+renderDay(feed.as_of)+' '+feed.as_of.slice(0,4)+' · 6 trades en 1 min, 10 en 5 min et 3 approximations quotidiennes. En 5 min, la première barre admissible commence à 9 h 35.','meta'),
-    table(['Séance d’entrée · HE','Règle','Allocation','Prix d’entrée → sortie (USD)','Sortie · HE','Net du trade','Données'],rows),
-    el('p','Simulation historique Muse sur données de marché Yahoo. Frais supposés : 10 points de base de chaque côté. Le net par trade est calculé sur le montant investi. Aucun ordre réel ni confirmation du courtier.','meta'));
+    el('p','Simulation au '+renderDay(feed.as_of)+' '+feed.as_of.slice(0,4)+' (Yahoo Finance, intrajournalier et estimations quotidiennes). Rendements sur le montant investi; le net comprend des frais simulés de 0,10 % à l’achat et à la vente.','meta'),
+    table(['Séance d’entrée · HE','Règle','Allocation','Prix d’entrée → sortie (USD)','Sortie · HE','Brut du trade','Net du trade'],rows));
   }).catch(()=>body.replaceChildren(el('p','Historique simulé momentanément indisponible.','meta')));
  return box;
 }
