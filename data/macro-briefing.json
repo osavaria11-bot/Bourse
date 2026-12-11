@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T04:47:33.610897+00:00",
+  "generated_at": "2026-12-11T17:27:03.631241+00:00",
   "last_successful_update": "2026-12-07T17:40:04.789691+00:00",
   "update_status": "fresh_data",
   "coverage": {
@@ -10,7 +10,7 @@
     "unavailable": 0
   },
   "data_provider": "FRED / Banque du Canada / Statistique Canada / Numerco / Fed de New York / U.S. Treasury",
-  "briefing_paragraph": "Dernières observations publiées — Inflation CPI · annuelle : 3,72 % (période : 2026-09-01); Inflation PCE sous-jacente · annuelle : 3,26 % (période : 2026-10-01); Inflation Canada · IPC global annuel : 3,1 % (période : 2026-10-01); Inflation Canada · CPI-trim annuel : 1,8 % (période : 2026-10-01); Inflation Canada · CPI-median annuel : 2,0 % (période : 2026-10-01); Taux de chômage · États-Unis : 4,00 % (période : 2026-11-01); Taux de chômage · Canada : 6,40 % (période : 2026-11-01); Assurance-chômage US · demandes initiales : 181000 demandes (période : 2026-11-28); Assurance-chômage US · moyenne de 4 semaines : 194000 demandes (période : 2026-11-28); Créations nettes d’emplois · mensuelles : -6 milliers (période : 2026-11-01); Croissance du PIB réel · trimestre annualisé : 4,28 % (période : 2026-07-01); Taux directeur américain · borne inférieure : 3,75 % (période : 2026-12-09); Taux directeur américain · borne supérieure : 4,00 % (période : 2026-12-09); Trésor américain · 10 ans : 4,93 % (période : 2026-12-10); Taux réel américain · 10 ans (TIPS) : 2,80 % (période : 2026-12-10); Courbe des taux · 10 ans – 2 ans : 0,15 pt (période : 2026-12-10); Volatilité anticipée · VIX : 21,83 points (période : 2026-12-08); USD/CAD · dollars canadiens pour 1 $ US : 1,4198 $ CA/$ US (période : 2026-12-04); Taux directeur canadien : 2,50 % (période : 2026-12-09).",
+  "briefing_paragraph": "Dernières observations publiées — Inflation CPI · annuelle : 3,73 % (période : 2026-11-01); Inflation PCE sous-jacente · annuelle : 3,26 % (période : 2026-10-01); Inflation Canada · IPC global annuel : 3,1 % (période : 2026-10-01); Inflation Canada · CPI-trim annuel : 1,8 % (période : 2026-10-01); Inflation Canada · CPI-median annuel : 2,0 % (période : 2026-10-01); Taux de chômage · États-Unis : 4,00 % (période : 2026-11-01); Taux de chômage · Canada : 6,40 % (période : 2026-11-01); Assurance-chômage US · demandes initiales : 193000 demandes (période : 2026-12-05); Assurance-chômage US · moyenne de 4 semaines : 191750 demandes (période : 2026-12-05); Créations nettes d’emplois · mensuelles : -6 milliers (période : 2026-11-01); Croissance du PIB réel · trimestre annualisé : 4,28 % (période : 2026-07-01); Taux directeur américain · borne inférieure : 4,00 % (période : 2026-12-11); Taux directeur américain · borne supérieure : 4,25 % (période : 2026-12-11); Trésor américain · 10 ans : 4,93 % (période : 2026-12-10); Taux réel américain · 10 ans (TIPS) : 2,80 % (période : 2026-12-10); Courbe des taux · 10 ans – 2 ans : 0,15 pt (période : 2026-12-10); Volatilité anticipée · VIX : 26,23 points (période : 2026-12-10); USD/CAD · dollars canadiens pour 1 $ US : 1,4198 $ CA/$ US (période : 2026-12-04); Taux directeur canadien : 2,75 % (période : 2026-12-10).",
   "news_digest_note": "Veille complémentaire. Les données suivent le calendrier de publication de chaque source.",
   "news_sources": [
     {
@@ -48,20 +48,20 @@
     {
       "id": "DFEDTARU",
       "title": "Taux directeur américain · borne supérieure",
-      "date": "2026-12-09",
-      "value": 4.0,
-      "previous_value": 4.0,
-      "previous_date": "2026-12-08",
+      "date": "2026-12-11",
+      "value": 4.25,
+      "previous_value": 4.25,
+      "previous_date": "2026-12-10",
       "unit": "%",
       "fetch_status": "fresh"
     },
     {
       "id": "DFEDTARL",
       "title": "Taux directeur américain · borne inférieure",
-      "date": "2026-12-09",
-      "value": 3.75,
-      "previous_value": 3.75,
-      "previous_date": "2026-12-08",
+      "date": "2026-12-11",
+      "value": 4.0,
+      "previous_value": 4.0,
+      "previous_date": "2026-12-10",
       "unit": "%",
       "fetch_status": "fresh"
     },
@@ -88,10 +88,10 @@
     {
       "id": "CPIAUCSL",
       "title": "Inflation CPI · annuelle",
-      "date": "2026-09-01",
-      "value": 3.717251,
-      "previous_value": 3.353016,
-      "previous_date": "2026-08-01",
+      "date": "2026-11-01",
+      "value": 3.732507,
+      "previous_value": 3.717251,
+      "previous_date": "2026-09-01",
       "unit": "%",
       "fetch_status": "fresh"
     },
@@ -158,20 +158,20 @@
     {
       "id": "ICSA",
       "title": "Assurance-chômage US · demandes initiales",
-      "date": "2026-11-28",
-      "value": 181000.0,
-      "previous_value": 191000.0,
-      "previous_date": "2026-11-21",
+      "date": "2026-12-05",
+      "value": 193000.0,
+      "previous_value": 181000.0,
+      "previous_date": "2026-11-28",
       "unit": "demandes",
       "fetch_status": "fresh"
     },
     {
       "id": "IC4WSA",
       "title": "Assurance-chômage US · moyenne de 4 semaines",
-      "date": "2026-11-28",
-      "value": 194000.0,
-      "previous_value": 196500.0,
-      "previous_date": "2026-11-21",
+      "date": "2026-12-05",
+      "value": 191750.0,
+      "previous_value": 194000.0,
+      "previous_date": "2026-11-28",
       "unit": "demandes",
       "fetch_status": "fresh"
     },
@@ -198,10 +198,10 @@
     {
       "id": "VIXCLS",
       "title": "Volatilité anticipée · VIX",
-      "date": "2026-12-08",
-      "value": 21.83,
-      "previous_value": 23.26,
-      "previous_date": "2026-12-07",
+      "date": "2026-12-10",
+      "value": 26.23,
+      "previous_value": 20.73,
+      "previous_date": "2026-12-09",
       "unit": "points",
       "fetch_status": "fresh"
     },
@@ -218,10 +218,10 @@
     {
       "id": "V39079",
       "title": "Taux directeur canadien",
-      "date": "2026-12-09",
-      "value": 2.5,
+      "date": "2026-12-10",
+      "value": 2.75,
       "previous_value": 2.5,
-      "previous_date": "2026-12-08",
+      "previous_date": "2026-12-09",
       "unit": "%",
       "fetch_status": "fresh"
     }
