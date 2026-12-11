@@ -44,10 +44,14 @@ async function check(browser, engine) {
   assert.equal(await page.locator("#strategyFTitle").textContent(),"Stratégie K-H4");
   await page.getByText("Les quatre règles",{exact:true}).waitFor();
   assert.equal(await page.locator("#panel-strategie-f-overview .sf-condition-icon").count(),8);
+  await page.getByText('2 / 3 validées',{exact:true}).waitFor();
+  await page.getByText('1 / 3 validée',{exact:true}).waitFor();
+  assert.equal(await page.locator("#panel-strategie-f-overview li[data-state='met']").count(),3);
+
   assert.equal(await page.getByRole("heading",{name:"Horaire de séance"}).count(),0);
   assert.equal(await page.getByText("PLAN DE SÉANCE · K-H4",{exact:true}).count(),0);
   const plan=await page.evaluate(async()=>{
-    const {mountStrategy}=await import(new URL('js/strategy-k-h4-public.mjs?v=20261211-k-h4-prudent',document.baseURI));
+    const {mountStrategy}=await import(new URL('js/strategy-k-h4-public.mjs?v=20261211-k-h4-progress',document.baseURI));
     const panel=document.createElement('div');
     const paper={strategy_version:'K-H4',status:'verified',mode:'paper',trade_date:'2026-12-11',
       verified_at:'2026-12-10T22:00:00Z',valid_until:'2026-12-11T20:55:00Z',

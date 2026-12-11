@@ -91,6 +91,29 @@ function historicalSimulation(){
   }).catch(()=>body.replaceChildren(el('p','Historique simulé momentanément indisponible.','meta')));
  return box;
 }
+const metricFields=['soxx','sma50','ret1','ret2','soxl3','soxs3','prior_ret5','prior_vs50','prior_rs3'];
+const eps=1e-10, near=.0015;
+export function ruleProgress(m){
+ if(!m||!metricFields.every(k=>Number.isFinite(m[k]))||m.soxx<=0||m.sma50<=0)return null;
+ const vs=m.soxx/m.sma50-1;
+ const checks=[
+  [[m.ret2,.035,'ge']],
+  [[m.ret2,-.04,'le']],
+  [[vs,0,'gt'],[m.ret1,-.006,'le'],[m.soxl3,0,'lt']],
+  [[vs,0,'lt'],[m.ret1,.012,'ge'],[m.soxs3,0,'lt']],
+ ];
+ return Object.fromEntries(checks.map((items,i)=>[rules[i][0],items.map(([value,threshold,operator])=>{
+  const delta=value-threshold;
+  const met=operator==='ge'?delta>=-eps:operator==='le'?delta<=eps:operator==='gt'?delta>eps:delta<-eps;
+  return {value,met,near:!met&&Math.abs(delta)<=near+eps};
+ })]));
+}
+function validSnapshot(session,now){
+ return session?.strategy_version==='K-H4'&&session.mode==='paper'&&session.status==='verified'&&
+   isoDay(session.close_date)&&isoDay(session.trade_date)&&session.close_date<session.trade_date&&
+   Number.isFinite(Date.parse(session.valid_until))&&Date.parse(session.verified_at)<=+now&&
+   Array.isArray(session.trades)&&ruleProgress(session.metrics)!==null;
+}
 export function eligiblePaperTrades(session,now=new Date()){
  if(session?.strategy_version!=='K-H4'||session.mode!=='paper'||session.status!=='verified'||
     !Array.isArray(session.trades)||!/^\d{4}-\d{2}-\d{2}$/.test(session.trade_date??'')||
@@ -111,11 +134,15 @@ function sessionTradeCard(trade){
   row.append(check,el('strong',condition));list.append(row);
  }
  card.append(head,list,line('Allocation paper',trade.allocation_pct+' % du capital; plafonnée au capital disponible.'),
-  line('Entrée',entry),line('Sortie',exit));
+  line('À partir de 9 h 31',entry+' Activer seulement si le capital est libéré. Aucun remplissage rétroactif.'),
+  line('Sortie',exit));
+ if(Number.isFinite(trade.entry_price)&&trade.entry_price>0)card.append(line('Niveau paper validé',simulationPrice.format(trade.entry_price)));
+ if(Number.isFinite(trade.stop_loss_price)&&trade.stop_loss_price>0&&name==='MOM SOXS')
+  card.append(line('Stop-loss paper validé',simulationPrice.format(trade.stop_loss_price)));
  if(name==='REB SOXL')card.append(line('Protection du capital','Quantité calculée avec le STOP majoré de 5 %, sans modifier le seuil STOP.','meta'));
  return card;
 }
-export function mountStrategy(panel,{paperSession=()=>null,now=()=>new Date()}={}){
+export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  const intro=el('header',undefined,'sf-intro'), group=el('div'),title=el('h2','Stratégie K-H4');
  const jump=el('button','Transactions ↓','button quiet sf-jump');
  title.id='strategyFTitle';panel.setAttribute('aria-labelledby',title.id);
@@ -123,16 +150,18 @@ export function mountStrategy(panel,{paperSession=()=>null,now=()=>new Date()}={
  intro.append(group,jump);
 
  const sessionArea=el('div');
+ sessionArea.id='strategie-k-h4-plan';
  sessionArea.hidden=true;
  const monitor=el('p','Suivi paper · Calcul automatique non activé','meta');
  monitor.id='strategy-k-h4-monitor';
  const detail=el('div',undefined,'strategy-f-detail'), section=el('section',undefined,'sf-rules-section');
- const heading=el('div',undefined,'sf-section-head'),grid=el('div',undefined,'strategy-f-rules');
+ const heading=el('div',undefined,'sf-section-head'),grid=el('div',undefined,'strategy-f-rules'), cards=new Map();
  heading.append(el('h3','Les quatre règles'),el('p','Signal à la clôture (T), entrée à la séance suivante.','meta'));
  for(const [[name,signal,allocation,entry,exit],i] of rules.map((r,i)=>[r,i])){
   const row=el('article',undefined,'strategy-f-rule'), head=el('div',undefined,'sf-rule-head'),label=el('div');
   label.append(el('span',('0'+(i+1))+' / '+(i<2?'IMPULSION':'REBOND'),'sf-rule-index'),el('h4',name));
-  head.append(label,el('span','Non évalué','sf-rule-badge'));
+  const badge=el('span','Non évalué','sf-rule-badge');
+  head.append(label,badge);
   const dots=el('div',undefined,'sf-rule-progress'), conditions=el('ul');
   dots.setAttribute('aria-hidden','true');
   for(const test of signal){
@@ -145,6 +174,7 @@ export function mountStrategy(panel,{paperSession=()=>null,now=()=>new Date()}={
   if(i===2)row.append(line('Protection du capital', 'Quantité = arrondi inférieur du capital alloué disponible ÷ (prix STOP × 1,05). Le prix STOP ne change pas.','meta'));
   if(i===3)row.append(line('Super alerte', 'SOXX ≥ +2 % sur une séance si les autres conditions sont remplies. Informative; ne change pas l’allocation.','meta'));
   grid.append(row);
+  cards.set(name,{row,badge,dots,conditions});
  }
  const priorities=el('details',undefined,'sf-k-routine');
  priorities.append(el('summary','Priorité MOM / REB et capital'),
@@ -190,8 +220,30 @@ export function mountStrategy(panel,{paperSession=()=>null,now=()=>new Date()}={
     ])));
   }catch{loaded=false;archiveBody.replaceChildren(el('p','Archive momentanément indisponible.','meta'));}
  });
- return ()=>{
-  const session=paperSession(), trades=eligiblePaperTrades(session,now());
+ let saved=null,pending=null;
+ function draw(session,asOf){
+  const known=validSnapshot(session,asOf), evaluated=known?ruleProgress(session.metrics):null;
+  const current=known&&+asOf<Date.parse(session.valid_until);
+  if(known){
+   const when=renderDay(session.close_date)+' '+session.close_date.slice(0,4);
+   const status=current?(session.trades.length?'Séance paper publiée':'Aucune entrée paper validée'):'Dernière clôture évaluée; plan périmé';
+   monitor.textContent=status+' · Clôture du '+when+' · Évaluation ponctuelle, sans automatisation.';
+  }
+  for(const [name,c] of cards){
+   const checks=evaluated?.[name];
+   if(!checks)continue;
+   const pass=checks.filter(x=>x.met).length,close=checks.some(x=>x.near);
+   c.badge.textContent=pass+' / '+checks.length+' validée'+(pass>1?'s':'');
+   c.row.dataset.state=pass===checks.length?'active':close?'near':'neutral';
+   checks.forEach((x,i)=>{
+    const state=x.met?'met':x.near?'near':'neutral',item=c.conditions.children[i],icon=item.firstChild;
+    c.dots.children[i].dataset.state=state;item.dataset.state=state;icon.textContent=x.met?'✓':x.near?'≈':'○';
+    item.setAttribute('aria-label',item.children[1].textContent+': '+(x.met?'validée':x.near?'proche':'non validée'));
+    if(item.children[2])item.children[2].textContent=simulationPct.format(x.value);
+    else item.append(el('b',simulationPct.format(x.value),'sf-observation'));
+   });
+  }
+  const trades=eligiblePaperTrades(session,asOf).filter(t=>!evaluated||evaluated[t.rule]?.every(c=>c.met));
   sessionArea.hidden=!trades.length;
   if(!trades.length){sessionArea.replaceChildren();return;}
   const hero=el('section',undefined,'sf-hero'),summary=el('div',undefined,'sf-summary');
@@ -203,5 +255,15 @@ export function mountStrategy(panel,{paperSession=()=>null,now=()=>new Date()}={
   for(const trade of trades)plans.append(sessionTradeCard(trade));
   execution.append(el('h3','Règles du trade'),plans);
   sessionArea.replaceChildren(hero,execution,routine);
+ }
+ return ()=>{
+  if(paperSession){draw(paperSession(),now());return;}
+  draw(saved,now());
+  if(pending)return pending;
+  pending=fetch(new URL('data/strategy-k-h4-session.json',document.baseURI),{cache:'no-store'})
+   .then(r=>r.ok?r.json():null).then(feed=>{
+    if(validSnapshot(feed,now())){saved=feed;draw(saved,now());}
+   }).catch(()=>{}).finally(()=>{pending=null;});
+  return pending;
  };
 }

@@ -28,3 +28,21 @@ test('the prudent history is separate from paper, with 19 simulations and one un
  const invalid=structuredClone(feed);invalid.rows[4].entry_time='09:30';
  assert.equal(validPrudentHistory(invalid),false);
 });
+
+test('progress validates each H4 condition independently and uses frozen signs and cutoffs',async()=>{
+ const {ruleProgress}=await import('../js/strategy-k-h4-public.mjs');
+ const {metrics}=require('../data/strategy-k-h4-session.json');
+ const checks=ruleProgress(metrics);
+ assert.deepEqual(checks['REB SOXL'].map(x=>x.met),[false,true,true]);
+ assert.deepEqual(checks['REB SOXS'].map(x=>x.met),[true,false,false]);
+ assert.deepEqual(checks['MOM SOXL'].map(x=>x.met),[false]);
+ assert.deepEqual(checks['MOM SOXS'].map(x=>x.met),[false]);
+ const near=ruleProgress({...metrics,ret1:-.0059,soxx:metrics.sma50});
+ assert.equal(near['REB SOXL'][0].met,false);
+ assert.equal(near['REB SOXS'][0].met,false);
+ assert.equal(near['REB SOXL'][1].near,true);
+ assert.equal(near['REB SOXL'][1].met,false);
+ const exact=ruleProgress({...metrics,ret1:-.006,ret2:.035});
+ assert.ok(exact['REB SOXL'][1].met&&exact['MOM SOXL'][0].met);
+ assert.equal(ruleProgress({...metrics,soxx:null}),null);
+});
