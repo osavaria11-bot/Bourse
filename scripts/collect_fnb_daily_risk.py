@@ -191,6 +191,55 @@ def reweight(analysis, retained, generated_at):
     out.update(results=results,weights_signature=signature(analysis),weights_recomputed_at=generated_at)
     return validate(out)
 
+def extend_retained(analysis, retained, prices, cutoff, generated_at, return_series=None):
+    """Append completed sessions from the same source family to a valid sample."""
+    validate(retained)
+    return_series=return_series or {}
+    tickers=sorted({ticker for key in analysis['order'] for ticker in analysis['results'][key]['weights']})
+    if (retained.get('schema_version')!=2
+            or retained.get('window_start',retained['sample_start'])!=window_start(analysis)
+            or set(retained['daily_series']['returns'])!=set(tickers)):
+        raise ValueError('Retained daily sample is incompatible with the requested extension')
+    expected_basis={t:('issuer_nav_total_return' if t in return_series else MARKET_RETURN_BASIS) for t in tickers}
+    if retained.get('return_basis')!=expected_basis:
+        raise ValueError('Retained daily source basis differs from the extension source')
+    old_end=date.fromisoformat(retained['as_of']);new_end=date.fromisoformat(cutoff)
+    if new_end<=old_end:raise ValueError('Daily sample extension requires a later completed session')
+    sessions=[];day=F.next_session(old_end)
+    while day<=new_end:
+        sessions.append(day.isoformat());day=F.next_session(day)
+    out=deepcopy(retained);series=out['daily_series'];previous=old_end.isoformat();missing=[]
+    base_index=series['session_indices'][-1]
+    for offset,after in enumerate(sessions,1):
+        available=all(after in return_series[t] if t in return_series
+                      else previous in prices.get(t,{}) and after in prices.get(t,{}) for t in tickers)
+        if not available:
+            missing.append(after);previous=after;continue
+        values={t:return_series[t][after] if t in return_series
+                else prices[t][after]['adjusted_close']/prices[t][previous]['adjusted_close']-1 for t in tickers}
+        if any(not math.isfinite(v) or abs(v)>.5 for v in values.values()):
+            raise ValueError('Suspicious adjusted daily move; verify source/splits before publishing: '+after)
+        series['dates'].append(after)
+        series['session_indices'].append(base_index+offset)
+        for ticker,value in values.items():series['returns'][ticker].append(value)
+        previous=after
+    if not series['dates'] or series['dates'][-1]!=cutoff:
+        raise ValueError('Latest completed session missing from daily VaR extension')
+    # Session indices count every expected session, including omitted ones.
+    out.update(generated_at=generated_at,as_of=cutoff,sample_end=cutoff,
+               observations=len(series['dates']),expected_observations=retained['expected_observations']+len(sessions),
+               missing_sessions=sorted(set(retained.get('missing_sessions',[]))|set(missing)),
+               weights_signature=signature(analysis),status='current',error=None)
+    out['source_urls']=sorted(set(retained.get('source_urls',[])) |
+        {p['source_url'] for t,rows in prices.items() if t not in return_series for p in rows.values()})
+    results={}
+    for key in analysis['order']:
+        weights=analysis['results'][key]['weights']
+        values=[sum(w*series['returns'][t][i] for t,w in weights.items()) for i in range(out['observations'])]
+        results[key]={'weights':deepcopy(weights),'var95':historical_var(values),**distribution_shape(values)}
+    out['results']=results
+    return validate(out)
+
 def main(argv=None):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,default=ROOT/'data/fnb-daily-risk.json');parser.add_argument('--check',action='store_true');parser.add_argument('--cache',type=Path)
@@ -239,7 +288,11 @@ def main(argv=None):
             if value is None:continue
             if not isinstance(value,(int,float)) or not math.isfinite(value) or not .5<value<1.5:raise ValueError('Invalid official FEQT one-session factor')
             feqt[(first_official+timedelta(days=i)).isoformat()]=value-1
-        data=build(analysis,prices,cutoff,datetime.now(ZoneInfo('America/Toronto')).isoformat(timespec='seconds'),{'FEQT':feqt})
+        generated_at=datetime.now(ZoneInfo('America/Toronto')).isoformat(timespec='seconds')
+        if old and old.get('schema_version')==2 and old.get('as_of','')<cutoff:
+            data=extend_retained(analysis,old,prices,cutoff,generated_at,{'FEQT':feqt})
+        else:
+            data=build(analysis,prices,cutoff,generated_at,{'FEQT':feqt})
         data=quarantine_market_conflicts(validate(data),ledger)
         verify_market_zeros(data,ledger);F.write(args.output,data)
         print('Daily VaR:',data['as_of'],data['status'],data['observations'],'common sessions;',len(data['results']),'series',flush=True)

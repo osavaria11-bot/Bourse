@@ -109,4 +109,23 @@ class DailyRiskTests(unittest.TestCase):
         out['expected_observations']*=2
         with self.assertRaisesRegex(ValueError,'coverage'):R.validate(out)
 
+    def test_valid_sample_extends_with_same_source_one_session_returns(self):
+        analysis,prices,dates=self.sample()
+        retained=R.build(analysis,prices,dates[-2],'old date')
+        original=deepcopy(retained)
+        out=R.extend_retained(analysis,retained,prices,dates[-1],'new date')
+        self.assertEqual(retained,original)
+        self.assertEqual((out['as_of'],out['status'],out['generated_at']),(dates[-1],'current','new date'))
+        self.assertEqual(out['observations'],retained['observations']+1)
+        self.assertEqual(out['expected_observations'],retained['expected_observations']+1)
+        self.assertEqual(out['daily_series']['session_indices'][-1],retained['daily_series']['session_indices'][-1]+1)
+        self.assertAlmostEqual(out['daily_series']['returns']['X'][-1],.001)
+
+    def test_extension_rejects_a_source_basis_change(self):
+        analysis,prices,dates=self.sample()
+        retained=R.build(analysis,prices,dates[-2],'old date')
+        retained['return_basis']['X']='issuer_nav_total_return'
+        with self.assertRaisesRegex(ValueError,'source basis'):
+            R.extend_retained(analysis,retained,prices,dates[-1],'new date')
+
 if __name__=='__main__':unittest.main()

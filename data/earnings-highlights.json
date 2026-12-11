@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "reviewed_earnings_highlights",
-  "reviewed_at": "2026-12-10T10:08:23.673Z",
+  "reviewed_at": "2026-12-11T10:13:48.145Z",
   "reports": {
     "NFLX:2026-10-20": {
       "report_url": "https://www.marketbeat.com/earnings/reports/2026-10-20-netflix-inc-stock/",
@@ -1114,6 +1114,26 @@
         "Perspectives : le groupe vise environ 38,7 G$ US de revenus au T1 2027 et une marge opérationnelle non conforme aux PCGR d’environ 66 %. Le consensus LSEG était de 37,21 G$; l’écart repose surtout sur la conversion plus rapide du carnet IA en revenus.",
         "Trésorerie et capital : Broadcom a généré 13,3 G$ US de flux disponible au T4, soit 38 % des revenus, après 0,9 G$ d’investissements. Le dividende trimestriel augmente de 11 % à 0,72 $ US par action, ce qui confirme la capacité de l’activité logicielle et des puces à financer les retours de capital.",
         "Risque : quatre grands clients de modèles de pointe devraient recevoir des processeurs sur mesure à fort volume en 2027. Cette proximité crée des contrats difficiles à remplacer, mais concentre aussi la croissance; un report de capacité, d’électricité ou de commandes aurait un effet disproportionné."
+      ]
+    },
+    "COST:2026-12-10": {
+      "source_url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
+      "report_url": null,
+      "messages": [
+        "Croissance : les ventes comparables augmentent de 7,7 % hors essence et change, dont 8,3 % aux États-Unis et 4,8 % au Canada. Les ventes numériques progressent de 19,7 %, ce qui confirme que l’acquisition et l’exécution en ligne complètent le trafic en entrepôt.",
+        "Qualité du BPA : le résultat de 5,66 $ US comprend 0,47 $ d’avantages fiscaux et 0,26 $ de remboursements tarifaires, partiellement réinvestis en valeur pour les membres. Il faut donc isoler 0,73 $ d’éléments favorables pour évaluer la progression récurrente.",
+        "Revenus récurrents : les frais d’adhésion atteignent 1,412 G$ US, contre 1,329 G$ un an plus tôt, soit une hausse de 6,2 %. Cette base récurrente soutient les marges, mais sa croissance est moins rapide que celle des ventes nettes, en hausse de 12,7 %.",
+        "Capacité : Costco exploite désormais 951 entrepôts, dont 118 au Canada, et des sites de commerce électronique dans neuf marchés. L’expansion élargit la base de membres; le risque demeure de préserver le rendement du capital tout en maintenant des prix assez bas pour fidéliser les clients."
+      ]
+    },
+    "DOL.TO:2026-12-10": {
+      "source_url": "https://www-prd.dollarama.com/en-CA/corp/news-release?id=122749",
+      "report_url": null,
+      "messages": [
+        "Perspectives Canada : la cible de ventes comparables 2027 passe de 4,0–4,5 % à 4,2–4,7 %, et la marge brute de 45,0–45,5 % à 45,3–45,7 %. La direction réduit aussi les investissements à 370–420 M$ CA, le centre logistique de l’Ouest devant coûter environ 400 M$ plutôt que 450 M$.",
+        "Moteur canadien : les comparables progressent de 4,6 %, grâce à 3,1 % de transactions et 1,5 % de panier moyen, surtout dans les consommables. La marge d’EBITDA canadienne monte de 34,5 % à 35,3 %, signe que l’échelle compense encore le mix plus défensif.",
+        "Australie : la transformation retranche 60 points de base à la marge brute consolidée et 30 points aux frais d’exploitation; la filiale réduit le BPA de 0,08 $ CA. Seulement 94 des 416 magasins utilisent le nouvel aménagement, et la direction prévoit toujours une perte nette en 2027.",
+        "Dollarcity : les ventes augmentent de 38,3 % et le réseau atteint 810 magasins. La quote-part de bénéfice de l’activité historique grimpe de 35,3 %, mais l’expansion mexicaine produit une perte de 7,5 M$ CA pour Dollarama; le rythme d’ouvertures doit donc se convertir en rentabilité."
       ]
     }
   }

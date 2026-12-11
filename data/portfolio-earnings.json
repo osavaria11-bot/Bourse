@@ -1367,12 +1367,41 @@
             "currency": null,
             "source_url": "https://finance.yahoo.com/calendar/earnings/?symbol=COST&size=100"
           },
-          "messages": [],
+          "messages": [
+            {
+              "text": "Croissance : les ventes comparables augmentent de 7,7 % hors essence et change, dont 8,3 % aux États-Unis et 4,8 % au Canada. Les ventes numériques progressent de 19,7 %, ce qui confirme que l’acquisition et l’exécution en ligne complètent le trafic en entrepôt.",
+              "language": "fr",
+              "source_url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Qualité du BPA : le résultat de 5,66 $ US comprend 0,47 $ d’avantages fiscaux et 0,26 $ de remboursements tarifaires, partiellement réinvestis en valeur pour les membres. Il faut donc isoler 0,73 $ d’éléments favorables pour évaluer la progression récurrente.",
+              "language": "fr",
+              "source_url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Revenus récurrents : les frais d’adhésion atteignent 1,412 G$ US, contre 1,329 G$ un an plus tôt, soit une hausse de 6,2 %. Cette base récurrente soutient les marges, mais sa croissance est moins rapide que celle des ventes nettes, en hausse de 12,7 %.",
+              "language": "fr",
+              "source_url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Capacité : Costco exploite désormais 951 entrepôts, dont 118 au Canada, et des sites de commerce électronique dans neuf marchés. L’expansion élargit la base de membres; le risque demeure de préserver le rendement du capital tout en maintenant des prix assez bas pour fidéliser les clients.",
+              "language": "fr",
+              "source_url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
+              "kind": "reviewed_summary"
+            }
+          ],
           "report_url": null,
           "sources": [
             {
               "label": "Yahoo Finance · calendrier et BPA",
               "url": "https://finance.yahoo.com/calendar/earnings/?symbol=COST&size=100"
+            },
+            {
+              "label": "Source des messages clés",
+              "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
             }
           ]
         }
@@ -1869,12 +1898,41 @@
             "currency": null,
             "source_url": "https://finance.yahoo.com/calendar/earnings/?symbol=DOL.TO&size=100"
           },
-          "messages": [],
+          "messages": [
+            {
+              "text": "Perspectives Canada : la cible de ventes comparables 2027 passe de 4,0–4,5 % à 4,2–4,7 %, et la marge brute de 45,0–45,5 % à 45,3–45,7 %. La direction réduit aussi les investissements à 370–420 M$ CA, le centre logistique de l’Ouest devant coûter environ 400 M$ plutôt que 450 M$.",
+              "language": "fr",
+              "source_url": "https://www-prd.dollarama.com/en-CA/corp/news-release?id=122749",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Moteur canadien : les comparables progressent de 4,6 %, grâce à 3,1 % de transactions et 1,5 % de panier moyen, surtout dans les consommables. La marge d’EBITDA canadienne monte de 34,5 % à 35,3 %, signe que l’échelle compense encore le mix plus défensif.",
+              "language": "fr",
+              "source_url": "https://www-prd.dollarama.com/en-CA/corp/news-release?id=122749",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Australie : la transformation retranche 60 points de base à la marge brute consolidée et 30 points aux frais d’exploitation; la filiale réduit le BPA de 0,08 $ CA. Seulement 94 des 416 magasins utilisent le nouvel aménagement, et la direction prévoit toujours une perte nette en 2027.",
+              "language": "fr",
+              "source_url": "https://www-prd.dollarama.com/en-CA/corp/news-release?id=122749",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Dollarcity : les ventes augmentent de 38,3 % et le réseau atteint 810 magasins. La quote-part de bénéfice de l’activité historique grimpe de 35,3 %, mais l’expansion mexicaine produit une perte de 7,5 M$ CA pour Dollarama; le rythme d’ouvertures doit donc se convertir en rentabilité.",
+              "language": "fr",
+              "source_url": "https://www-prd.dollarama.com/en-CA/corp/news-release?id=122749",
+              "kind": "reviewed_summary"
+            }
+          ],
           "report_url": null,
           "sources": [
             {
               "label": "Yahoo Finance · calendrier et BPA",
               "url": "https://finance.yahoo.com/calendar/earnings/?symbol=DOL.TO&size=100"
+            },
+            {
+              "label": "Source des messages clés",
+              "url": "https://www-prd.dollarama.com/en-CA/corp/news-release?id=122749"
             }
           ]
         }
@@ -6321,5 +6379,5 @@
     }
   },
   "errors": {},
-  "analysis_reviewed_at": "2026-12-10T10:08:23.673Z"
+  "analysis_reviewed_at": "2026-12-11T10:13:48.145Z"
 }
