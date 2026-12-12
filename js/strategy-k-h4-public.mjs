@@ -205,6 +205,23 @@ export function eligiblePaperTrades(session,now=new Date()){
  return session.trades.filter(t=>rules.some(([name])=>name===t?.rule)&&
     [50,100].includes(t.allocation_pct)&&['eligible','active','simulated_fill'].includes(t.status));
 }
+export function validIndicatorSnapshot(feed,now=new Date()){
+ return feed?.schema_version===1&&feed.kind==='kh4_indicators'&&isoDay(feed.close_date)&&
+  feed.source==='Yahoo Finance'&&typeof feed.verified_at==='string'&&
+  Date.parse(feed.close_date+'T00:00:00Z')<=Date.parse(feed.verified_at)&&Date.parse(feed.verified_at)<=+now&&
+  Number.isFinite(feed.metrics?.ret3)&&ruleProgress(feed.metrics)!==null;
+}
+export function chooseIndicators(manual,automatic,now=new Date()){
+ const a=validIndicatorSnapshot(automatic,now)?automatic:null;
+ const m=validSnapshot(manual,now)?manual:null;
+ if(!m)return a;
+ if(!a||m.close_date>a.close_date)return m;
+ return a.close_date>m.close_date||Date.parse(a.verified_at)>=Date.parse(m.verified_at)?a:m;
+}
+export function matchesPaperSnapshot(indicators,manual){
+ return indicators!==null&&manual!=null&&indicators.close_date===manual.close_date&&
+   [...metricFields,'ret3'].every(key=>indicators.metrics[key]===manual.metrics[key]);
+}
 const tradeStates={eligible:'Entrée admissible',active:'Ordre paper actif',simulated_fill:'Exécution simulée'};
 function ruleCard([name,,allocation,entry,exit]){
  const {checks,basis}=ruleDisplay[name];
@@ -342,19 +359,27 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  actions.append(jumpButton('Règles',section),jumpButton('Transactions',historical));
  intro.append(group,actions);
  panel.replaceChildren(intro,monitor,sessionArea,indicators,section,historical,paperJournal);
- let saved=null,pending=null;
- function draw(session,asOf){
+ let saved=null,automatic=null,pending=null;
+ function draw(session,asOf,auto=null){
   const known=validSnapshot(session,asOf), evaluated=known?ruleProgress(session.metrics):null;
-  const trades=eligiblePaperTrades(session,asOf).filter(t=>!evaluated||evaluated[t.rule]?.every(c=>c.met));
-  const current=known&&+asOf<Date.parse(session.valid_until);
+  const figuresSnapshot=chooseIndicators(session,auto,asOf);
+  const aligned=known&&matchesPaperSnapshot(figuresSnapshot,session);
+  const trades=aligned?eligiblePaperTrades(session,asOf).filter(t=>evaluated[t.rule]?.every(c=>c.met)):[];
+  const current=aligned&&+asOf<Date.parse(session.valid_until);
   monitor.hidden=trades.length>0;
+  if(figuresSnapshot&&shownIndicators!==figuresSnapshot){
+   indicators.replaceChildren(sessionIndicators(figuresSnapshot));indicators.hidden=false;shownIndicators=figuresSnapshot;
+  }
   if(known){
-   if(shownIndicators!==session){indicators.replaceChildren(sessionIndicators(session));indicators.hidden=false;shownIndicators=session;}
-   sessionStatus.textContent=current?'Aucune entrée paper validée':'Plan paper expiré';
-   sessionDate.textContent=current?'Séance du '+fullDay(session.trade_date):'Dernière clôture vérifiée';
+   sessionStatus.textContent=current?'Aucune entrée paper validée':aligned?'Plan paper expiré':'Indicateurs à jour · plan paper non confirmé';
+   sessionDate.textContent=current?'Séance du '+fullDay(session.trade_date):aligned?'Dernière clôture vérifiée':'Règles vérifiées à la clôture du '+fullDay(session.close_date);
    monitor.dataset.state=current?'current':'stale';
    const figures=allocationFigures(session.metrics);
    for(const [name,card] of cards)updateRuleCard(name,card,evaluated[name],figures[name]);
+  }else if(figuresSnapshot){
+   sessionStatus.textContent='Aucun plan paper confirmé';
+   sessionDate.textContent='Indicateurs de la clôture du '+fullDay(figuresSnapshot.close_date);
+   monitor.dataset.state='stale';
   }
   sessionArea.hidden=!trades.length;
   if(!trades.length){sessionArea.replaceChildren();return;}
@@ -368,18 +393,24 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  }
  return ()=>{
   if(paperSession){draw(paperSession(),now());return;}
-  draw(saved,now());
+  draw(saved,now(),automatic);
   if(pending)return pending;
-  pending=fetch(new URL('data/strategy-k-h4-session.json?v=20261211-k-h4-chiffres',document.baseURI),{cache:'no-store'})
-   .then(r=>r.ok?r.json():null).then(feed=>{
-    if(!validSnapshot(feed,now()))throw Error('Relevé non vérifié');
-    saved=feed;draw(saved,now());
-   }).catch(()=>{
-    if(!saved){
-     sessionDate.textContent='Aucun relevé vérifié';
-     indicators.replaceChildren(el('p','Indicateurs de séance indisponibles.','kh4-panel kh4-meta'));
-    }
-   }).finally(()=>{pending=null;});
+  const read=path=>fetch(new URL(path,document.baseURI),{cache:'no-store',signal:AbortSignal.timeout(12000)})
+   .then(r=>r.ok?r.json():null).catch(()=>null);
+  pending=Promise.all([
+   read('data/strategy-k-h4-session.json?v=20261211-k-h4-chiffres'),
+   read('data/strategy-k-h4-indicators.json'),
+  ]).then(([paper,feed])=>{
+   const time=now(), fresher=(a,b)=>!b||a.close_date>b.close_date||
+     a.close_date===b.close_date&&Date.parse(a.verified_at)>=Date.parse(b.verified_at);
+   if(validSnapshot(paper,time)&&fresher(paper,saved))saved=paper;
+   if(validIndicatorSnapshot(feed,time)&&fresher(feed,automatic))automatic=feed;
+   if(saved||automatic)draw(saved,time,automatic);
+   else{
+    sessionDate.textContent='Aucun relevé vérifié';
+    indicators.replaceChildren(el('p','Indicateurs de séance indisponibles.','kh4-panel kh4-meta'));
+   }
+  }).finally(()=>{pending=null;});
   return pending;
  };
 }

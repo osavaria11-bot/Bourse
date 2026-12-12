@@ -25,6 +25,7 @@ async function check(browser, engine) {
     metrics:{soxx:99,sma50:100,ret1:-.01,ret2:-.02,ret3:-.02,soxl3:-.03,soxs3:.03,
       prior_ret5:-.02,prior_vs50:-.02,prior_rs3:-.01},trades:[]
   };
+  await page.route("**/data/strategy-k-h4-indicators.json",route=>route.fulfill({status:404,body:"Fixture: no indicator feed"}));
   await page.route("**/data/strategy-k-h4-session.json*",route=>route.fulfill({contentType:"application/json",json:noEntrySnapshot}));
   await page.route("**/data/committee-reports.json",route=>route.fulfill({contentType:"application/json",body:JSON.stringify({schema_version:1,editions:[]})}));
   const url = "http://127.0.0.1:" + server.address().port;

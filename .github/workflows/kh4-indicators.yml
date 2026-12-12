@@ -1,0 +1,49 @@
+name: Indicateurs K-H4
+on:
+  schedule:
+    - cron: "0 17 * * 1-5"
+      timezone: "America/Toronto"
+    - cron: "30 18 * * 1-5"
+      timezone: "America/Toronto"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: kh4-indicators
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+      - run: node --test tests/kh4-indicators-utils.test.cjs
+      - run: node scripts/refresh_kh4_indicators.mjs
+      - name: Publier les chiffres uniquement
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          file=data/strategy-k-h4-indicators.json
+          if [ -n "$(git status --porcelain -- "$file")" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- "$file"
+            git commit -m "Actualiser les indicateurs K-H4"
+            git pull --rebase origin main
+            git push origin HEAD:main
+            gh workflow run static.yml --ref main
+          elif [ -f "$file" ]; then
+            expected="$(sha256sum "$file" | cut -d ' ' -f 1)"
+            served="$( (curl -fsSL --max-time 12 "https://osavaria11-bot.github.io/Bourse/$file" | sha256sum | cut -d ' ' -f 1) || true)"
+            if [ "$expected" != "$served" ]; then gh workflow run static.yml --ref main; fi
+          fi
