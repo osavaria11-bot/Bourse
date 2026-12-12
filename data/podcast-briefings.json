@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T13:03:57Z",
+  "checked_at": "2026-12-12T13:00:45Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -8,17 +8,16 @@
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
       "status": "new",
       "episode": {
-        "title": "Nvidia Warns of Potentially 'Material' Fines",
-        "published_date": "2026-12-10",
-        "url": "https://www.youtube.com/watch?v=V8TsK6Wjtv4",
+        "title": "Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
+        "published_date": "2026-12-11",
+        "url": "https://www.youtube.com/watch?v=N6Q3tXysAUU",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a1c29a9d-a70c-4bea-9422-b51c012ea828/transcript?format=TextWithTimestamps&t=1796927648",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/420f0157-7120-44b0-8b26-b51d011d60fd/transcript?format=TextWithTimestamps&t=1797010313",
         "summary": [
-          "**Nvidia dit s’exposer à des amendes importantes.** Dans son rapport trimestriel 10‑Q déposé en retard, Nvidia relève un risque lié à de possibles violations des restrictions américaines à l’exportation. Le signalement vise des livraisons liées à Taïwan et à ==un seul client non identifié==. Bloomberg souligne que le document ne permet pas de savoir si le client est basé à Taïwan ou s’il a reçu des puces expédiées de là. Aucun montant d’amende n’a été annoncé. Nvidia dit aussi ne pas demander de nouveaux permis pour certaines puces plus avancées destinées à la Chine.",
-          "**Jensen Huang doit de nouveau répondre de ses contrôles au Congrès.** Au moment de l’émission, le comité du renseignement de la Chambre s’apprête à l’interroger à huis clos sur les mesures prises par Nvidia pour prévenir les détournements de puces et les risques pour la sécurité nationale. La teneur des réponses n’était pas encore connue. La gestionnaire Joanne Feeney distingue le risque d’une amende ponctuelle du risque d’un durcissement durable des contrôles. Elle maintient que le carnet de commandes, la feuille de route et l’offre encore limitée soutiennent son scénario pour Nvidia.",
-          "**Nscale met en pause un centre de données destiné à Anthropic.** Le site de Virginie-Occidentale devait accueillir des centaines de milliers de puces Nvidia. Selon Bloomberg, le fournisseur de services infonuagiques manque de liquidités et les discussions sur une garantie de Nvidia traînent. Cette garantie aurait facilité l’emprunt nécessaire à la construction : un engagement de crédit n’était pas encore acquis. En Arizona, le projet Colossus 3 de SpaceX, annoncé à 50 G$ US, a franchi une étape de zonage, mais il lui faut encore d’autres autorisations.",
-          "**Les prêteurs examinent le locataire autant que le bâtiment.** Mike Van Konynenburg, d’Eastdil Secured, estime que l’électricité, les permis et un bail de longue durée avec un client solvable déterminent quels projets peuvent réellement être financés. Il cite un taux d’inoccupation d’environ 0,6 % pour expliquer pourquoi il ne voit pas de surcapacité immobilière, même s’il n’exclut pas des excès dans les dépenses des entreprises. Il signale aussi des coûts de financement et de construction plus élevés.",
-          "**Rivian promet la conduite mains libres supervisée sur les R1 de 2025 et après.** Le PDG RJ Scaringe l’annonce pour ces véhicules avec le matériel déjà installé, ainsi que pour tous les R2. Le conducteur devra toujours surveiller la route. Le stationnement et la sortie d’un garage ne sont pas encore inclus dans la version présentée. Une génération de matériel avec des processeurs conçus par Rivian et un lidar doit permettre d’ajouter des fonctions."
+          "**Jensen Huang veut que Nvidia reste propriétaire des systèmes vendus à certains fournisseurs étrangers (1:28–7:40).** Après avoir présenté ses excuses au Congrès pour son jugement, le PDG a expliqué que Nvidia fournirait des systèmes complets, conserverait leur propriété et multiplierait les inspections physiques. Les exploitants visés devraient vérifier les utilisateurs finaux. Selon Bloomberg, Amazon, Microsoft et Oracle ne seraient pas couverts par ces modalités. Des élus des deux partis ont jugé les réponses encore insuffisantes; l’impact sur le bilan et les marges de Nvidia n’a pas été quantifié.",
+          "**Goldman Sachs envisage au moins 10 % de recrutements juniors en moins (13:26).** Selon Bloomberg, les dirigeants discutent d’une réduction d’au moins ==10 %== des embauches externes et des offres de stages pour le programme de 2028. Ils observent des gains sur la modélisation et la préparation de transactions. Il s’agit de réduire de futures embauches, pas d’une annonce de mises à pied.",
+          "**Databricks lance Genie pour les institutions financières (16:29).** Ali Ghodsi explique que l’outil utilise les données, définitions et seuils de la banque pour répondre à des questions comme l’effet du prix des dépôts sur la marge nette d’intérêt ou la concentration des expositions de crédit. Il décrit une facturation à l’usage; il n’annonce pas de contrat Goldman Sachs.",
+          "**Microsoft veut encadrer l’auto-amélioration autonome (25:24).** Mustafa Suleyman distingue les outils qui aident des chercheurs humains du cas où des systèmes modifient leur propre fonctionnement de façon autonome. Il réclame des règles sur ce deuxième cas. Il dit que Microsoft veut rejoindre les meilleurs laboratoires en 2027 et attribue une partie du retard au fait que ses travaux internes ont commencé après la renégociation de l’entente avec OpenAI."
         ]
       }
     },
@@ -28,16 +27,17 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Tech Rout Loses Steam, Oil Plummets on Growth Worries, More",
-        "published_date": "2026-12-11",
-        "url": "https://omny.fm/shows/bloomberg-news-now/tech-rout-loses-steam-oil-plummets-on-growth-worries-more",
+        "title": "Senate Averts Shutdown, Putin to Loom Over Trump’s G20, More",
+        "published_date": "2026-12-12",
+        "url": "https://omny.fm/shows/bloomberg-news-now/senate-averts-shutdown-putin-to-loom-over-trump-s-g20-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/fbd928b0-8da3-468a-9cb0-b51d00d37c4d/transcript?format=TextWithTimestamps&t=1796993986",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4aac18c5-1d35-48de-882c-b51e00c08aad/transcript?format=TextWithTimestamps&t=1797075777",
         "summary": [
-          "**Les contrats américains se stabilisent après le recul de jeudi.** Les trois grands indices de Wall Street ont perdu plus de 3 % selon Bloomberg. À 8 h, les contrats sur le S&P 500 reprennent environ 0,1 % et ceux sur le Nasdaq environ 0,3 % : ce ne sont pas les rendements de la séance. Le Nasdaq 100 reste à environ trois points de pourcentage d’un recul de 20 % depuis son sommet.",
-          "**Le pétrole recule d’environ 5 %.** Le Brent revient un peu au-dessus de ==85 $ US== après avoir brièvement franchi ce seuil à la baisse. Le WTI tourne autour de 78 $ US. Bloomberg évoque les préoccupations sur la croissance. Will Kennedy ajoute que le remplacement de Benyamin Nétanyahou par Gadi Eisenkot peut aussi modifier la perception des risques d’une reprise des hostilités avec l’Iran; c’est une lecture de marché, pas un engagement du nouveau premier ministre.",
-          "**Des accès à des comptes de retraite ont été interrompus.** Bloomberg rapporte que Principal Financial a mis certains systèmes hors ligne après un incident de sécurité, empêchant temporairement des employés de clients comme American Express et McCormick de consulter leurs régimes. Huntington Bancshares confirme une enquête sur un incident distinct; l’étendue de celui-ci n’est pas confirmée.",
-          "**Goldman Sachs envisage de réduire son recrutement junior.** Des sources de Bloomberg disent que la banque a discuté d’une réduction d’au moins 10 %, en touchant notamment les embauches provenant d’autres établissements et le nombre de places dans son programme de stages d’été 2028. Le bulletin ne présente pas cette réduction comme une décision arrêtée."
+          "**Le Sénat américain approuve le financement temporaire par 82 voix contre 14.** Le texte déjà adopté par la Chambre finance la plupart des agences jusqu’au ==19 mars==. Il doit encore être signé par Donald Trump, qui l’avait appuyé publiquement. Le compromis ne contient ni les restrictions demandées par les démocrates sur de nouvelles opérations contre l’Iran ni les fonds de remplacement de munitions réclamés par l’administration.",
+          "**Poutine n’ira pas au G20 de Miami.** Le Kremlin dit vouloir poursuivre les échanges avec Donald Trump malgré l’absence du président russe. Il voit peu de chances de percée dans les négociations avec l’Ukraine, même s’il a accepté une trêve des fêtes.",
+          "**Christopher Waller dit que le message de Trump n’a pas pesé sur la Fed.** Le gouverneur confirme avoir reçu un courriel réclamant des baisses de taux. La Fed a plutôt relevé ses taux d’un quart de point mercredi. Selon le WSJ, également cité dans le bulletin, OpenAI est restée sous ses objectifs de revenus du trimestre dans plusieurs segments, notamment les abonnements et les ventes aux entreprises.",
+          "**Au moins 25 États sont touchés par des cyberattaques visant l’assurance-chômage.** Le Maryland a déclaré l’état d’urgence pour mobiliser des ressources; le bulletin avertit que les demandes ou les prestations pourraient être retardées. À Milwaukee, la police dit qu’une mosquée a été la cible d’une attaque antimusulmane.",
+          "**Deux autres dossiers américains : commerce et retraite.** Washington reproche au Mexique certaines pratiques commerciales, mais prévoit de rouvrir un port texan aux bovins mexicains le mois prochain pour atténuer la pénurie de bœuf. Le sénateur Jeff Merkley propose une taxe de 6,2 % sur les revenus de placement des personnes gagnant plus de 250 000 $ US; la mesure n’est pas adoptée."
         ]
       }
     },
@@ -92,7 +92,7 @@
       "id": "paul-arcand",
       "name": "La revue de presse de Paul Arcand",
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Les chiffres flous du ministre Marceau, des gicleurs au-dessus d’une piscine et un verre de vin n’améliore pas votre santé cardiaque",
         "published_date": "2026-12-11",
@@ -112,15 +112,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "Markets’ Freaky Friday",
-        "published_date": "2026-12-11",
-        "url": "https://podcasts.apple.com/ca/podcast/markets-freaky-friday/id152016440?i=1000806950618",
-        "source_kind": "notes",
-        "source_url": "https://podcasts.apple.com/ca/podcast/markets-freaky-friday/id152016440?i=1000806950618",
+        "title": "What’s News in Markets: Nvidia’s Rut, Musk’s Failed Mega Merger, Amazon vs. Mamdani",
+        "published_date": "2026-12-12",
+        "url": "https://podcasts.apple.com/ca/podcast/whats-news-in-markets-nvidias-rut-musks-failed-mega/id152016440?i=1000807125918",
+        "source_kind": "transcript",
+        "source_url": "https://podscan.fm/podcasts/wsj-whats-news-2/episodes/whats-news-in-markets-nvidias-rut-musks-failed-mega-merger-amazon-vs-mamdani-4",
         "summary": [
-          "**Le recul des actions américaines s’étend aux marchés étrangers.** L’édition du matin du Wall Street Journal revient sur les ventes qui ont suivi la baisse de Wall Street jeudi. Les investisseurs réévaluent la perspective de taux plus élevés à mesure que les chiffres d’inflation et les indications de la Fed arrivent. Les notes de l’émission ne détaillent pas tous les chiffres ni les propos de Joe Stonor sur le positionnement des investisseurs.",
-          "**Le Sénat doit voter sur un financement jusqu’en mars.** Le WSJ rapporte que le chef de la majorité, John Thune, a renoncé au projet de loi plus large et privilégie le texte temporaire déjà adopté à la Chambre. Ce texte écarterait la fermeture immédiate des services fédéraux s’il est adopté, mais ne règle pas les désaccords sur le projet de loi agricole et le financement lié à l’Iran. Le vote du Sénat demeure à venir dans l’édition du matin.",
-          "**Donald Trump dit avoir parlé à Xi Jinping avant le G20 de Miami.** D’après le reportage du WSJ lié à l’épisode, Trump dit avoir offert ses condoléances après la mort d’un ressortissant chinois à New York. Les deux dirigeants doivent se rencontrer pour la quatrième fois cette année. Le quotidien cite les semi-conducteurs avancés et les terres rares parmi les dossiers encore disputés; l’appel ne constitue pas une annonce d’accord sur ces sujets."
+          "**Le S&P 500 perd 3,2 % sur la semaine.** Le WSJ rapporte aussi un recul de 2,5 % du Nasdaq et d’environ 3,5 % du Dow. La Fed a remonté ses taux de 0,25 point mercredi. Le lendemain, l’inflation annuelle de 3,7 %, au-dessus de sa cible de 2 %, a renforcé les paris sur d’autres hausses.",
+          "**Nvidia baisse de 8 % sur la semaine.** Selon le WSJ, sa valeur boursière est passée sous 3 000 milliards $ US, contre un sommet de 5 800 milliards en octobre. Le balado souligne son rôle dans le financement de l’infrastructure : Nscale, soutenue par Nvidia, a suspendu les travaux d’un site en Virginie-Occidentale destiné à Anthropic pendant qu’elle cherche du financement.",
+          "**Tesla et SpaceX abandonnent les négociations de fusion.** Le prix attribué à Tesla était un point de blocage, selon des sources citées par le WSJ : le nombre d’actions SpaceX offertes aux actionnaires de Tesla devait être assez élevé pour qu’ils approuvent l’échange. Tesla a perdu près de ==15 %== sur la semaine; SpaceX a gagné 9,7 %.",
+          "**New York veut plus d’autonomie pour les livreurs sous contrat d’Amazon.** Le projet permettrait à Amazon de garder ses partenaires indépendants, mais de moins contrôler leur travail. La Ville invoque la sécurité et la protection des livreurs; Amazon prévoit plutôt des délais et des coûts plus élevés. Chicago étudie une proposition similaire."
         ]
       }
     },
@@ -128,7 +129,7 @@
       "id": "ft-news-briefing",
       "name": "FT News Briefing",
       "show_url": "https://shows.acast.com/ftnewsbriefing",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Israel ousts Netanyahu as prime minister",
         "published_date": "2026-12-11",
@@ -146,18 +147,17 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
-        "published_date": "2026-12-05",
-        "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
-        "source_kind": "transcript",
-        "source_url": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
+        "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+        "published_date": "2026-12-11",
+        "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0",
+        "source_kind": "excerpts",
+        "source_url": "https://chorusmcp.com/episodes/all-in-podcast/2026-12-12-anthropic-captures-washington-regulatory-panic-open-source-targeted",
         "summary": [
-          "**L’hommage à Warren Buffett porte sur ce qu’il choisissait de ne pas acheter.** Les participants reviennent sur son ==cercle de compétence== : savoir quelles entreprises on comprend assez bien pour juger de leur qualité et reconnaître quand on en sort. Ils lient cette discipline à sa préférence pour des entreprises durables, achetées à un prix raisonnable et capables de faire croître leur valeur pendant longtemps, plutôt qu’à la recherche du secteur le plus populaire.",
-          "**Le retour de Jensen Huang ne règle pas le débat sur les exportations de Nvidia.** Les participants distinguent le rôle du dirigeant, les questions soulevées au Congrès et la politique américaine de vente de puces à la Chine. Ils débattent de la place du gouvernement dans les décisions d’exportation et du rôle des modèles ouverts dans la concurrence entre les écosystèmes américain et chinois.",
-          "**Les investissements de Nvidia chez ses clients font débat.** Jason Calacanis défend la capacité de Nvidia à repérer des entreprises prometteuses et à leur fournir à la fois du capital et des puces. L’autre lecture discutée est celle du financement circulaire : quand un fournisseur investit dans une entreprise qui lui achète de l’équipement, la transaction ne renseigne pas à elle seule sur la demande de clients indépendants.",
-          "**Le débat sur le chiffrement porte sur un risque, pas sur une rupture démontrée.** Le dernier segment discute de travaux de recherche qui mettent en question la solidité de certaines protections envisagées contre les ordinateurs quantiques. Les invités ne s’entendent pas sur l’imminence du risque. L’émission ne démontre pas que les systèmes utilisés aujourd’hui ont déjà été compromis."
+          "**Les modèles à poids ouverts grugent l’usage des modèles fermés (4:07).** Jason Calacanis cite OpenRouter : sur cette plateforme, leur part du volume aurait grimpé vers 80 %, alors que leur part des dépenses est passée d’environ 8 % à 29 % en un an. Ces chiffres ne couvrent pas l’usage sur des serveurs privés. David Friedberg dit que son équipe utilise des modèles ouverts pour certains travaux en volume et préfère Gemini pour ses tâches les plus exigeantes.",
+          "**David Sacks et Jason Calacanis reprochent à Anthropic de pousser des règles qui avantageraient les grands laboratoires (16:45–53:00).** Ils citent les propositions de Dario Amodei sur les tests et l’encadrement du calcul, et contestent le seuil proposé pour définir un modèle de pointe. Sacks estime qu’il engloberait des entreprises plus petites que ne le laisse entendre Anthropic. Il s’agit de l’accusation des participants, pas d’un constat établi. L’épisode distingue les propositions de l’entreprise et les projets de loi au Congrès.",
+          "**Le panel est partagé sur le risque de récession (1:05:31).** Chamath Palihapitiya et Calacanis décrivent un scénario où l’inflation persistante et d’autres hausses de la Fed renchériraient les hypothèques et le financement des centres de données. Sacks soutient que l’économie demeure solide et que les projections de la Fed n’annoncent pas de récession. Friedberg relie l’élargissement du coût de l’assurance contre le défaut de SoftBank au risque que la valeur de ses investissements IA baisse alors que sa dette demeure à rembourser."
         ]
       }
     },
@@ -165,7 +165,7 @@
       "id": "bloomberg-daybreak-us",
       "name": "Bloomberg Daybreak: US Edition",
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Tech Rout Continues on Wall Street; Nvidia's New Chip Controls",
         "published_date": "2026-12-11",
