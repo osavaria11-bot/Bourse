@@ -18,6 +18,14 @@ async function check(browser, engine) {
   const context = await browser.newContext({viewport: {width: 1440, height: 900}}), page = await context.newPage(), errors = [], requests = [];
   page.on("pageerror", error => errors.push(error.message)); page.on("request", req => requests.push(req.url()));
   await page.route("https://**", route => route.abort());
+  // Exercise the no-entry case without depending on today's changing market snapshot.
+  const noEntrySnapshot={
+    strategy_version:'K-H4',mode:'paper',status:'verified',close_date:'2026-12-10',trade_date:'2026-12-11',
+    verified_at:'2026-12-10T22:00:00Z',valid_until:'2026-12-11T20:55:00Z',
+    metrics:{soxx:99,sma50:100,ret1:-.01,ret2:-.02,ret3:-.02,soxl3:-.03,soxs3:.03,
+      prior_ret5:-.02,prior_vs50:-.02,prior_rs3:-.01},trades:[]
+  };
+  await page.route("**/data/strategy-k-h4-session.json*",route=>route.fulfill({contentType:"application/json",json:noEntrySnapshot}));
   await page.route("**/data/committee-reports.json",route=>route.fulfill({contentType:"application/json",body:JSON.stringify({schema_version:1,editions:[]})}));
   const url = "http://127.0.0.1:" + server.address().port;
   await page.goto(url); await page.waitForFunction(() => document.querySelectorAll("#homeMarkets a").length === 6 && document.querySelectorAll(".indicator-card").length > 30);
@@ -43,10 +51,10 @@ async function check(browser, engine) {
   await page.locator("#strategyFTitle").waitFor();
   assert.equal(await page.locator("#strategyFTitle").textContent(),"Stratégie K-H4");
   await page.getByText("Les quatre règles",{exact:true}).waitFor();
-  assert.equal(await page.locator("#panel-strategie-f-overview .kh4-check-icon").count(),8);
+  assert.equal(await page.locator("#strategie-k-h4-regles .kh4-check-icon").count(),8);
   await page.getByText('2 / 3 validées',{exact:true}).waitFor();
   await page.getByText('1 / 3 validée',{exact:true}).waitFor();
-  assert.equal(await page.locator("#panel-strategie-f-overview li[data-state='met']").count(),3);
+  assert.equal(await page.locator("#strategie-k-h4-regles li[data-state='met']").count(),3);
 
   assert.equal(await page.getByText("Horaire de séance",{exact:true}).count(),0);
   assert.equal(await page.getByRole("heading",{name:"Plan de séance"}).count(),0);
@@ -61,7 +69,7 @@ async function check(browser, engine) {
     const panel=document.createElement('div');
     const paper={...snapshot,
       verified_at:'2026-12-10T22:00:00Z',valid_until:'2026-12-11T20:55:00Z',
-      metrics:{...snapshot.metrics,soxx:101,sma50:100,ret1:-.008},
+      metrics:{...snapshot.metrics,soxx:101,sma50:100,ret1:-.008,soxl3:-.02},
       trades:[{rule:'REB SOXL',allocation_pct:50,status:'eligible'}]};
     const refresh=mountStrategy(panel,{paperSession:()=>paper,now:()=>new Date('2026-12-11T14:30:00Z')});
     refresh();
