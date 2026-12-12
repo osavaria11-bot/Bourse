@@ -3,7 +3,7 @@
   "confidence": 0.95,
   "horizon_sessions": 1,
   "method": "historical_current_target_weights_v1",
-  "generated_at": "2026-12-11T05:11:20-05:00",
+  "generated_at": "2026-12-12T06:18:27-05:00",
   "as_of": "2026-12-10",
   "window_start": "2023-10-01",
   "sample_start": "2023-10-02",
@@ -32586,7 +32586,7 @@
   "weights_signature": "83a3e61d97f254b90397446e02127e4bb17300f920948bc8492ba7360058d6ea",
   "shape_estimators": "bias_corrected_fisher",
   "status": "stale",
-  "error": "Latest completed session missing from daily VaR extension",
+  "error": "Clôtures non confirmées dans le risque FNB. Dernier échantillon validé : 2026-12-10.",
   "results": {
     "prospective-2026-10-perspectives": {
       "weights": {
@@ -33073,51 +33073,16 @@
   "method_note": "Simulation historique à poids cibles actuels constants : somme des poids × rendements réels de chaque séance. Échantillon commun à tous les portefeuilles et benchmarks. FEQT utilise les rendements totaux quotidiens de valeur liquidative de son émetteur sur toute la fenêtre, sans raccorder des prix de fournisseurs différents. Les autres fonds utilisent deux clôtures ajustées consécutives d’une même source. Les séances manquantes sont exclues; aucun rendement sur plusieurs séances ne devient une observation à un jour. Distinct du backtest mensuel rééquilibré en janvier et du suivi réel depuis lancement.",
   "market_source_exclusions": {
     "ledger_conflicts": {
-      "2026-10-28": [
+      "2026-12-11": [
         "FBAL",
         "FCMO",
         "FCUL",
         "FGRO",
         "FINN"
-      ],
-      "2026-11-19": [
-        "FBAL",
-        "FCMO",
-        "FCUL",
-        "FGRO",
-        "FINN"
-      ],
-      "2026-11-20": [
-        "FBAL",
-        "FCMO",
-        "FCUL"
-      ],
-      "2026-11-24": [
-        "FBAL",
-        "FCMO"
-      ],
-      "2026-12-01": [
-        "FCMO",
-        "FCUL",
-        "FGRO",
-        "FINN"
-      ],
-      "2026-12-04": [
-        "FBAL"
       ]
     },
     "excluded_sessions": [
-      "2026-10-28",
-      "2026-10-29",
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-12-01",
-      "2026-12-02",
-      "2026-12-04",
-      "2026-12-07"
+      "2026-12-11"
     ]
   }
 }
