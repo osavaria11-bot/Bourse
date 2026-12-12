@@ -3,7 +3,7 @@
   "confidence": 0.95,
   "horizon_sessions": 1,
   "method": "historical_current_target_weights_v1",
-  "generated_at": "2026-12-12T06:18:27-05:00",
+  "generated_at": "2026-12-12T06:29:52-05:00",
   "as_of": "2026-12-10",
   "window_start": "2023-10-01",
   "sample_start": "2023-10-02",
