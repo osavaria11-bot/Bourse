@@ -31,7 +31,8 @@ test('the prudent history is separate from paper, with 19 simulations and one un
 
 test('progress validates each H4 condition independently and uses frozen signs and cutoffs',async()=>{
  const {ruleProgress}=await import('../js/strategy-k-h4-public.mjs');
- const {metrics}=require('../data/strategy-k-h4-session.json');
+ // Fixed Dec. 10 fixture, independent of the live daily snapshot.
+ const metrics={"soxx":128.74000549316406,"sma50":156.22613342285158,"ret1":-0.05023974478254678,"ret2":-0.016876605624906005,"soxl3":-0.08393288648622932,"soxs3":0.045194561568407954,"prior_ret5":-0.039742139875400206,"prior_vs50":-0.13904946854365974,"prior_rs3":-0.013798094368806857,"ret3":-0.023661421983510622};
  const checks=ruleProgress(metrics);
  assert.deepEqual(checks['REB SOXL'].map(x=>x.met),[false,true,true]);
  assert.deepEqual(checks['REB SOXS'].map(x=>x.met),[true,false,false]);
