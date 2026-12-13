@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T13:00:45Z",
+  "checked_at": "2026-12-13T13:00:15Z",
   "shows": [
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
         "published_date": "2026-12-11",
@@ -27,17 +27,17 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Senate Averts Shutdown, Putin to Loom Over Trump’s G20, More",
-        "published_date": "2026-12-12",
-        "url": "https://omny.fm/shows/bloomberg-news-now/senate-averts-shutdown-putin-to-loom-over-trump-s-g20-more",
+        "title": "Trump to Welcome Leaders for G20 Summit, Israeli Protests, More",
+        "published_date": "2026-12-13",
+        "url": "https://omny.fm/shows/bloomberg-news-now/trump-to-welcome-leaders-for-g20-summit-israeli-protests-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4aac18c5-1d35-48de-882c-b51e00c08aad/transcript?format=TextWithTimestamps&t=1797075777",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/891b382f-aa89-48ba-bf07-b51f00bd7cf1/transcript?format=TextWithTimestamps&t=1797161460",
         "summary": [
-          "**Le Sénat américain approuve le financement temporaire par 82 voix contre 14.** Le texte déjà adopté par la Chambre finance la plupart des agences jusqu’au ==19 mars==. Il doit encore être signé par Donald Trump, qui l’avait appuyé publiquement. Le compromis ne contient ni les restrictions demandées par les démocrates sur de nouvelles opérations contre l’Iran ni les fonds de remplacement de munitions réclamés par l’administration.",
-          "**Poutine n’ira pas au G20 de Miami.** Le Kremlin dit vouloir poursuivre les échanges avec Donald Trump malgré l’absence du président russe. Il voit peu de chances de percée dans les négociations avec l’Ukraine, même s’il a accepté une trêve des fêtes.",
-          "**Christopher Waller dit que le message de Trump n’a pas pesé sur la Fed.** Le gouverneur confirme avoir reçu un courriel réclamant des baisses de taux. La Fed a plutôt relevé ses taux d’un quart de point mercredi. Selon le WSJ, également cité dans le bulletin, OpenAI est restée sous ses objectifs de revenus du trimestre dans plusieurs segments, notamment les abonnements et les ventes aux entreprises.",
-          "**Au moins 25 États sont touchés par des cyberattaques visant l’assurance-chômage.** Le Maryland a déclaré l’état d’urgence pour mobiliser des ressources; le bulletin avertit que les demandes ou les prestations pourraient être retardées. À Milwaukee, la police dit qu’une mosquée a été la cible d’une attaque antimusulmane.",
-          "**Deux autres dossiers américains : commerce et retraite.** Washington reproche au Mexique certaines pratiques commerciales, mais prévoit de rouvrir un port texan aux bovins mexicains le mois prochain pour atténuer la pénurie de bœuf. Le sénateur Jeff Merkley propose une taxe de 6,2 % sur les revenus de placement des personnes gagnant plus de 250 000 $ US; la mesure n’est pas adoptée."
+          "**Le Canada et l’Inde ont conclu leurs négociations commerciales (1:39).** Bloomberg rapporte que l’accord prévoit de réduire ou d’éliminer les droits sur ==plus de 95 % des échanges==. La potasse et l’équipement agricole canadiens obtiendraient un accès sans droits au marché indien. Le texte doit encore être finalisé, et les deux gouvernements visent une signature en 2027. Le bulletin cite aussi les textiles, les aliments, l’énergie, les minéraux critiques et les biens industriels parmi les secteurs visés.",
+          "**Trump dit que Poutine participera à distance au G20.** Le président américain attend les dirigeants à Miami dimanche, avant le sommet de lundi. Il prévoit un dîner privé avec Xi Jinping et des rencontres avec les dirigeants turc et indien. Bloomberg rapporte qu’un accord avec le Vietnam pourrait être signé et que Trump et Zelensky ont discuté vendredi d’une trêve des Fêtes en Ukraine, sans qu’un accord soit annoncé dans le bulletin.",
+          "**Pékin craint un recul des dépenses américaines en IA (2:10).** Selon Bloomberg, les autorités chinoises craignent qu’un retournement rapide réduise la demande d’électronique et d’autres exportations chinoises. Le bulletin indiquait aussi que le bitcoin remontait légèrement autour de 48 000 $ US au moment de la diffusion, plus de 60 % sous son sommet.",
+          "**Des milliers de personnes ont manifesté à Tel-Aviv contre le nouveau gouvernement.** Bloomberg rapporte que l’ancien premier ministre Benyamin Nétanyahou a appelé à manifester après avoir perdu son poste au profit de Gadi Eisenkot.",
+          "**Lisa Cook conteste l’équité de la procédure à la Maison-Blanche (3:47).** Son avocat affirme ne pas avoir obtenu de précisions sur le rôle du ministère américain de la Justice et dit qu’elle ne participera pas à l’audience prévue lundi. La gouverneure de la Fed nie les allégations de fraude hypothécaire, que le bulletin présente comme non prouvées."
         ]
       }
     },
@@ -114,16 +114,14 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "What’s News in Markets: Nvidia’s Rut, Musk’s Failed Mega Merger, Amazon vs. Mamdani",
-        "published_date": "2026-12-12",
-        "url": "https://podcasts.apple.com/ca/podcast/whats-news-in-markets-nvidias-rut-musks-failed-mega/id152016440?i=1000807125918",
-        "source_kind": "transcript",
-        "source_url": "https://podscan.fm/podcasts/wsj-whats-news-2/episodes/whats-news-in-markets-nvidias-rut-musks-failed-mega-merger-amazon-vs-mamdani-4",
+        "title": "A New Era Is Coming for Psychedelic Drugs",
+        "published_date": "2026-12-13",
+        "url": "https://podcasts.apple.com/ca/podcast/a-new-era-is-coming-for-psychedelic-drugs/id152016440?i=1000807250698",
+        "source_kind": "notes",
+        "source_url": "https://podcasts.apple.com/ca/podcast/a-new-era-is-coming-for-psychedelic-drugs/id152016440?i=1000807250698",
         "summary": [
-          "**Le S&P 500 perd 3,2 % sur la semaine.** Le WSJ rapporte aussi un recul de 2,5 % du Nasdaq et d’environ 3,5 % du Dow. La Fed a remonté ses taux de 0,25 point mercredi. Le lendemain, l’inflation annuelle de 3,7 %, au-dessus de sa cible de 2 %, a renforcé les paris sur d’autres hausses.",
-          "**Nvidia baisse de 8 % sur la semaine.** Selon le WSJ, sa valeur boursière est passée sous 3 000 milliards $ US, contre un sommet de 5 800 milliards en octobre. Le balado souligne son rôle dans le financement de l’infrastructure : Nscale, soutenue par Nvidia, a suspendu les travaux d’un site en Virginie-Occidentale destiné à Anthropic pendant qu’elle cherche du financement.",
-          "**Tesla et SpaceX abandonnent les négociations de fusion.** Le prix attribué à Tesla était un point de blocage, selon des sources citées par le WSJ : le nombre d’actions SpaceX offertes aux actionnaires de Tesla devait être assez élevé pour qu’ils approuvent l’échange. Tesla a perdu près de ==15 %== sur la semaine; SpaceX a gagné 9,7 %.",
-          "**New York veut plus d’autonomie pour les livreurs sous contrat d’Amazon.** Le projet permettrait à Amazon de garder ses partenaires indépendants, mais de moins contrôler leur travail. La Ville invoque la sécurité et la protection des livreurs; Amazon prévoit plutôt des délais et des coûts plus élevés. Chicago étudie une proposition similaire."
+          "**La FDA examine le COMP360 pour la dépression résistante aux traitements.** Le médicament expérimental de Compass Pathways est à base de psilocybine. Selon le WSJ, une décision pourrait tomber dès décembre. Si l’agence l’autorise, ce serait le premier médicament dérivé de la psilocybine commercialisé aux États-Unis. Les notes de l’épisode ne font état d’aucune approbation.",
+          "**Les modalités d’administration restent à préciser.** Le WSJ présente cette question comme l’un des obstacles à régler si le médicament est approuvé. Les notes officielles ne détaillent ni les modalités discutées ni les résultats cliniques; ces passages n’ont pas pu être vérifiés sans transcription."
         ]
       }
     },
@@ -149,7 +147,7 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
         "published_date": "2026-12-11",
