@@ -47,17 +47,17 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-this-weekend/id1878739308",
       "status": "unchanged",
       "episode": {
-        "title": "G20 Preview; 50 Firms to Watch",
-        "published_date": "2026-12-12",
-        "url": "https://omny.fm/shows/bloomberg-this-weekend/g20-preview-50-firms-to-watch",
+        "title": "G20 in Focus; AI Rent Boom",
+        "published_date": "2026-12-13",
+        "url": "https://omny.fm/shows/bloomberg-this-weekend/g20-in-focus-ai-rent-boom",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/9c26fb6a-3557-44f0-a0cc-b51e010f3c12/transcript?format=TextWithTimestamps&t=1797093111",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/80baedfd-e617-4937-9f9f-b51f01059e2c/transcript?format=TextWithTimestamps&t=1797177435",
         "summary": [
-          "**Trump et Xi veulent prolonger leur trêve commerciale.** Ce serait leur quatrième rencontre de l’année, au G20 de Miami. Michelle Jamrisko, de Bloomberg, s’attend à ce que Xi aborde Taïwan et à ce que Trump cherche surtout à stabiliser la relation, plutôt qu’à négocier un nouvel accord de fond. Le sommet met aussi à l’ordre du jour l’allègement réglementaire, les chaînes d’approvisionnement énergétiques et l’innovation en IA.",
-          "**Les puces avancées compliquent la trêve.** Bloomberg rapporte que républicains et démocrates appuient un durcissement des restrictions à l’exportation, même si la Maison-Blanche cherche à préserver la détente commerciale. Pékin a dit qu’il riposterait si le Congrès resserrait l’accès chinois à ces puces. Vladimir Poutine ne participera pas au G20 malgré l’invitation américaine; Jamrisko distingue les deux courtes trêves appuyées par les dirigeants d’une troisième, autour de Noël, qui restait à négocier.",
-          "**Bloomberg Intelligence retient 50 entreprises pour 2027.** Parmi elles, ==13 sont liées à l’IA==. Tim Craighead dit que la liste part de 170 dossiers où les analystes ne partagent pas les attentes du marché. Il cite Accenture, dont les mandats d’intégration de l’IA progressent, et MediaTek, qui développe des puces sur mesure avec Google. Selon lui, ces puces peuvent stimuler les ventes de MediaTek, mais leurs marges sont plus faibles que celles de ses activités traditionnelles.",
-          "**BYD mise sur la production hors de Chine.** Craighead cite des usines en Europe de l’Est et en Amérique latine pour servir ces marchés, alors que la concurrence pèse sur les ventes de BYD en Chine. Chez StubHub, il relève deux risques distincts : l’IA facilite la recherche de billets et les autorités britanniques et américaines s’intéressent aux prix et aux frais de revente.",
-          "**Netflix passe de la distribution au financement de « Maestro in Blue ».** Le créateur Christopher Papakaliatis raconte que Netflix a découvert la série grecque après avoir vu une bande de présentation de neuf minutes au marché de Cannes. Il dit avoir conservé le contrôle artistique malgré le soutien financier de la plateforme. La quatrième et dernière saison est annoncée pour le 18 décembre."
+          "**Trump prévoit un dîner en tête-à-tête avec Xi après le G20 (2:21).** Bloomberg situe la rencontre mardi, après les travaux du sommet. La Maison-Blanche dit ne pas prévoir de discussion sur les restrictions d’exportation de puces; la rédaction de Bloomberg à Washington juge le sujet difficile à éviter. La participation à distance de Vladimir Poutine restait à organiser, tandis qu’une éventuelle trêve des Fêtes en Ukraine était toujours en discussion.",
+          "**Christopher Waller estime que la Fed pourrait relever ses taux deux à trois fois en 2027 (5:39).** Il avait envisagé une hausse de 50 points de base en décembre, mais a accepté la hausse de 25 points après que la Fed a signalé que d’autres suivraient probablement. Selon lui, la probabilité d’une hausse en janvier intégrée par les marchés est passée d’environ 70 % à 75 % autour de la décision. Il ne s’agit pas d’une décision pour janvier.",
+          "**À San Francisco, une famille a reçu un avis faisant passer son loyer de 4 250 à 8 000 $ US par mois (15:27).** Sarah Holder rapporte que la famille a négocié un étalement et que le plein montant est désormais prévu en mai. Elle relie les surenchères à la richesse créée par l’IA, notamment après l’entrée en Bourse d’Anthropic. Selon Redfin, le prix de vente médian avoisinait ==1,7 M$ US==, en hausse de plus de 19 % sur un an.",
+          "**La hausse des loyers s’étend au-delà de San Francisco (20:15).** Holder rapporte des augmentations annuelles à deux chiffres dans certaines villes voisines et estime qu’environ 70 % des locataires de San Francisco sont protégés par le contrôle des loyers. Elle donne aussi l’exemple de propriétaires qui paient des locataires pour partir, parce qu’un logement vacant peut se revendre plus cher.",
+          "**Disney veut vendre des biens numériques dans un univers conçu avec Epic Games (24:41).** Le projet vise à attirer les jeunes déjà présents sur Fortnite avec des personnages de Disney, des Simpson et de Star Wars. Bloomberg rappelle qu’Epic a modifié Fortnite après des règlements aux États-Unis liés à la protection des enfants, mais fait encore face à des poursuites qui allèguent que certains mécanismes encouragent un usage compulsif."
         ]
       },
       "weekend_editions": {
@@ -76,16 +76,17 @@
           ]
         },
         "sunday": {
-          "title": "Huang Testimony Leads to National Security Concerns; Advent Calendar Craze",
-          "published_date": "2026-12-06",
-          "url": "https://omny.fm/shows/bloomberg-this-weekend/huang-testimony-leads-to-national-security-concerns-advent-calendar-craze",
+          "title": "G20 in Focus; AI Rent Boom",
+          "published_date": "2026-12-13",
+          "url": "https://omny.fm/shows/bloomberg-this-weekend/g20-in-focus-ai-rent-boom",
           "source_kind": "transcript",
-          "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/32e4358e-44c4-4689-a16a-b5180110fb74/transcript?format=TextWithTimestamps&t=1796633763",
+          "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/80baedfd-e617-4937-9f9f-b51f01059e2c/transcript?format=TextWithTimestamps&t=1797177435",
           "summary": [
-            "**La CIA dit avoir alerté des responsables américains au sujet de la relation de Jensen Huang.** D’après Bloomberg, son directeur John Ratcliffe confirme que le renseignement avait relevé des préoccupations de sécurité nationale et en avait informé des décideurs. Donald Trump a minimisé l’affaire, tandis que des élus des deux partis continuent de questionner les activités de Nvidia en Chine. L’information communiquée par Ratcliffe ne constitue pas, en soi, une preuve de transfert de technologie.",
-            "**Les contrôles d’exportation de puces restent en débat à Washington.** L’émission distingue les questions sur ce que Huang savait des débouchés de ses puces avancées et le débat plus large sur les règles qui encadrent leurs ventes à la Chine. L’émission cite aussi un budget de défense de 1 500 milliards $ US défendu par le Pentagone; il s’agit d’un montant proposé, pas d’une dépense approuvée.",
-            "**La séance de nuit s’ouvre sur cinq Bourses américaines.** Avant le lancement, la journaliste Yiqin Shen cite une part d’environ 1 % du volume total pour les échanges de nuit sur les plateformes alternatives. Elle explique pourquoi les institutions se montrent prudentes : à faible volume, un petit ordre peut déplacer nettement le prix, et une rumeur peut circuler avant que l’entreprise ou les analystes puissent la vérifier.",
-            "**Les calendriers de l’Avent servent aussi de vitrine aux marques.** Felix Salmon cite Liberty of London, qui réunit des produits de beauté de différentes marques dans un même coffret. Il explique que les vidéos de déballage prolongent l’exposition de chaque produit et que certaines personnes achètent désormais ces coffrets pour elles-mêmes plutôt que pour les offrir."
+            "**Trump prévoit un dîner en tête-à-tête avec Xi après le G20 (2:21).** Bloomberg situe la rencontre mardi, après les travaux du sommet. La Maison-Blanche dit ne pas prévoir de discussion sur les restrictions d’exportation de puces; la rédaction de Bloomberg à Washington juge le sujet difficile à éviter. La participation à distance de Vladimir Poutine restait à organiser, tandis qu’une éventuelle trêve des Fêtes en Ukraine était toujours en discussion.",
+            "**Christopher Waller estime que la Fed pourrait relever ses taux deux à trois fois en 2027 (5:39).** Il avait envisagé une hausse de 50 points de base en décembre, mais a accepté la hausse de 25 points après que la Fed a signalé que d’autres suivraient probablement. Selon lui, la probabilité d’une hausse en janvier intégrée par les marchés est passée d’environ 70 % à 75 % autour de la décision. Il ne s’agit pas d’une décision pour janvier.",
+            "**À San Francisco, une famille a reçu un avis faisant passer son loyer de 4 250 à 8 000 $ US par mois (15:27).** Sarah Holder rapporte que la famille a négocié un étalement et que le plein montant est désormais prévu en mai. Elle relie les surenchères à la richesse créée par l’IA, notamment après l’entrée en Bourse d’Anthropic. Selon Redfin, le prix de vente médian avoisinait ==1,7 M$ US==, en hausse de plus de 19 % sur un an.",
+            "**La hausse des loyers s’étend au-delà de San Francisco (20:15).** Holder rapporte des augmentations annuelles à deux chiffres dans certaines villes voisines et estime qu’environ 70 % des locataires de San Francisco sont protégés par le contrôle des loyers. Elle donne aussi l’exemple de propriétaires qui paient des locataires pour partir, parce qu’un logement vacant peut se revendre plus cher.",
+            "**Disney veut vendre des biens numériques dans un univers conçu avec Epic Games (24:41).** Le projet vise à attirer les jeunes déjà présents sur Fortnite avec des personnages de Disney, des Simpson et de Star Wars. Bloomberg rappelle qu’Epic a modifié Fortnite après des règlements aux États-Unis liés à la protection des enfants, mais fait encore face à des poursuites qui allèguent que certains mécanismes encouragent un usage compulsif."
           ]
         }
       }
