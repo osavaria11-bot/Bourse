@@ -3,87 +3,87 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-13",
-  "generated_at": "2026-12-13T10:00:58Z",
-  "editorial_note": "Édition de fin de semaine, préparée vers 5 h (Québec), avec les nouvelles publiées samedi et les dernières clôtures disponibles du 11 décembre.",
+  "edition_date": "2026-12-14",
+  "generated_at": "2026-12-14T10:04:14Z",
+  "editorial_note": "Préparé vers 5 h 04 au Québec. L’IPC canadien de novembre et les résultats d’Oracle sont attendus aujourd’hui; l’enquête japonaise est déjà publiée.",
   "stories": [
     {
-      "topic": "Commerce canadien",
-      "title": "Canada–Inde : un accord couvrant 95 % des échanges réduit une partie du risque américain",
-      "summary": "Le Canada et l’Inde ont conclu samedi les négociations d’un accord économique global qui réduirait ou éliminerait les droits de douane sur 95 % de leurs échanges bilatéraux. L’Inde accorderait des contingents sans droits pour des volumes déterminés de lentilles et de pois jaunes canadiens; les droits seraient aussi supprimés sur plusieurs produits agricoles et sur des exportations aérospatiales susceptibles de profiter à Bombardier et CAE. L’Inde obtiendrait un accès accru dans 111 secteurs de services et les deux pays prévoient des investissements croisés, notamment dans les aéroports et le nucléaire indien. Le texte doit encore subir une révision juridique, être signé en 2027 et être débattu au Parlement canadien; les volumes agricoles garantis n’ont pas été publiés.",
-      "impact": "Ma lecture : l’accord donne au Canada une voie concrète de diversification alors que les tarifs américains ont ralenti ses exportations. Les producteurs de légumineuses et l’aérospatiale gagnent une meilleure visibilité, tandis que les caisses de retraite obtiennent un accès potentiel à de grands projets indiens. L’effet macroéconomique restera progressif : la dépendance au marché américain ne disparaît pas et les détails sur les quotas, les investissements et le calendrier d’entrée en vigueur manquent encore. La lecture serait affaiblie si l’examen juridique réduisait l’accès promis ou si la ratification parlementaire prenait du retard.",
-      "source_label": "Reuters · accord commercial Canada–Inde",
-      "source_url": "https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/",
-      "published_date": "2026-12-12"
+      "topic": "Inflation canadienne",
+      "title": "IPC canadien à 8 h 30 : le recul de l’essence ne dit pas tout sur les prix",
+      "summary": "Statistique Canada publiera lundi l’indice des prix de novembre. Le dernier chiffre connu, 3,1 % sur un an en octobre, était inchangé par rapport à septembre. RBC prévoit 2,5 % en novembre, surtout à cause de l’énergie, mais 2,1 % hors aliments et énergie, contre 1,8 % selon sa mesure d’octobre. Ce sont des prévisions de RBC. La Banque du Canada a remonté son taux de 25 points de base à 2,75 % le 9 décembre. Au 11 décembre, les swaps indexés sur le taux CORRA, selon BlueGamma, attribuaient 22 % de probabilité à une autre hausse le 27 janvier.",
+      "impact": "Ma lecture : un chiffre global plus bas aiderait les ménages à la pompe, mais ne suffirait pas à écarter une hausse de taux si les services ou les mesures d’inflation fondamentale accéléraient. Une surprise haussière généralisée soutiendrait plutôt le taux canadien à deux ans et le dollar canadien, toutes choses égales par ailleurs; une décélération jusque dans les services ferait l’inverse et soutiendrait les obligations. Le test à 8 h 30 : séparer l’effet de l’essence et de la base de comparaison du mouvement mensuel désaisonnalisé et de sa diffusion. Si la faiblesse des prix vient d’une demande plus molle, le signal serait moins favorable pour les bénéfices des détaillants.",
+      "source_label": "RBC Économie · prévisions pour l’IPC de novembre",
+      "source_url": "https://www.rbc.com/en/economics/forward-guidance/canadian-inflation-to-ease-in-november-as-energy-prices-drop/",
+      "published_date": "2026-12-11"
     },
     {
-      "topic": "G20 et chaînes d’approvisionnement",
-      "title": "Le G20 prépare trois tests commerciaux : Vietnam, Inde et trêve avec la Chine",
-      "summary": "La Maison-Blanche prévoit que Donald Trump signera un accord commercial avec le Vietnam pendant le sommet du G20 des 14 et 15 décembre. Les négociateurs américains jugent aussi possible d’annoncer l’achèvement substantiel d’un accord avec l’Inde. Avec Xi Jinping, l’objectif est plus limité : prolonger la trêve qui plafonne à 20 % certains tarifs américains sur la Chine avant son expiration du 10 janvier, sans grande négociation ni annonce détaillée attendue. Les achats agricoles chinois et la continuité des livraisons de minéraux critiques sont les conditions mises de l’avant par Washington. Les restrictions américaines sur les puces d’intelligence artificielle et la dépendance aux terres rares chinoises restent des points de friction.",
-      "impact": "Ma lecture : une prolongation de la trêve chinoise réduirait le risque immédiat pour les chaînes de semi-conducteurs, de robotique et d’équipement industriel, mais ne supprimerait ni les contrôles technologiques ni la dépendance aux minéraux critiques. L’accord vietnamien peut accélérer le déplacement de certaines chaînes hors de Chine; il faut cependant voir ses règles d’origine pour savoir s’il s’agit d’une diversification réelle. Le contrôle décisif est le texte des engagements et leur calendrier après le sommet, plutôt que le ton des rencontres bilatérales.",
-      "source_label": "Reuters · préparation du G20",
-      "source_url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/",
-      "published_date": "2026-12-12"
+      "topic": "Japon · taux et actions",
+      "title": "Le Tankan dépasse les attentes, mais les entreprises japonaises voient un printemps plus difficile",
+      "summary": "L’enquête Tankan publiée lundi par la Banque du Japon place le solde d’opinion des grands fabricants à +27 en décembre, contre +24 en septembre et +26 attendu selon le sondage Reuters. C’est son plus haut niveau depuis 1991. Les grands groupes de services et autres activités non manufacturières progressent aussi, à +36 contre +35. Les grands groupes prévoient toujours 11,4 % de hausse des investissements fixes pour l’exercice clos en mars, juste sous les 11,5 % attendus. Les perspectives à court terme sont plus prudentes, notamment dans la construction et l’immobilier. À Tokyo, le Nikkei a repris environ 2 % à la clôture du 14 décembre, dans une séance aussi portée par le rebond des valeurs technologiques.",
+      "impact": "Ma lecture : le Tankan rend plus crédible une hausse de 25 points de base à 1,50 % vendredi, scénario déjà attendu par les économistes interrogés par Reuters. La surprise pour le yen et les obligations viendrait surtout des indications sur la suite. Un rythme plus rapide pourrait soutenir le yen et rendre plus coûteuses les positions financées en yens; les banques japonaises pourraient bénéficier de marges d’intérêt plus élevées si le crédit tient, tandis que l’immobilier et les exportateurs seraient plus sensibles aux taux et au change. Des signes de crédit plus serré ou de demande intérieure plus faible limiteraient cette lecture.",
+      "source_label": "Reuters · enquête Tankan et attentes de taux",
+      "source_url": "https://www.reuters.com/markets/europe/japan-business-mood-improves-boj-tankan-shows-2026-12-14/",
+      "published_date": "2026-12-14"
     },
     {
-      "topic": "Politique budgétaire américaine",
-      "title": "Trump signe le financement temporaire; le prochain mur budgétaire reste fixé au 19 mars",
-      "summary": "Donald Trump a signé samedi la loi qui maintient le financement des agences fédérales jusqu’au 19 mars 2027, après un vote de 82 contre 14 au Sénat. La fermeture du gouvernement prévue pendant la fin de semaine est donc évitée. La loi reconduit largement les dépenses courantes, ajoute des crédits pour la construction navale ainsi que pour les programmes militaires de cybersécurité et d’intelligence artificielle, et place l’Office américain du droit d’auteur sous le contrôle du président. Cette dernière disposition pourrait modifier l’environnement réglementaire des entreprises d’IA qui souhaitent une interprétation plus permissive de la propriété intellectuelle.",
-      "impact": "Ma lecture : la signature protège la continuité des données économiques et des services publics, ce qui retire un risque opérationnel immédiat pour les marchés. Elle déplace toutefois le conflit budgétaire au 19 mars, lorsque les démocrates contrôleront les deux chambres. La disposition sur le droit d’auteur peut devenir plus importante que le sursis lui-même pour les modèles d’IA, mais son effet dépendra des décisions administratives et des contestations juridiques. Les prochains contrôles sont donc le budget de mars et les orientations concrètes de l’Office du droit d’auteur.",
-      "source_label": "Reuters · financement du gouvernement américain",
-      "source_url": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/",
-      "published_date": "2026-12-12"
+      "topic": "Oracle · financement de l’IA",
+      "title": "Oracle après la clôture : les encaissements comptent autant que le carnet de commandes",
+      "summary": "Oracle (NYSE : ORCL) publie son deuxième trimestre de l’exercice 2027 après la clôture de lundi; l’appel est prévu à 17 h, heure de Montréal. Les analystes cités par Kiplinger attendent 21,3 G$ US de revenus, soit environ 33 % de plus qu’un an auparavant, près du milieu de la fourchette de croissance de 30 à 34 % annoncée par Oracle en septembre. Le premier trimestre donne un repère : les dépenses d’investissement ont atteint 28,5 G$ US, contre 23,1 G$ US de flux de trésorerie d’exploitation. Oracle a aussi indiqué 11,4 G$ US de prépaiements clients comportant un volet de financement pour ces dépenses. Ces chiffres portent sur le trimestre précédent.",
+      "impact": "Ma lecture : un dépassement des ventes changerait peu la thèse si Oracle devait encore avancer davantage de fonds pour construire ses centres de données. Des dates crédibles de mise en service, accompagnées d’encaissements ou de prépaiements qui réduisent le recours au financement externe, seraient plus rassurantes à la fois pour le crédit d’Oracle et pour ses actionnaires. À l’inverse, une révision des investissements sans amélioration du financement, ou un report de capacité, pèserait sur le rendement attendu du capital, même avec un carnet en hausse. Le test ce soir : rapprocher la croissance infonuagique, les dépenses, les prépaiements et les nouvelles conditions de financement.",
+      "source_label": "Kiplinger · attentes avant les résultats, calendrier confirmé par Oracle",
+      "source_url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks",
+      "published_date": "2026-12-11"
     }
   ],
   "fred_watch": [
     {
       "series_id": "DGS10",
       "title": "Trésor américain à dix ans",
-      "explanation": "À la dernière clôture disponible, le 11 décembre, le rendement à dix ans a reculé de 4,93 % à 4,88 %. Cette détente aide les actifs risqués, mais le niveau demeure restrictif avant une semaine chargée en banques centrales.",
+      "explanation": "Le 11 décembre, le rendement nominal à dix ans a baissé de 4,93 % à 4,88 %. Cela donne un peu de répit aux emprunteurs, mais le coût d’une nouvelle émission de dette dépend aussi de l’écart de crédit de l’émetteur.",
       "observation_date": "2026-12-11",
       "source_url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
       "series_id": "DFII10",
-      "title": "Rendement réel américain à dix ans",
-      "explanation": "Le 11 décembre, le rendement réel à dix ans est passé de 2,80 % à 2,79 %. Le recul est minime : le taux d’actualisation réel reste élevé pour les projets d’IA et les actions de croissance.",
+      "title": "Taux réel américain à dix ans",
+      "explanation": "Le 11 décembre, le rendement réel à dix ans est passé de 2,80 % à 2,79 %. Un seul point de base de baisse du taux réel explique peu du recul de cinq points de base du taux nominal; le coût d’actualisation réel des projets à long terme a peu bougé.",
       "observation_date": "2026-12-11",
       "source_url": "https://fred.stlouisfed.org/series/DFII10"
     },
     {
-      "series_id": "T10Y2Y",
-      "title": "Écart dix ans moins deux ans",
-      "explanation": "Le 11 décembre, l’écart a diminué de 0,15 à 0,14 point. La courbe reste légèrement positive, mais elle n’annonce pas une détente rapide après la hausse de taux de la Fed.",
-      "observation_date": "2026-12-11",
-      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y"
-    },
-    {
       "series_id": "BAMLH0A0HYM2",
-      "title": "Écart de crédit à haut rendement",
-      "explanation": "Le 10 décembre, dernier point disponible, l’écart à haut rendement a augmenté de 3,65 % à 3,76 %. La tension du crédit précède le rebond de vendredi; elle doit encore être confirmée ou infirmée par une observation plus récente.",
+      "title": "Crédit américain à haut rendement",
+      "explanation": "Le 10 décembre, dernier point du relevé, la prime sur le haut rendement s’est élargie de 11 points de base, à 3,76 points de pourcentage. Cela rend le financement relatif plus cher pour les emprunteurs moins bien notés; la série ne couvre pas encore la séance de rebond du 11 décembre.",
       "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+    },
+    {
+      "series_id": "ICSA",
+      "title": "Premières demandes d’assurance-chômage aux États-Unis",
+      "explanation": "Pour la semaine terminée le 5 décembre, les premières demandes désaisonnalisées sont remontées à 193 000 contre 181 000 la semaine précédente. Une seule remontée hebdomadaire ne suffit pas pour conclure à une hausse durable des licenciements.",
+      "observation_date": "2026-12-05",
+      "source_url": "https://fred.stlouisfed.org/series/ICSA"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-13",
-    "source_generated_at": "2026-12-13T10:00:58Z",
-    "intro": "Bonjour. Voici le briefing SAVY du dimanche 13 décembre, préparé vers cinq heures au Québec. Les marchés sont fermés, mais trois décisions prises pendant la fin de semaine vont compter à la reprise. Le Canada et l’Inde ont terminé les négociations d’un accord commercial majeur. Le sommet du Groupe des vingt prépare des annonces sur le Vietnam, l’Inde et la trêve tarifaire avec la Chine. Enfin, Donald Trump a signé la loi qui évite une fermeture du gouvernement américain.",
+    "edition_date": "2026-12-14",
+    "source_generated_at": "2026-12-14T10:04:14Z",
+    "intro": "Bonjour. Voici le briefing du lundi quatorze décembre, préparé vers 5 h 04 au Québec. Deux rendez-vous sont encore devant nous : l’inflation canadienne à huit heures trente et les résultats d’Oracle après la clôture. Au Japon, le sondage des entreprises est déjà sorti. Les trois sujets nous aident à distinguer la vigueur de l’activité du coût de son financement.",
     "stories": [
       {
-        "title": "Canada–Inde : un accord couvrant 95 % des échanges réduit une partie du risque américain",
-        "text": "Commençons par le Canada. Ottawa et New Delhi ont conclu les négociations d’un accord économique global. S’il est ratifié comme prévu, il réduira ou éliminera les droits de douane sur quatre-vingt-quinze pour cent des échanges entre les deux pays. Pour le Canada, les gains les plus concrets concernent les lentilles et les pois jaunes, qui obtiendraient des contingents d’importation sans droits en Inde. Plusieurs autres produits agricoles et des exportations aérospatiales seraient aussi libéralisés. Bombardier et CAE pourraient donc profiter d’un accès plus stable. En sens inverse, les services indiens gagneraient un accès élargi dans cent onze secteurs et sous-secteurs. Les deux pays veulent aussi augmenter les investissements croisés, notamment dans les aéroports et le nucléaire indien. Ma lecture : cet accord ne remplace pas le marché américain, mais il donne une voie réelle de diversification au moment où les tarifs des États-Unis rendent les exportations canadiennes moins prévisibles. Il manque encore des éléments importants. Les volumes agricoles garantis ne sont pas publics, le texte doit passer une révision juridique et le Parlement canadien devra en débattre. Le prochain contrôle sera donc le texte final, le calendrier de signature en deux mille vingt-sept et les quotas effectivement obtenus."
+        "title": "IPC canadien à 8 h 30 : le recul de l’essence ne dit pas tout sur les prix",
+        "text": "On commence au Canada. L’inflation de novembre sort à huit heures trente ce matin. Le dernier chiffre officiel, celui d’octobre, était de trois virgule un pour cent sur un an. Les économistes de RBC prévoient deux virgule cinq pour cent en novembre, surtout parce que l’énergie a baissé. Par contre, dans leur calcul qui met de côté les aliments et l’énergie, ils s’attendent à une remontée. On pourrait donc voir de bonnes nouvelles à la pompe et un portrait moins rassurant dans le reste du panier. La Banque du Canada vient de porter son taux directeur à deux virgule soixante-quinze pour cent. Selon les swaps de taux canadiens observés vendredi, les marchés tablaient surtout sur une pause en janvier. Ma lecture : si les prix montent plus vite que prévu dans plusieurs catégories, dont les services, les rendements obligataires à court terme pourraient grimper et le dollar canadien se raffermir. Si le ralentissement dépasse l’essence, le scénario de pause gagnerait en crédibilité. Mais si les prix ralentissent parce que les ménages achètent moins, les obligations pourraient en profiter pendant que les perspectives des détaillants s’affaiblissent. À la publication, je regarderais donc le mois désaisonnalisé, les services et les mesures de fond, avant de tirer une conclusion du chiffre annuel."
       },
       {
-        "title": "Le G20 prépare trois tests commerciaux : Vietnam, Inde et trêve avec la Chine",
-        "text": "Le deuxième sujet est le sommet du Groupe des vingt à Miami. La Maison-Blanche prévoit que Donald Trump signera un accord commercial avec le Vietnam. Les négociateurs américains pensent aussi pouvoir annoncer que l’accord avec l’Inde est presque terminé. La rencontre avec la Chine sera plus limitée. Trump et Xi Jinping doivent discuter d’une prolongation de la trêve commerciale qui expire le dix janvier. Cette trêve limite à vingt pour cent certains tarifs américains imposés à la Chine. Washington veut voir les achats agricoles chinois continuer et veut surtout préserver les livraisons de minéraux critiques. C’est essentiel pour les semi-conducteurs, les robots, les systèmes militaires et les infrastructures d’intelligence artificielle. Ma lecture : prolonger la trêve réduirait un risque immédiat pour les chaînes d’approvisionnement, mais ne réglerait pas le conflit sur les puces avancées ni la dépendance aux terres rares chinoises. L’accord avec le Vietnam peut déplacer une partie des chaînes hors de Chine. Il faudra toutefois lire les règles d’origine pour savoir si la production est vraiment diversifiée ou simplement réacheminée. La prochaine vérification porte sur les textes signés et les échéances, pas seulement sur les déclarations du sommet."
+        "title": "Le Tankan dépasse les attentes, mais les entreprises japonaises voient un printemps plus difficile",
+        "text": "Au Japon, le chiffre est déjà sorti. Le Tankan, le sondage trimestriel de la banque centrale, donne un solde de plus vingt-sept chez les grands fabricants. C’est trois points de mieux qu’en septembre, un point au-dessus de l’attente et le meilleur niveau depuis mille neuf cent quatre-vingt-onze. Les grandes entreprises hors fabrication s’améliorent aussi. Les budgets d’investissement des grandes entreprises tiennent, tandis que la construction et l’immobilier sont plus prudents pour la suite. À Tokyo, l’indice Nikkei a gagné environ deux pour cent à la clôture, dans une séance où les titres technologiques ont aussi rebondi. Le sondage aide à comprendre le contexte, mais il n’explique pas à lui seul le mouvement des actions. Ma lecture : une hausse de taux vendredi, à un virgule cinq pour cent, est déjà largement attendue. Le plus intéressant sera ce que la Banque du Japon dira sur les hausses suivantes. Si elle signale un rythme plus rapide, le yen pourrait se raffermir et les investisseurs qui empruntent dans cette monnaie paieraient plus cher. Les banques peuvent y trouver un avantage sur leurs marges, à condition que les prêts tiennent. Des signes de faiblesse dans le logement ou dans le crédit changeraient cette lecture."
       },
       {
-        "title": "Trump signe le financement temporaire; le prochain mur budgétaire reste fixé au 19 mars",
-        "text": "Enfin, Donald Trump a signé samedi la loi qui maintient le financement du gouvernement américain jusqu’au dix-neuf mars deux mille vingt-sept. Le Sénat l’avait adoptée par quatre-vingt-deux voix contre quatorze. La fermeture prévue pendant la fin de semaine est donc évitée. La loi reconduit surtout les dépenses actuelles, mais elle ajoute de l’argent pour la construction navale et pour les programmes militaires de cybersécurité et d’intelligence artificielle. Elle donne aussi au président le contrôle de l’Office américain du droit d’auteur. Cette disposition peut intéresser directement les entreprises d’intelligence artificielle, qui demandent souvent une approche plus permissive pour l’utilisation de contenus protégés dans l’entraînement des modèles. Ma lecture : le sursis protège les services publics et la publication des données économiques. C’est utile pour la Réserve fédérale et les marchés. Mais le conflit budgétaire est seulement reporté au mois de mars. La partie sur le droit d’auteur pourrait finalement avoir plus d’effet économique que le financement temporaire, selon les décisions administratives et les contestations judiciaires qui suivront."
+        "title": "Oracle après la clôture : les encaissements comptent autant que le carnet de commandes",
+        "text": "Puis, après la clôture américaine, on aura Oracle. L’appel de résultats est à cinq heures cet après-midi, heure de Montréal. Les analystes attendent environ vingt et un milliards de dollars américains de ventes. C’est à peu près le milieu de la croissance annoncée par Oracle au trimestre précédent. Je vais surtout comparer l’argent qui entre avec l’argent qui sort. Au premier trimestre, Oracle a dépensé vingt-huit milliards et demi en investissements, plus que la trésorerie que ses activités ont générée. Une partie du financement est venue de clients qui ont payé à l’avance. Pour bien lire le rapport, il faut donc regarder qui paie, quand, et quand les centres de données sont en mesure de facturer leurs clients. Ma lecture : si Oracle augmente ses ventes et montre que les encaissements suivent la mise en service, la croissance sera plus convaincante pour les actionnaires comme pour les prêteurs. Si les coûts montent ou que des projets prennent du retard, une hausse du carnet de commandes laissera le problème de financement ouvert. Le point à retenir ce soir : une amélioration du financement et des encaissements compterait davantage qu’un simple chiffre d’affaires supérieur aux attentes."
       }
     ],
-    "watch": "Les graphiques de marché sont datés de la dernière clôture disponible. Le 11 décembre, le taux américain à dix ans a reculé de quatre virgule quatre-vingt-treize à quatre virgule quatre-vingt-huit pour cent. Le taux réel à dix ans est resté presque stable, à deux virgule soixante-dix-neuf pour cent. L’écart entre le dix ans et le deux ans demeure légèrement positif, à zéro virgule quatorze point. Enfin, l’écart de crédit à haut rendement avait monté à trois virgule soixante-seize pour cent le 10 décembre. Cette dernière observation précède le rebond de vendredi; elle ne permet pas encore de conclure que la tension du financement s’est dissipée.",
-    "outro": "C’est tout pour ce dimanche. Les décisions à surveiller sont maintenant précises : le texte final Canada–Inde, les engagements commerciaux annoncés au Groupe des vingt et la mise en œuvre américaine du droit d’auteur. Les sources et les graphiques datés sont disponibles dans le briefing écrit."
+    "watch": "Dans les graphiques, le dix ans américain a baissé à quatre virgule quatre-vingt-huit pour cent vendredi onze décembre. Le dix ans réel, qui neutralise l’inflation, a à peine bougé, à deux virgule soixante-dix-neuf. Le répit sur les taux nominaux ne change donc pas beaucoup le calcul des projets à long terme. Du côté du crédit, le dix décembre, l’écart sur les obligations à haut rendement s’était élargi à trois virgule soixante-seize points. Ce portrait précède le rebond boursier de vendredi. Enfin, les premières demandes d’assurance-chômage ont remonté dans la semaine terminée le cinq décembre, à cent quatre-vingt-treize mille. On attend de voir si le mouvement se répète avant d’y lire une détérioration du marché du travail.",
+    "outro": "C’est tout pour ce matin. À l’ouverture, comparez le chiffre canadien aux composantes de fond. Ce soir, rapprochez la croissance d’Oracle de ses encaissements et de ses investissements. Vous trouverez les sources et les dates des graphiques dans le briefing écrit."
   }
 }
