@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-13T13:00:15Z",
+  "checked_at": "2026-12-14T13:02:29.969Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -27,17 +27,14 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Trump to Welcome Leaders for G20 Summit, Israeli Protests, More",
-        "published_date": "2026-12-13",
-        "url": "https://omny.fm/shows/bloomberg-news-now/trump-to-welcome-leaders-for-g20-summit-israeli-protests-more",
-        "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/891b382f-aa89-48ba-bf07-b51f00bd7cf1/transcript?format=TextWithTimestamps&t=1797161460",
+        "title": "G20 Diplomacy Begins, Xi Concedes EU Trade Imbalances, More",
+        "published_date": "2026-12-14",
+        "url": "https://omny.fm/shows/bloomberg-news-now/g20-diplomacy-begins-xi-concedes-eu-trade-imbalances-more",
+        "source_kind": "headlines",
+        "source_url": "https://news.bloomberglaw.com/international-trade/xi-concedes-eu-trade-imbalances-as-g20-diplomacy-begins-1",
         "summary": [
-          "**Le Canada et l’Inde ont conclu leurs négociations commerciales (1:39).** Bloomberg rapporte que l’accord prévoit de réduire ou d’éliminer les droits sur ==plus de 95 % des échanges==. La potasse et l’équipement agricole canadiens obtiendraient un accès sans droits au marché indien. Le texte doit encore être finalisé, et les deux gouvernements visent une signature en 2027. Le bulletin cite aussi les textiles, les aliments, l’énergie, les minéraux critiques et les biens industriels parmi les secteurs visés.",
-          "**Trump dit que Poutine participera à distance au G20.** Le président américain attend les dirigeants à Miami dimanche, avant le sommet de lundi. Il prévoit un dîner privé avec Xi Jinping et des rencontres avec les dirigeants turc et indien. Bloomberg rapporte qu’un accord avec le Vietnam pourrait être signé et que Trump et Zelensky ont discuté vendredi d’une trêve des Fêtes en Ukraine, sans qu’un accord soit annoncé dans le bulletin.",
-          "**Pékin craint un recul des dépenses américaines en IA (2:10).** Selon Bloomberg, les autorités chinoises craignent qu’un retournement rapide réduise la demande d’électronique et d’autres exportations chinoises. Le bulletin indiquait aussi que le bitcoin remontait légèrement autour de 48 000 $ US au moment de la diffusion, plus de 60 % sous son sommet.",
-          "**Des milliers de personnes ont manifesté à Tel-Aviv contre le nouveau gouvernement.** Bloomberg rapporte que l’ancien premier ministre Benyamin Nétanyahou a appelé à manifester après avoir perdu son poste au profit de Gadi Eisenkot.",
-          "**Lisa Cook conteste l’équité de la procédure à la Maison-Blanche (3:47).** Son avocat affirme ne pas avoir obtenu de précisions sur le rôle du ministère américain de la Justice et dit qu’elle ne participera pas à l’audience prévue lundi. La gouverneure de la Fed nie les allégations de fraude hypothécaire, que le bulletin présente comme non prouvées."
+          "**Xi reconnaît le déséquilibre commercial avec l’UE.** Selon Bloomberg, Xi Jinping a admis que le déséquilibre pose problème lors de sa rencontre avec Ursula von der Leyen et António Costa. La réponse qu’il a proposée ne repose pas sur une réduction des exportations chinoises. C’était sa première rencontre avec les dirigeants de l’UE depuis plus d’un an.",
+          "**Les rencontres bilatérales précèdent l’ouverture du G20.** Bloomberg a confirmé que Xi avait aussi rencontré le chancelier allemand Friedrich Merz. Un dîner avec Donald Trump était prévu mardi. La transcription du bulletin de 7 h 44 n’était pas disponible : les autres sujets du bulletin ne sont pas vérifiés ici."
         ]
       }
     },
@@ -95,17 +92,17 @@
       "id": "paul-arcand",
       "name": "La revue de presse de Paul Arcand",
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Les chiffres flous du ministre Marceau, des gicleurs au-dessus d’une piscine et un verre de vin n’améliore pas votre santé cardiaque",
-        "published_date": "2026-12-11",
-        "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/les-chiffres-flous-du-ministre-marceau-des-gicleurs-au-dessus-d-une-piscine-et-un-verre-de-vin-n-am-liore-pas-votre-sant-cardiaque",
+        "title": "Une panne affecte les services de Meta, Paul Martin meurt à 88 ans, et le lave-vaisselle de l’Hôpital Fleury est brisé depuis deux mois",
+        "published_date": "2026-12-14",
+        "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/une-panne-affecte-les-services-de-meta-paul-martin-meurt-88-ans-et-le-lave-vaisselle-de-l-h-pital-fleury-est-bris-depuis-deux-mois",
         "source_kind": "notes",
-        "source_url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/les-chiffres-flous-du-ministre-marceau-des-gicleurs-au-dessus-d-une-piscine-et-un-verre-de-vin-n-am-liore-pas-votre-sant-cardiaque",
+        "source_url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/une-panne-affecte-les-services-de-meta-paul-martin-meurt-88-ans-et-le-lave-vaisselle-de-l-h-pital-fleury-est-bris-depuis-deux-mois",
         "summary": [
-          "**Québec repousse le retour à l’équilibre budgétaire à 2029‑2030.** Les notes de Cogeco indiquent que le ministre Nicolas Marceau prévoit des économies de ==plus de 7 G$== sur cinq ans. Il s’agit d’un objectif, pas d’économies déjà réalisées. La mise à jour du ministère prévoit un déficit de 8 G$ pour 2026‑2027 après les versements au Fonds des générations. Québec attribue le report d’un an à l’harmonisation avec la mégadéduction fiscale fédérale pour les investissements des entreprises.",
-          "**La taxe sur l’essence et le diesel doit baisser de 7 ¢ le litre.** Le ministère fixe la période de réduction du ==21 décembre 2026 au 31 décembre 2027==. Les notes du balado mentionnent aussi un plafond de 3 % pour la hausse des tarifs en garderie et le retour de subventions pour les véhicules électriques. Elles ne précisent pas les modalités de ces deux mesures.",
-          "**Granby doit installer des gicleurs au-dessus d’une piscine, selon Cogeco.** Le diffuseur signale également un sujet sur le renseignement canadien à l’étranger et un segment qui remet en cause l’idée qu’un verre de vin protège le cœur. Sans transcription du balado, les notes ne permettent pas de préciser les motifs de l’exigence à Granby, les modalités du projet canadien ou les études citées sur l’alcool."
+          "**Panne chez Meta : plusieurs milliers de signalements au Canada.** Dans la nuit de dimanche à lundi, Instagram, WhatsApp, Facebook et Messenger ont connu des perturbations. Les notes de Cogeco mentionnent des stories qui ne chargeaient plus et des photos qui ne s’affichaient pas. La cause de la panne n’y est pas établie.",
+          "**Paul Martin est mort à 88 ans.** La revue de presse annonce le décès de l’ancien premier ministre du Canada. Les notes ne précisent pas les circonstances.",
+          "**Hôpital Fleury : un lave-vaisselle hors service depuis deux mois.** C’est la durée rapportée dans la revue de presse. Les notes ne précisent ni les conséquences sur le service des repas ni l’échéance de réparation. Elles annoncent aussi une journée de douceur record, sans donner de maximum chiffré."
         ]
       }
     },
@@ -115,14 +112,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "A New Era Is Coming for Psychedelic Drugs",
-        "published_date": "2026-12-13",
-        "url": "https://podcasts.apple.com/ca/podcast/a-new-era-is-coming-for-psychedelic-drugs/id152016440?i=1000807250698",
+        "title": "Why Deadly Blasts in Serbia Have Europe’s Arms Industry on Edge",
+        "published_date": "2026-12-14",
+        "url": "https://podcasts.apple.com/us/podcast/why-deadly-blasts-in-serbia-have-europes-arms-industry/id152016440?i=1000807409867",
         "source_kind": "notes",
-        "source_url": "https://podcasts.apple.com/ca/podcast/a-new-era-is-coming-for-psychedelic-drugs/id152016440?i=1000807250698",
+        "source_url": "https://podcasts.apple.com/us/podcast/why-deadly-blasts-in-serbia-have-europes-arms-industry/id152016440?i=1000807409867",
         "summary": [
-          "**La FDA examine le COMP360 pour la dépression résistante aux traitements.** Le médicament expérimental de Compass Pathways est à base de psilocybine. Selon le WSJ, une décision pourrait tomber dès décembre. Si l’agence l’autorise, ce serait le premier médicament dérivé de la psilocybine commercialisé aux États-Unis. Les notes de l’épisode ne font état d’aucune approbation.",
-          "**Les modalités d’administration restent à préciser.** Le WSJ présente cette question comme l’un des obstacles à régler si le médicament est approuvé. Les notes officielles ne détaillent ni les modalités discutées ni les résultats cliniques; ces passages n’ont pas pu être vérifiés sans transcription."
+          "**La Serbie renforce la sécurité de ses installations militaires et industrielles.** La décision suit des explosions meurtrières dans une usine près de Belgrade. Le WSJ indique que la cause fait toujours l’objet d’une enquête. Le renforcement de la sécurité ne signifie pas que les enquêteurs ont conclu à un sabotage.",
+          "**Les démocrates obtiennent 260 sièges à la Chambre américaine.** Les deux dernières courses, en Louisiane, ont été remportées par des républicains. Ces résultats bouclent le décompte : selon le WSJ, les démocrates détiennent leur plus grande majorité à la Chambre depuis 1990.",
+          "**G20 : deux rencontres de Trump au programme.** L’édition du matin signale des rencontres prévues avec Xi Jinping et avec le nouveau premier ministre israélien, Gadi Eisenkot. Les notes de l’éditeur ne confirment aucun résultat de ces discussions."
         ]
       }
     },
@@ -130,17 +128,17 @@
       "id": "ft-news-briefing",
       "name": "FT News Briefing",
       "show_url": "https://shows.acast.com/ftnewsbriefing",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Israel ousts Netanyahu as prime minister",
-        "published_date": "2026-12-11",
-        "url": "https://shows.acast.com/ftnewsbriefing/episodes/israel-ousts-netanyahu-as-prime-minister",
-        "source_kind": "excerpts",
-        "source_url": "https://www.ft.com/content/d86f6bee-456a-4453-8cf3-60d6508182f8",
+        "title": "What to expect from the Miami G20",
+        "published_date": "2026-12-14",
+        "url": "https://shows.acast.com/ftnewsbriefing/episodes/what-to-expect-from-the-miami-g20",
+        "source_kind": "notes",
+        "source_url": "https://shows.acast.com/ftnewsbriefing/episodes/what-to-expect-from-the-miami-g20",
         "summary": [
-          "**Gadi Eisenkot remplace Benyamin Nétanyahou après un vote de confiance.** Le FT rapporte qu’Eisenkot a réuni les appuis nécessaires à la formation d’un nouveau gouvernement. Selon un extrait de l’épisode, il entend donner suite au plan de reconstruction de Gaza proposé par l’administration Trump, contrairement à son prédécesseur. Il s’agit d’une position annoncée, pas d’une reconstruction déjà engagée.",
-          "**L’inflation américaine reste à 3,7 % et les actions reculent.** Le FT rapporte une baisse des actions et une hausse du dollar après les indications de la Fed sur de nouvelles hausses de taux. L’édition indique aussi que les autorités assouplissent des exigences de fonds propres imposées à des banques américaines après la crise de 2008. Les notes publiques ne permettent pas d’attribuer au balado un chiffre sur l’effet de cet assouplissement pour les banques.",
-          "**Narendra Modi cherche à conclure plusieurs dossiers commerciaux pendant sa tournée.** Dans le reportage du FT lié à l’épisode, des responsables disent que l’Inde vise une annonce samedi sur la ==conclusion des négociations== d’un partenariat économique avec le Canada. Le Conseil de l’UE a déjà autorisé la signature de l’accord européen. Le dossier américain demeure moins avancé avant le G20 de Miami; le FT distingue ces trois étapes plutôt que de présenter trois accords comme signés."
+          "**Wall Street prévoit des gains à deux chiffres en 2027.** Le FT rapporte que les banques qu’il a consultées anticipent une hausse à deux chiffres des actions américaines, malgré les inquiétudes liées à l’IA. C’est une prévision des banques, pas un rendement observé. Les notes publiques ne donnent pas le détail de leurs cibles individuelles.",
+          "**Le G20 s’ouvre à Doral.** Le sommet commence lundi au complexe de Donald Trump, à l’ouest de Miami. Le FT présente des attentes modestes quant aux résultats de la réunion. Aucun résultat du sommet n’est annoncé dans les notes de cette édition.",
+          "**Le plan britannique s’étend sur dix ans.** Le FT présente le plan du premier ministre Andy Burnham comme un programme politique de long terme. Les notes publiques ne permettent pas de préciser les mesures ou leur calendrier de mise en œuvre. L’édition mentionne aussi l’enquête serbe sur les explosions dans une usine; la cause n’est pas établie."
         ]
       }
     },
@@ -166,18 +164,18 @@
       "id": "bloomberg-daybreak-us",
       "name": "Bloomberg Daybreak: US Edition",
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Tech Rout Continues on Wall Street; Nvidia's New Chip Controls",
-        "published_date": "2026-12-11",
-        "url": "https://omny.fm/shows/bloomberg-daybreak/tech-rout-continues-on-wall-street-nvidias-new-chip-controls",
+        "title": "G20 Begins in Miami; Anthropic Shares Fall After OpenAI Release",
+        "published_date": "2026-12-14",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/g20-begins-in-miami-anthropic-shares-fall-after-openai-release",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/864f3fa7-f6b4-4f00-a283-b51d00b242c4/transcript?format=TextWithTimestamps&t=1796986305",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/30afc144-02d0-45b4-8a1d-b52000addf75/transcript?format=TextWithTimestamps&t=1797245294",
         "summary": [
-          "**Jensen Huang veut que Nvidia reste propriétaire des ordinateurs livrés à certains fournisseurs infonuagiques étrangers.** Il a présenté le projet devant des élus américains afin de réduire les risques de détournement de puces vers la Chine. Selon Bloomberg, la mesure vise surtout les fournisseurs régionaux plutôt que les plus grands exploitants de centres de données. Ce serait un changement du modèle commercial de Nvidia, pas encore un dispositif déployé. Le démocrate Jason Crow a contesté la crédibilité de certaines réponses et annonce que l’examen se poursuivra.",
-          "**Le Texas retarde 18 projets liés à l’IA.** Bloomberg chiffre la demande électrique prévue des projets à environ ==11 gigawatts==. La décision de l’exploitant du réseau suit un audit demandé par le gouverneur Greg Abbott. Les projets n’ont pas été nommés. Dans l’entretien vers 10 min 20, Patrick Armstrong, de Plurimi Wealth, distingue les petits fournisseurs exposés au coût de la dette des grands groupes, qui, selon lui, continuent d’investir.",
-          "**Les valeurs bancaires prolongent la baisse au-delà de la technologie.** Le KBW Bank Index a perdu 3 % jeudi et clôturé à ==plus de 21 %== sous son sommet de la mi-août, selon le bulletin. Les 24 composantes ont reculé, dont les plus grandes banques américaines. En Asie, les principaux indices exposés aux puces à Taïwan et en Corée du Sud ont reculé de plus de 5 % selon Bloomberg.",
-          "**La Knesset approuve le gouvernement Eisenkot par 58 voix contre 50.** Bloomberg rapporte 12 abstentions et confirme que Nétanyahou demeure chef de l’opposition. Eisenkot a parlé à Donald Trump après le vote; selon le compte rendu cité dans l’émission, les deux ont réaffirmé l’alliance entre leurs pays."
+          "**La trêve commerciale États-Unis–Chine arrive à échéance le 10 janvier.** Donald Trump dit vouloir une prolongation au G20; aucune prolongation n’avait été annoncée au moment du bulletin. Dans l’entretien de 13 min, Bloomberg distingue une reconduction des conditions actuelles d’un accord qui améliorerait l’accès américain aux terres rares et aux aimants. Pékin évoque des contre-mesures si le Congrès américain resserre les restrictions sur les puces avancées.",
+          "**Washington annonce des concessions tarifaires du Vietnam.** Selon l’administration américaine, Hanoï a accepté de supprimer ses droits sur les produits industriels américains et sur presque tous les produits agricoles américains. La signature était encore prévue, pas accomplie. Bloomberg rapporte aussi que des responsables mexicains espéraient conclure leur propre accord au sommet, mais qu’une signature à Miami paraissait moins probable.",
+          "**Anthropic baisse avant la fin d’une restriction de revente.** Bloomberg indiquait un recul de ==2,7 %== à 4 h 14, heure de New York. Selon les notes de l’épisode, la restriction post-PAPE sur un maximum de 303 millions d’actions doit expirer le 15 décembre. Ce nombre indique combien de titres pourraient devenir négociables, pas combien seront vendus. En parallèle, Bloomberg rapporte que GPT‑6.3 Astra d’OpenAI s’est classé deuxième sur 111 modèles dans un test d’Artificial Analysis.",
+          "**Ed Yardeni estime que les investissements en IA ralentiront.** Le fondateur de Yardeni Research juge que le rythme des investissements n’était pas soutenable et que le ralentissement pourrait rendre le déploiement plus rationnel. C’est son analyse de la volatilité, pas une annonce de réduction de dépenses. Bloomberg rappelait que le S&P 500 avait perdu environ 3 % la semaine précédente."
         ]
       }
     }
