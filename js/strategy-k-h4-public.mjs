@@ -414,7 +414,7 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  paperJournal.append(el('h3','Registre paper'),el('p','Aucune transaction K-H4 validée dans SAVY.','kh4-meta'));
  const calculator=paperCalculator(),historical=historicalSimulation(),actions=el('nav',undefined,'kh4-actions');
  actions.setAttribute('aria-label','Navigation Stratégie K-H4');
- actions.append(jumpButton('Règles',section),jumpButton('Transactions',historical),jumpButton('Calculateur',calculator));
+ actions.append(jumpButton('Règles',section),jumpButton('Transactions',historical));
  intro.append(group,actions);
  panel.replaceChildren(intro,monitor,sessionArea,indicators,section,historical,paperJournal,calculator);
  let saved=null,automatic=null,pending=null;
