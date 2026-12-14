@@ -47,3 +47,14 @@ test('progress validates each H4 condition independently and uses frozen signs a
  assert.ok(exact['REB SOXL'][1].met&&exact['MOM SOXL'][0].met);
  assert.equal(ruleProgress({...metrics,soxx:null}),null);
 });
+
+test('calculator sizes whole shares from the supplied USD budget and protects REB SOXL only', async()=>{
+ const {calculatePaperOrder: calc}=await import('../js/strategy-k-h4-public.mjs');
+ assert.deepEqual(calc('REB SOXS','45,00','1 000'),{type:'STOP MARKET',threshold:46.35,shares:21,sizingPrice:46.35,bufferApplied:false});
+ assert.deepEqual(calc('REB SOXL','45','1000'),{type:'STOP MARKET',threshold:46.35,shares:20,sizingPrice:48.6675,bufferApplied:true});
+ assert.deepEqual(calc('MOM SOXL','45','1000'),{type:'LIMIT',threshold:43.875,shares:22,sizingPrice:43.875,bufferApplied:false});
+ assert.equal(calc('MOM SOXS','10','1000').shares,102);
+ assert.equal(calc('REB SOXS','45','46,35').shares,1);
+ assert.equal(calc('REB SOXS','45','46,3499').shares,0);
+ for(const v of ['','x','-1','0','1e3','12,3.5'])assert.equal(calc('REB SOXS','45',v),null);
+});

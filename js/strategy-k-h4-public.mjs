@@ -295,6 +295,64 @@ function sessionTradeCard(trade){
  card.append(head,list,execution);
  return card;
 }
+// Keep the sizing calculation in exact integer arithmetic so an exact boundary
+// never loses a share to floating-point error. Inputs are manually supplied USD.
+const calculatorAmount=text=>{
+ const value=String(text).trim().replace(/[\s\u00a0\u202f]/g,'').replace(',','.');
+ if(!/^\d{1,9}(?:\.\d{1,4})?$/.test(value))return null;
+ const [whole,dec='']=value.split('.');
+ const units=BigInt(whole)*10000n+BigInt(dec.padEnd(4,'0'));
+ return units>0n?units:null;
+};
+export function calculatePaperOrder(rule,reference,budget){
+ if(!rules.some(([name])=>name===rule))return null;
+ const ref=calculatorAmount(reference),capital=calculatorAmount(budget);
+ if(ref===null||capital===null)return null;
+ const momentum=rule.startsWith('MOM');
+ const level=ref*(momentum?975n:1030n);
+ const buffer=rule==='REB SOXL'?105n:100n;
+ const shares=capital*100000n/(level*buffer);
+ return {type:momentum?'LIMIT':'STOP MARKET',threshold:Number(level)/1e7,
+  shares:Number(shares),sizingPrice:Number(level*buffer)/1e9,bufferApplied:buffer>100n};
+}
+function paperCalculator(){
+ const box=el('section',undefined,'kh4-panel');
+ box.id='strategie-k-h4-calculateur';box.tabIndex=-1;
+ const heading=el('header',undefined,'kh4-section-head');
+ heading.append(el('h3','Calculateur d’entrée'),el('p','Saisis ton prix de référence et le budget déjà alloué à cette entrée, en dollars US. Les montants ne sont pas enregistrés.','kh4-meta'));
+ const form=el('form',undefined,'kh4-rule-grid');
+ form.addEventListener('submit',e=>e.preventDefault());
+ const rule=el('select'),reference=el('input'),budget=el('input');
+ const choose=el('option','Choisir une règle');choose.value='';rule.append(choose);
+ for(const [name] of rules){const option=el('option',name);option.value=name;rule.append(option);}
+ for(const [input,placeholder] of [[reference,'Ex. 45,00'],[budget,'Ex. 1 000']]){
+  input.type='text';input.inputMode='decimal';input.placeholder=placeholder;input.maxLength=20;
+  input.autocomplete='off';
+ }
+ const referenceLabel=el('strong','Prix de référence ($ US)');
+ function field(label,input){
+  const n=el('label');n.style.cssText='display:grid;gap:5px;min-width:0';
+  input.className='button quiet';input.style.cssText='width:100%;min-width:0;box-sizing:border-box;text-align:left;font:inherit';
+  n.append(typeof label==='string'?el('strong',label):label,input);return n;
+ }
+ form.append(field('Règle',rule),field(referenceLabel,reference),field('Budget alloué ($ US)',budget));
+ const result=el('p','Choisis une règle et saisis les deux montants.');
+ result.setAttribute('role','status');result.setAttribute('aria-atomic','true');
+ const note=el('p','Calcul indicatif uniquement. Un stop au marché ne garantit ni le prix payé ni le respect du budget. Ne valide ni un signal ni une exécution.','kh4-meta');
+ const usd=new Intl.NumberFormat('fr-CA',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:9});
+ function draw(){
+  referenceLabel.textContent=!rule.value?'Prix de référence ($ US)':rule.value.startsWith('MOM')
+   ?'Clôture précédente de '+rule.value.slice(4)+' ($ US)':'Ouverture officielle de '+rule.value.slice(4)+' à 9 h 30 ($ US)';
+  const value=calculatePaperOrder(rule.value,reference.value,budget.value);
+  if(!value){result.textContent=rule.value&&reference.value&&budget.value?'Entre deux montants valides, supérieurs à zéro.':'Choisis une règle et saisis les deux montants.';return;}
+  result.replaceChildren(el('strong',value.type+' : '+usd.format(value.threshold)),
+   document.createTextNode(' · '),el('strong',value.shares+' action'+(value.shares===1?'':'s')+' entière'+(value.shares===1?'':'s')),
+   document.createTextNode(value.bufferApplied?' · Quantité calculée à '+usd.format(value.sizingPrice)+' par action (STOP + 5 %).':''));
+ }
+ form.addEventListener('input',draw);form.addEventListener('change',draw);
+ box.append(heading,form,result,note);
+ return box;
+}
 function jumpButton(label,target){
  const button=el('button',label,'button quiet');
  button.type='button';
@@ -354,11 +412,11 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  const paperJournal=el('section',undefined,'kh4-panel kh4-journal');
  paperJournal.id='strategy-k-h4-trades';
  paperJournal.append(el('h3','Registre paper'),el('p','Aucune transaction K-H4 validée dans SAVY.','kh4-meta'));
- const historical=historicalSimulation(),actions=el('nav',undefined,'kh4-actions');
+ const calculator=paperCalculator(),historical=historicalSimulation(),actions=el('nav',undefined,'kh4-actions');
  actions.setAttribute('aria-label','Navigation Stratégie K-H4');
- actions.append(jumpButton('Règles',section),jumpButton('Transactions',historical));
+ actions.append(jumpButton('Règles',section),jumpButton('Transactions',historical),jumpButton('Calculateur',calculator));
  intro.append(group,actions);
- panel.replaceChildren(intro,monitor,sessionArea,indicators,section,historical,paperJournal);
+ panel.replaceChildren(intro,monitor,sessionArea,indicators,section,historical,paperJournal,calculator);
  let saved=null,automatic=null,pending=null;
  function draw(session,asOf,auto=null){
   const known=validSnapshot(session,asOf), evaluated=known?ruleProgress(session.metrics):null;
