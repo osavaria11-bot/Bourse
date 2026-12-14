@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "portfolio_exposures",
-  "generated_at": "2026-12-13T03:19:49.258592+00:00",
+  "generated_at": "2026-12-14T02:40:44.512954+00:00",
   "benchmark": "FEQT",
   "methodology": "Pondérations par valeur de marché en CAD; FNB décomposés; secteurs GICS; pays de risque ou pays publié par l’émetteur. Aucun calcul selon les devises ou le chiffre d’affaires géographique. Solde non détaillé conservé explicitement. Arrondis de collecte harmonisés à 100 %.",
   "labels": {
@@ -4973,107 +4973,107 @@
     {
       "id": "XHY",
       "title": "iShares U.S. High Yield Bond Index ETF (CAD Hedged)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-11",
       "sectors": [
         {
           "id": "bonds",
-          "weight": 99.26876972
+          "weight": 99.43089574
         },
         {
           "id": "other_assets",
-          "weight": 0.72681637
+          "weight": 0.5648558
         },
         {
           "id": "unclassified",
-          "weight": 0.00441391
+          "weight": 0.00424846
         }
       ],
       "geography": [
         {
           "id": "australia",
-          "weight": 0.72662704
+          "weight": 0.7209202
         },
         {
           "id": "canada",
-          "weight": 3.48213928
+          "weight": 3.99714929
         },
         {
           "id": "denmark",
-          "weight": 0.21365556
+          "weight": 0.20659348
         },
         {
           "id": "european_union",
-          "weight": 4.326e-05
+          "weight": 4.149e-05
         },
         {
           "id": "france",
-          "weight": 0.99607406
+          "weight": 1.04930601
         },
         {
           "id": "germany",
-          "weight": 0.51353275
+          "weight": 0.5698338
         },
         {
           "id": "ireland",
-          "weight": 0.13943228
+          "weight": 0.13348255
         },
         {
           "id": "israel",
-          "weight": 0.15837634
+          "weight": 0.1745208
         },
         {
           "id": "italy",
-          "weight": 0.31134207
+          "weight": 0.30014726
         },
         {
           "id": "japan",
-          "weight": 1.5588851
+          "weight": 1.55953563
         },
         {
           "id": "jersey",
-          "weight": 0.03177626
+          "weight": 0.03010126
         },
         {
           "id": "luxembourg",
-          "weight": 0.59587626
+          "weight": 0.52414868
         },
         {
           "id": "macau",
-          "weight": 0.71269172
+          "weight": 0.73939792
         },
         {
           "id": "malaysia",
-          "weight": 0.06248185
+          "weight": 0.05980121
         },
         {
           "id": "netherlands",
-          "weight": 0.49885912
+          "weight": 0.52350723
         },
         {
           "id": "spain",
-          "weight": 0.08591825
+          "weight": 0.08205305
         },
         {
           "id": "sweden",
-          "weight": 0.09965276
+          "weight": 0.11798614
         },
         {
           "id": "switzerland",
-          "weight": 0.15887805
+          "weight": 0.16450808
         },
         {
           "id": "united_kingdom",
-          "weight": 1.52398107
+          "weight": 1.68909372
         },
         {
           "id": "united_states",
-          "weight": 88.12977692
+          "weight": 87.3578722
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239858/ishares-us-high-yield-bond-index-etf-cadhedged-fund",
       "note": "Secteurs GICS et pays des placements sous-jacents publiés par iShares.",
-      "checked_at": "2026-12-04T10:13:12.689696+00:00",
-      "fetch_status": "cached",
+      "checked_at": "2026-12-14T02:40:44.512954+00:00",
+      "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
         "download_url": "https://www.blackrock.com/ca/investors/en/products/239858/ishares-us-high-yield-bond-index-etf-cadhedged-fund/1464253357814.ajax?fileType=csv&fileName=XHY_holdings&dataType=fund"
