@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "kind": "kh4_paper_alert_history",
+  "rows": [
+    {
+      "close_date": "2026-12-11",
+      "trade_date": "2026-12-14",
+      "rule": "REB SOXS",
+      "allocation_pct": 100,
+      "scheduled_exit_at": "2026-12-15T14:45:00Z"
+    }
+  ]
+}

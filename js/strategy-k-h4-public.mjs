@@ -372,6 +372,31 @@ function jumpButton(label,target){
  });
  return button;
 }
+// The paper alert ledger contains plans, not evidence of fills or actual positions.
+export function paperAlertHistory(feed,asOf=new Date()){
+ if(feed?.schema_version!==1||feed.kind!=='kh4_paper_alert_history'||!Array.isArray(feed.rows))return null;
+ const unique=new Set(), rows=[];
+ for(const r of feed.rows){
+  const exit=Date.parse(r?.scheduled_exit_at);
+  if(!isoDay(r?.close_date)||!isoDay(r?.trade_date)||r.close_date>=r.trade_date||
+    !rules.some(([name])=>name===r.rule)||![50,100].includes(r.allocation_pct)||
+    typeof r.scheduled_exit_at!=='string'||!r.scheduled_exit_at.endsWith('Z')||
+    !Number.isFinite(exit)||exit<Date.parse(r.trade_date+'T00:00:00Z'))return null;
+  const key=r.trade_date+'|'+r.rule;
+  if(unique.has(key))return null;
+  unique.add(key);
+  rows.push({...r, status:+asOf>=exit?'Exécution non confirmée':'Sortie planifiée'});
+ }
+ return rows.sort((a,b)=>b.trade_date.localeCompare(a.trade_date)||a.rule.localeCompare(b.rule));
+}
+const paperExitFormat=new Intl.DateTimeFormat('fr-CA',{timeZone:'America/Toronto',
+ day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23'});
+function displayAlertHistory(target,rows){
+ if(!rows?.length)return;
+ target.replaceChildren(table(['Séance prévue','Signal paper','Allocation','Sortie prévue · HE','Statut'],
+  rows.map(r=>[fullDay(r.trade_date),r.rule,r.allocation_pct+' %',paperExitFormat.format(new Date(r.scheduled_exit_at)),r.status]),
+  'kh4-trade-table'));
+}
 export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  panel.classList.add('kh4');
  const intro=el('header',undefined,'kh4-intro'),group=el('div'),title=el('h2','Stratégie K-H4');
@@ -421,7 +446,9 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
 
  const paperJournal=el('section',undefined,'kh4-panel kh4-journal');
  paperJournal.id='strategy-k-h4-trades';
- paperJournal.append(el('h3','Registre paper'),el('p','Aucune transaction K-H4 validée dans SAVY.','kh4-meta'));
+ const alertHistory=el('div');
+ paperJournal.append(el('h3','Historique des alertes paper'),alertHistory,
+  el('p','Aucune transaction K-H4 validée dans SAVY. Les alertes ne confirment pas une exécution.','kh4-meta'));
  const calculator=paperCalculator(),historical=historicalSimulation(),actions=el('nav',undefined,'kh4-actions');
  actions.setAttribute('aria-label','Navigation Stratégie K-H4');
  actions.append(jumpButton('Règles',section),jumpButton('Transactions',historical));
@@ -469,9 +496,11 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
   pending=Promise.all([
    read('data/strategy-k-h4-session.json?v=20261211-k-h4-chiffres'),
    read('data/strategy-k-h4-indicators.json'),
-  ]).then(([paper,feed])=>{
+   read('data/strategy-k-h4-alert-history.json'),
+  ]).then(([paper,feed,ledger])=>{
    const time=now(), fresher=(a,b)=>!b||a.close_date>b.close_date||
      a.close_date===b.close_date&&Date.parse(a.verified_at)>=Date.parse(b.verified_at);
+   displayAlertHistory(alertHistory,paperAlertHistory(ledger,time));
    if(validSnapshot(paper,time)&&fresher(paper,saved))saved=paper;
    if(validIndicatorSnapshot(feed,time)&&fresher(feed,automatic))automatic=feed;
    if(saved||automatic)draw(saved,time,automatic);

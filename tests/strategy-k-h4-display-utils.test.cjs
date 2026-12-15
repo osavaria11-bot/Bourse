@@ -83,3 +83,16 @@ test('header, rule checks and indicative allocations use the same verified close
  assert.equal(ui.ruleDisplaySnapshot(null,latest,asOf).figures,latest);
  assert.deepEqual(ui.ruleDisplaySnapshot(null,null,asOf),{figures:null,progress:null,allocations:null});
 });
+
+test('paper alert history preserves the plan after exit without making up a fill',async()=>{
+ const {paperAlertHistory}=await import('../js/strategy-k-h4-public.mjs');
+ const fixture={schema_version:1,kind:'kh4_paper_alert_history',rows:[{
+  close_date:'2026-12-11',trade_date:'2026-12-14',rule:'REB SOXS',allocation_pct:100,scheduled_exit_at:'2026-12-15T14:45:00Z'}]};
+ assert.equal(paperAlertHistory(fixture,new Date('2026-12-15T14:44:59Z'))[0].status,'Sortie planifiée');
+ const expired=paperAlertHistory(fixture,new Date('2026-12-15T14:45:00Z'))[0];
+ assert.equal(expired.status,'Exécution non confirmée');
+ assert.equal(expired.entry_price,undefined);
+ assert.equal(expired.exit_price,undefined);
+ assert.equal(paperAlertHistory({...fixture,rows:[...fixture.rows,...fixture.rows]}),null);
+ assert.equal(paperAlertHistory({...fixture,rows:[{...fixture.rows[0],allocation_pct:0}]}),null);
+});
