@@ -3,7 +3,7 @@
   "confidence": 0.95,
   "horizon_sessions": 1,
   "method": "historical_current_target_weights_v1",
-  "generated_at": "2026-12-14T05:58:27-05:00",
+  "generated_at": "2026-12-15T05:17:45-05:00",
   "as_of": "2026-12-10",
   "window_start": "2023-10-01",
   "sample_start": "2023-10-02",
@@ -32586,7 +32586,7 @@
   "weights_signature": "83a3e61d97f254b90397446e02127e4bb17300f920948bc8492ba7360058d6ea",
   "shape_estimators": "bias_corrected_fisher",
   "status": "stale",
-  "error": "Latest completed session missing from daily VaR extension",
+  "error": "Clôtures non confirmées dans le risque FNB. Dernier échantillon validé : 2026-12-10.",
   "results": {
     "prospective-2026-10-perspectives": {
       "weights": {
@@ -33082,7 +33082,8 @@
       ]
     },
     "excluded_sessions": [
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
     ]
   }
 }
