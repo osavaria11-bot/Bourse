@@ -58,3 +58,28 @@ test('calculator sizes whole shares from the supplied USD budget and protects RE
  assert.equal(calc('REB SOXS','45','46,3499').shares,0);
  for(const v of ['','x','-1','0','1e3','12,3.5'])assert.equal(calc('REB SOXS','45',v),null);
 });
+
+test('header, rule checks and indicative allocations use the same verified close',async()=>{
+ const ui=await import('../js/strategy-k-h4-public.mjs');
+ const asOf=new Date('2026-12-14T23:00:00Z');
+ const old={strategy_version:'K-H4',mode:'paper',status:'verified',close_date:'2026-12-11',trade_date:'2026-12-14',
+  verified_at:'2026-12-11T22:00:00Z',valid_until:'2026-12-14T21:00:00Z',trades:[{rule:'REB SOXS',status:'eligible',allocation_pct:100}],
+  metrics:{soxx:133.75,sma50:154,ret1:.0389,ret2:.01,ret3:-.04,soxl3:.04,soxs3:-.0914,prior_ret5:-.01,prior_vs50:-.1,prior_rs3:-.02}};
+ const latest={schema_version:1,kind:'kh4_indicators',source:'Yahoo Finance',close_date:'2026-12-14',verified_at:'2026-12-14T22:00:00Z',
+  metrics:{...old.metrics,soxx:129.36,ret1:-.0328,soxs3:.1228,prior_rs3:.01}};
+ const view=ui.ruleDisplaySnapshot(old,latest,asOf);
+ assert.equal(view.figures.close_date,'2026-12-14');
+ assert.deepEqual(view.progress['REB SOXS'].map(c=>c.met),[true,false,false]);
+ assert.deepEqual(view.allocations['REB SOXS'],[.01,50]);
+ assert.equal(ui.matchesPaperSnapshot(view.figures,old),false);
+ assert.deepEqual(ui.eligiblePaperTrades(old,asOf),[]);
+ const unexpired={...old,valid_until:'2026-12-14T23:55:00Z'};
+ assert.equal(ui.matchesPaperSnapshot(ui.ruleDisplaySnapshot(unexpired,latest,asOf).figures,unexpired),false);
+ assert.equal(ui.matchesPaperSnapshot(ui.ruleDisplaySnapshot(unexpired,null,asOf).figures,unexpired),true);
+ assert.deepEqual(ui.eligiblePaperTrades(unexpired,asOf),old.trades);
+ const missing=ui.ruleDisplaySnapshot(old,null,asOf);
+ assert.equal(missing.figures.close_date,'2026-12-11');
+ assert.deepEqual(missing.progress['REB SOXS'].map(c=>c.met),[true,true,true]);
+ assert.equal(ui.ruleDisplaySnapshot(null,latest,asOf).figures,latest);
+ assert.deepEqual(ui.ruleDisplaySnapshot(null,null,asOf),{figures:null,progress:null,allocations:null});
+});

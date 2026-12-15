@@ -222,6 +222,16 @@ export function matchesPaperSnapshot(indicators,manual){
  return indicators!==null&&manual!=null&&indicators.close_date===manual.close_date&&
    [...metricFields,'ret3'].every(key=>indicators.metrics[key]===manual.metrics[key]);
 }
+// The header and rule cards share one verified close. A paper plan still needs
+// an independently verified, matching and unexpired paper session.
+export function ruleDisplaySnapshot(session,automatic,asOf){
+ const figures=chooseIndicators(session,automatic,asOf);
+ return {
+  figures,
+  progress:figures?ruleProgress(figures.metrics):null,
+  allocations:figures?allocationFigures(figures.metrics):null,
+ };
+}
 const tradeStates={eligible:'Entrée admissible',active:'Ordre paper actif',simulated_fill:'Exécution simulée'};
 function ruleCard([name,,allocation,entry,exit]){
  const {checks,basis}=ruleDisplay[name];
@@ -391,7 +401,7 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  }
  const priorities=el('details',undefined,'kh4-details');
  priorities.append(el('summary','Priorité MOM / REB et capital'),
-  el('p','Un MOM à 0 % demeure virtuel. Un REB de même direction peut entrer sans attendre le LIMIT MOM. Un REB opposé reste bloqué.'),
+  el('p','Un MOM à 0 % ne crée ni ordre ni exécution virtuelle. Un REB de même direction suit ses propres conditions. Un REB opposé reste bloqué.'),
   el('p','Si le MOM reçoit du capital, le REB de même direction attend son exécution et utilise le capital restant. Un REB opposé reste bloqué. Si le LIMIT MOM ne s’exécute pas, la séance se termine sans REB.'),
   el('p','Exposition maximale de 100 %, sans marge. Le reste demeure en liquidités. Deux positions de même direction peuvent coexister et chaque sortie est indépendante.'));
  const definitions=el('details',undefined,'kh4-details');
@@ -420,7 +430,7 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  let saved=null,automatic=null,pending=null;
  function draw(session,asOf,auto=null){
   const known=validSnapshot(session,asOf), evaluated=known?ruleProgress(session.metrics):null;
-  const figuresSnapshot=chooseIndicators(session,auto,asOf);
+  const {figures:figuresSnapshot,progress,allocations}=ruleDisplaySnapshot(session,auto,asOf);
   const aligned=known&&matchesPaperSnapshot(figuresSnapshot,session);
   const trades=aligned?eligiblePaperTrades(session,asOf).filter(t=>evaluated[t.rule]?.every(c=>c.met)):[];
   const current=aligned&&+asOf<Date.parse(session.valid_until);
@@ -428,12 +438,13 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
   if(figuresSnapshot&&shownIndicators!==figuresSnapshot){
    indicators.replaceChildren(sessionIndicators(figuresSnapshot));indicators.hidden=false;shownIndicators=figuresSnapshot;
   }
+  if(progress){
+   for(const [name,card] of cards)updateRuleCard(name,card,progress[name],allocations[name]);
+  }
   if(known){
    sessionStatus.textContent=current?'Aucune entrée paper validée':aligned?'Plan paper expiré':'Indicateurs à jour · plan paper non confirmé';
-   sessionDate.textContent=current?'Séance du '+fullDay(session.trade_date):aligned?'Dernière clôture vérifiée':'Règles vérifiées à la clôture du '+fullDay(session.close_date);
+   sessionDate.textContent=current?'Séance du '+fullDay(session.trade_date):aligned?'Dernière clôture vérifiée':'Règles vérifiées à la clôture du '+fullDay(figuresSnapshot.close_date);
    monitor.dataset.state=current?'current':'stale';
-   const figures=allocationFigures(session.metrics);
-   for(const [name,card] of cards)updateRuleCard(name,card,evaluated[name],figures[name]);
   }else if(figuresSnapshot){
    sessionStatus.textContent='Aucun plan paper confirmé';
    sessionDate.textContent='Indicateurs de la clôture du '+fullDay(figuresSnapshot.close_date);
