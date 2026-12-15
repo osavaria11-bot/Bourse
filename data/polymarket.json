@@ -2,11 +2,11 @@
   "schema_version": 1,
   "kind": "polymarket_events",
   "provider": "polymarket",
-  "generated_at": "2026-12-15T08:57:41.900307Z",
+  "generated_at": "2026-12-15T13:58:15.281454Z",
   "groups": {
     "finance": {
       "fetch_status": "fresh",
-      "fetched_at": "2026-12-15T08:57:41.900307Z",
+      "fetched_at": "2026-12-15T13:58:15.281454Z",
       "ranking": "volume",
       "events": [
         {
@@ -14,8 +14,8 @@
           "slug": "how-many-fed-rate-cuts-in-2026",
           "title": "How many Fed rate cuts in 2026?",
           "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
-          "volume": 57615407.045187,
-          "volume_24h": 35039.285633,
+          "volume": 57615437.31518699,
+          "volume_24h": 28495.206352,
           "ends_at": "2027-01-01T04:59:00Z",
           "outcomes": [
             {
@@ -38,12 +38,12 @@
           "title": "Which companies will be acquired before 2027?",
           "url": "https://polymarket.com/event/which-companies-will-be-acquired-before-2027",
           "volume": 18477836.776466,
-          "volume_24h": 551.115423,
+          "volume_24h": 545.115423,
           "ends_at": "2027-01-01T04:59:00Z",
           "outcomes": [
             {
               "label": "Viking Therapeutics",
-              "probability": 0.0635,
+              "probability": 0.0645,
               "market_id": "694938",
               "ends_at": "2027-01-01T04:59:00Z"
             },
@@ -60,19 +60,19 @@
           "slug": "fed-decision-in-january-20260729233815502",
           "title": "Fed Decision in January?",
           "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
-          "volume": 16398447.286224,
-          "volume_24h": 2093850.636564,
+          "volume": 17023636.589069,
+          "volume_24h": 2633301.975633,
           "ends_at": "2027-01-28T04:59:00Z",
           "outcomes": [
             {
               "label": "25 bps increase",
-              "probability": 0.785,
+              "probability": 0.775,
               "market_id": "3215013",
               "ends_at": "2027-01-28T04:59:00Z"
             },
             {
               "label": "No change",
-              "probability": 0.185,
+              "probability": 0.195,
               "market_id": "3215012",
               "ends_at": "2027-01-28T04:59:00Z"
             }
@@ -82,50 +82,27 @@
     },
     "popular": {
       "fetch_status": "fresh",
-      "fetched_at": "2026-12-15T08:57:41.900307Z",
+      "fetched_at": "2026-12-15T13:58:15.281454Z",
       "ranking": "volume24hr",
       "events": [
-        {
-          "id": "31552",
-          "slug": "presidential-election-winner-2028",
-          "title": "Presidential Election Winner 2028",
-          "url": "https://polymarket.com/event/presidential-election-winner-2028",
-          "volume": 757040143.162442,
-          "volume_24h": 843487.626698,
-          "ends_at": "2028-11-08T04:59:00Z",
-          "outcomes": [
-            {
-              "label": "Jon Ossoff",
-              "probability": 0.164,
-              "market_id": "561261",
-              "ends_at": "2028-11-08T04:59:00Z"
-            },
-            {
-              "label": "Marco Rubio",
-              "probability": 0.1025,
-              "market_id": "561234",
-              "ends_at": "2028-11-08T04:59:00Z"
-            }
-          ]
-        },
         {
           "id": "79987",
           "slug": "next-french-presidential-election",
           "title": "Next French Presidential Election",
           "url": "https://polymarket.com/event/next-french-presidential-election",
-          "volume": 204911937.447664,
-          "volume_24h": 756327.4218,
+          "volume": 205448061.793794,
+          "volume_24h": 1124212.607339,
           "ends_at": "2027-04-19T03:59:00Z",
           "outcomes": [
             {
               "label": "Marine Le Pen",
-              "probability": 0.4245,
+              "probability": 0.438,
               "market_id": "679018",
               "ends_at": "2027-04-19T03:59:00Z"
             },
             {
               "label": "David Lisnard",
-              "probability": 0.3565,
+              "probability": 0.3465,
               "market_id": "679022",
               "ends_at": "2027-04-19T03:59:00Z"
             }
@@ -136,21 +113,44 @@
           "slug": "elon-musk-of-tweets-december-8-december-15-2026",
           "title": "Elon Musk # tweets December 8 - December 15, 2026?",
           "url": "https://polymarket.com/event/elon-musk-of-tweets-december-8-december-15-2026",
-          "volume": 1783812.828531,
-          "volume_24h": 537539.627194,
+          "volume": 1882366.032594,
+          "volume_24h": 585962.771122,
           "ends_at": "2026-12-15T17:00:00Z",
           "outcomes": [
             {
               "label": "280-299",
-              "probability": 0.605,
+              "probability": 0.78,
               "market_id": "7596121",
               "ends_at": "2026-12-15T17:00:00Z"
             },
             {
               "label": "300-319",
-              "probability": 0.35,
+              "probability": 0.215,
               "market_id": "7596122",
               "ends_at": "2026-12-15T17:00:00Z"
+            }
+          ]
+        },
+        {
+          "id": "31552",
+          "slug": "presidential-election-winner-2028",
+          "title": "Presidential Election Winner 2028",
+          "url": "https://polymarket.com/event/presidential-election-winner-2028",
+          "volume": 757122744.028797,
+          "volume_24h": 396311.560827,
+          "ends_at": "2028-11-08T04:59:00Z",
+          "outcomes": [
+            {
+              "label": "Jon Ossoff",
+              "probability": 0.1635,
+              "market_id": "561261",
+              "ends_at": "2028-11-08T04:59:00Z"
+            },
+            {
+              "label": "Marco Rubio",
+              "probability": 0.1035,
+              "market_id": "561234",
+              "ends_at": "2028-11-08T04:59:00Z"
             }
           ]
         },
@@ -159,8 +159,8 @@
           "slug": "democratic-presidential-nominee-2028",
           "title": "Democratic Presidential Nominee 2028",
           "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-          "volume": 1344608255.76733,
-          "volume_24h": 360340.815994,
+          "volume": 1344631990.454867,
+          "volume_24h": 269047.785206,
           "ends_at": "2028-11-08T04:59:00Z",
           "outcomes": [
             {
@@ -171,7 +171,7 @@
             },
             {
               "label": "Gavin Newsom",
-              "probability": 0.1245,
+              "probability": 0.1255,
               "market_id": "559652",
               "ends_at": "2028-11-08T04:59:00Z"
             }
@@ -182,19 +182,19 @@
           "slug": "venezuela-leader-end-of-2026",
           "title": "Venezuela leader end of 2026?",
           "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
-          "volume": 104513278.967995,
-          "volume_24h": 312999.033205,
+          "volume": 104542714.844812,
+          "volume_24h": 264068.211869,
           "ends_at": "2027-01-01T04:59:00Z",
           "outcomes": [
             {
               "label": "Nicolás Maduro",
-              "probability": 0.89,
+              "probability": 0.867,
               "market_id": "1105744",
               "ends_at": "2027-01-01T04:59:00Z"
             },
             {
               "label": "Delcy Rodríguez",
-              "probability": 0.106,
+              "probability": 0.127,
               "market_id": "1105742",
               "ends_at": "2027-01-01T04:59:00Z"
             }
@@ -204,7 +204,7 @@
     },
     "trending": {
       "fetch_status": "fresh",
-      "fetched_at": "2026-12-15T08:57:41.900307Z",
+      "fetched_at": "2026-12-15T13:58:15.281454Z",
       "ranking": "volume24hr",
       "events": [
         {
@@ -212,20 +212,20 @@
           "slug": "what-price-will-bitcoin-hit-before-2027",
           "title": "What price will Bitcoin hit in 2026?",
           "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-          "volume": 122089399.585788,
-          "volume_24h": 1305831.151935,
+          "volume": 122312539.93754,
+          "volume_24h": 1330629.668272,
           "ends_at": "2027-01-01T05:00:00Z",
           "outcomes": [
             {
               "label": "↓ 40,000",
-              "probability": 0.4675,
+              "probability": 0.354,
               "market_id": "1339768",
               "ends_at": "2027-01-01T05:00:00Z"
             },
             {
-              "label": "↓ 35,000",
-              "probability": 0.1905,
-              "market_id": "701503",
+              "label": "↑ 55,000",
+              "probability": 0.155,
+              "market_id": "7704664",
               "ends_at": "2027-01-01T05:00:00Z"
             }
           ]
@@ -235,20 +235,20 @@
           "slug": "what-price-will-bitcoin-hit-in-december-2026",
           "title": "What price will Bitcoin hit in December?",
           "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026",
-          "volume": 7491737.189321,
-          "volume_24h": 965954.427329,
+          "volume": 7592858.073262,
+          "volume_24h": 960341.090149,
           "ends_at": "2027-01-01T05:00:00Z",
           "outcomes": [
             {
-              "label": "↓ 42,500",
-              "probability": 0.7445,
-              "market_id": "7612069",
+              "label": "↑ 47,500",
+              "probability": 0.795,
+              "market_id": "7819379",
               "ends_at": "2027-01-01T05:00:00Z"
             },
             {
-              "label": "↑ 47,500",
-              "probability": 0.655,
-              "market_id": "7819379",
+              "label": "↓ 42,500",
+              "probability": 0.583,
+              "market_id": "7612069",
               "ends_at": "2027-01-01T05:00:00Z"
             }
           ]
