@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T13:02:29.969Z",
+  "checked_at": "2026-12-15T12:59:38Z",
   "shows": [
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
-        "published_date": "2026-12-11",
-        "url": "https://www.youtube.com/watch?v=N6Q3tXysAUU",
+        "title": "G20 Talks Put Global AI Competition in Focus",
+        "published_date": "2026-12-14",
+        "url": "https://omny.fm/shows/bloomberg-tech/g20-talks-put-global-ai-competition-in-focus",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/420f0157-7120-44b0-8b26-b51d011d60fd/transcript?format=TextWithTimestamps&t=1797010313",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/7baefdf7-2b27-4a9e-aa44-b520011f4fcc/transcript?format=TextWithTimestamps&t=1797269766",
         "summary": [
-          "**Jensen Huang veut que Nvidia reste propriétaire des systèmes vendus à certains fournisseurs étrangers (1:28–7:40).** Après avoir présenté ses excuses au Congrès pour son jugement, le PDG a expliqué que Nvidia fournirait des systèmes complets, conserverait leur propriété et multiplierait les inspections physiques. Les exploitants visés devraient vérifier les utilisateurs finaux. Selon Bloomberg, Amazon, Microsoft et Oracle ne seraient pas couverts par ces modalités. Des élus des deux partis ont jugé les réponses encore insuffisantes; l’impact sur le bilan et les marges de Nvidia n’a pas été quantifié.",
-          "**Goldman Sachs envisage au moins 10 % de recrutements juniors en moins (13:26).** Selon Bloomberg, les dirigeants discutent d’une réduction d’au moins ==10 %== des embauches externes et des offres de stages pour le programme de 2028. Ils observent des gains sur la modélisation et la préparation de transactions. Il s’agit de réduire de futures embauches, pas d’une annonce de mises à pied.",
-          "**Databricks lance Genie pour les institutions financières (16:29).** Ali Ghodsi explique que l’outil utilise les données, définitions et seuils de la banque pour répondre à des questions comme l’effet du prix des dépôts sur la marge nette d’intérêt ou la concentration des expositions de crédit. Il décrit une facturation à l’usage; il n’annonce pas de contrat Goldman Sachs.",
-          "**Microsoft veut encadrer l’auto-amélioration autonome (25:24).** Mustafa Suleyman distingue les outils qui aident des chercheurs humains du cas où des systèmes modifient leur propre fonctionnement de façon autonome. Il réclame des règles sur ce deuxième cas. Il dit que Microsoft veut rejoindre les meilleurs laboratoires en 2027 et attribue une partie du retard au fait que ses travaux internes ont commencé après la renégociation de l’entente avec OpenAI."
+          "**Puces Nvidia : des sénateurs veulent resserrer les exportations.** Bloomberg rapporte qu’ils comptent interpeller Howard Lutnick, attendu en audience jeudi. Le secrétaire au Commerce défend l’abandon des restrictions par groupes de pays prévues sous Biden : selon lui, elles étaient trop complexes et risquaient de freiner les ventes aux partenaires américains. Des élus jugent la réaction du ministère trop tardive.",
+          "**Anthropic : 33 recommandations d’achat.** Bloomberg recense aussi quatre recommandations neutres et aucune de vente. Au moins neuf maisons de courtage, dont Goldman Sachs et Morgan Stanley, ont commencé à suivre le titre avec un avis favorable. Séparément, Dario Amodei affirme qu’aucun des modèles actuels d’Anthropic ne lui paraît trop risqué pour être diffusé. L’entreprise avait retenu des modèles antérieurs après certains tests, rappelle Bloomberg.",
+          "**Oracle : les échéanciers des centres de données préoccupent les investisseurs.** Avant la publication des résultats, Bloomberg souligne la dépendance d’Oracle envers OpenAI et les contestations locales autour de Project Jupiter, au Nouveau-Mexique. Un retard de construction pourrait repousser la comptabilisation des revenus, selon le reportage.",
+          "**Introductions en Bourse : plus de 258 milliards $ US levés.** Bloomberg chiffre ainsi les fonds levés aux États-Unis en 2026 dans le segment et évoque une éventuelle cotation d’OpenAI, sans annoncer d’inscription confirmée.",
+          "**Apple : une refonte de l’iPhone Pro pour ses 20 ans.** Selon Bloomberg, Apple prépare un verre incurvé sur les bords pour la gamme iPhone 20 Pro, attendue au deuxième semestre 2027. Il s’agit de plans rapportés, pas d’une annonce d’Apple."
         ]
       }
     },
@@ -27,14 +28,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "G20 Diplomacy Begins, Xi Concedes EU Trade Imbalances, More",
-        "published_date": "2026-12-14",
-        "url": "https://omny.fm/shows/bloomberg-news-now/g20-diplomacy-begins-xi-concedes-eu-trade-imbalances-more",
-        "source_kind": "headlines",
-        "source_url": "https://news.bloomberglaw.com/international-trade/xi-concedes-eu-trade-imbalances-as-g20-diplomacy-begins-1",
+        "title": "Trump Elevates Xi to G20 Spotlight, Oracle Eases AI Jitters, More",
+        "published_date": "2026-12-15",
+        "url": "https://omny.fm/shows/bloomberg-news-now/trump-elevates-xi-to-g20-spotlight-oracle-eases-ai-jitters-more",
+        "source_kind": "transcript",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f3ccf4c2-eae4-4941-8d08-b52100d1c66e/transcript?format=TextWithTimestamps&t=1797338703",
         "summary": [
-          "**Xi reconnaît le déséquilibre commercial avec l’UE.** Selon Bloomberg, Xi Jinping a admis que le déséquilibre pose problème lors de sa rencontre avec Ursula von der Leyen et António Costa. La réponse qu’il a proposée ne repose pas sur une réduction des exportations chinoises. C’était sa première rencontre avec les dirigeants de l’UE depuis plus d’un an.",
-          "**Les rencontres bilatérales précèdent l’ouverture du G20.** Bloomberg a confirmé que Xi avait aussi rencontré le chancelier allemand Friedrich Merz. Un dîner avec Donald Trump était prévu mardi. La transcription du bulletin de 7 h 44 n’était pas disponible : les autres sujets du bulletin ne sont pas vérifiés ici."
+          "**Trump met Xi au premier plan, mais maintient sa ligne sur les tarifs.** À Doral, les deux présidents sont arrivés ensemble et ont posé côte à côte sur la photo officielle. Donald Trump a défendu les droits de douane et critiqué les taux de la Fed, alors que Xi Jinping a plaidé pour des échanges sans entraves. Un dîner était prévu le soir même pour leur quatrième rencontre de l’année.",
+          "**L’Inde promet 500 milliards $ US d’achats américains sur cinq ans.** Selon le représentant américain au Commerce Jameson Greer, l’engagement couvre notamment l’énergie, les avions et pièces d’avion, les produits technologiques et le charbon. Le bulletin précise que les modalités de l’accord et les concessions de chaque partie n’ont pas été détaillées.",
+          "**Les dirigeants du G20 appellent à coopérer sur la sécurité de l’IA.** Le président finlandais Alexander Stubb estime qu’un incident grave pourrait se produire dans les six prochains mois, sans en préciser la forme. Mark Carney dit que certains risques se manifestent déjà en cybersécurité. À Washington, la sénatrice Elizabeth Warren a demandé des documents sur les exportations de puces Nvidia H200 avant le témoignage de Howard Lutnick au Sénat.",
+          "**Le nuage d’Oracle dépasse les attentes.** Bloomberg rapporte que les ventes d’infrastructure infonuagique ont plus que doublé, atteignant environ 10 milliards $ US, et que les revenus totaux ont augmenté de 38 %, à ==22,1 milliards $ US==. Au moment du bulletin, le titre gagnait près de 4 % et les contrats à terme du Nasdaq, 0,9 %. Pfizer a pour sa part publié une prévision de bénéfice annuel inférieure aux attentes."
         ]
       }
     },
@@ -94,15 +97,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
       "status": "new",
       "episode": {
-        "title": "Une panne affecte les services de Meta, Paul Martin meurt à 88 ans, et le lave-vaisselle de l’Hôpital Fleury est brisé depuis deux mois",
-        "published_date": "2026-12-14",
-        "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/une-panne-affecte-les-services-de-meta-paul-martin-meurt-88-ans-et-le-lave-vaisselle-de-l-h-pital-fleury-est-bris-depuis-deux-mois",
+        "title": "Chaleur et neige, controverse autour de l’argile, des clôtures de piscine et de l’étoile du sapin, et Trump tasse Carney dans un coin au G20",
+        "published_date": "2026-12-15",
+        "url": "https://www.985fm.ca/balados/328612/episode/822196/%60%24%7Bpodcast.imageInfo?.banner%3F.path%7D_620x349.%24%7Bpodcast.imageInfo%3F.banner%3F.extension%7D%60=",
         "source_kind": "notes",
-        "source_url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/une-panne-affecte-les-services-de-meta-paul-martin-meurt-88-ans-et-le-lave-vaisselle-de-l-h-pital-fleury-est-bris-depuis-deux-mois",
+        "source_url": "https://www.985fm.ca/balados/328612/episode/822196/%60%24%7Bpodcast.imageInfo?.banner%3F.path%7D_620x349.%24%7Bpodcast.imageInfo%3F.banner%3F.extension%7D%60=",
         "summary": [
-          "**Panne chez Meta : plusieurs milliers de signalements au Canada.** Dans la nuit de dimanche à lundi, Instagram, WhatsApp, Facebook et Messenger ont connu des perturbations. Les notes de Cogeco mentionnent des stories qui ne chargeaient plus et des photos qui ne s’affichaient pas. La cause de la panne n’y est pas établie.",
-          "**Paul Martin est mort à 88 ans.** La revue de presse annonce le décès de l’ancien premier ministre du Canada. Les notes ne précisent pas les circonstances.",
-          "**Hôpital Fleury : un lave-vaisselle hors service depuis deux mois.** C’est la durée rapportée dans la revue de presse. Les notes ne précisent ni les conséquences sur le service des repas ni l’échéance de réparation. Elles annoncent aussi une journée de douceur record, sans donner de maximum chiffré."
+          "**Jusqu’à 14 °C avant le retour de la neige.** Le sud du Québec devait atteindre 13 à 14 °C mardi, un niveau record selon les prévisions rapportées dans la revue de presse. Plusieurs centimètres de neige étaient ensuite possibles mercredi. La revue relie ce contraste à El Niño.",
+          "**Montréal dit être prête à déneiger ses rues.** La Ville assure pouvoir intervenir dès l’arrivée de la neige et promet des opérations plus efficaces que l’hiver précédent. Il s’agit d’un engagement, pas encore d’un bilan.",
+          "**Le meurtre de François Girard demeure non résolu.** Le 98,5 rappelle que François Girard a été tué à Montréal il y a 11 ans et qu’aucune arrestation n’a été annoncée.",
+          "**Mark Carney au second plan au G20, selon la revue du 98,5.** Les notes de l’épisode ne précisent pas les gestes de Donald Trump en cause ni les détails des débats sur l’argile en arts plastiques, les clôtures de piscine et l’étoile du sapin."
         ]
       }
     },
@@ -112,15 +116,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "Why Deadly Blasts in Serbia Have Europe’s Arms Industry on Edge",
-        "published_date": "2026-12-14",
-        "url": "https://podcasts.apple.com/us/podcast/why-deadly-blasts-in-serbia-have-europes-arms-industry/id152016440?i=1000807409867",
+        "title": "China Goes All-In on Advanced Drones",
+        "published_date": "2026-12-15",
+        "url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/36213efe-8676-4f0e-8ce8-f66b4aff605b/audio/128/default.mp3",
         "source_kind": "notes",
-        "source_url": "https://podcasts.apple.com/us/podcast/why-deadly-blasts-in-serbia-have-europes-arms-industry/id152016440?i=1000807409867",
+        "source_url": "https://feeds.simplecast.com/BA5QWI2p",
         "summary": [
-          "**La Serbie renforce la sécurité de ses installations militaires et industrielles.** La décision suit des explosions meurtrières dans une usine près de Belgrade. Le WSJ indique que la cause fait toujours l’objet d’une enquête. Le renforcement de la sécurité ne signifie pas que les enquêteurs ont conclu à un sabotage.",
-          "**Les démocrates obtiennent 260 sièges à la Chambre américaine.** Les deux dernières courses, en Louisiane, ont été remportées par des républicains. Ces résultats bouclent le décompte : selon le WSJ, les démocrates détiennent leur plus grande majorité à la Chambre depuis 1990.",
-          "**G20 : deux rencontres de Trump au programme.** L’édition du matin signale des rencontres prévues avec Xi Jinping et avec le nouveau premier ministre israélien, Gadi Eisenkot. Les notes de l’éditeur ne confirment aucun résultat de ces discussions."
+          "**La Chine agrandit un site d’essai de drones militaires.** À partir d’images satellites, le WSJ documente ces investissements et les situe dans la concurrence avec les États-Unis. Les notes publiques ne permettent pas de restituer le détail de l’entretien.",
+          "**Des dirigeants du G20 contestent les droits de douane de Trump.** Plus de 30 dirigeants étaient réunis en Floride. La séance d’ouverture, exceptionnellement publique, leur a permis d’exprimer leurs désaccords. Vladimir Poutine y a participé par vidéo; le premier ministre britannique Andy Burnham l’a appelé à mettre fin à la guerre.",
+          "**GPT‑6.3 Astra reçoit un meilleur accueil.** Le WSJ cite Artificial Analysis, qui classe le nouveau modèle d’OpenAI deuxième dans son palmarès de performance, derrière Claude Fable 5.2 d’Anthropic. Ce classement n’est pas un résultat commercial. Le quotidien avait rapporté qu’en novembre, OpenAI avait manqué ses cibles de revenus dans presque tous ses secteurs, après un accueil mitigé de GPT‑6.2."
         ]
       }
     },
@@ -130,15 +134,15 @@
       "show_url": "https://shows.acast.com/ftnewsbriefing",
       "status": "new",
       "episode": {
-        "title": "What to expect from the Miami G20",
-        "published_date": "2026-12-14",
-        "url": "https://shows.acast.com/ftnewsbriefing/episodes/what-to-expect-from-the-miami-g20",
+        "title": "A defiant Putin at the G20",
+        "published_date": "2026-12-15",
+        "url": "https://shows.acast.com/ftnewsbriefing/episodes/a-defiant-putin-at-the-g20",
         "source_kind": "notes",
-        "source_url": "https://shows.acast.com/ftnewsbriefing/episodes/what-to-expect-from-the-miami-g20",
+        "source_url": "https://shows.acast.com/ftnewsbriefing/episodes/a-defiant-putin-at-the-g20",
         "summary": [
-          "**Wall Street prévoit des gains à deux chiffres en 2027.** Le FT rapporte que les banques qu’il a consultées anticipent une hausse à deux chiffres des actions américaines, malgré les inquiétudes liées à l’IA. C’est une prévision des banques, pas un rendement observé. Les notes publiques ne donnent pas le détail de leurs cibles individuelles.",
-          "**Le G20 s’ouvre à Doral.** Le sommet commence lundi au complexe de Donald Trump, à l’ouest de Miami. Le FT présente des attentes modestes quant aux résultats de la réunion. Aucun résultat du sommet n’est annoncé dans les notes de cette édition.",
-          "**Le plan britannique s’étend sur dix ans.** Le FT présente le plan du premier ministre Andy Burnham comme un programme politique de long terme. Les notes publiques ne permettent pas de préciser les mesures ou leur calendrier de mise en œuvre. L’édition mentionne aussi l’enquête serbe sur les explosions dans une usine; la cause n’est pas établie."
+          "**Poutine s’adresse au G20 pour la première fois depuis 2021.** D’après le Financial Times, le président russe a dénoncé les sanctions et critiqué les dirigeants ukrainiens lors de son intervention au sommet de Miami.",
+          "**Les coûts d’emprunt chinois tombent à un creux record.** Le FT relie cette baisse des rendements obligataires au positionnement d’investisseurs qui anticipent une baisse des prix en Chine.",
+          "**L’Union européenne demande à la Serbie d’examiner une piste terroriste.** Le commissaire européen à la Défense a demandé que la Serbie détermine si un État a commandité les explosions dans une usine d’armement. Cette hypothèse n’est pas établie. Les notes publiques ne détaillent pas l’enquête ni les données de marché de l’épisode; la transcription est réservée aux abonnés."
         ]
       }
     },
@@ -166,16 +170,16 @@
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
       "status": "new",
       "episode": {
-        "title": "G20 Begins in Miami; Anthropic Shares Fall After OpenAI Release",
-        "published_date": "2026-12-14",
-        "url": "https://omny.fm/shows/bloomberg-daybreak/g20-begins-in-miami-anthropic-shares-fall-after-openai-release",
+        "title": "President Trump Elevates Xi at G20; Judge Dismisses James Comey Case",
+        "published_date": "2026-12-15",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/president-trump-elevates-xi-at-g20-judge-dismisses-james-comey-case",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/30afc144-02d0-45b4-8a1d-b52000addf75/transcript?format=TextWithTimestamps&t=1797245294",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8ccde7f1-511c-4828-b907-b52100ae5959/transcript?format=TextWithTimestamps&t=1797331054",
         "summary": [
-          "**La trêve commerciale États-Unis–Chine arrive à échéance le 10 janvier.** Donald Trump dit vouloir une prolongation au G20; aucune prolongation n’avait été annoncée au moment du bulletin. Dans l’entretien de 13 min, Bloomberg distingue une reconduction des conditions actuelles d’un accord qui améliorerait l’accès américain aux terres rares et aux aimants. Pékin évoque des contre-mesures si le Congrès américain resserre les restrictions sur les puces avancées.",
-          "**Washington annonce des concessions tarifaires du Vietnam.** Selon l’administration américaine, Hanoï a accepté de supprimer ses droits sur les produits industriels américains et sur presque tous les produits agricoles américains. La signature était encore prévue, pas accomplie. Bloomberg rapporte aussi que des responsables mexicains espéraient conclure leur propre accord au sommet, mais qu’une signature à Miami paraissait moins probable.",
-          "**Anthropic baisse avant la fin d’une restriction de revente.** Bloomberg indiquait un recul de ==2,7 %== à 4 h 14, heure de New York. Selon les notes de l’épisode, la restriction post-PAPE sur un maximum de 303 millions d’actions doit expirer le 15 décembre. Ce nombre indique combien de titres pourraient devenir négociables, pas combien seront vendus. En parallèle, Bloomberg rapporte que GPT‑6.3 Astra d’OpenAI s’est classé deuxième sur 111 modèles dans un test d’Artificial Analysis.",
-          "**Ed Yardeni estime que les investissements en IA ralentiront.** Le fondateur de Yardeni Research juge que le rythme des investissements n’était pas soutenable et que le ralentissement pourrait rendre le déploiement plus rationnel. C’est son analyse de la volatilité, pas une annonce de réduction de dépenses. Bloomberg rappelait que le S&P 500 avait perdu environ 3 % la semaine précédente."
+          "**La trêve commerciale sino-américaine arrive à échéance le 10 janvier.** Assis à côté de Donald Trump, Xi Jinping a pris la parole en premier au G20 avant de rencontrer notamment Emmanuel Macron et Friedrich Merz. Un dîner Trump-Xi était prévu mardi soir. Au moment de l’épisode, aucune modalité de prolongation de la trêve n’avait été annoncée. Selon Bloomberg, le Vietnam s’est engagé à retirer les droits de douane sur presque tous les produits américains.",
+          "**Plusieurs dirigeants du G20 demandent un cessez-le-feu après l’intervention de Poutine.** Le président russe a défendu la guerre par vidéoconférence. Des dirigeants du Royaume-Uni, d’Italie et du Canada ont condamné l’invasion. Emmanuel Macron a lié la levée des sanctions à la fin de la guerre; le président finlandais Alexander Stubb estime que les dirigeants russe et ukrainien doivent se rencontrer en personne pour amorcer une démarche sérieuse.",
+          "**AstraZeneca s’entend pour acheter Rhythm pour un montant pouvant atteindre 11,2 milliards $ US.** Selon les notes de l’épisode, l’achat ajouterait des traitements expérimentaux contre des maladies rares, dont une forme peu courante d’obésité. Les notes situent aussi les ventes d’infrastructure infonuagique d’Oracle à environ 10 milliards $ US, contre 9,06 milliards $ US attendus.",
+          "**Un juge fédéral rejette la nouvelle poursuite contre James Comey.** Le ministère de la Justice accusait l’ancien directeur du FBI d’avoir communiqué illégalement des informations classifiées, ce qu’il nie. Le juge a conclu que le délai de cinq ans pour porter l’accusation était expiré. Il a toutefois indiqué que l’enquête pourrait se poursuivre et qu’une règle spéciale pourrait permettre une nouvelle mise en accusation."
         ]
       }
     }
