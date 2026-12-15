@@ -61,6 +61,42 @@
         "https://money.tmx.com/en/quote/FEQT%3ACC",
         "https://fidcaproductsapi.fidelity.ca/FidcaProductsAPI/api/fundPage/fund/EN/FEQT"
       ]
+    },
+    {
+      "quote_symbol": "FEQT.NE",
+      "currency": "CAD",
+      "session": "2026-12-11",
+      "provider_close": 18.440001,
+      "close": 18.32,
+      "verified_at": "2026-12-15T17:25:07.182058+00:00",
+      "source_urls": [
+        "https://money.tmx.com/en/quote/FEQT%3ACC",
+        "https://ca.investing.com/etfs/feqt-historical-data"
+      ]
+    },
+    {
+      "quote_symbol": "FBAL.NE",
+      "currency": "CAD",
+      "session": "2026-12-11",
+      "provider_close": 15.31,
+      "close": 15.27,
+      "verified_at": "2026-12-15T17:25:07.182098+00:00",
+      "source_urls": [
+        "https://money.tmx.com/en/quote/FBAL%3ACC",
+        "https://ca.investing.com/etfs/fbal-historical-data"
+      ]
+    },
+    {
+      "quote_symbol": "FCIN.NE",
+      "currency": "CAD",
+      "session": "2026-12-11",
+      "provider_close": 15.46,
+      "close": 15.43,
+      "verified_at": "2026-12-15T17:25:07.182105+00:00",
+      "source_urls": [
+        "https://money.tmx.com/en/quote/FCIN%3ACC",
+        "https://ca.investing.com/etfs/fcin-historical-data"
+      ]
     }
   ]
 }
