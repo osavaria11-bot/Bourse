@@ -4,8 +4,8 @@
   "currency": "CAD",
   "capital": 10000.0,
   "inception": "2026-10-19",
-  "as_of": "2026-12-14",
-  "updated_at": "2026-12-14T20:24:09-05:00",
+  "as_of": "2026-12-15",
+  "updated_at": "2026-12-16T10:13:35-05:00",
   "benchmarks": [
     "FEQT",
     "VEQT",
@@ -201,6 +201,10 @@
         {
           "date": "2026-12-14",
           "value": 9437.693433970115
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9336.25007074768
         }
       ],
       "initial_positions": [
@@ -430,6 +434,10 @@
         {
           "date": "2026-12-14",
           "value": 9776.129336795566
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9688.370542782615
         }
       ],
       "initial_positions": [
@@ -672,6 +680,10 @@
         {
           "date": "2026-12-14",
           "value": 9852.45828997751
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9745.509612693393
         }
       ],
       "initial_positions": [
@@ -910,6 +922,10 @@
         {
           "date": "2026-12-14",
           "value": 9753.463279323796
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9670.634584162393
         }
       ],
       "initial_positions": [
@@ -1169,6 +1185,10 @@
         {
           "date": "2026-12-14",
           "value": 9637.54625919194
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9558.49171944699
         }
       ],
       "initial_positions": [
@@ -1427,6 +1447,10 @@
         {
           "date": "2026-12-14",
           "value": 9592.182950041832
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9492.87370495191
         }
       ],
       "initial_positions": [
@@ -1678,6 +1702,10 @@
         {
           "date": "2026-12-14",
           "value": 9480.331970038204
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9388.984678933602
         }
       ],
       "initial_positions": [
@@ -1927,6 +1955,10 @@
         {
           "date": "2026-12-14",
           "value": 9375.283949417613
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9297.02434361242
         }
       ],
       "initial_positions": [
@@ -2162,6 +2194,10 @@
         {
           "date": "2026-12-14",
           "value": 9279.789652764852
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9199.223192909016
         }
       ],
       "initial_positions": [
@@ -2396,6 +2432,10 @@
         {
           "date": "2026-12-14",
           "value": 9577.210817753288
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9513.323888628858
         }
       ],
       "initial_positions": [
@@ -2623,6 +2663,10 @@
         {
           "date": "2026-12-14",
           "value": 9550.765694753221
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9472.863687083081
         }
       ],
       "initial_positions": [
@@ -2846,6 +2890,10 @@
         {
           "date": "2026-12-14",
           "value": 9488.784521443047
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9384.454840063792
         }
       ],
       "initial_positions": [
@@ -3041,6 +3089,10 @@
         {
           "date": "2026-12-14",
           "value": 9463.47775735012
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9361.667631745604
         }
       ],
       "initial_positions": [
@@ -3236,6 +3288,10 @@
         {
           "date": "2026-12-14",
           "value": 9607.67757512383
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9529.635193120961
         }
       ],
       "initial_positions": [
@@ -3431,6 +3487,10 @@
         {
           "date": "2026-12-14",
           "value": 9776.251963603929
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9712.687257689626
         }
       ],
       "initial_positions": [
@@ -3633,6 +3693,10 @@
         {
           "date": "2026-12-14",
           "value": 9816.504944375274
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9707.58165099969
         }
       ],
       "initial_positions": [
@@ -3883,6 +3947,10 @@
         {
           "date": "2026-12-14",
           "value": 9566.448691851261
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9476.836455177547
         }
       ],
       "initial_positions": [
@@ -4130,6 +4198,10 @@
         {
           "date": "2026-12-14",
           "value": 9527.931551445974
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9439.443471455465
         }
       ],
       "initial_positions": [
@@ -4405,6 +4477,10 @@
         {
           "date": "2026-12-14",
           "value": 9502.25345784245
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9414.514815640743
         }
       ],
       "initial_positions": [
@@ -4675,6 +4751,10 @@
         {
           "date": "2026-12-14",
           "value": 9354.999418849276
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9256.124934699463
         }
       ],
       "initial_positions": [
@@ -4912,6 +4992,10 @@
         {
           "date": "2026-12-14",
           "value": 9403.530478085655
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9309.8084844906
         }
       ],
       "initial_positions": [
@@ -5163,6 +5247,10 @@
         {
           "date": "2026-12-14",
           "value": 9318.188256426029
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9213.374827725547
         }
       ],
       "initial_positions": [
@@ -5407,6 +5495,10 @@
         {
           "date": "2026-12-14",
           "value": 9300.25967684659
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9176.623059557629
         }
       ],
       "initial_positions": [
@@ -5609,6 +5701,10 @@
         {
           "date": "2026-12-14",
           "value": 9367.04312520366
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9297.064307711766
         }
       ],
       "initial_positions": [
@@ -5861,6 +5957,10 @@
         {
           "date": "2026-12-14",
           "value": 9464.586712840377
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9379.736285248067
         }
       ],
       "initial_positions": [
@@ -6122,6 +6222,10 @@
         {
           "date": "2026-12-14",
           "value": 9450.43211127814
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9361.126877462426
         }
       ],
       "initial_positions": [
@@ -6393,6 +6497,10 @@
         {
           "date": "2026-12-14",
           "value": 9555.36045963961
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9458.324405742771
         }
       ],
       "initial_positions": [
@@ -6639,6 +6747,10 @@
         {
           "date": "2026-12-14",
           "value": 9016.921665954544
+        },
+        {
+          "date": "2026-12-15",
+          "value": 8931.91893063197
         }
       ],
       "initial_positions": [
@@ -6906,6 +7018,10 @@
         {
           "date": "2026-12-14",
           "value": 9019.44145767888
+        },
+        {
+          "date": "2026-12-15",
+          "value": 8933.186929351143
         }
       ],
       "initial_positions": [
@@ -7171,6 +7287,10 @@
         {
           "date": "2026-12-14",
           "value": 9589.204406309467
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9484.816088717953
         }
       ],
       "initial_positions": [
@@ -7233,7 +7353,7 @@
       ]
     }
   ],
-  "source_ledger_sha256": "3129d657ba4c35de56c1863646882880757eb3f70f62f2b6156b341a6eac08fe",
+  "source_ledger_sha256": "4725c133d7d17f2d8e0deb21649059d36813eeefd1ec994aae6f2bb6439bc72d",
   "source_registry_sha256": "c0d628f36c6c89b51a27aef588b54658e1ecf24856a8203c40c66b228ef963e3",
   "supplemental_sha256": "9108b0216c33e90bf8b5a229a5dce790d7dcb9f5c7d910e5e4ad8e0b59f319e8",
   "price_revisions": [
@@ -7787,6 +7907,31 @@
       "revised_close": 18.98,
       "yahoo_next_close_available": true,
       "confirmation": "Revised historical close confirmed by Yahoo and TMX. Fidelity's dated market price confirms the new close."
+    },
+    {
+      "ticker": "XSU",
+      "recorded_on": "2026-12-15",
+      "date": "2026-12-14",
+      "accepted_close": 48.64500045776367,
+      "next_date": "2026-12-15",
+      "next_close": 47.95,
+      "evidence": [
+        {
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/quote/XSU.TO/history/",
+          "close": 48.650001525878906,
+          "next_close": 47.95000076293945
+        },
+        {
+          "source": "TMX Money",
+          "source_url": "https://money.tmx.com/en/quote/XSU",
+          "close": 48.65,
+          "next_close": 47.95
+        }
+      ],
+      "revised_close": 48.65,
+      "yahoo_next_close_available": true,
+      "confirmation": "Revised historical close confirmed by Yahoo and TMX; adjacent closes taken together from TMX."
     }
   ],
   "price_source_changes": [
