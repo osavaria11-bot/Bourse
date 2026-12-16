@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "portfolio_exposures",
-  "generated_at": "2026-12-16T08:37:08.937594+00:00",
+  "generated_at": "2026-12-16T20:26:21.811874+00:00",
   "benchmark": "FEQT",
   "methodology": "Pondérations par valeur de marché en CAD; FNB décomposés; secteurs GICS; pays de risque ou pays publié par l’émetteur. Aucun calcul selon les devises ou le chiffre d’affaires géographique. Solde non détaillé conservé explicitement. Arrondis de collecte harmonisés à 100 %.",
   "labels": {
@@ -855,7 +855,7 @@
       ],
       "source_url": "https://www.fidelity.ca/en/products/etfs/fcuv/",
       "note": "Répartition publiée par Fidelity; solde hors secteurs et pays non détaillés conservés séparément.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "fidelity"
@@ -967,7 +967,7 @@
       ],
       "source_url": "https://www.fidelity.ca/en/products/etfs/feqt/",
       "note": "Répartition publiée par Fidelity; solde hors secteurs et pays non détaillés conservés séparément.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "fidelity"
@@ -1631,47 +1631,47 @@
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 14.9841241
+          "weight": 15.25876841
         },
         {
           "id": "consumer_discretionary",
-          "weight": 11.75705265
+          "weight": 11.88380526
         },
         {
           "id": "consumer_staples",
-          "weight": 7.38940654
+          "weight": 7.31523861
         },
         {
           "id": "energy",
-          "weight": 0.46771491
+          "weight": 0.43788081
         },
         {
           "id": "financials",
-          "weight": 0.23245735
+          "weight": 0.22405671
         },
         {
           "id": "health_care",
-          "weight": 5.30667719
+          "weight": 5.15327247
         },
         {
           "id": "industrials",
-          "weight": 3.86506688
+          "weight": 3.83139262
         },
         {
           "id": "materials",
-          "weight": 1.13566184
+          "weight": 1.1111754
         },
         {
           "id": "other_assets",
-          "weight": 1.20323791
+          "weight": 1.21622096
         },
         {
           "id": "technology",
-          "weight": 52.46557127
+          "weight": 52.36630702
         },
         {
           "id": "utilities",
-          "weight": 1.19302936
+          "weight": 1.201881729999992
         }
       ],
       "geography": [
@@ -1702,9 +1702,9 @@
       ],
       "source_url": "https://funds.cifinancial.com/en/documents/static/Fund_Profiles/Exchange_Traded_Funds/383287/CIInvescoNASDAQ100IndexETF_Monthly_Profile.pdf",
       "note": "QQC : part QQQM de 99,51 % publiée par CI au 31 août; placements QQQM au 2026-10-09, reclassés selon les secteurs GICS publiés par BlackRock. ARM classé en technologie d’après son activité de concepteur de semi-conducteurs. Géographie CI au 31 août. Dates distinctes, comparaison sectorielle indicative.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
-      "sector_as_of": "2026-12-08",
+      "sector_as_of": "2026-12-15",
       "sector_indicative": true,
       "underlying_source_url": "https://www.invesco.com/us/en/financial-products/etfs/invesco-nasdaq-100-etf.html",
       "classification_source_url": "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio-fund",
@@ -2094,70 +2094,74 @@
     {
       "id": "VCN",
       "title": "Vanguard FTSE Canada All Cap Index ETF",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 1.14152954
+          "weight": 1.28154923
         },
         {
           "id": "consumer_discretionary",
-          "weight": 3.07835877
+          "weight": 3.32309801
         },
         {
           "id": "consumer_staples",
-          "weight": 2.9894488
+          "weight": 3.18086809
         },
         {
           "id": "energy",
-          "weight": 17.54038298
+          "weight": 16.44776013
         },
         {
           "id": "financials",
-          "weight": 35.56580577
+          "weight": 35.21676887
         },
         {
           "id": "health_care",
-          "weight": 0.31719987
+          "weight": 0.3372698
         },
         {
           "id": "industrials",
-          "weight": 10.45702582
+          "weight": 11.12115333
         },
         {
           "id": "materials",
-          "weight": 15.44736382
+          "weight": 16.11135033
         },
         {
           "id": "other_assets",
-          "weight": 0.86167966
+          "weight": 0.6648396
         },
         {
           "id": "real_estate",
-          "weight": 1.20864952
+          "weight": 1.29477922
         },
         {
           "id": "technology",
-          "weight": 8.66321653
+          "weight": 8.07618515
+        },
+        {
+          "id": "unclassified",
+          "weight": 0.00565
         },
         {
           "id": "utilities",
-          "weight": 2.729338920000008
+          "weight": 2.93872824
         }
       ],
       "geography": [
         {
           "id": "canada",
-          "weight": 99.96102002
+          "weight": 99.95349003
         },
         {
           "id": "united_states",
-          "weight": 0.03897998
+          "weight": 0.04650997
         }
       ],
       "source_url": "https://www.vanguard.ca/en/product/etf/equity/9561/vanguard-ftse-canada-all-cap-index-etf",
       "note": "Titres sous-jacents reclassés selon les secteurs GICS fournis par Vanguard; pondérations sur la totalité du FNB.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "vanguard",
@@ -2168,66 +2172,70 @@
     {
       "id": "VDY",
       "title": "Vanguard Canadian High Dividend",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 2.21750044
+          "weight": 2.55744026
         },
         {
           "id": "consumer_discretionary",
-          "weight": 2.59250052
+          "weight": 2.90174029
         },
         {
           "id": "consumer_staples",
-          "weight": 0.31333006
+          "weight": 0.34610003
         },
         {
           "id": "energy",
-          "weight": 29.18357584
+          "weight": 28.11082281
         },
         {
           "id": "financials",
-          "weight": 58.54642171
+          "weight": 58.40573584
         },
         {
           "id": "health_care",
-          "weight": 0.08419002
+          "weight": 0.09321001
         },
         {
           "id": "industrials",
-          "weight": 0.23707005
+          "weight": 0.22666002
         },
         {
           "id": "materials",
-          "weight": 1.84926037
+          "weight": 1.93567019
         },
         {
           "id": "other_assets",
-          "weight": 0.41830008
+          "weight": 0.48135005
         },
         {
           "id": "technology",
-          "weight": 0.38179008
+          "weight": 0.36940004
+        },
+        {
+          "id": "unclassified",
+          "weight": 0.00363
         },
         {
           "id": "utilities",
-          "weight": 4.176060830000006
+          "weight": 4.56824046
         }
       ],
       "geography": [
         {
           "id": "canada",
-          "weight": 99.96454999
+          "weight": 99.98494
         },
         {
           "id": "united_states",
-          "weight": 0.03545001
+          "weight": 0.01506
         }
       ],
       "source_url": "https://www.vanguard.ca/en/product/etf/equity/9560/vanguard-ftse-canadian-high-dividend-yield-index-etf",
       "note": "Titres sous-jacents reclassés selon les secteurs GICS fournis par Vanguard; pondérations sur la totalité du FNB.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "vanguard",
@@ -2238,113 +2246,113 @@
     {
       "id": "VEE",
       "title": "Vanguard Emerging Markets",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 6.22468062
+          "weight": 6.0931366
         },
         {
           "id": "consumer_discretionary",
-          "weight": 8.92819089
+          "weight": 9.10593997
         },
         {
           "id": "consumer_staples",
-          "weight": 3.46242035
+          "weight": 3.65740195
         },
         {
           "id": "energy",
-          "weight": 4.0264704
+          "weight": 3.93020135
         },
         {
           "id": "financials",
-          "weight": 19.73448197
+          "weight": 20.49685491
         },
         {
           "id": "health_care",
-          "weight": 3.75785038
+          "weight": 3.98770123
         },
         {
           "id": "industrials",
-          "weight": 6.71291067
+          "weight": 6.9091448
         },
         {
           "id": "materials",
-          "weight": 7.08110071
+          "weight": 6.94940471
         },
         {
           "id": "other_assets",
-          "weight": 4.72108047
+          "weight": 5.10871876
         },
         {
           "id": "real_estate",
-          "weight": 2.06837021
+          "weight": 2.14215529
         },
         {
           "id": "technology",
-          "weight": 30.61432306
+          "weight": 28.86703649
         },
         {
           "id": "unclassified",
-          "weight": 0.04512
+          "weight": 0.0443199
         },
         {
           "id": "utilities",
-          "weight": 2.6230002699999937
+          "weight": 2.70798404
         }
       ],
       "geography": [
         {
           "id": "brazil",
-          "weight": 3.86116039
+          "weight": 3.9559013
         },
         {
           "id": "canada",
-          "weight": 0.0315
+          "weight": 0.01422997
         },
         {
           "id": "chile",
-          "weight": 0.57368006
+          "weight": 0.58241872
         },
         {
           "id": "china",
-          "weight": 6.15781062
+          "weight": 6.35323602
         },
         {
           "id": "colombia",
-          "weight": 0.21247002
+          "weight": 0.18911958
         },
         {
           "id": "czech_republic",
-          "weight": 0.13696001
+          "weight": 0.13191971
         },
         {
           "id": "egypt",
-          "weight": 0.08533001
+          "weight": 0.09517979
         },
         {
           "id": "greece",
-          "weight": 0.0005
+          "weight": 0.00022
         },
         {
           "id": "hong_kong",
-          "weight": 17.9568418
+          "weight": 17.37270178
         },
         {
           "id": "hungary",
-          "weight": 0.38881004
+          "weight": 0.35952921
         },
         {
           "id": "iceland",
-          "weight": 0.08090001
+          "weight": 0.07829983
         },
         {
           "id": "india",
-          "weight": 16.31654163
+          "weight": 18.49466931
         },
         {
           "id": "indonesia",
-          "weight": 0.61492006
+          "weight": 0.66354854
         },
         {
           "id": "korea_south",
@@ -2352,23 +2360,23 @@
         },
         {
           "id": "kuwait",
-          "weight": 0.71495007
+          "weight": 0.73364839
         },
         {
           "id": "malaysia",
-          "weight": 1.74447017
+          "weight": 1.68668629
         },
         {
           "id": "mexico",
-          "weight": 2.07606021
+          "weight": 2.05821547
         },
         {
           "id": "other_assets",
-          "weight": 0.02472
+          "weight": 0.04984989
         },
         {
           "id": "philippines",
-          "weight": 0.40178004
+          "weight": 0.39401913
         },
         {
           "id": "pk",
@@ -2376,15 +2384,15 @@
         },
         {
           "id": "poland",
-          "weight": 0.00355
+          "weight": 0.00341999
         },
         {
           "id": "qatar",
-          "weight": 0.56749006
+          "weight": 0.6378986
         },
         {
           "id": "ro",
-          "weight": 0.13672001
+          "weight": 0.13011971
         },
         {
           "id": "russia",
@@ -2392,52 +2400,52 @@
         },
         {
           "id": "saudi_arabia",
-          "weight": 2.92170029
+          "weight": 3.00347339
         },
         {
           "id": "singapore",
-          "weight": 0.08686001
+          "weight": 0.08006982
         },
         {
           "id": "south_africa",
-          "weight": 3.55489036
+          "weight": 3.48702233
         },
         {
           "id": "taiwan",
-          "weight": 32.20482322
+          "weight": 29.71849462
         },
         {
           "id": "thailand",
-          "weight": 1.66050017
+          "weight": 1.61593644
         },
         {
           "id": "turkey",
-          "weight": 0.67498007
+          "weight": 0.67320852
         },
         {
           "id": "united_arab_emirates",
-          "weight": 1.59604016
+          "weight": 1.90132582
         },
         {
           "id": "united_kingdom",
-          "weight": 0.02368
+          "weight": 0.02865994
         },
         {
           "id": "united_states",
-          "weight": 5.13617051
+          "weight": 5.456068
         },
         {
           "id": "vn",
-          "weight": 0.05183001
+          "weight": 0.04935989
         },
         {
           "id": "xe",
-          "weight": 0.0009899899999920672
+          "weight": 0.00118
         }
       ],
       "source_url": "https://www.vanguard.ca/en/product/etf/equity/9556/vanguard-ftse-emerging-markets-all-cap-index-etf",
       "note": "Titres sous-jacents reclassés selon les secteurs GICS fournis par Vanguard; pondérations sur la totalité du FNB.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "vanguard",
@@ -2448,209 +2456,209 @@
     {
       "id": "VEQT",
       "title": "Vanguard All-Equity ETF Portfolio",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 4.93580826
+          "weight": 5.30536302
         },
         {
           "id": "consumer_discretionary",
-          "weight": 7.03085601
+          "weight": 7.52809591
         },
         {
           "id": "consumer_staples",
-          "weight": 4.38755623
+          "weight": 4.59795529
         },
         {
           "id": "energy",
-          "weight": 8.18566029
+          "weight": 7.56665579
         },
         {
           "id": "financials",
-          "weight": 21.79628065
+          "weight": 21.88952995
         },
         {
           "id": "health_care",
-          "weight": 6.92167561
+          "weight": 7.14046715
         },
         {
           "id": "industrials",
-          "weight": 11.0265208
+          "weight": 11.33808372
         },
         {
           "id": "materials",
-          "weight": 7.19275661
+          "weight": 7.34899648
         },
         {
           "id": "other_assets",
-          "weight": 1.00514372
+          "weight": 0.98253686
         },
         {
           "id": "real_estate",
-          "weight": 1.92264711
+          "weight": 2.00808357
         },
         {
           "id": "technology",
-          "weight": 23.04337526
+          "weight": 21.62855079
         },
         {
           "id": "unclassified",
-          "weight": 0.00738003
+          "weight": 0.00781997
         },
         {
           "id": "utilities",
-          "weight": 2.544339419999994
+          "weight": 2.657861499999994
         }
       ],
       "geography": [
         {
           "id": "australia",
-          "weight": 1.13322419
+          "weight": 1.10652646
         },
         {
           "id": "austria",
-          "weight": 0.06537024
+          "weight": 0.06505979
         },
         {
           "id": "belgium",
-          "weight": 0.18283068
+          "weight": 0.19059939
         },
         {
           "id": "brazil",
-          "weight": 0.25980096
+          "weight": 0.27283913
         },
         {
           "id": "canada",
-          "weight": 30.7559938
+          "weight": 30.40227271
         },
         {
           "id": "chile",
-          "weight": 0.03859014
+          "weight": 0.04015987
         },
         {
           "id": "china",
-          "weight": 0.41457153
+          "weight": 0.4385286
         },
         {
           "id": "colombia",
-          "weight": 0.01430005
+          "weight": 0.01304996
         },
         {
           "id": "czech_republic",
-          "weight": 0.00922003
+          "weight": 0.00910997
         },
         {
           "id": "denmark",
-          "weight": 0.26677099
+          "weight": 0.27255913
         },
         {
           "id": "egypt",
-          "weight": 0.00574002
+          "weight": 0.00655998
         },
         {
           "id": "finland",
-          "weight": 0.16441061
+          "weight": 0.16462947
         },
         {
           "id": "france",
-          "weight": 1.27879473
+          "weight": 1.32290577
         },
         {
           "id": "germany",
-          "weight": 1.23247456
+          "weight": 1.22108609
         },
         {
           "id": "greece",
-          "weight": 0.05605021
+          "weight": 0.05593982
         },
         {
           "id": "hong_kong",
-          "weight": 1.50640557
+          "weight": 1.50617518
         },
         {
           "id": "hungary",
-          "weight": 0.0261701
+          "weight": 0.02479992
         },
         {
           "id": "iceland",
-          "weight": 0.00543002
+          "weight": 0.00539998
         },
         {
           "id": "india",
-          "weight": 1.09793406
+          "weight": 1.27565592
         },
         {
           "id": "indonesia",
-          "weight": 0.04135015
+          "weight": 0.04572985
         },
         {
           "id": "ireland",
-          "weight": 0.05652021
+          "weight": 0.05764982
         },
         {
           "id": "israel",
-          "weight": 0.2164908
+          "weight": 0.21121932
         },
         {
           "id": "italy",
-          "weight": 0.50025185
+          "weight": 0.50251839
         },
         {
           "id": "japan",
-          "weight": 4.1362153
+          "weight": 4.13137678
         },
         {
           "id": "korea_south",
-          "weight": 1.54688572
+          "weight": 1.4694753
         },
         {
           "id": "kuwait",
-          "weight": 0.04814018
+          "weight": 0.05059984
         },
         {
           "id": "malaysia",
-          "weight": 0.11745043
+          "weight": 0.11636963
         },
         {
           "id": "mexico",
-          "weight": 0.13972052
+          "weight": 0.14197955
         },
         {
           "id": "netherlands",
-          "weight": 0.72668269
+          "weight": 0.68089782
         },
         {
           "id": "new_zealand",
-          "weight": 0.03782014
+          "weight": 0.03870988
         },
         {
           "id": "norway",
-          "weight": 0.14960055
+          "weight": 0.14195955
         },
         {
           "id": "other_assets",
-          "weight": 0.00932003
+          "weight": 0.01349996
         },
         {
           "id": "philippines",
-          "weight": 0.0270301
+          "weight": 0.02720991
         },
         {
           "id": "poland",
-          "weight": 0.10531039
+          "weight": 0.10300967
         },
         {
           "id": "portugal",
-          "weight": 0.03217012
+          "weight": 0.03299989
         },
         {
           "id": "qatar",
-          "weight": 0.03819014
+          "weight": 0.04401986
         },
         {
           "id": "ro",
-          "weight": 0.00920003
+          "weight": 0.00895997
         },
         {
           "id": "russia",
@@ -2658,64 +2666,64 @@
         },
         {
           "id": "saudi_arabia",
-          "weight": 0.19655073
+          "weight": 0.20718934
         },
         {
           "id": "singapore",
-          "weight": 0.26418098
+          "weight": 0.25246919
         },
         {
           "id": "south_africa",
-          "weight": 0.23924089
+          "weight": 0.24046923
         },
         {
           "id": "spain",
-          "weight": 0.53816199
+          "weight": 0.56723818
         },
         {
           "id": "sweden",
-          "weight": 0.52810195
+          "weight": 0.5323383
         },
         {
           "id": "switzerland",
-          "weight": 1.40055518
+          "weight": 1.42170545
         },
         {
           "id": "taiwan",
-          "weight": 2.16686802
+          "weight": 2.04974344
         },
         {
           "id": "thailand",
-          "weight": 0.11172041
+          "weight": 0.11147964
         },
         {
           "id": "turkey",
-          "weight": 0.04545017
+          "weight": 0.04639985
         },
         {
           "id": "united_arab_emirates",
-          "weight": 0.1073704
+          "weight": 0.13113958
         },
         {
           "id": "united_kingdom",
-          "weight": 2.21968821
+          "weight": 2.23166286
         },
         {
           "id": "united_states",
-          "weight": 45.72583919
+          "weight": 45.99053283
         },
         {
           "id": "vn",
-          "weight": 0.00348001
+          "weight": 0.00338999
         },
         {
           "id": "xe",
-          "weight": 0.0003500299999953768
+          "weight": 0.00218999
         }
       ],
       "source_url": "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
       "note": "Titres sous-jacents reclassés selon les secteurs GICS fournis par Vanguard; pondérations sur la totalité du FNB.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "vanguard",
@@ -2726,70 +2734,70 @@
     {
       "id": "VFV",
       "title": "Vanguard S&P 500 Index ETF",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 8.40642084
+          "weight": 9.19228816
         },
         {
           "id": "consumer_discretionary",
-          "weight": 9.0139309
+          "weight": 9.77078805
         },
         {
           "id": "consumer_staples",
-          "weight": 4.9821105
+          "weight": 5.23086895
         },
         {
           "id": "energy",
-          "weight": 3.90321039
+          "weight": 3.54907929
         },
         {
           "id": "financials",
-          "weight": 12.12171121
+          "weight": 12.57314749
         },
         {
           "id": "health_care",
-          "weight": 10.23535102
+          "weight": 10.44939791
         },
         {
           "id": "industrials",
-          "weight": 8.13487081
+          "weight": 8.35219833
         },
         {
           "id": "materials",
-          "weight": 1.73366017
+          "weight": 1.76312965
         },
         {
           "id": "other_assets",
-          "weight": 0.19822002
+          "weight": 0.21457996
         },
         {
           "id": "real_estate",
-          "weight": 1.79481018
+          "weight": 1.86989963
         },
         {
           "id": "technology",
-          "weight": 37.39053374
+          "weight": 34.88780302
         },
         {
           "id": "utilities",
-          "weight": 2.0851702199999935
+          "weight": 2.146819560000006
         }
       ],
       "geography": [
         {
           "id": "canada",
-          "weight": 0.01615
+          "weight": 0.01199
         },
         {
           "id": "united_states",
-          "weight": 99.98385
+          "weight": 99.98801
         }
       ],
       "source_url": "https://www.vanguard.ca/en/product/etf/equity/9563/vanguard-sp-500-index-etf",
       "note": "Titres sous-jacents reclassés selon les secteurs GICS fournis par Vanguard; pondérations sur la totalité du FNB.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "vanguard",
@@ -3170,77 +3178,77 @@
     {
       "id": "VIU",
       "title": "Vanguard FTSE Developed All Cap ex North America ETF",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 3.32429036
+          "weight": 3.30547537
         },
         {
           "id": "consumer_discretionary",
-          "weight": 8.21904616
+          "weight": 8.65149789
         },
         {
           "id": "consumer_staples",
-          "weight": 6.32620165
+          "weight": 6.51562088
         },
         {
           "id": "energy",
-          "weight": 3.98308845
+          "weight": 3.65785488
         },
         {
           "id": "financials",
-          "weight": 22.46490485
+          "weight": 22.7109082
         },
         {
           "id": "health_care",
-          "weight": 9.61404212
+          "weight": 9.96338605
         },
         {
           "id": "industrials",
-          "weight": 18.22072716
+          "weight": 18.23620447
         },
         {
           "id": "materials",
-          "weight": 6.28136178
+          "weight": 6.23876127
         },
         {
           "id": "other_assets",
-          "weight": 0.87559746
+          "weight": 1.19825832
         },
         {
           "id": "real_estate",
-          "weight": 2.44291292
+          "weight": 2.50929649
         },
         {
           "id": "technology",
-          "weight": 14.84001696
+          "weight": 13.48938111
         },
         {
           "id": "unclassified",
-          "weight": 0.01793995
+          "weight": 0.01755998
         },
         {
           "id": "utilities",
-          "weight": 3.389870180000008
+          "weight": 3.50579509
         }
       ],
       "geography": [
         {
           "id": "australia",
-          "weight": 6.56296097
+          "weight": 6.41059103
         },
         {
           "id": "austria",
-          "weight": 0.3785689
+          "weight": 0.37698947
         },
         {
           "id": "belgium",
-          "weight": 1.05884693
+          "weight": 1.10426845
         },
         {
           "id": "canada",
-          "weight": 0.07081979
+          "weight": 0.17514975
         },
         {
           "id": "china",
@@ -3248,104 +3256,104 @@
         },
         {
           "id": "denmark",
-          "weight": 1.54489552
+          "weight": 1.57915779
         },
         {
           "id": "finland",
-          "weight": 0.95208724
+          "weight": 0.95391866
         },
         {
           "id": "france",
-          "weight": 7.40562852
+          "weight": 7.66509927
         },
         {
           "id": "germany",
-          "weight": 7.1373593
+          "weight": 7.07507009
         },
         {
           "id": "greece",
-          "weight": 0.32457906
+          "weight": 0.32411955
         },
         {
           "id": "hong_kong",
-          "weight": 1.72666499
+          "weight": 1.7845475
         },
         {
           "id": "ireland",
-          "weight": 0.32736905
+          "weight": 0.33399953
         },
         {
           "id": "israel",
-          "weight": 1.25382636
+          "weight": 1.22399829
         },
         {
           "id": "italy",
-          "weight": 2.8972316
+          "weight": 2.91182592
         },
         {
           "id": "japan",
-          "weight": 23.95336054
+          "weight": 23.93716649
         },
         {
           "id": "korea_south",
-          "weight": 8.95840402
+          "weight": 8.51397808
         },
         {
           "id": "netherlands",
-          "weight": 4.2083978
+          "weight": 3.94519448
         },
         {
           "id": "new_zealand",
-          "weight": 0.21913936
+          "weight": 0.22425969
         },
         {
           "id": "norway",
-          "weight": 0.86655749
+          "weight": 0.82254885
         },
         {
           "id": "other_assets",
-          "weight": 0.01264996
+          "weight": 0.02396997
         },
         {
           "id": "poland",
-          "weight": 0.60853824
+          "weight": 0.59549917
         },
         {
           "id": "portugal",
-          "weight": 0.18623946
+          "weight": 0.19119973
         },
         {
           "id": "singapore",
-          "weight": 1.49591566
+          "weight": 1.430918
         },
         {
           "id": "spain",
-          "weight": 3.11662096
+          "weight": 3.2866854
         },
         {
           "id": "sweden",
-          "weight": 3.05834113
+          "weight": 3.08449568
         },
         {
           "id": "switzerland",
-          "weight": 8.11091648
+          "weight": 8.23706847
         },
         {
           "id": "united_kingdom",
-          "weight": 12.84495275
+          "weight": 12.91869191
         },
         {
           "id": "united_states",
-          "weight": 0.71736792
+          "weight": 0.8572788
         },
         {
           "id": "xe",
-          "weight": 0.00167
+          "weight": 0.01221998
         }
       ],
       "source_url": "https://www.vanguard.ca/en/product/etf/equity/9569/vanguard-ftse-developed-all-cap-ex-north-america-index-etf",
       "note": "Titres sous-jacents reclassés selon les secteurs GICS fournis par Vanguard; pondérations sur la totalité du FNB.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "vanguard",
@@ -3518,162 +3526,162 @@
     {
       "id": "XEF",
       "title": "iShares Core MSCI EAFE IMI Index ETF",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 3.82173583
+          "weight": 3.95899751
         },
         {
           "id": "consumer_discretionary",
-          "weight": 8.67948017
+          "weight": 8.78055594
         },
         {
           "id": "consumer_staples",
-          "weight": 6.99343775
+          "weight": 7.09165467
         },
         {
           "id": "energy",
-          "weight": 3.93690416
+          "weight": 3.73808687
         },
         {
           "id": "financials",
-          "weight": 23.49642755
+          "weight": 23.98823298
         },
         {
           "id": "health_care",
-          "weight": 10.93241739
+          "weight": 10.87418947
         },
         {
           "id": "industrials",
-          "weight": 18.99927165
+          "weight": 19.18761513
         },
         {
           "id": "materials",
-          "weight": 6.45249298
+          "weight": 6.33692781
         },
         {
           "id": "other_assets",
-          "weight": 1.16531264
+          "weight": 0.50854304
         },
         {
           "id": "real_estate",
-          "weight": 2.68398838
+          "weight": 2.77273645
         },
         {
           "id": "technology",
-          "weight": 9.09987511
+          "weight": 8.97694187
         },
         {
           "id": "utilities",
-          "weight": 3.7386563900000063
+          "weight": 3.785518260000006
         }
       ],
       "geography": [
         {
           "id": "australia",
-          "weight": 7.08452777
+          "weight": 6.94774623
         },
         {
           "id": "austria",
-          "weight": 0.41246482
+          "weight": 0.40583049
         },
         {
           "id": "belgium",
-          "weight": 1.29488698
+          "weight": 1.27700128
         },
         {
           "id": "canada",
-          "weight": 0.42007958
+          "weight": 0.19355175
         },
         {
           "id": "denmark",
-          "weight": 1.76670807
+          "weight": 1.76797292
         },
         {
           "id": "european_union",
-          "weight": 0.06560776
+          "weight": 0.06905599
         },
         {
           "id": "finland",
-          "weight": 1.07387307
+          "weight": 1.07199301
         },
         {
           "id": "france",
-          "weight": 8.78324615
+          "weight": 8.79442027
         },
         {
           "id": "germany",
-          "weight": 7.89653994
+          "weight": 7.87937754
         },
         {
           "id": "greece",
-          "weight": 0.01555511
+          "weight": 0.01561851
         },
         {
           "id": "hong_kong",
-          "weight": 1.82403423
+          "weight": 1.79538059
         },
         {
           "id": "ireland",
-          "weight": 0.39826296
+          "weight": 0.39853766
         },
         {
           "id": "israel",
-          "weight": 1.56171862
+          "weight": 1.57975587
         },
         {
           "id": "italy",
-          "weight": 3.06070366
+          "weight": 3.06426891
         },
         {
           "id": "japan",
-          "weight": 25.31718703
+          "weight": 25.26273163
         },
         {
           "id": "netherlands",
-          "weight": 4.56956837
+          "weight": 4.56403146
         },
         {
           "id": "new_zealand",
-          "weight": 0.21068385
+          "weight": 0.21781437
         },
         {
           "id": "norway",
-          "weight": 0.93719186
+          "weight": 0.91507273
         },
         {
           "id": "portugal",
-          "weight": 0.21091473
+          "weight": 0.20825003
         },
         {
           "id": "singapore",
-          "weight": 1.66259128
+          "weight": 1.65745229
         },
         {
           "id": "spain",
-          "weight": 3.497206
+          "weight": 3.47226271
         },
         {
           "id": "sweden",
-          "weight": 3.7575068
+          "weight": 3.71008425
         },
         {
           "id": "switzerland",
-          "weight": 9.12280949
+          "weight": 9.07107744
         },
         {
           "id": "united_kingdom",
-          "weight": 14.53549082
+          "weight": 14.41329338
         },
         {
           "id": "united_states",
-          "weight": 0.5206410500000063
+          "weight": 1.2474186899999937
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/251421/ishares-msci-eafe-imi-index-etf",
       "note": "Secteurs GICS et pays de risque; pondérations des placements sous-jacents, obligations et liquidités incluses.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -3683,262 +3691,266 @@
     {
       "id": "XEQT",
       "title": "iShares Core Equity ETF Portfolio",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 5.58049166
+          "weight": 5.66396901
         },
         {
           "id": "consumer_discretionary",
-          "weight": 7.64660078
+          "weight": 7.79596935
         },
         {
           "id": "consumer_staples",
-          "weight": 4.96236829
+          "weight": 5.04988088
         },
         {
           "id": "energy",
-          "weight": 7.01989183
+          "weight": 6.78490445
         },
         {
           "id": "financials",
-          "weight": 20.65604423
+          "weight": 20.95552946
         },
         {
           "id": "health_care",
-          "weight": 7.94638899
+          "weight": 7.96691944
         },
         {
           "id": "industrials",
-          "weight": 12.03287347
+          "weight": 12.16531948
         },
         {
           "id": "materials",
-          "weight": 7.08777333
+          "weight": 6.99613513
         },
         {
           "id": "other_assets",
-          "weight": 0.64223698
+          "weight": 0.63391609
         },
         {
           "id": "real_estate",
-          "weight": 2.09215958
+          "weight": 2.1619642
         },
         {
           "id": "technology",
-          "weight": 20.67412147
+          "weight": 20.75547975
         },
         {
           "id": "unclassified",
-          "weight": 0.66880832
+          "weight": 0.00392462
         },
         {
           "id": "utilities",
-          "weight": 2.99024107
+          "weight": 3.0660881400000015
         }
       ],
       "geography": [
         {
           "id": "australia",
-          "weight": 1.7423251
+          "weight": 1.72967292
         },
         {
           "id": "austria",
-          "weight": 0.10087461
+          "weight": 0.10047485
         },
         {
           "id": "belgium",
-          "weight": 0.31667029
+          "weight": 0.31619805
         },
         {
           "id": "bermuda",
-          "weight": 0.0556087
+          "weight": 0.06042747
         },
         {
           "id": "brazil",
-          "weight": 0.1824036
+          "weight": 0.18517464
         },
         {
           "id": "canada",
-          "weight": 25.71821729
+          "weight": 25.76558027
         },
         {
           "id": "chile",
-          "weight": 0.02477471
+          "weight": 0.02619995
         },
         {
           "id": "china",
-          "weight": 0.92669192
+          "weight": 0.96448932
         },
         {
           "id": "colombia",
-          "weight": 0.0088731
+          "weight": 0.00943796
         },
         {
           "id": "czech_republic",
-          "weight": 0.00539985
+          "weight": 0.00555606
         },
         {
           "id": "denmark",
-          "weight": 0.43205153
+          "weight": 0.43776952
         },
         {
           "id": "egypt",
-          "weight": 0.00433946
+          "weight": 0.00439184
         },
         {
           "id": "european_union",
-          "weight": 0.01616838
+          "weight": 0.01728552
         },
         {
           "id": "finland",
-          "weight": 0.26262219
+          "weight": 0.2654334
         },
         {
           "id": "france",
-          "weight": 2.14796201
+          "weight": 2.17736829
         },
         {
           "id": "germany",
-          "weight": 1.9311248
+          "weight": 1.95086987
         },
         {
           "id": "greece",
-          "weight": 0.03690985
+          "weight": 0.03416152
         },
         {
           "id": "hong_kong",
-          "weight": 0.44837926
+          "weight": 0.44849231
         },
         {
           "id": "hungary",
-          "weight": 0.01554209
+          "weight": 0.0158854
         },
         {
           "id": "india",
-          "weight": 0.75852968
+          "weight": 0.7947134
         },
         {
           "id": "indonesia",
-          "weight": 0.02601343
+          "weight": 0.02603379
         },
         {
           "id": "ireland",
-          "weight": 0.09738919
+          "weight": 0.09861327
         },
         {
           "id": "israel",
-          "weight": 0.38192041
+          "weight": 0.39113761
         },
         {
           "id": "italy",
-          "weight": 0.74850717
+          "weight": 0.75867909
         },
         {
           "id": "japan",
-          "weight": 6.19140767
+          "weight": 6.25486834
         },
         {
           "id": "korea_south",
-          "weight": 0.91000006
+          "weight": 0.87253329
         },
         {
           "id": "kuwait",
-          "weight": 0.03178857
+          "weight": 0.03316142
         },
         {
           "id": "malaysia",
-          "weight": 0.05632989
+          "weight": 0.05747899
         },
         {
           "id": "mexico",
-          "weight": 0.08674873
+          "weight": 0.08647161
         },
         {
           "id": "netherlands",
-          "weight": 1.11750877
+          "weight": 1.13004691
         },
         {
           "id": "new_zealand",
-          "weight": 0.05152232
+          "weight": 0.05390386
         },
         {
           "id": "norway",
-          "weight": 0.22919216
+          "weight": 0.22655189
         },
         {
           "id": "peru",
-          "weight": 0.01719752
+          "weight": 0.01700348
         },
         {
           "id": "philippines",
-          "weight": 0.016743
+          "weight": 0.01749462
         },
         {
           "id": "poland",
-          "weight": 0.06377145
+          "weight": 0.06362127
         },
         {
           "id": "portugal",
-          "weight": 0.05157875
+          "weight": 0.05158446
         },
         {
           "id": "qatar",
-          "weight": 0.02966634
+          "weight": 0.03084979
+        },
+        {
+          "id": "russian_federation",
+          "weight": 1.2e-07
         },
         {
           "id": "saudi_arabia",
-          "weight": 0.13068704
+          "weight": 0.13202521
         },
         {
           "id": "singapore",
-          "weight": 0.40660069
+          "weight": 0.41037147
         },
         {
           "id": "south_africa",
-          "weight": 0.16035455
+          "weight": 0.16177541
         },
         {
           "id": "spain",
-          "weight": 0.85525004
+          "weight": 0.85967778
         },
         {
           "id": "sweden",
-          "weight": 0.92181698
+          "weight": 0.92136716
         },
         {
           "id": "switzerland",
-          "weight": 2.23101799
+          "weight": 2.24668573
         },
         {
           "id": "taiwan",
-          "weight": 1.27160565
+          "weight": 1.22438571
         },
         {
           "id": "thailand",
-          "weight": 0.05833425
+          "weight": 0.05966208
         },
         {
           "id": "turkey",
-          "weight": 0.02301619
+          "weight": 0.02454288
         },
         {
           "id": "united_arab_emirates",
-          "weight": 0.07883358
+          "weight": 0.08438329
         },
         {
           "id": "united_kingdom",
-          "weight": 3.55472353
+          "weight": 3.56860766
         },
         {
           "id": "united_states",
-          "weight": 45.06500566
+          "weight": 44.826899250000004
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio-fund",
       "note": "Secteurs GICS et pays de risque; pondérations des placements sous-jacents, obligations et liquidités incluses.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -3948,50 +3960,50 @@
     {
       "id": "XGD",
       "title": "iShares Global Gold",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "materials",
-          "weight": 99.69960804
+          "weight": 99.81001887
         },
         {
           "id": "other_assets",
-          "weight": 0.30039196
+          "weight": 0.18998113
         }
       ],
       "geography": [
         {
           "id": "australia",
-          "weight": 0.20665902
+          "weight": 0.21155332
         },
         {
           "id": "brazil",
-          "weight": 0.34734285
+          "weight": 0.34463298
         },
         {
           "id": "canada",
-          "weight": 63.37880799
+          "weight": 63.5644461
         },
         {
           "id": "colombia",
-          "weight": 0.07593453
+          "weight": 0.08385443
         },
         {
           "id": "south_africa",
-          "weight": 11.30292302
+          "weight": 11.3363825
         },
         {
           "id": "united_kingdom",
-          "weight": 1.48239419
+          "weight": 1.49330543
         },
         {
           "id": "united_states",
-          "weight": 23.205938400000008
+          "weight": 22.96582524
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239848/ishares-sptsx-global-gold-index-etf",
       "note": "Secteurs GICS et pays de risque; pondérations des placements sous-jacents, obligations et liquidités incluses.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -4001,302 +4013,302 @@
     {
       "id": "XGRO",
       "title": "iShares Core Growth ETF Portfolio",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "bonds",
-          "weight": 19.68443557
+          "weight": 20.47559706
         },
         {
           "id": "communication_services",
-          "weight": 4.50178987
+          "weight": 4.5260038
         },
         {
           "id": "consumer_discretionary",
-          "weight": 6.1663311
+          "weight": 6.22795355
         },
         {
           "id": "consumer_staples",
-          "weight": 3.99701904
+          "weight": 4.02937434
         },
         {
           "id": "energy",
-          "weight": 5.57253583
+          "weight": 5.33594252
         },
         {
           "id": "financials",
-          "weight": 16.51142173
+          "weight": 16.58667807
         },
         {
           "id": "health_care",
-          "weight": 6.43201482
+          "weight": 6.38821851
         },
         {
           "id": "industrials",
-          "weight": 9.67697052
+          "weight": 9.69384327
         },
         {
           "id": "materials",
-          "weight": 5.62730547
+          "weight": 5.50438994
         },
         {
           "id": "other_assets",
-          "weight": 0.57534452
+          "weight": 0.51717882
         },
         {
           "id": "real_estate",
-          "weight": 1.68534442
+          "weight": 1.72553837
         },
         {
           "id": "technology",
-          "weight": 16.65026775
+          "weight": 16.55320894
         },
         {
           "id": "unclassified",
-          "weight": 0.52396551
+          "weight": 0.00313258
         },
         {
           "id": "utilities",
-          "weight": 2.39525385
+          "weight": 2.43294023
         }
       ],
       "geography": [
         {
           "id": "australia",
-          "weight": 1.45094546
+          "weight": 1.42943691
         },
         {
           "id": "austria",
-          "weight": 0.08210628
+          "weight": 0.08104812
         },
         {
           "id": "barbados",
-          "weight": 2.414e-05
+          "weight": 2.523e-05
         },
         {
           "id": "belgium",
-          "weight": 0.26656044
+          "weight": 0.26429874
         },
         {
           "id": "bermuda",
-          "weight": 0.04582706
+          "weight": 0.04925972
         },
         {
           "id": "brazil",
-          "weight": 0.15151344
+          "weight": 0.15261323
         },
         {
           "id": "canada",
-          "weight": 34.97259659
+          "weight": 35.35687523
         },
         {
           "id": "cayman_islands",
-          "weight": 2.318e-05
+          "weight": 2.423e-05
         },
         {
           "id": "chile",
-          "weight": 0.02770109
+          "weight": 0.02896216
         },
         {
           "id": "china",
-          "weight": 0.75167337
+          "weight": 0.77549423
         },
         {
           "id": "colombia",
-          "weight": 0.00764127
+          "weight": 0.00804694
         },
         {
           "id": "czech_republic",
-          "weight": 0.00432104
+          "weight": 0.00440621
         },
         {
           "id": "denmark",
-          "weight": 0.35289151
+          "weight": 0.3543974
         },
         {
           "id": "egypt",
-          "weight": 0.00346711
+          "weight": 0.00347739
         },
         {
           "id": "european_union",
-          "weight": 0.01315019
+          "weight": 0.01393236
         },
         {
           "id": "finland",
-          "weight": 0.21431033
+          "weight": 0.21468531
         },
         {
           "id": "france",
-          "weight": 1.82997039
+          "weight": 1.84054505
         },
         {
           "id": "germany",
-          "weight": 1.67967671
+          "weight": 1.68389396
         },
         {
           "id": "greece",
-          "weight": 0.02954501
+          "weight": 0.02710409
         },
         {
           "id": "hong_kong",
-          "weight": 0.37094609
+          "weight": 0.36802231
         },
         {
           "id": "hungary",
-          "weight": 0.01241771
+          "weight": 0.01257782
         },
         {
           "id": "india",
-          "weight": 0.60783596
+          "weight": 0.63111545
         },
         {
           "id": "indonesia",
-          "weight": 0.02558357
+          "weight": 0.02560826
         },
         {
           "id": "ireland",
-          "weight": 0.09223261
+          "weight": 0.09307439
         },
         {
           "id": "israel",
-          "weight": 0.311502
+          "weight": 0.31617366
         },
         {
           "id": "italy",
-          "weight": 0.61977217
+          "weight": 0.62296994
         },
         {
           "id": "japan",
-          "weight": 5.08235427
+          "weight": 5.0901818
         },
         {
           "id": "kazakhstan",
-          "weight": 0.00106243
+          "weight": 0.00111076
         },
         {
           "id": "korea_south",
-          "weight": 0.73155686
+          "weight": 0.69555433
         },
         {
           "id": "kuwait",
-          "weight": 0.02554725
+          "weight": 0.0264123
         },
         {
           "id": "luxembourg",
-          "weight": 0.00338
+          "weight": 0.00356177
         },
         {
           "id": "macau",
-          "weight": 0.00078332
+          "weight": 0.0008158
         },
         {
           "id": "malaysia",
-          "weight": 0.04788782
+          "weight": 0.0485345
         },
         {
           "id": "mexico",
-          "weight": 0.08178556
+          "weight": 0.08147741
         },
         {
           "id": "morocco",
-          "weight": 0.00104577
+          "weight": 0.00109514
         },
         {
           "id": "netherlands",
-          "weight": 0.91889361
+          "weight": 0.92123151
         },
         {
           "id": "new_zealand",
-          "weight": 0.04394949
+          "weight": 0.04557458
         },
         {
           "id": "norway",
-          "weight": 0.19132912
+          "weight": 0.18773098
         },
         {
           "id": "oman",
-          "weight": 1.15e-06
+          "weight": 1.2e-06
         },
         {
           "id": "panama",
-          "weight": 0.00049367
+          "weight": 0.00051383
         },
         {
           "id": "peru",
-          "weight": 0.0146754
+          "weight": 0.01443549
         },
         {
           "id": "philippines",
-          "weight": 0.0133772
+          "weight": 0.01385198
         },
         {
           "id": "poland",
-          "weight": 0.05112983
+          "weight": 0.05056
         },
         {
           "id": "portugal",
-          "weight": 0.04210232
+          "weight": 0.04173548
         },
         {
           "id": "qatar",
-          "weight": 0.02564128
+          "weight": 0.02644266
         },
         {
           "id": "saudi_arabia",
-          "weight": 0.11379382
+          "weight": 0.11432514
         },
         {
           "id": "singapore",
-          "weight": 0.33227041
+          "weight": 0.33239918
         },
         {
           "id": "south_africa",
-          "weight": 0.13038828
+          "weight": 0.13046284
         },
         {
           "id": "spain",
-          "weight": 0.70683731
+          "weight": 0.70461535
         },
         {
           "id": "supranational",
-          "weight": 0.06458258
+          "weight": 0.06681501
         },
         {
           "id": "sweden",
-          "weight": 0.75208786
+          "weight": 0.74506476
         },
         {
           "id": "switzerland",
-          "weight": 1.85546608
+          "weight": 1.84871483
         },
         {
           "id": "taiwan",
-          "weight": 1.01762886
+          "weight": 0.97118098
         },
         {
           "id": "thailand",
-          "weight": 0.04849061
+          "weight": 0.04921035
         },
         {
           "id": "turkey",
-          "weight": 0.01844314
+          "weight": 0.01948855
         },
         {
           "id": "united_arab_emirates",
-          "weight": 0.06865421
+          "weight": 0.07273885
         },
         {
           "id": "united_kingdom",
-          "weight": 3.0052683
+          "weight": 2.99515018
         },
         {
           "id": "united_states",
-          "weight": 40.68485747
+          "weight": 40.34094412
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
       "note": "Secteurs GICS et pays de risque; pondérations des placements sous-jacents, obligations et liquidités incluses.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -4306,78 +4318,74 @@
     {
       "id": "XIC",
       "title": "iShares Core S&P/TSX Capped Composite ETF",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 1.62640462
+          "weight": 1.6750749
         },
         {
           "id": "consumer_discretionary",
-          "weight": 3.22861418
+          "weight": 3.30003547
         },
         {
           "id": "consumer_staples",
-          "weight": 3.25338425
+          "weight": 3.37870785
         },
         {
           "id": "energy",
-          "weight": 16.25836516
+          "weight": 15.79684953
         },
         {
           "id": "financials",
-          "weight": 31.6643515
+          "weight": 33.55175562
         },
         {
           "id": "health_care",
-          "weight": 0.34095005
+          "weight": 0.34313272
         },
         {
           "id": "industrials",
-          "weight": 10.69278203
+          "weight": 10.7620908
         },
         {
           "id": "materials",
-          "weight": 16.58550181
+          "weight": 16.29450311
         },
         {
           "id": "other_assets",
-          "weight": 0.31353267
+          "weight": 0.31667658
         },
         {
           "id": "real_estate",
-          "weight": 1.27000557
+          "weight": 1.30148905
         },
         {
           "id": "technology",
-          "weight": 8.25296676
-        },
-        {
-          "id": "unclassified",
-          "weight": 2.58188569
+          "weight": 9.18229946
         },
         {
           "id": "utilities",
-          "weight": 3.931255710000006
+          "weight": 4.097384910000006
         }
       ],
       "geography": [
         {
           "id": "bermuda",
-          "weight": 0.21471848
+          "weight": 0.23199263
         },
         {
           "id": "canada",
-          "weight": 98.41886326
+          "weight": 98.42143526
         },
         {
           "id": "united_states",
-          "weight": 1.36641826
+          "weight": 1.34657211
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239837/ishares-sptsx-capped-composite-index-etf",
       "note": "Secteurs GICS et pays de risque; pondérations des placements sous-jacents, obligations et liquidités incluses.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -4387,70 +4395,66 @@
     {
       "id": "XIU",
       "title": "iShares S&P/TSX 60 Index ETF",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 1.74174436
+          "weight": 1.78676708
         },
         {
           "id": "consumer_discretionary",
-          "weight": 3.45830104
+          "weight": 3.5389029
         },
         {
           "id": "consumer_staples",
-          "weight": 3.6561747
+          "weight": 3.79933347
         },
         {
           "id": "energy",
-          "weight": 16.9364684
+          "weight": 16.41730065
         },
         {
           "id": "financials",
-          "weight": 36.84713739
+          "weight": 39.17592939
         },
         {
           "id": "industrials",
-          "weight": 8.27637959
+          "weight": 8.2535805
         },
         {
           "id": "materials",
-          "weight": 12.88670411
+          "weight": 12.69159023
         },
         {
           "id": "other_assets",
-          "weight": 0.2344962
+          "weight": 0.32880508
         },
         {
           "id": "real_estate",
-          "weight": 0.22960429
+          "weight": 0.23140452
         },
         {
           "id": "technology",
-          "weight": 9.51799693
-        },
-        {
-          "id": "unclassified",
-          "weight": 3.18991957
+          "weight": 10.64855711
         },
         {
           "id": "utilities",
-          "weight": 3.02507342
+          "weight": 3.12782907
         }
       ],
       "geography": [
         {
           "id": "canada",
-          "weight": 98.37552921
+          "weight": 98.39940367
         },
         {
           "id": "united_states",
-          "weight": 1.62447079
+          "weight": 1.60059633
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239832/ishares-sptsx-60-index-etf",
       "note": "Secteurs GICS et pays de risque; pondérations des placements sous-jacents, obligations et liquidités incluses.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -4481,70 +4485,70 @@
     {
       "id": "XUS",
       "title": "iShares Core S&P 500 Index ETF",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 9.2437236
+          "weight": 9.24439274
         },
         {
           "id": "consumer_discretionary",
-          "weight": 9.66960787
+          "weight": 9.84739554
         },
         {
           "id": "consumer_staples",
-          "weight": 5.31931576
+          "weight": 5.33812274
         },
         {
           "id": "energy",
-          "weight": 3.6130102
+          "weight": 3.44234353
         },
         {
           "id": "financials",
-          "weight": 12.64891882
+          "weight": 12.43278898
         },
         {
           "id": "health_care",
-          "weight": 10.64887584
+          "weight": 10.61306247
         },
         {
           "id": "industrials",
-          "weight": 8.43361199
+          "weight": 8.44703967
         },
         {
           "id": "materials",
-          "weight": 1.7644034
+          "weight": 1.73298559
         },
         {
           "id": "other_assets",
-          "weight": 0.24533424
+          "weight": 0.53715028
         },
         {
           "id": "real_estate",
-          "weight": 1.90998282
+          "weight": 1.97532824
         },
         {
           "id": "technology",
-          "weight": 34.34411052
+          "weight": 34.21928338
         },
         {
           "id": "utilities",
-          "weight": 2.1591049399999935
+          "weight": 2.1701068399999937
         }
       ],
       "geography": [
         {
           "id": "canada",
-          "weight": 0.01087903
+          "weight": 0.01151206
         },
         {
           "id": "united_states",
-          "weight": 99.98912097
+          "weight": 99.98848794
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/251422/ishares-sp-500-index-etf",
       "note": "Secteurs GICS et pays de risque; pondérations des placements sous-jacents, obligations et liquidités incluses.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -4707,7 +4711,7 @@
       ],
       "source_url": "https://www.fidelity.ca/en/products/etfs/fcin/",
       "note": "Répartition publiée par Fidelity; pays non détaillés conservés séparément.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "fidelity"
@@ -4716,70 +4720,70 @@
     {
       "id": "XSP",
       "title": "iShares Core S&P 500 Index ETF (CAD Hedged)",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 9.24467775
+          "weight": 9.28256295
         },
         {
           "id": "consumer_discretionary",
-          "weight": 9.67060598
+          "weight": 9.88805555
         },
         {
           "id": "consumer_staples",
-          "weight": 5.31986482
+          "weight": 5.36016391
         },
         {
           "id": "energy",
-          "weight": 3.61338314
+          "weight": 3.45655701
         },
         {
           "id": "financials",
-          "weight": 12.65022446
+          "weight": 12.48412411
         },
         {
           "id": "health_care",
-          "weight": 10.64997504
+          "weight": 10.65688393
         },
         {
           "id": "industrials",
-          "weight": 8.43448252
+          "weight": 8.4819176
         },
         {
           "id": "materials",
-          "weight": 1.76458553
+          "weight": 1.7401411
         },
         {
           "id": "other_assets",
-          "weight": 0.23503741
+          "weight": 0.12646698
         },
         {
           "id": "real_estate",
-          "weight": 1.91017998
+          "weight": 1.9834844
         },
         {
           "id": "technology",
-          "weight": 34.34765558
+          "weight": 34.36057521
         },
         {
           "id": "utilities",
-          "weight": 2.159327790000006
+          "weight": 2.1790672500000015
         }
       ],
       "geography": [
         {
           "id": "canada",
-          "weight": 0.05062506
+          "weight": 0.06030484
         },
         {
           "id": "united_states",
-          "weight": 99.94937494
+          "weight": 99.93969516
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239727/ishares-sp-500-index-etf-cadhedged-fund",
       "note": "Secteurs GICS et pays des placements sous-jacents publiés par iShares. Actifs au comptant positifs normalisés; dérivés de couverture de change exclus.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -4790,130 +4794,134 @@
     {
       "id": "XSU",
       "title": "iShares U.S. Small Cap Index ETF (CAD Hedged)",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 2.46517576
+          "weight": 2.66994964
         },
         {
           "id": "consumer_discretionary",
-          "weight": 9.5867957
+          "weight": 9.48648556
         },
         {
           "id": "consumer_staples",
-          "weight": 2.10922239
+          "weight": 2.19083431
         },
         {
           "id": "energy",
-          "weight": 6.1185278
+          "weight": 5.87452267
         },
         {
           "id": "financials",
-          "weight": 18.8009906
+          "weight": 18.22686983
         },
         {
           "id": "health_care",
-          "weight": 21.63200007
+          "weight": 22.11591195
         },
         {
           "id": "industrials",
-          "weight": 13.36916307
+          "weight": 13.49686761
         },
         {
           "id": "materials",
-          "weight": 3.73001245
+          "weight": 3.96573906
         },
         {
           "id": "other_assets",
-          "weight": 0.24495569
+          "weight": 0.34867196
         },
         {
           "id": "real_estate",
-          "weight": 6.02499971
+          "weight": 6.29026178
         },
         {
           "id": "technology",
-          "weight": 12.83512293
+          "weight": 12.35770953
         },
         {
           "id": "unclassified",
-          "weight": 0.05772054
+          "weight": 0.14287963
         },
         {
           "id": "utilities",
-          "weight": 3.02531329
+          "weight": 2.8332964699999983
         }
       ],
       "geography": [
         {
           "id": "belgium",
-          "weight": 0.00913959
+          "weight": 0.00956206
         },
         {
           "id": "bermuda",
-          "weight": 0.44819011
+          "weight": 0.44421482
         },
         {
           "id": "brazil",
-          "weight": 0.13207854
+          "weight": 0.12717339
         },
         {
           "id": "canada",
-          "weight": 0.62671828
+          "weight": 0.75640505
         },
         {
           "id": "china",
-          "weight": 0.0056259
+          "weight": 0.00695605
         },
         {
           "id": "gibraltar",
-          "weight": 0.0012413
+          "weight": 0.00125289
         },
         {
           "id": "isle_of_man",
-          "weight": 0.00456479
+          "weight": 0.00368851
         },
         {
           "id": "israel",
-          "weight": 0.05287546
+          "weight": 0.06349649
         },
         {
           "id": "italy",
-          "weight": 0.02100203
+          "weight": 0.02218117
         },
         {
           "id": "japan",
-          "weight": 0.00084088
+          "weight": 0.00140324
+        },
+        {
+          "id": "jersey",
+          "weight": 0.00594371
         },
         {
           "id": "monaco",
-          "weight": 0.04421638
+          "weight": 0.04561523
         },
         {
           "id": "norway",
-          "weight": 0.22662771
+          "weight": 0.23943238
         },
         {
           "id": "panama",
-          "weight": 0.0507232
+          "weight": 0.05363374
         },
         {
           "id": "singapore",
-          "weight": 0.01446517
+          "weight": 0.01771086
         },
         {
           "id": "united_kingdom",
-          "weight": 0.05003248
+          "weight": 0.05495679
         },
         {
           "id": "united_states",
-          "weight": 98.31165818
+          "weight": 98.14637362
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239711/ishares-us-small-cap-index-etf-cadhedged-fund",
       "note": "Secteurs GICS et pays des placements sous-jacents publiés par iShares. Actifs au comptant positifs normalisés; dérivés de couverture de change exclus.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -4924,46 +4932,46 @@
     {
       "id": "XSB",
       "title": "iShares Core Canadian Short Term Bond Index ETF",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "bonds",
-          "weight": 99.93077223
+          "weight": 99.91632896
         },
         {
           "id": "other_assets",
-          "weight": 0.06922777
+          "weight": 0.08367104
         }
       ],
       "geography": [
         {
           "id": "canada",
-          "weight": 94.85885911
+          "weight": 94.86796239
         },
         {
           "id": "france",
-          "weight": 0.288661
+          "weight": 0.28850858
         },
         {
           "id": "germany",
-          "weight": 0.57512769
+          "weight": 0.57306153
         },
         {
           "id": "supranational",
-          "weight": 1.16012893
+          "weight": 1.15909803
         },
         {
           "id": "switzerland",
-          "weight": 0.04842637
+          "weight": 0.04845439
         },
         {
           "id": "united_states",
-          "weight": 3.0687969
+          "weight": 3.0629150799999922
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239491/ishares-canadian-short-term-bond-index-etf",
       "note": "Secteurs GICS et pays des placements sous-jacents publiés par iShares.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -5082,86 +5090,86 @@
     {
       "id": "XIG",
       "title": "iShares U.S. IG Corporate Bond Index ETF (CAD Hedged)",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "bonds",
-          "weight": 99.01999501
+          "weight": 99.99607712
         },
         {
           "id": "other_assets",
-          "weight": 0.98000499
+          "weight": 0.00392288
         }
       ],
       "geography": [
         {
           "id": "australia",
-          "weight": 0.84882081
+          "weight": 0.84849323
         },
         {
           "id": "belgium",
-          "weight": 0.70927575
+          "weight": 0.73194268
         },
         {
           "id": "brazil",
-          "weight": 0.13556833
+          "weight": 0.13723294
         },
         {
           "id": "canada",
-          "weight": 2.4854881
+          "weight": 1.41460655
         },
         {
           "id": "france",
-          "weight": 0.457683
+          "weight": 0.46948431
         },
         {
           "id": "germany",
-          "weight": 0.3154002
+          "weight": 0.32233431
         },
         {
           "id": "ireland",
-          "weight": 0.62173786
+          "weight": 0.62731885
         },
         {
           "id": "israel",
-          "weight": 0.12691546
+          "weight": 0.13166849
         },
         {
           "id": "japan",
-          "weight": 1.91516244
+          "weight": 1.94112556
         },
         {
           "id": "luxembourg",
-          "weight": 0.03862818
+          "weight": 0.04000145
         },
         {
           "id": "netherlands",
-          "weight": 0.31452092
+          "weight": 0.3172748
         },
         {
           "id": "norway",
-          "weight": 0.07677676
+          "weight": 0.07710454
         },
         {
           "id": "spain",
-          "weight": 0.68703407
+          "weight": 0.69040622
         },
         {
           "id": "switzerland",
-          "weight": 0.62733325
+          "weight": 0.16428769
         },
         {
           "id": "united_kingdom",
-          "weight": 4.46124516
+          "weight": 4.50058204
         },
         {
           "id": "united_states",
-          "weight": 86.17840971
+          "weight": 87.58613634
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239859/ishares-us-ig-corporate-bond-index-etf-cadhedged-fund",
       "note": "Secteurs GICS et pays des placements sous-jacents publiés par iShares.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -5893,30 +5901,30 @@
     {
       "id": "XLF",
       "title": "Financial Select Sector SPDR",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "financials",
-          "weight": 99.816959
+          "weight": 99.782484
         },
         {
           "id": "other_assets",
-          "weight": 0.183041
+          "weight": 0.217516
         }
       ],
       "geography": [
         {
           "id": "other_assets",
-          "weight": 0.183041
+          "weight": 0.217516
         },
         {
           "id": "united_states",
-          "weight": 99.816959
+          "weight": 99.782484
         }
       ],
       "source_url": "https://www.ssga.com/us/en/intermediary/etfs/state-street-financial-select-sector-spdr-etf-xlf",
       "note": "Actions financières du Financial Select Sector Index américain; exposition géographique par marché de l’indice. Liquidités, instruments monétaires et solde hors actions conservés séparément.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ssga_xlf",
@@ -5969,51 +5977,51 @@
     {
       "id": "SPYM",
       "title": "State Street SPDR Portfolio S&P 500",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-15",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 9.27092709
+          "weight": 9.3
         },
         {
           "id": "consumer_discretionary",
-          "weight": 9.6909691
+          "weight": 9.9
         },
         {
           "id": "consumer_staples",
-          "weight": 5.33053305
+          "weight": 5.37
         },
         {
           "id": "energy",
-          "weight": 3.62036204
+          "weight": 3.46
         },
         {
           "id": "financials",
-          "weight": 12.68126813
+          "weight": 12.5
         },
         {
           "id": "health_care",
-          "weight": 10.68106811
+          "weight": 10.67
         },
         {
           "id": "industrials",
-          "weight": 8.45084508
+          "weight": 8.49
         },
         {
           "id": "materials",
-          "weight": 1.77017702
+          "weight": 1.74
         },
         {
           "id": "real_estate",
-          "weight": 1.91019102
+          "weight": 1.99
         },
         {
           "id": "technology",
-          "weight": 34.43344334
+          "weight": 34.4
         },
         {
           "id": "utilities",
-          "weight": 2.16021602
+          "weight": 2.18
         }
       ],
       "geography": [
@@ -6024,7 +6032,7 @@
       ],
       "source_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-portfolio-sp-500-etf-spym",
       "note": "Répartition sectorielle publiée du fonds S&P 500; géographie par marché de l’indice américain. Liquidités techniques non ventilées dans ce tableau de l’émetteur.",
-      "checked_at": "2026-12-09T13:34:22.761389+00:00",
+      "checked_at": "2026-12-16T20:26:21.811874+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ssga_spym"
