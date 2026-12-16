@@ -4,8 +4,7 @@ import {expected,finitePrice,nowNY,session,yahooChart} from '../js/strategy-f-en
 
 const tickers=['SOXX','SOXL','SOXS','QQQ'];
 const destination=new URL('../data/strategy-k-h4-indicators.json',import.meta.url);
-export function collectIndicators(responses,now=new Date()){
- const close=expected(now);
+export function collectIndicators(responses,now=new Date(),close=expected(now)){
  const dates=[close];
  for(let i=0;i<50;i++)dates.unshift(session(dates[0],-1));
  const prices=Object.fromEntries(tickers.map(symbol=>{
