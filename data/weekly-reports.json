@@ -1,35 +1,44 @@
 {
   "schema_version": 1,
   "kind": "savy_weekly_reports",
-  "generated_at": "2026-12-05T01:50:46+00:00",
+  "generated_at": "2026-12-16T13:25:43+00:00",
   "reports": {
     "real_estate": {
       "title": "Débriefing immobilier",
-      "edition_date": "2026-11-02",
+      "edition_date": "2026-12-16",
       "document_scope": "full",
-      "summary": "Le changement confirmé est financier : le 28 octobre, la Banque du Canada a relevé son taux de 25 pb à 2,50 %, tandis que les rendements Canada 5 ans et 10 ans n’ont augmenté que de 8 pb et 6 pb depuis le 22 octobre, à 3,58 % et 3,84 % au 29 octobre. Aucun nouvel indice national de cap rates n’est paru; Allied fournit plutôt une preuve ciblée de baisse des valeurs de bureaux, avec des taux de valorisation relevés de 36 à 49 pb en moyenne sur neuf mois. Au Québec, aucun nouveau jeu complet de loyers ou de vacance n’est disponible; le changement exploitable est le plafond SCHL de 3,0 % pour les hausses 2027 de certaines unités MLI Select. Une seule piste montérégienne est retenue sous conditions : le 25, route 104, demandé 1,495 M$, actif le 2 novembre; le revenu brut publié est contradictoire et le RNE n’est pas divulgué.",
+      "summary": "Priorité à la diligence du 129-129A, boulevard Saint-Jean-Baptiste à Châteauguay, demandé à 995 000 $. Les baux annoncés sont échelonnés jusqu’en 2031. Environ 62 200 $ de RNE annuel documenté soutiendraient un seuil illustratif de 6,25 %. Depuis le brief du 2 novembre, le taux directeur a monté de 25 pb à 2,75 %, tandis que le Canada 5 ans a reculé de 32 pb à 3,26 % au 14 décembre. L’enquête locative de la SCHL donne 4,2 % de vacance au Canada, 5,0 % à Montréal et 2,8 % dans la RMR de Québec. Trois inscriptions actives ont été vérifiées le 16 décembre.",
       "highlights": [
-        "Financement confirmé : taux directeur à 2,50 % le 28 octobre (+25 pb). Au 29 octobre, Canada 5 ans à 3,58 % (+8 pb depuis le 22) et 10 ans à 3,84 % (+6 pb); la dette variable se renchérit immédiatement, mais le fixe doit être coté séparément.",
-        "Valorisation : aucun nouvel indice national de cap rates depuis le brief précédent. Allied a relevé ses taux de capitalisation, d’actualisation et terminaux de 36 à 49 pb en moyenne sur neuf mois et inscrit 931,95 M$ de pertes de juste valeur; preuve ciblée de bureaux, non indice de marché complet.",
-        "Canada : dans le GTA, 2,5 M pi² industriels ont été livrés au T3, dont 85 % non engagés; 63 % du pipeline de 12,3 M pi² est disponible. Primaris publie +12,7 % sur les renouvellements, mais son occupation en place de 87,7 % reste 410 pb sous l’an dernier.",
-        "Québec : pas de nouvelle série complète de loyers ou de vacance. La SCHL affiche 3,0 % pour les hausses 2027 des unités abordables québécoises auxquelles son indice MLI Select s’applique; les autres loyers ne sont pas visés par cette observation.",
-        "Montérégie — ventes conclues : Place Roberval à Longueuil, 22,406 M$ pour 144 logements (155 597 $/logement), clôture le 5 octobre; 2588-2642, ch. de Chambly, 13,5 M$ et 247 $/pi², date de clôture non divulguée; 899, montée de la Pomme-d’Or, 1,675 M$ et 348,52 $/pi², vente en juin publiée le 29 octobre. RNE et cap rates non divulgués.",
-        "Acquisition conditionnelle : 25, route 104, prix demandé de 1,495 M$, inscription active vérifiée le 2 novembre. Revenu brut publié contradictoire de 114 540,12 $ ou 116 112 $; aucun RNE publié. Le rendement brut de 7,66 % et le DSCR illustratif de 1,54× à 70 % LTV, 5,50 %, 30 ans ne sont que des calculs de présélection."
+        "Financement. Le 9 décembre, le taux directeur est passé de 2,50 % à 2,75 %. Au 14 décembre, les références Canada 5 ans et 10 ans valent 3,26 % et 3,55 %, soit −32 et −29 pb depuis le 29 octobre. Le préférentiel RBC est monté à 4,95 % le 10 décembre. Faire recoter le fixe, le variable et l’assuré.",
+        "Canada. CBRE chiffre les investissements du T3 à 16,8 G$, concentrés dans de grandes opérations, avec 15,5 % de transactions en moins. Le dernier cap national CBRE vérifié reste celui du T3, à 6,56 %.",
+        "Québec. La vacance à Montréal est passée de 2,9 % à 5,0 %, contre 4,2 % au Canada. À Québec, elle est de 2,8 %, avec une détente concentrée sur la Rive-Sud. Réviser la vacance et les concessions selon le secteur et l’âge de l’immeuble.",
+        "Montérégie. Un triplex du chemin du Lac à Longueuil s’est vendu 675 000 $ le 4 décembre, soit 225 000 $ par logement. Une publication du 10 novembre rapporte une vente de 34 M$ au 1501, rue Ampère à Boucherville, avec date de clôture non divulguée. Le RNE et les taux de capitalisation de ces ventes sont non divulgués.",
+        "Suivi du 25, route 104. Toujours demandé à 1,495 M$; la fiche donne le 17 octobre comme date de mise en marché. Les revenus bruts publiés demeurent contradictoires et le RNE reste à établir."
       ],
       "opportunities": [
         {
-          "address": "25, route 104",
+          "address": "129-129A, boulevard Saint-Jean-Baptiste, local 102",
+          "city": "Châteauguay",
+          "detail": "Commerce et services. Prix demandé de 995 000 $ + taxes, 3 488 pi² affichés et 285,26 $/pi². Fiche du 5 décembre, active le 16. Les baux annoncés se terminent en 2028, 2029 et 2031. Confirmer la portée du titre et vérifier si le RNE annuel atteint environ 62 200 $ au seuil illustratif de 6,25 %. RNE et cap sur prix demandé non divulgués."
+        },
+        {
+          "address": "419, 3e Rang",
           "city": "Saint-Jean-sur-Richelieu",
-          "detail": "Inscription active vérifiée le 2 novembre, mise en marché approximative le 24 octobre. Prix demandé : 1,495 M$ + taxes; 1 commerce et 3 logements sur un terrain de 17 965 pi², superficie totale du bâtiment non divulguée. Le plus faible revenu brut publié, 114 540,12 $, donne 7,66 % brut; aucun RNE ni cap rate valide n’est publié. À 70 % LTV, 5,50 % et 30 ans, le DSCR de présélection est 1,54× avant charges manquantes. Catalyseur : bail net Sobeys/Shell annoncé jusqu’en 2033 et trois logements. Diligences : réconcilier revenus, baux et récupérations; Phase I/II, réservoirs et responsabilités environnementales."
+          "detail": "Industriel. Prix demandé de 6,75 M$ + taxes, 20 604 pi² bâtis et 327,61 $/pi². Fiche du 10 décembre, active le 16. La cour sur un terrain de 246 487 pi² peut générer un revenu d’entreposage. Confirmer le zonage et la capacité de générer 455 625 $ de RNE annuel au seuil illustratif de 6,75 %. RNE et cap sur prix demandé non divulgués."
+        },
+        {
+          "address": "101, rue Marcel",
+          "city": "Salaberry-de-Valleyfield",
+          "detail": "Quatre logements, prix demandé de 575 000 $, soit 143 750 $ par logement. Fiche du 2 décembre, active le 16. L’addenda affiche 36 900 $ bruts réels et 52 800 $ bruts potentiels. Le prix ou le revenu doit évoluer pour soutenir la dette du scénario. Vérifier les loyers, la légalité du sous-sol et le titre. RNE et cap sur prix demandé non divulgués."
         }
       ],
       "document": {
-        "path": "reports/real-estate/2026-11-02.pdf",
-        "label": "Ouvrir le rapport immobilier complet - 2 novembre 2026",
+        "path": "reports/real-estate/2026-12-16.pdf",
+        "label": "Ouvrir le rapport immobilier complet - 16 décembre 2026",
         "mime_type": "application/pdf",
-        "pages": 8,
-        "size_bytes": 78684,
-        "sha256": "efb2563e7314c56186d4c9bd4042c08a26b6fca614a92b64663fadc21bbb4784"
+        "pages": 7,
+        "size_bytes": 125338,
+        "sha256": "dfbe9eb5fabd5b47a50ff7c04ab239bc739dc57000ee4fa45fa0b3a62156a813"
       }
     },
     "stocks": {
