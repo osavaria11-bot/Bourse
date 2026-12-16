@@ -1,8 +1,83 @@
 {
   "schema_version": 3,
   "strategy_version": "K",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "rows": [
+    {
+      "plan": {
+        "schema_version": 3,
+        "strategy_version": "K",
+        "version_date": "2026-12-09",
+        "status": "verified",
+        "close_date": "2026-12-16",
+        "trade_date": "2026-12-17",
+        "calculated_at": "2026-12-16T21:22:35.746Z",
+        "source": "Yahoo Finance",
+        "currency": "USD",
+        "cutoff": "15:55",
+        "signal": "MOM_SOXL",
+        "orders": [
+          {
+            "id": "MOM_SOXL",
+            "symbol": "SOXL",
+            "mode": "primary",
+            "allocation_pct": 50,
+            "allocation_cap_pct": 50,
+            "requires_mom_fill": false,
+            "trigger": {
+              "type": "LIMIT",
+              "close": 35.959999084472656,
+              "limit": 35.06
+            },
+            "exit": {
+              "type": "MOO",
+              "date": "2026-12-18"
+            },
+            "stop_loss_pct": null,
+            "corporate_action": null
+          },
+          {
+            "id": "REB_SOXS",
+            "symbol": "SOXS",
+            "mode": "blocked_opposite",
+            "allocation_pct": 50,
+            "allocation_cap_pct": 0,
+            "requires_mom_fill": false,
+            "trigger": {
+              "type": "BUY_STOP_MARKET",
+              "open_multiplier": 1.03
+            },
+            "exit": {
+              "type": "MOO",
+              "date": "2026-12-18"
+            },
+            "stop_loss_pct": null,
+            "corporate_action": null
+          }
+        ],
+        "metrics": {
+          "soxx": 136.83999633789062,
+          "sma50": 150.94194747924806,
+          "ret1": 0.06573210936606855,
+          "ret2": 0.05944467894604477,
+          "ret3": 0.024671093223693097,
+          "soxl3": 0.06611323962349736,
+          "soxs3": -0.09625669288336125,
+          "prior_ret5": -0.017970069101825636,
+          "prior_vs50": -0.15597839303514638,
+          "qqq3": -0.0025446163013802536
+        },
+        "super_alert": true
+      },
+      "results": [
+        {
+          "status": "pending"
+        },
+        {
+          "status": "blocked_opposite"
+        }
+      ]
+    },
     {
       "plan": {
         "schema_version": 3,
