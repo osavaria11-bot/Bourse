@@ -3,87 +3,87 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-15",
-  "generated_at": "2026-12-15T10:07:05Z",
-  "editorial_note": "Préparé vers 5 h 07 au Québec. Les prix à la production américains de novembre sont attendus à 8 h 30, selon le Bureau of Labor Statistics. Une surprise haussière généralisée pourrait relever les anticipations de taux et les rendements américains; une faiblesse généralisée ferait pencher dans l’autre sens.",
+  "edition_date": "2026-12-16",
+  "generated_at": "2026-12-16T10:06:39Z",
+  "editorial_note": "Préparé vers 5 h 06 au Québec, avant la publication des ventes au détail américaines à 8 h 30, selon le calendrier du Census Bureau.",
   "stories": [
     {
-      "topic": "Inflation · Canada",
-      "title": "L’inflation canadienne tombe à 2,4 % et réduit l’urgence de relever les taux",
-      "summary": "L’indice des prix à la consommation de novembre a ralenti à 2,4 % sur un an, après 3,1 % en octobre et contre 2,6 % dans le sondage Reuters. Les prix ont baissé de 0,6 % sur le mois, contre −0,4 % attendu, et de 0,3 % après désaisonnalisation. L’essence a mené le recul, mais l’inflation hors essence a aussi ralenti, à 2,0 % contre 2,2 %. L’IPC tronqué est passé de 1,8 % à 1,7 % et la médiane est restée à 2,0 %. Lundi vers 15 h, Reuters relevait un dollar canadien en baisse de 0,3 % à 1,4422 $ CA pour 1 $ US et un taux canadien à dix ans en baisse de 4,6 points de base à 3,55 %.",
-      "impact": "Ma lecture : le recul hors essence donne plus de poids à un scénario de pause le 27 janvier, après la hausse du taux directeur à 2,75 % le 9 décembre. Les swaps CORRA suivis par BlueGamma attribuaient 13 % de probabilité à une hausse au 15 décembre, contre 22 % au 11. Une pause est favorable aux obligations canadiennes si l’inflation sous-jacente reste calme. Pour le dollar canadien, des taux américains qui resteraient élevés et un pétrole plus faible pourraient limiter le soutien. Le test suivant est de voir si les services et les mesures fondamentales ralentissent encore; un rebond diffus des prix enlèverait du crédit à cette lecture.",
-      "source_label": "Statistique Canada · IPC de novembre; consensus et séance : Reuters",
-      "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
-      "published_date": "2026-12-14"
+      "topic": "Inflation · États-Unis",
+      "title": "Les prix à la production baissent, mais les services maintiennent la pression sur la Fed",
+      "summary": "En novembre, les prix américains à la production ont reculé de 0,1 % sur un mois désaisonnalisé, contre une baisse de 0,2 % attendue selon Reuters. Le gain d’octobre a été révisé de 0,3 % à 0,1 %. La baisse des prix des biens (−1,4 %) tient surtout à l’essence; les services ont progressé de 0,5 %, en partie à cause des marges des détaillants de carburants. Hors alimentation, énergie et services de distribution, les prix ont augmenté de 0,4 % pour un deuxième mois et de 4,9 % sur un an, contre 4,8 % en octobre. À la clôture du 15 décembre, le S&P 500 a reculé de 1,3 % tandis que le taux américain à dix ans a légèrement baissé. La séance ne permet pas d’attribuer ces mouvements au seul indice des prix.",
+      "impact": "Ma lecture : la baisse de l’essence aide les budgets, mais la hausse persistante de la mesure hors postes volatils laisse peu de raisons à la Fed de se montrer plus souple. Le coût du financement à court terme et le dollar pourraient rester élevés même si le dix ans se détend, ce qui freinerait les valorisations des entreprises qui doivent financer leur croissance. À 8 h 30, les ventes au détail américaines aideront à départager ces scénarios : une surprise à la hausse généralisée pourrait soutenir le dollar et les rendements courts; une faiblesse étendue pourrait détendre les taux tout en réduisant les attentes de bénéfices des détaillants. Il faudrait ensuite voir les prix des services ralentir sur plusieurs mois pour conclure à une désinflation durable.",
+      "source_label": "Bureau of Labor Statistics · communiqué; consensus Reuters",
+      "source_url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "published_date": "2026-12-15"
     },
     {
-      "topic": "Oracle · financement de l’IA",
-      "title": "Oracle bat le consensus et sécurise son financement, mais les décaissements restent lourds",
-      "summary": "Pour son deuxième trimestre 2027, Oracle (NYSE : ORCL) publie 22,09 G$ US de revenus contre 21,32 G$ attendus et 2,04 $ US de bénéfice par action ajusté contre 1,89 $. Les revenus d’infrastructure infonuagique bondissent de 146 % sur un an à 10 G$ US et Oracle a signé 42 G$ US de nouveaux contrats, notamment avec Google et Meta. La directrice financière Hilary Maxson attribue une partie de la croissance aux mises en service avancées. Le trimestre a toutefois consommé 24,4 G$ US de flux de trésorerie disponible : peu de prépaiements importants ont été encaissés, contrairement au trimestre précédent. Oracle a levé 20 G$ US, moitié en actions et moitié en titres de dette. L’action gagnait environ 5 % hors séance régulière vers 16 h 30 lundi selon MarketWatch; ce relevé précède l’appel.",
-      "impact": "Ma lecture : les nouveaux clients réduisent la dépendance à quelques grands acheteurs et les accords de prépaiement, de matériel fourni par les clients et de financement fournisseur réduisent le besoin de trésorerie initial. Ce pont de financement n’élimine pas le risque d’exécution ni le refinancement de la dette existante. Oracle maintient 90 à 95 G$ US d’investissements pour l’exercice et prévoit un flux disponible d’environ −5 G$ US au second semestre, puis un retour en territoire positif au second semestre de l’exercice 2028. Le test sera de voir si les encaissements promis arrivent avec les mises en service. De nouveaux décalages ou une hausse du coût du financement réduiraient la valeur de la croissance annoncée.",
-      "source_label": "Oracle · communiqué déposé à la SEC et appel de résultats",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-      "published_date": "2026-12-14"
+      "topic": "Pétrole · actions canadiennes",
+      "title": "Le pétrole touche un creux de quatre mois et entraîne l’énergie à Toronto",
+      "summary": "Les contrats de référence ont perdu environ 1,9 % mardi : le Brent s’est établi à 83,17 $ US et le WTI à 76,08 $ US le baril au règlement du 15 décembre. En Chine, le volume de brut traité par les raffineries a diminué sur un an en novembre alors que les importations ont augmenté; selon le calcul de Reuters, l’écart a alimenté une accumulation implicite de stocks. Les craintes sur la demande ont pris le dessus sur le risque de perturbation maritime. À Toronto, le S&P/TSX a clôturé en baisse de 0,5 %, avec un recul de 2,82 % pour l’énergie.",
+      "impact": "Ma lecture : des barils importés puis stockés ne donnent pas le même signal que des volumes transformés et consommés. Si cette accumulation se poursuit, la baisse du brut pèsera sur les encaissements des producteurs canadiens et pourrait limiter les investissements les plus coûteux. Pour les transporteurs et les ménages, un carburant moins cher est favorable, surtout si la demande demeure solide. Une reprise du raffinage ou une interruption durable des livraisons changerait le bilan. Les prochains chiffres de stocks et de volumes effectivement traités aideront à départager ces deux risques.",
+      "source_label": "Reuters · marchés pétroliers; clôture TSX : Reuters",
+      "source_url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/",
+      "published_date": "2026-12-15"
     },
     {
-      "topic": "Chine · demande intérieure",
-      "title": "En Chine, les ventes déçoivent et l’industrie ralentit avant les discussions du G20",
-      "summary": "Les ventes au détail chinoises n’ont augmenté que de 0,5 % sur un an en novembre, contre 0,7 % attendu et 0,4 % en octobre. Hors automobiles, elles ont progressé de 2,8 %. La production industrielle a ralenti à 4,6 %, contre 5,0 % attendu et 4,8 % le mois précédent. L’investissement fixe a diminué de 8,9 % sur les onze premiers mois de 2026, contre −8,3 % attendu; les prix des logements neufs ont encore reculé. Donald Trump et Xi Jinping doivent se rencontrer ce mardi à Miami. La trêve commerciale expire le 10 janvier et sa prolongation n’était pas confirmée à l’heure de rédaction.",
-      "impact": "Ma lecture : une trêve prolongée soutiendrait les commandes des exportateurs et réduirait le risque de rupture dans les chaînes de semi-conducteurs et de minéraux critiques. Elle aurait moins d’effet sur la demande chinoise de métaux et d’énergie si les ménages et la construction restent faibles. Pour les producteurs canadiens, je chercherais une stabilisation de l’investissement et des commandes intérieures avant d’interpréter une détente commerciale comme un retour durable de la demande. Une reprise des ventes hors effets ponctuels ou des mesures ciblant directement les ménages changerait cette lecture.",
-      "source_label": "Reuters · données de novembre et sondage auprès des économistes",
-      "source_url": "https://www.reuters.com/world/chinas-factory-output-slows-november-retail-sales-pick-up-slightly-2026-12-15/",
+      "topic": "Commerce · Canada et Brésil",
+      "title": "Ottawa et Brasília ouvrent des pourparlers commerciaux bilatéraux",
+      "summary": "Le Canada et le Brésil ont annoncé le 15 décembre, en marge du G20, l’ouverture de négociations pour un accord commercial bilatéral. Le communiqué fixe l’objectif d’élargir l’accès aux marchés et de favoriser les échanges et l’investissement. Les dirigeants ont demandé aux négociateurs d’avancer rapidement; le texte ne détaille ni concession tarifaire ni date d’entrée en vigueur.",
+      "impact": "Ma lecture : l’intérêt pour un exportateur canadien dépendra des produits effectivement couverts et des règles d’origine. Une baisse tarifaire peut améliorer le prix à la livraison, mais les certifications, les coûts logistiques et le change comptent aussi dans la marge. Pour évaluer l’incidence sur les bénéfices, le premier jalon utile sera une offre qui précise les secteurs couverts et le rythme de mise en œuvre. D’ici là, l’annonce ouvre une possibilité de diversification commerciale sans modifier le coût actuel d’une vente.",
+      "source_label": "Cabinet du premier ministre · déclaration conjointe Canada–Brésil",
+      "source_url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/joint-statement-launch-negotiations-trade-agreement-between-canada-and",
       "published_date": "2026-12-15"
     }
   ],
   "fred_watch": [
     {
       "series_id": "DGS10",
-      "title": "Taux nominal américain à dix ans",
-      "explanation": "Le 14 décembre, le dix ans américain a glissé de 4,88 % à 4,86 %. Ce léger recul aide les obligations existantes. Le coût du crédit à la nouvelle émission peut toutefois augmenter si les investisseurs exigent une prime plus élevée.",
-      "observation_date": "2026-12-14",
+      "title": "Taux américain à dix ans",
+      "explanation": "Le 15 décembre, le dix ans a reculé de 4,86 % à 4,84 %. Les obligations d’État ont gagné un peu de valeur pendant la baisse des actions; le niveau du rendement laisse encore un coût de financement élevé aux nouveaux emprunteurs.",
+      "observation_date": "2026-12-15",
       "source_url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
-      "series_id": "DFII10",
-      "title": "Rendement réel américain à dix ans",
-      "explanation": "Le 14 décembre, le rendement réel à dix ans s’établissait à 2,78 %, contre 2,79 % le 11. À ce niveau, les projets dont les encaissements sont lointains doivent toujours justifier un coût du capital réel élevé.",
-      "observation_date": "2026-12-14",
-      "source_url": "https://fred.stlouisfed.org/series/DFII10"
+      "series_id": "T10Y2Y",
+      "title": "Écart américain entre dix ans et deux ans",
+      "explanation": "Le 15 décembre, l’écart entre le dix ans et le deux ans est passé de 0,14 à 0,17 point de pourcentage. L’écart s’est élargi alors que le dix ans a baissé : le taux à deux ans a donc reculé davantage. Ce mouvement quotidien ne suffit pas à annoncer un changement de politique.",
+      "observation_date": "2026-12-15",
+      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y"
     },
     {
       "series_id": "BAMLH0A0HYM2",
       "title": "Prime du crédit américain à haut rendement",
-      "explanation": "Le 11 décembre, dernier point disponible, la prime du haut rendement est montée de 3,76 à 3,80 points de pourcentage. Ce mouvement indique que les prêteurs demandaient un peu plus de compensation même pendant le rebond des actions de vendredi. Le chiffre ne couvre pas encore lundi.",
-      "observation_date": "2026-12-11",
+      "explanation": "Le 14 décembre, la prime des obligations à haut rendement est montée de 3,80 à 3,85 points de pourcentage. La hausse de cinq points de base rend ce financement plus cher par rapport aux obligations d’État; ce dernier relevé précède la séance du 15.",
+      "observation_date": "2026-12-14",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     {
       "series_id": "VIXCLS",
       "title": "Volatilité anticipée du S&P 500",
-      "explanation": "Le 11 décembre, la volatilité implicite à 30 jours est passée de 26,23 à 23,25 points. La protection contre les mouvements de l’indice coûtait moins cher, alors que la prime du haut rendement s’élargissait : les deux marchés ne donnaient pas le même signal de détente.",
-      "observation_date": "2026-12-11",
+      "explanation": "Le 14 décembre, la volatilité implicite à 30 jours du S&P 500 est remontée de 23,25 à 24,61 points. Cette hausse indique des mouvements anticipés plus amples sans en indiquer le sens; le relevé du 15 n’est pas encore dans ce graphique.",
+      "observation_date": "2026-12-14",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-15",
-    "source_generated_at": "2026-12-15T10:07:05Z",
-    "intro": "Bonjour. Voici le briefing du mardi quinze décembre, préparé vers 5 h 07 au Québec. On a maintenant les résultats d’Oracle, les chiffres d’inflation au Canada et les données de novembre en Chine. À huit heures trente, les prix à la production américains sont encore à venir.",
+    "edition_date": "2026-12-16",
+    "source_generated_at": "2026-12-16T10:06:39Z",
+    "intro": "Bonjour. Voici le briefing du mercredi seize décembre, préparé vers 5 h 06 au Québec. On regarde les prix à la production aux États-Unis, le recul du pétrole et l’ouverture de pourparlers entre le Canada et le Brésil. La publication américaine sur les ventes au détail est encore à venir, à huit heures trente.",
     "stories": [
       {
-        "title": "L’inflation canadienne tombe à 2,4 % et réduit l’urgence de relever les taux",
-        "text": "On commence avec le Canada. L’inflation de novembre est sortie à deux virgule quatre pour cent sur un an, contre trois virgule un en octobre. Le consensus de Reuters était à deux virgule six. Le mouvement n’est pas juste une comparaison favorable avec l’an dernier. Après correction des variations saisonnières, les prix ont baissé sur le mois. L’essence explique une bonne partie du recul, mais même en la retirant, l’inflation a ralenti. Parmi les mesures de fond, l’une a diminué et l’autre est restée stable à deux pour cent. En cours de séance lundi, les rendements canadiens ont reculé et le huard a cédé du terrain face au dollar américain. Ma lecture : les chiffres réduisent l’urgence de relever les taux en janvier. Le marché des swaps canadiens penche davantage vers une pause. C’est un soutien pour les obligations tant que les services et les mesures de fond ne repartent pas à la hausse. Pour le huard, ça dépend aussi de ce qui se passe aux États-Unis et du pétrole. Une pause au Canada n’a pas la même conséquence si les taux américains se détendent en même temps ou s’ils demeurent élevés."
+        "title": "Les prix à la production baissent, mais les services maintiennent la pression sur la Fed",
+        "text": "On commence avec les prix américains. L’indice des prix à la production a reculé d’un dixième en novembre. Les économistes interrogés par Reuters attendaient une baisse deux fois plus grande. Le détail compte : l’essence a tiré le prix des biens vers le bas, mais les services ont augmenté. Même quand on retire les aliments, l’énergie et les marges de distribution, les prix ont encore progressé de quatre dixièmes pour un deuxième mois de suite. Le résultat n’est donc pas aussi rassurant pour la Réserve fédérale que la baisse d’ensemble le laisse croire. Mardi, les actions américaines ont reculé et le taux à dix ans a un peu baissé. Ce sont les observations de la séance; elles ne viennent pas nécessairement toutes du même chiffre. Ma lecture : les entreprises qui ont besoin de financement pour croître vont regarder autant les taux courts que le taux à dix ans. Ce matin, le prochain test, ce sont les ventes au détail. Un chiffre meilleur que prévu dans plusieurs catégories pourrait soutenir les rendements à court terme et le dollar. Un chiffre plus faible pourrait aider les obligations, mais il ferait aussi revoir les profits attendus des détaillants. Pour parler de désinflation durable, j’aimerais voir les services ralentir de façon répétée."
       },
       {
-        "title": "Oracle bat le consensus et sécurise son financement, mais les décaissements restent lourds",
-        "text": "Passons à Oracle. Hier, on disait que les encaissements allaient compter autant que les ventes. Les ventes ont dépassé les attentes et le bénéfice ajusté aussi. Le moteur, c’est l’infrastructure infonuagique : elle a généré dix milliards de dollars américains de revenus, avec des capacités livrées plus tôt que prévu. Google et Meta figurent parmi les nouveaux clients sous contrat. L’action a gagné environ cinq pour cent dans les premières transactions après la clôture, avant l’appel de résultats. Ce mouvement donne un premier aperçu; il ne dit pas ce que le marché retiendra à la prochaine séance. Côté trésorerie, le trimestre a consommé plus de vingt-quatre milliards de dollars après les investissements. La directrice financière a expliqué qu’à la différence du trimestre précédent, Oracle avait encaissé peu de prépaiements importants. L’entreprise a par ailleurs levé vingt milliards, moitié en actions, moitié en dette. Ma lecture : le financement est mieux balisé, mais les paiements arrivent par à-coups. Oracle prévoit encore un flux de trésorerie disponible négatif au second semestre de cet exercice. Le prochain test sera de voir si les prépaiements et les recettes arrivent à mesure que les centres sont mis en service. Si les chantiers ou les encaissements glissent, un carnet plus gros ne suffira pas à calmer les prêteurs."
+        "title": "Le pétrole touche un creux de quatre mois et entraîne l’énergie à Toronto",
+        "text": "On passe au pétrole, qui explique une partie de ce contraste. Le Brent et le brut américain ont perdu presque deux pour cent au règlement de mardi. À Toronto, l’énergie a reculé de près de trois pour cent, plus que le marché dans son ensemble. En Chine, les importations de brut ont augmenté en novembre, mais les raffineries en ont traité moins qu’un an plus tôt. Reuters estime que la différence a contribué à une accumulation de stocks. Pourquoi c’est important? Parce qu’acheter du brut pour l’entreposer ne veut pas dire que la demande de carburant a repris. Ma lecture : si les stocks continuent de monter, des prix plus bas se traduiront par moins d’argent encaissé par les producteurs, toutes choses égales par ailleurs. À l’inverse, les transporteurs et les ménages peuvent bénéficier d’un carburant moins cher. Le risque, c’est qu’une perturbation des livraisons renverse rapidement la baisse des prix. Je regarderais les stocks en même temps que ce que les raffineries traitent réellement. C’est ce rapprochement qui dira si l’offre dépasse encore la demande."
       },
       {
-        "title": "En Chine, les ventes déçoivent et l’industrie ralentit avant les discussions du G20",
-        "text": "En Chine, les données de la nuit apportent un autre éclairage sur la demande. Les ventes au détail ont progressé de seulement un demi pour cent sur un an, sous le consensus. Le chiffre est meilleur quand on retire les automobiles, mais l’investissement fixe a encore baissé et l’industrie a ralenti. Aujourd’hui, la rencontre entre Donald Trump et Xi Jinping pourrait donner des indications sur la trêve commerciale qui expire en janvier. Sa prolongation n’est pas confirmée. Ma lecture : une entente aiderait les exportateurs et les entreprises qui dépendent de chaînes d’approvisionnement stables, que ce soit pour les puces ou pour les minéraux critiques. Pour les producteurs canadiens de métaux et d’énergie, le meilleur signal serait une reprise de la consommation et de la construction en Chine. Tant que ces deux moteurs restent faibles, il faut distinguer le soulagement d’une entente commerciale d’un vrai redressement des commandes."
+        "title": "Ottawa et Brasília ouvrent des pourparlers commerciaux bilatéraux",
+        "text": "Enfin, sur le commerce, Ottawa et Brasília ont annoncé le lancement de discussions pour un accord bilatéral. Les deux pays veulent élargir l’accès à leurs marchés. Il n’y a pas encore de liste de produits qui bénéficieraient d’une baisse des tarifs, ni de date d’application. Ma lecture : il y a un potentiel de diversification pour les entreprises canadiennes, mais l’intérêt se mesure produit par produit. Une économie de droits de douane compte si elle reste réelle une fois pris en compte le transport, les certifications et le change. Le prochain signe concret sera une proposition qui précise quels secteurs sont visés et quand les mesures pourraient s’appliquer. Pour l’instant, il s’agit d’une négociation, et les conditions auxquelles se font les ventes n’ont pas changé."
       }
     ],
-    "watch": "Dans les graphiques, le taux américain à dix ans a légèrement baissé le quatorze décembre, à quatre virgule quatre-vingt-six pour cent. Le rendement réel a à peine changé. Du côté du crédit, la prime à haut rendement avait augmenté vendredi onze décembre, alors que la volatilité attendue du marché des actions reculait. Les deux dernières observations s’arrêtent à vendredi. Et à huit heures trente, si les prix à la production américains surprennent par leur vigueur dans plusieurs catégories, ça peut faire remonter les rendements. Une faiblesse généralisée pourrait les détendre.",
-    "outro": "À retenir : au Canada, surveillez si le ralentissement se prolonge dans les mesures de fond. Pour Oracle, suivez ce qui est encaissé après les annonces de contrats. Les chiffres, leurs dates et les sources sont dans le briefing écrit."
+    "watch": "Du côté des graphiques, le dix ans américain a reculé à quatre virgule quatre-vingt-quatre pour cent le quinze décembre. Le deux ans a baissé un peu plus, donc l’écart entre les deux s’est élargi. Les deux autres relevés s’arrêtent au quatorze décembre : la prime des obligations à haut rendement et la volatilité anticipée des actions avaient toutes les deux remonté. Il faut garder cette différence de dates en tête avant de comparer leur réaction à celle des obligations d’État.",
+    "outro": "C’est tout pour ce matin. Les ventes au détail nous aideront à lire la demande américaine, et les stocks de brut à lire la demande d’énergie. Les sources et les dates exactes se trouvent dans le briefing écrit."
   }
 }
