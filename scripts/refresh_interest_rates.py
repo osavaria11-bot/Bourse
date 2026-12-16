@@ -90,34 +90,41 @@ def policy_value(text, today):
 
 
 def refresh_lagging_policy(point, decision, today, stamp, fetcher):
-    """Append dated Valet observations only if they corroborate the decision."""
+    """Reconcile a lag or explicitly revised Valet observations with the decision."""
     old_day = date.fromisoformat(point["date"])
     effective_day = date.fromisoformat(decision["effective_date"])
-    if not old_day < effective_day <= today:
+    if not effective_day <= today or old_day > today:
         return False
-    query = urlencode({"start_date": old_day.isoformat(), "end_date": today.isoformat()})
+    start = min(old_day, effective_day)
+    query = urlencode({"start_date": start.isoformat(), "end_date": today.isoformat()})
     url = "https://www.bankofcanada.ca/valet/observations/V39079/json?" + query
     payload = json.loads(fetcher(url))
     history = dict(point["history"])
     incoming = {}
     for row in payload["observations"]:
         day = date.fromisoformat(row["d"])
-        if day < old_day:
+        if day < start:
             continue  # Valet can include an earlier observation.
-        raw = row.get("V39079", {}).get("v")
+        observation = row.get("V39079", {})
+        raw = observation.get("v")
         if raw in (None, ""):
             continue
         value = float(raw)
         if day > today or day.weekday() >= 5 or not math.isfinite(value) or not 0 <= value <= 30:
             raise ValueError("Invalid dated Valet policy observation")
         day = day.isoformat()
-        if (day in history and history[day] != value) or (day in incoming and incoming[day] != value):
-            raise ValueError("Valet contradicts accepted dated policy history")
+        if day in incoming and incoming[day] != value:
+            raise ValueError("Conflicting dated Valet policy observations")
+        if day in history and history[day] != value:
+            revised = observation.get("r")
+            if not (type(revised) is int and revised > 0 and day >= decision["effective_date"]
+                    and abs(value - decision["value"]) < .000001):
+                raise ValueError("Valet contradicts accepted dated policy history")
         incoming[day] = value
     if not incoming:
         return False
     last = max(incoming)
-    if (last < decision["effective_date"] or
+    if (last < max(old_day, effective_day).isoformat() or
         abs(incoming[last] - decision["value"]) >= .000001 or
         any(abs(v-decision["value"]) >= .000001 for d,v in incoming.items() if d >= decision["effective_date"])):
         return False
@@ -127,6 +134,12 @@ def refresh_lagging_policy(point, decision, today, stamp, fetcher):
     point.update(date=last, value=value, history=sorted([d,v] for d,v in history.items()),
                  previous_date=previous_day, previous_value=previous_value, change=round(value-previous_value,6),
                  fetch_status="fresh", last_successful_fetch=stamp)
+    revision = next((row["V39079"].get("r") for row in payload["observations"]
+                     if row["d"] == last and row.get("V39079", {}).get("v") not in (None, "")), None)
+    if type(revision) is int and revision > 0:
+        point["valet_revision"] = revision
+    else:
+        point.pop("valet_revision", None)
     point.pop("error", None)
     return True
 
@@ -159,9 +172,23 @@ def enrich(dataset, now, fetcher, previous=None):
                 (p.get("date") or "") < (old.get("date") or "") <= today.isoformat():
             points[sid] = deepcopy(old)
             points[sid]["fetch_status"] = "cached"
+        # A bulk daily lookup may still serve the superseded value for a
+        # Valet-revised date. Never replace a corroborated revision with it.
+        decision = old.get("current_policy")
+        revision = old.get("valet_revision")
+        if sid == "V39079" and p and old.get("date") == p.get("date") and \
+                old.get("value") != p.get("value") and type(revision) is int and revision > 0 and \
+                isinstance(decision, dict) and decision.get("source_url") == POLICY_URL and \
+                decision.get("value") == old.get("value") and \
+                (decision.get("effective_date") or "") <= (old.get("date") or "") <= today.isoformat() and \
+                (old.get("history") or [None])[-1] == [old.get("date"), old.get("value")]:
+            p = points[sid] = deepcopy(old)
+            p["fetch_status"] = "cached"
         if sid == "V39079" and p and old.get("value") == p.get("value") and isinstance(old.get("current_policy"), dict) and \
                 old["current_policy"].get("source_url") == POLICY_URL:
             p["current_policy"] = deepcopy(old["current_policy"])
+            if p.get("date") == old.get("date") and type(revision) is int and revision > 0:
+                p["valet_revision"] = revision
     data["series"] = [points[p["id"]] for p in data["series"]]
     needed = {kind for sid, (kind, _) in POINTS.items() if sid in points and points[sid].get("date", "") != today.isoformat()}
     policy = points.get("V39079"); verified = (policy or {}).get("current_policy") or {}

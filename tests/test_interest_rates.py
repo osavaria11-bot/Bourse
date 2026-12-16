@@ -134,6 +134,47 @@ class InterestRateTests(unittest.TestCase):
         self.assertEqual(point["history"][:-1], fixture()["series"][-2]["history"])
         self.assertEqual(after["series"][-1], fixture()["series"][-1])
 
+    def test_reconcile_revised_valet_policy_with_current_official_decision(self):
+        p = {"date": "2026-10-19", "value": 2.25, "history": [["2026-10-16", 2.25], ["2026-10-19", 2.25]]}
+        decision = {"value": 2.50, "effective_date": "2026-10-17"}
+        revised = '{"observations":[{"d":"2026-10-19","V39079":{"v":"2.50","r":1}}]}'
+        self.assertTrue(rates.refresh_lagging_policy(p, decision, date(2026, 10, 19), NOW.isoformat(), lambda _: revised))
+        self.assertEqual(p["history"], [["2026-10-16", 2.25], ["2026-10-19", 2.50]])
+        p.update(value=2.25, history=[["2026-10-16", 2.25], ["2026-10-19", 2.25]])
+        with self.assertRaises(ValueError):
+            rates.refresh_lagging_policy(p, decision, date(2026, 10, 19), NOW.isoformat(), lambda _: revised.replace(',"r":1', ''))
+        self.assertEqual(p["value"], 2.25)
+
+    def test_bulk_replay_cannot_undo_confirmed_valet_revision(self):
+        import json
+        from datetime import timedelta
+        now = datetime(2026, 12, 15, 22, tzinfo=timezone.utc)
+        stale = fixture()
+        point = stale["series"][-2]
+        point.update(date="2026-12-14", value=2.50,
+                     history=[["2026-12-09", 2.50], ["2026-12-10", 2.75],
+                              ["2026-12-11", 2.75], ["2026-12-14", 2.50]])
+        html = "<h1>Policy interest rate</h1><table><tr><td>December 9, 2026</td><td>2.75</td><td>+0.25</td></tr></table>"
+        corrected = lambda d,v,r=0: {"d": d, "V39079": {"v": v, "r": r}}
+        def source(url):
+            if url == rates.POLICY_URL: return html
+            if "/valet/" in url: return json.dumps({"observations": [corrected("2026-12-14", "2.75", 1)]})
+            return fetch(url)
+        first = rates.enrich(stale, now, source)
+        second = rates.enrich(stale, now + timedelta(hours=1), source, first)
+        self.assertEqual(second["series"][-2]["value"], 2.75)
+        self.assertEqual(second["series"][-2]["valet_revision"], 1)
+        def next_decision(url):
+            if url == rates.POLICY_URL:
+                return html.replace("</table>", "<tr><td>December 16, 2026</td><td>3.00</td><td>+0.25</td></tr></table>")
+            if "/valet/" in url:
+                return json.dumps({"observations": [corrected("2026-12-14", "2.75", 1), corrected("2026-12-17", "3.00")]})
+            return fetch(url)
+        third = rates.enrich(stale, datetime(2026,12,17,22,tzinfo=timezone.utc), next_decision, second)
+        self.assertEqual(third["series"][-2]["value"], 3.00)
+        self.assertEqual(third["series"][-2]["date"], "2026-12-17")
+        self.assertNotIn("valet_revision", third["series"][-2])
+
     def test_policy_disagreement_never_claims_an_old_value_is_current(self):
         after = rates.enrich(fixture(), NOW, lambda url: POLICY.replace("2.25", "2.50") if url == rates.POLICY_URL else fetch(url))
         self.assertNotIn("current_policy", after["series"][-2])
