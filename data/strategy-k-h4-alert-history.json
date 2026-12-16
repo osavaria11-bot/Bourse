@@ -8,6 +8,13 @@
       "rule": "REB SOXS",
       "allocation_pct": 100,
       "scheduled_exit_at": "2026-12-15T14:45:00Z"
+    },
+    {
+      "close_date": "2026-12-16",
+      "trade_date": "2026-12-17",
+      "rule": "MOM SOXL",
+      "allocation_pct": 50,
+      "scheduled_exit_at": "2026-12-18T14:45:00Z"
     }
   ]
 }
