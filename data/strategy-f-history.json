@@ -1,8 +1,38 @@
 {
   "schema_version": 3,
   "strategy_version": "K",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "rows": [
+    {
+      "plan": {
+        "schema_version": 3,
+        "strategy_version": "K",
+        "version_date": "2026-12-09",
+        "status": "verified",
+        "close_date": "2026-12-15",
+        "trade_date": "2026-12-16",
+        "calculated_at": "2026-12-16T15:14:39.131Z",
+        "source": "Yahoo Finance",
+        "currency": "USD",
+        "cutoff": "15:55",
+        "signal": null,
+        "orders": [],
+        "metrics": {
+          "soxx": 128.39999389648438,
+          "sma50": 152.12879959106445,
+          "ret1": -0.005899634969020351,
+          "ret2": -0.03852845924554138,
+          "ret3": -0.0011121542709561227,
+          "soxl3": -0.013743458234088513,
+          "soxs3": -0.006385737640008826,
+          "prior_ret5": -0.018959476609085146,
+          "prior_vs50": -0.15847067780372348,
+          "qqq3": -0.009595236363138193
+        },
+        "super_alert": false
+      },
+      "results": []
+    },
     {
       "plan": {
         "schema_version": 3,
@@ -82,7 +112,11 @@
       },
       "results": [
         {
-          "status": "pending"
+          "status": "closed",
+          "entry": 50.06,
+          "exit": 52.335,
+          "return_pct": 0.04544546544147021,
+          "exit_type": "MOO"
         }
       ]
     },

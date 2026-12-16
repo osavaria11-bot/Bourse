@@ -1,6 +1,16 @@
 {
   "schema_version": 1,
   "strategy_version": "K",
-  "as_of": "2026-12-14",
-  "trades": []
+  "as_of": "2026-12-15",
+  "trades": [
+    {
+      "signal": "REB_SOXS",
+      "entry_date": "2026-12-14",
+      "exit_date": "2026-12-15",
+      "entry": 50.06,
+      "exit": 52.335,
+      "return_pct": 0.04544546544147021,
+      "exit_type": "MOO"
+    }
+  ]
 }
