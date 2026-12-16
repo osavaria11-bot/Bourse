@@ -178,9 +178,15 @@ async function main() {
     await page.locator("#marketRanges").getByRole("button", {name: "1 jour", exact: true}).click();
     assert.match(await page.locator('.market-card[data-id="SPX"] .meta').first().innerText(), /En séance/);
     const actualReturn = await page.locator('.market-card[data-id="SPX"] .market-return').innerText();
-    const base = spx.date === day ? spx.history.at(-2)[1] : spx.value;
-    const expected = (spx.value * 1.01 / base - 1) * 100;
-    assert.equal(actualReturn, (expected > 0 ? "+" : "") + U.formatNumber(expected, 2) + " % · 1 jour");
+    // The published fixture can include an explicit gap at the previous
+    // session. The intraday quote does not validate a missing daily close.
+    const base = spx.history.filter(([date]) => date < day).at(-1)?.[1];
+    if (U.validNumber(base) && base > 0) {
+      const expected = (spx.value * 1.01 / base - 1) * 100;
+      assert.equal(actualReturn, (expected > 0 ? "+" : "") + U.formatNumber(expected, 2) + " % · 1 jour");
+    } else {
+      assert.equal(actualReturn, "Rendement indisponible · 1 jour");
+    }
     await page.locator('#marketRanges [data-range="INTRADAY"]').click();
     const marketCurve = page.locator('.market-card[data-id="SPX"]');
     assert.ok((await marketCurve.locator(".chart-line").getAttribute("d")).split("L").length >= 3);
