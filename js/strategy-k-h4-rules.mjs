@@ -114,6 +114,8 @@ export function validFeed(feed,now=new Date()){
  if(feed?.schema_version!==1||feed.kind!=='kh4_hourly'||!(checked<=+now)||!validPlan(feed.plan,checked)||
   (feed.preview&&(!validPlan(feed.preview,checked,true)||feed.preview.close_date<=feed.plan.close_date))||
   !Array.isArray(feed.rows))return false;
+ if(feed.quotes!=null&&(!Array.isArray(feed.quotes)||feed.quotes.length>4||
+  feed.quotes.some(q=>!['SOXX','SOXL','SOXS','QQQ'].includes(q?.symbol)||!finitePrice(q.price)||!(Date.parse(q.at)<=checked))))return false;
  const seen=new Set(), byDay=new Map();
  for(const r of feed.rows){
   if(!day(r?.close_date)||r.trade_date!==session(r.close_date,1)||r.close_date>feed.plan.close_date||
@@ -139,6 +141,7 @@ export function validFeed(feed,now=new Date()){
     (r.exit_kind==='stop'?r.rule!=='MOM SOXS':r.exit_at!==r.scheduled_exit_at))return false;
   }else if(r.exit!=null||r.exit_at!=null)return false;
  }
+ if(feed.rows.filter(r=>r.trade_date===feed.plan.trade_date).length!==feed.plan.trades.length)return false;
  return feed.plan.trades.every(t=>feed.rows.some(r=>r.trade_date===feed.plan.trade_date&&
   r.rule===t.rule&&r.allocation_pct===t.allocation_pct&&r.conditional===t.conditional&&
   (!r.rule.startsWith('MOM')||r.level===t.level)));

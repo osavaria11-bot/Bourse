@@ -134,3 +134,59 @@ test('publisher reuses data branch and will not overwrite a malformed ledger',as
  args.github.rest.repos.getContent=async()=>({data:{content:'x'}});
  await assert.rejects(h.updateFile(args));
 });
+test('display distinguishes preliminaries, zero sizing, delayed feed, and a completed position from a new call',async()=>{
+ const [k,p,h]=await modules,ui=await import('../js/strategy-k-h4-public.mjs');
+ const f=await fixture(),checked_at=at('10:00').toISOString();
+ const feed={schema_version:1,kind:'kh4_hourly',...f,checked_at};
+ assert.ok(k.validFeed(feed,at('10:01')));
+ assert.equal(ui.liveView(feed,at('10:01')).orders.length,1);
+ assert.equal(ui.liveView(feed,at('11:16')).orders.length,0);
+ assert.equal(ui.liveView(feed,at('11:16')).late,true);
+ const chart=await chartFixture(),d='2026-12-16',base=await h.refresh(null,at('20:05',tomorrow),chart);
+ assert.equal(ui.liveView(base,at('20:06',tomorrow)).orders.length,0);
+ const preview=await h.refresh(base,at('16:06',d),chart);
+ const pending=ui.liveView(preview,at('16:30',d));
+ assert.ok(pending.preview&&!pending.usable&&!pending.orders.length);
+ assert.equal(ui.liveView(preview,at('17:00',d)).preview,null);
+ const final=await h.refresh(preview,at('17:03',d),chart);
+ assert.equal(ui.liveView(final,at('17:04',d)).orders[0].rule,'MOM SOXL');
+});
+test('live publish appends paper data to the quote tree only on a due pass, preserving the base when unavailable',async()=>{
+ const [,,h]=await modules,publish=require('../scripts/publish_intraday_quotes.cjs');
+ const now=+at('20:07',tomorrow),checked_at=new Date(now-60000).toISOString();
+ const payload={schema_version:1,kind:'intraday_quotes',generated_at:new Date(now).toISOString(),quotes:[{
+  id:'SPX',quote_symbol:'^GSPC',currency:'USD',price:7000,timestamp:new Date(now-60000).toISOString(),
+  fetched_at:new Date(now).toISOString(),exchange_timezone:'America/New_York',session_date:tomorrow,
+  market_state:'regular',fetch_status:'fresh'
+ }]};
+ const current=await h.refresh(null,new Date(checked_at),await chartFixture());
+ let published=null, prior=current, warnings=[];
+ const git={
+  getRef:async()=>({data:{object:{sha:'before'}}}),getCommit:async()=>({data:{tree:{sha:'tree'}}}),
+  createTree:async args=>{published=args;return {data:{sha:'newtree'}};},
+  createCommit:async()=>({data:{sha:'next'}}),updateRef:async args=>{assert.ok(!args.force);assert.equal(args.ref,'heads/savy-live-quotes');}
+ };
+ const repos={getContent:async({path})=>({data:{content:Buffer.from(JSON.stringify(path===h.FILE?prior:{...payload,generated_at:checked_at})).toString('base64')}})};
+ const input={github:{rest:{git,repos}},payload,now,core:{info(){},warning(x){warnings.push(x);}},
+  context:{repo:{owner:'example',repo:'site'},ref:'refs/heads/main',workflow:'Intraday quotes'}};
+ await publish(input);assert.equal(published.tree.length,1);assert.equal(warnings.length,0);
+ prior={};await publish(input);assert.equal(warnings.length,1);assert.equal(published.tree.length,1);
+ prior={...current,checked_at:at('19:55',tomorrow).toISOString()};
+ // No Yahoo network dependency in tests. Return a valid 1d fixture for every symbol.
+ const real=global.fetch,chart=await chartFixture();
+ try{
+  global.fetch=async url=>({ok:true,json:async()=>chart(new URL(url).pathname.split('/').at(-1),{interval:'1d'})});
+  await publish(input);
+ }finally{global.fetch=real;}
+ assert.equal(published.base_tree,'tree');
+ assert.deepEqual(published.tree.map(f=>f.path),['intraday-quotes.json',h.FILE]);
+ const result=JSON.parse(published.tree[1].content);
+ assert.deepEqual(result.rows,prior.rows);assert.equal(result.checked_at,new Date(now).toISOString());
+});
+test('intraday display ignores yesterday, premarket and future prices',async()=>{
+ const [,,h]=await modules;
+ const row=t=>({raw:{chart:{result:[{meta:{regularMarketTime:+t/1000,regularMarketPrice:42}}]}}});
+ const market={SOXX:row(at('10:10')),SOXL:row(at('09:29')),SOXS:row(at('15:55','2026-12-11')),QQQ:row(at('10:12'))};
+ assert.deepEqual(h.sessionQuotes(market,at('10:11')),[{symbol:'SOXX',price:42,at:at('10:10').toISOString()}]);
+ assert.deepEqual(h.sessionQuotes(market,at('16:05')),[]);
+});

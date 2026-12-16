@@ -404,17 +404,18 @@
   strategyPanel.append(strategyLoading);
   let strategyRefresh;
   function refreshStrategy(){
-    strategyRefresh ??= import(new URL("js/strategy-k-h4-public.mjs?v=20261215-kh4-alert-history", document.baseURI).href)
+    strategyRefresh ??= import(new URL("js/strategy-k-h4-public.mjs?v=20261215-kh4-auto", document.baseURI).href)
       .then(mod=>mod.mountStrategy(strategyPanel))
       .catch(()=>{strategyRefresh=null;strategyLoading.textContent="Stratégie K-H4 est momentanément indisponible.";});
     return strategyRefresh.then(refresh=>refresh?.());
   }
-  document.addEventListener("visibilitychange",()=>{
-    if(!document.hidden && active.page==="strategie-f") refreshStrategy();
-  });
-  setInterval(()=>{
-    if(!document.hidden && active.page==="strategie-f") refreshStrategy();
-  }, 5*60*1000);
+  // The backend collects without a browser. Pick up the new file on return
+  // and within five minutes while reading the strategy, without a page reload.
+  const syncStrategy = () => {if (!document.hidden && active.page==="strategie-f") refreshStrategy();};
+  document.addEventListener("visibilitychange",syncStrategy);
+  window.addEventListener("online",syncStrategy);
+  window.addEventListener("pageshow",syncStrategy);
+  setInterval(syncStrategy,5*60*1000);
 
   const dashboard = pane("dashboard", "overview"), dashboardMoves = [];
   dashboard.append(el("p", "eyebrow", "SAVY · Vue intégrale"), el("h2", "", "Dashboard complet"),

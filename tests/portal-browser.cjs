@@ -84,9 +84,36 @@ async function check(browser, engine) {
   assert.equal(plan.checks,3);
   assert.match(plan.text,/50 %.*STOP MARKET.*9 h 45.*5 %/);
   assert.ok(plan.planFirst&&plan.hidden);
+  // Show a dated, closed paper position independently of static indicators.
+  const hourly = await page.evaluate(async()=>{
+    const {mountStrategy}=await import(new URL('js/strategy-k-h4-public.mjs',document.baseURI));
+    const {makePlan}=await import(new URL('js/strategy-k-h4-rules.mjs',document.baseURI));
+    const metrics={soxx:96,sma50:100,ret1:-.01,ret2:-.04,ret3:-.02,soxl3:-.03,soxs3:.03,
+      prior_ret5:-.02,prior_vs50:-.14,prior_rs3:-.01};
+    const plan=makePlan({source:'Yahoo Finance',close_date:'2026-12-15',verified_at:'2026-12-15T22:03:00Z',metrics});
+    const row={rule:'REB SOXS',trade_date:'2026-12-14',close_date:'2026-12-11',allocation_pct:100,
+      status:'closed',scheduled_exit_at:'2026-12-15T14:45:00.000Z',reference:10,level:10.3,
+      entry_time:'09:37',entry:10.3,exit:11,exit_at:'2026-12-15T14:45:00.000Z',exit_kind:'scheduled'};
+    const feed={schema_version:1,kind:'kh4_hourly',plan,checked_at:'2026-12-15T23:02:00Z',rows:[row]};
+    const panel=document.createElement('div'),original=window.fetch;
+    try{
+      window.fetch=(url,options)=>String(url).includes('savy-live-quotes/strategy-k-h4.json')?
+        Promise.resolve(new Response(JSON.stringify(feed))):original(url,options);
+      const refresh=mountStrategy(panel,{now:()=>new Date('2026-12-15T23:03:00Z')});
+      await refresh();await refresh();
+      return {calls:panel.querySelector('#strategy-k-h4-monitor').textContent,
+        tracking:panel.querySelector('.kh4-tracking').textContent,
+        count:panel.querySelectorAll('#strategy-k-h4-trades tbody tr').length};
+    }finally{window.fetch=original;}
+  });
+  assert.match(hourly.calls,/MOM SOXS à 0 %/);
+  assert.match(hourly.tracking,/Suivi horaire.*REB SOXS.*Position fermée.*Net portefeuille/);
+  assert.equal(hourly.count,1);
 
 
   await page.getByRole("button",{name:"Transactions",exact:true}).click();
+  assert.equal(await page.locator('#strategy-k-h4-trades').evaluate(node=>node===document.activeElement),true);
+  await page.getByRole("button",{name:"Simulation",exact:true}).click();
   await page.getByRole("heading",{name:"Historique simulé K-H4"}).waitFor();
   await page.getByText(/Aucune transaction K-H4 validée/).waitFor();
   const simulation=page.locator('#strategie-k-h4-historique');

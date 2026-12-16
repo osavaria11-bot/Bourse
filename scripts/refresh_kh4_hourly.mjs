@@ -36,6 +36,22 @@ async function request(symbol,params,signal){
  if(!res.ok)throw Error(symbol+' HTTP '+res.status);
  return res.json();
 }
+// The dated regular-session print is for display only. It never feeds a
+// signal, opening anchor, trigger or simulated fill.
+export function sessionQuotes(market,now){
+ const {d,t,trading,preliminary}=marketClock(now);
+ if(!trading||t<'09:30'||t>=preliminary)return [];
+ const quotes=[];
+ for(const symbol of tickerList){
+  const meta=market[symbol]?.raw?.chart?.result?.[0]?.meta;
+  const ts=meta?.regularMarketTime,price=meta?.regularMarketPrice;
+  if(!Number.isSafeInteger(ts)||ts*1000>+now||!finitePrice(price))continue;
+  const print=new Date(ts*1000),local=nowNY(print);
+  if(local.d!==d||local.t<'09:30'||local.t>hhmm(minutes(cutoff(d))+5))continue;
+  quotes.push({symbol,price,at:print.toISOString()});
+ }
+ return quotes;
+}
 function dailyData(raw,symbol,day,now){
  const r=raw?.chart?.result?.[0],meta=r?.meta;
  if(meta?.dataGranularity!=='1d'||meta.exchangeTimezoneName!=='America/New_York')throw Error('Série invalide');
@@ -146,7 +162,7 @@ export async function refresh(previous,now=new Date(),fetchChart=request){
  await addMinutes(market,rows,now,signal,fetchChart);
  const result={schema_version:1,kind:'kh4_hourly',checked_at:now.toISOString(),
   daily_pending:plan.close_date<clock.confirmed||(!preview&&clock.close>clock.confirmed),
-  plan,preview,rows:settle(rows,now,market)};
+  plan,preview,quotes:sessionQuotes(market,now),rows:settle(rows,now,market)};
  if(!validFeed(result,now))throw Error('État K-H4 incohérent');
  return result;
 }

@@ -261,3 +261,32 @@
   .kh4 .kh4-monitor { gap: 1px 12px; }
   .kh4 .kh4-facts > div { grid-template-columns: minmax(0,1fr); gap: 1px; }
 }
+
+.kh4 .kh4-actions { flex-wrap: wrap; }
+.kh4 .kh4-call-reason { flex-basis: 100%; color: var(--muted-strong); font-size: .9375rem; }
+.kh4 .kh4-monitor[data-state="current"] { border-inline-start-color: var(--up); }
+.kh4 .kh4-tracking, .kh4 .kh4-last {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+.kh4 .kh4-tracking { justify-content: space-between; margin-top: calc(-.55 * var(--kh4-gap)); }
+.kh4 .kh4-last { font-size: .9375rem; font-variant-numeric: tabular-nums; }
+.kh4 .kh4-last > span:not(.kh4-return), .kh4-row-state { color: var(--muted-strong); }
+.kh4 .kh4-checks .kh4-super-active { display: block; min-height: auto; color: var(--accent); font-weight: 650; }
+.kh4 .kh4-row-state[data-tone="warning"] { color: var(--gold); }
+.kh4 .kh4-journal .kh4-trade-table td:nth-child(4) { font-weight: 600; }
+.kh4 .kh4-journal .kh4-trade-table td:nth-child(4) small { font-weight: 400; }
+.kh4 .kh4-journal details { font-size: .9375rem; }
+@media (max-width: 520px) {
+  .savy-portal .kh4-actions .button { padding-inline: 10px; font-size: .875rem; }
+  .kh4 .kh4-actions { gap: 6px; }
+  .kh4 .kh4-last { margin-top: 5px; }
+}
+.kh4 .kh4-strip { margin-top: 12px; border-top: 1px solid var(--border); padding-top: 12px; }
+.kh4 .kh4-strip dl { margin-top: 0; }
+.kh4 :is(.kh4-rules,.kh4-history,.kh4-journal) { scroll-margin-top: 92px; }
+
+.kh4 .kh4-fill { margin-top: 3px; max-width: 24ch; font-weight: 400; color: var(--muted-strong); }
+.kh4 .kh4-fill summary { color: var(--accent); font-size: .875rem; }

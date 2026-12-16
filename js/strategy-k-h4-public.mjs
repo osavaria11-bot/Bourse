@@ -1,3 +1,5 @@
+import {metricFields,ruleProgress,allocationFigures,decision,validFeed,marketClock} from './strategy-k-h4-rules.mjs';
+export {ruleProgress};
 const el=(tag,text,cls)=>{
  const n=document.createElement(tag);
  if(text!==undefined)n.textContent=text;
@@ -131,23 +133,6 @@ function returnValue(value){
  cell.dataset.tone=tone(value);
  return cell;
 }
-const metricFields=['soxx','sma50','ret1','ret2','soxl3','soxs3','prior_ret5','prior_vs50','prior_rs3'];
-const eps=1e-10, near=.0015;
-export function ruleProgress(m){
- if(!m||!metricFields.every(k=>Number.isFinite(m[k]))||m.soxx<=0||m.sma50<=0)return null;
- const vs=m.soxx/m.sma50-1;
- const checks=[
-  [[m.ret2,.035,'ge']],
-  [[m.ret2,-.04,'le']],
-  [[vs,0,'gt'],[m.ret1,-.006,'le'],[m.soxl3,0,'lt']],
-  [[vs,0,'lt'],[m.ret1,.012,'ge'],[m.soxs3,0,'lt']],
- ];
- return Object.fromEntries(checks.map((items,i)=>[rules[i][0],items.map(([value,threshold,operator])=>{
-  const delta=value-threshold;
-  const met=operator==='ge'?delta>=-eps:operator==='le'?delta<=eps:operator==='gt'?delta>eps:delta<-eps;
-  return {value,met,near:!met&&Math.abs(delta)<=near+eps};
- })]));
-}
 function sessionIndicators(session){
  const m=session.metrics,box=el('section',undefined,'kh4-panel kh4-market');
  const head=el('header',undefined,'kh4-section-head'),title=el('div');
@@ -182,16 +167,6 @@ const ruleDisplay={
  'REB SOXL':{checks:[['SOXX vs MM50','> 0 %'],['SOXX · 1 séance','≤ −0,60 %'],['SOXL · 3 séances','< 0 %']],basis:'SOXX vs MM50'},
  'REB SOXS':{checks:[['SOXX vs MM50','< 0 %'],['SOXX · 1 séance','≥ +1,20 %'],['SOXS · 3 séances','< 0 %']],basis:'SOXX − QQQ · 3 séances à T−1'},
 };
-function allocationFigures(m){
- const above=m.soxx/m.sma50-1;
- const inRange=(v,min,max)=>v>=min-eps&&v<max-eps;
- return {
-  'MOM SOXL':[m.prior_ret5,inRange(m.prior_ret5,.05,.10)?0:50],
-  'MOM SOXS':[m.prior_vs50,inRange(m.prior_vs50,-.06,-.03)?100:0],
-  'REB SOXL':[above,above>eps?(above<.05-eps?100:50):null],
-  'REB SOXS':[m.prior_rs3,m.prior_rs3< -eps?100:50],
- };
-}
 function validSnapshot(session,now){
  return session?.strategy_version==='K-H4'&&session.mode==='paper'&&session.status==='verified'&&
    isoDay(session.close_date)&&isoDay(session.trade_date)&&session.close_date<session.trade_date&&
@@ -232,7 +207,12 @@ export function ruleDisplaySnapshot(session,automatic,asOf){
   allocations:figures?allocationFigures(figures.metrics):null,
  };
 }
-const tradeStates={eligible:'Entrée admissible',active:'Ordre paper actif',simulated_fill:'Exécution simulée'};
+const tradeStates={
+ eligible:'Entrée admissible',active:'Seuil en attente',simulated_fill:'Exécution simulée',
+ open:'Position ouverte',closed:'Position fermée',unfilled:'Seuil non touché',
+ waiting_mom:'En attente du MOM',blocked_mom:'MOM non exécuté',waiting_capital:'Capital occupé',
+ missing:'Données à compléter',corporate_action:'Opération sur titre à vérifier',
+};
 function ruleCard([name,,allocation,entry,exit]){
  const {checks,basis}=ruleDisplay[name];
  const row=el('article',undefined,'kh4-rule'),head=el('header',undefined,'kh4-rule-head');
@@ -283,10 +263,10 @@ function updateRuleCard(name,card,checks,[basis,allocation]){
   status.textContent=check.met?' · Condition validée':check.near?' · Proche du seuil':' · Condition non validée';
  });
 }
-function sessionTradeCard(trade){
+function sessionTradeCard(trade,metrics){
  const [name,conditions,,entry,exit]=rules.find(([name])=>name===trade.rule);
  const card=el('article',undefined,'kh4-rule kh4-order'),head=el('header',undefined,'kh4-rule-head');
- card.dataset.state='active';
+ card.dataset.state=['missing','corporate_action'].includes(trade.status)?'near':'active';
  head.append(el('h4',name),el('span',tradeStates[trade.status],'kh4-rule-status'));
  const list=el('ul',undefined,'kh4-checks');
  for(const condition of conditions){
@@ -295,9 +275,16 @@ function sessionTradeCard(trade){
   row.append(check,el('strong',condition));list.append(row);
  }
  const execution=el('dl',undefined,'kh4-facts');
+ if(name==='REB SOXS'&&metrics.ret1>=.02-1e-10)
+  list.append(el('li','Super alerte · SOXX '+percent(metrics.ret1)+' en une séance','kh4-super-active'));
+ if(trade.level)execution.append(fact(name.startsWith('MOM')?'LIMIT':'STOP MARKET',simulationPrice.format(trade.level)+
+  ' · '+(name.startsWith('MOM')?'Clôture ':'Ouverture ')+simulationPrice.format(trade.reference)));
+ if(trade.entry)execution.append(fact('Entrée simulée',simulationPrice.format(trade.entry)+' à '+trade.entry_time.replace(':',' h ')));
+ if(trade.conditional&&!trade.entry)execution.append(fact('Priorité','Cette entrée attend l’exécution du MOM et la disponibilité du capital.'));
  execution.append(fact('Allocation paper',trade.allocation_pct+' % du capital, dans la limite du capital disponible.'),
-  fact('Entrée à partir de 9 h 31',entry+' Attendre que le capital soit libéré avant d’activer l’ordre.'),
-  fact('Sortie',exit));
+  fact('Activation',entry+' À partir de '+(trade.activate_at||'09:31').replace(':',' h ')+', dès que le capital est disponible.'),
+  fact('Sortie',trade.scheduled_exit_at?paperExitFormat.format(new Date(trade.scheduled_exit_at))+' HE'+
+    (name==='MOM SOXS'?' · Stop de protection à −8 % dès l’achat.':''):exit));
  if(Number.isFinite(trade.entry_price)&&trade.entry_price>0)execution.append(fact('Niveau paper validé',simulationPrice.format(trade.entry_price)));
  if(Number.isFinite(trade.stop_loss_price)&&trade.stop_loss_price>0&&name==='MOM SOXS')
   execution.append(fact('Stop-loss paper validé',simulationPrice.format(trade.stop_loss_price)));
@@ -391,11 +378,77 @@ export function paperAlertHistory(feed,asOf=new Date()){
 }
 const paperExitFormat=new Intl.DateTimeFormat('fr-CA',{timeZone:'America/Toronto',
  day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23'});
-function displayAlertHistory(target,rows){
- if(!rows?.length)return;
- target.replaceChildren(table(['Séance prévue','Signal paper','Allocation','Sortie prévue · HE','Statut'],
-  rows.map(r=>[fullDay(r.trade_date),r.rule,r.allocation_pct+' %',paperExitFormat.format(new Date(r.scheduled_exit_at)),r.status]),
-  'kh4-trade-table'));
+const CACHE='savy:kh4:hourly:v1';
+const LIVE='https://raw.githubusercontent.com/osavaria11-bot/Bourse/savy-live-quotes/strategy-k-h4.json';
+const shortTime=new Intl.DateTimeFormat('fr-CA',{timeZone:'America/Toronto',day:'numeric',month:'short',hour:'numeric',minute:'2-digit',hourCycle:'h23'});
+const stamp=iso=>shortTime.format(new Date(iso));
+const reasons={
+ opposite:'Direction opposée au MOM', capital:'Capital réservé au MOM',
+};
+function exclusions(metrics){
+ const {excluded}=decision(metrics);
+ return excluded.map(({rule,reason})=>{
+  if(reason!=='zero')return rule+' · '+reasons[reason];
+  return rule+' à 0 % · '+(rule==='MOM SOXS'?
+   'SOXX à '+percent(metrics.prior_vs50)+' de la MM50 à T−1, hors de la plage de −6 % inclus à −3 % exclu.':
+   'SOXX à '+percent(metrics.prior_ret5)+' sur cinq séances à T−1, dans la plage de +5 % inclus à +10 % exclu.');
+ }).join(' ');
+}
+function rowLabel(r){
+ if(r.status==='closed'&&r.exit_kind==='stop')return r.same_minute_stop?'Stop dès la minute d’achat':'Stop de protection';
+ if(r.status==='active'&&r.scanned_until)return 'Seuil en attente à '+r.scanned_until.replace(':',' h ');
+ return tradeStates[r.status]||r.status;
+}
+function paperNet(r){
+ return (r.exit/r.entry*.999/1.001-1)*r.allocation_pct/100;
+}
+function recordTable(rows){
+ const display=rows.map(r=>{
+  const closed=r.status==='closed';
+  const cell=el('div'),status=el('span',rowLabel(r),'kh4-row-state');
+  if(['missing','corporate_action'].includes(r.status))status.dataset.tone='warning';
+  const quote=x=>simulationPrice.format(x);
+  const prices=r.entry?quote(r.entry)+(closed?' → '+quote(r.exit):''):
+   r.level?(r.rule.startsWith('MOM')?'LIMIT ':'STOP ')+quote(r.level):'';
+  cell.append(status);
+  if(prices)cell.append(el('div',prices));
+  if(r.reconstructed&&r.entry)cell.append(el('small','Reconstitution · 1 min','kh4-meta'));
+  if(r.entry&&r.level){
+   const details=el('details',undefined,'kh4-fill');
+   const kind=r.rule.startsWith('MOM')?'LIMIT':'STOP';
+   details.append(el('summary','Détail du seuil'),el('p','Signal du '+fullDay(r.close_date)+' · '+
+    (kind==='LIMIT'?'Clôture ':'Ouverture ')+quote(r.reference)+' · '+kind+' '+quote(r.level)+
+    (r.activate_at?' · Activation à '+r.activate_at.replace(':',' h '):'')));
+   cell.append(details);
+  }
+  const exit=closed?stamp(r.exit_at):['unfilled','blocked_mom'].includes(r.status)?'—':'Prévue le '+stamp(r.scheduled_exit_at);
+  return [renderDay(r.trade_date,r.entry_time),r.rule,r.allocation_pct+' %',cell,exit,
+   returnValue(closed?r.exit/r.entry-1:null),returnValue(closed?paperNet(r):null)];
+ });
+ return table(['Séance · HE','Signal','Allocation','État et prix en USD','Sortie · HE','Brut du trade','Net portefeuille'],display,'kh4-trade-table');
+}
+function displayJournal(host,rows){
+ if(!rows?.length){host.replaceChildren(el('p','Aucune alerte disponible pour le moment.','kh4-meta'));return;}
+ const latest=[...rows].sort((a,b)=>b.trade_date.localeCompare(a.trade_date)||a.rule.localeCompare(b.rule));
+ const nodes=[];
+ if(!latest.some(r=>r.entry))nodes.push(el('p','Aucune transaction K-H4 validée pour le moment. Une alerte ne confirme pas une entrée.','kh4-meta'));
+ nodes.push(recordTable(latest.slice(0,20)));
+ if(latest.length>20){
+  const history=el('details',undefined,'kh4-details');
+  history.append(el('summary','Alertes précédentes ('+(latest.length-20)+')'),recordTable(latest.slice(20)));
+  nodes.push(history);
+ }
+ host.replaceChildren(...nodes);
+}
+export function liveView(feed,asOf){
+ const clock=marketClock(asOf),plan=feed.plan;
+ const preview=feed.preview?.close_date===clock.close&&clock.close!==clock.confirmed?feed.preview:null;
+ const late=clock.trading&&clock.t>='09:31'&&+asOf-Date.parse(feed.checked_at)>75*60000;
+ const aligned=plan.close_date===clock.confirmed;
+ const usable=!preview&&!late&&aligned&&+asOf<Date.parse(plan.valid_until);
+ const orders=usable?feed.rows.filter(r=>r.trade_date===plan.trade_date&&
+  !['closed','unfilled','blocked_mom'].includes(r.status)):[];
+ return {orders,preview,late,aligned,usable};
 }
 export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  panel.classList.add('kh4');
@@ -409,11 +462,16 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
  const indicators=el('div');indicators.id='strategie-k-h4-indicateurs';
  indicators.append(el('p','Chargement des indicateurs de séance…','kh4-panel kh4-meta'));
  let shownIndicators=null;
+ const quoteStrip=el('div',undefined,'kh4-strip');quoteStrip.hidden=true;
  const monitor=el('div',undefined,'kh4-monitor');
  monitor.id='strategy-k-h4-monitor';
  monitor.setAttribute('role','status');
  const sessionStatus=el('strong','Suivi paper'),sessionDate=el('span','En attente du relevé');
- monitor.append(sessionStatus,sessionDate);
+ const reason=el('p',undefined,'kh4-call-reason'),tracking=el('div',undefined,'kh4-tracking');
+ const sync=el('span','Chargement du suivi horaire…','kh4-meta');
+ const lastTrade=el('div',undefined,'kh4-last');lastTrade.hidden=true;
+ monitor.append(sessionStatus,sessionDate,reason);
+ tracking.append(sync,lastTrade);
  const section=el('section',undefined,'kh4-rules');
  section.id='strategie-k-h4-regles';
  section.tabIndex=-1;
@@ -445,66 +503,125 @@ export function mountStrategy(panel,{paperSession=null,now=()=>new Date()}={}){
   el('p','Si le capital est occupé, attendre sa libération effective. Les niveaux LIMIT et STOP restent identiques. Seuls les prix touchés après activation comptent.','kh4-meta'));
 
  const paperJournal=el('section',undefined,'kh4-panel kh4-journal');
+ paperJournal.tabIndex=-1;
  paperJournal.id='strategy-k-h4-trades';
  const alertHistory=el('div');
- paperJournal.append(el('h3','Historique des alertes paper'),alertHistory,
-  el('p','Aucune transaction K-H4 validée dans SAVY. Les alertes ne confirment pas une exécution.','kh4-meta'));
+ const journalTitle=el('header',undefined,'kh4-section-head');
+ journalTitle.append(el('h3','Journal des alertes et des trades'),el('span','Paper uniquement','kh4-tag'));
+ const method=el('details',undefined,'kh4-details');
+ method.append(el('summary','Comment lire le journal'),
+  el('p','Chaque alerte a sa propre ligne. Les prix proviennent des barres d’une minute de Yahoo Finance. Une donnée manquante suspend la simulation jusqu’à sa récupération.'),
+  el('p','Le seuil LIMIT est arrondi au tick inférieur et le STOP au tick supérieur. Une ouverture au-delà du seuil est prise au prix d’ouverture de la minute. Après un MOM, le REB conditionnel attend la minute suivante.'),
+  el('p','La sortie se fait à l’ouverture de la minute prévue. Un stop touché dans la minute d’achat est compté et indiqué. Si la Bourse ferme à 13 h, les entrées cessent et MOM SOXS sort à 12 h 55.'),
+  el('p','Le brut mesure la variation du prix. Le net du portefeuille tient compte de l’allocation et de frais simulés de 0,10 % à l’achat et à la vente. Aucune opération n’est transmise à un courtier.'));
+ paperJournal.append(journalTitle,el('p','Heure du Québec · Simulation à la minute · Rendement net pondéré après frais','kh4-meta'),alertHistory,method);
  const calculator=paperCalculator(),historical=historicalSimulation(),actions=el('nav',undefined,'kh4-actions');
  actions.setAttribute('aria-label','Navigation Stratégie K-H4');
- actions.append(jumpButton('Règles',section),jumpButton('Transactions',historical));
+ actions.append(jumpButton('Règles',section),jumpButton('Transactions',paperJournal),jumpButton('Simulation',historical));
  intro.append(group,actions);
- panel.replaceChildren(intro,monitor,sessionArea,indicators,section,historical,paperJournal,calculator);
- let saved=null,automatic=null,pending=null;
+ panel.replaceChildren(intro,monitor,tracking,sessionArea,indicators,paperJournal,section,calculator,historical);
+ let saved=null,automatic=null,pending=null,live=null,legacy=null,shownRows='',unreachable=false;
+ if(!paperSession){
+  try{
+   const cached=JSON.parse(localStorage.getItem(CACHE));
+   if(validFeed(cached,now())){live=cached;unreachable=true;}
+  }catch{ /* The remote feed is also usable without browser storage. */ }
+ }
  function draw(session,asOf,auto=null){
-  const known=validSnapshot(session,asOf), evaluated=known?ruleProgress(session.metrics):null;
-  const {figures:figuresSnapshot,progress,allocations}=ruleDisplaySnapshot(session,auto,asOf);
-  const aligned=known&&matchesPaperSnapshot(figuresSnapshot,session);
-  const trades=aligned?eligiblePaperTrades(session,asOf).filter(t=>evaluated[t.rule]?.every(c=>c.met)):[];
-  const current=aligned&&+asOf<Date.parse(session.valid_until);
-  monitor.hidden=trades.length>0;
-  if(figuresSnapshot&&shownIndicators!==figuresSnapshot){
-   indicators.replaceChildren(sessionIndicators(figuresSnapshot));indicators.hidden=false;shownIndicators=figuresSnapshot;
-  }
-  if(progress){
+  const view=live?liveView(live,asOf):null;
+  const preview=view?.preview;
+  if(preview)auto={...preview,kind:'kh4_indicators',schema_version:1};
+  const known=validSnapshot(session,asOf);
+  const {figures,progress,allocations}=ruleDisplaySnapshot(session,auto,asOf);
+  const aligned=known&&matchesPaperSnapshot(figures,session);
+  const current=aligned&&+asOf<Date.parse(session.valid_until)&&(!view||view.usable);
+  const trades=current?(view?view.orders:eligiblePaperTrades(session,asOf)).filter(t=>progress[t.rule]?.every(c=>c.met)):[];
+  if(figures&&shownIndicators!==figures){
+   indicators.replaceChildren(sessionIndicators(figures));shownIndicators=figures;
    for(const [name,card] of cards)updateRuleCard(name,card,progress[name],allocations[name]);
   }
-  if(known){
-   sessionStatus.textContent=current?'Aucune entrée paper validée':aligned?'Plan paper expiré':'Indicateurs à jour · plan paper non confirmé';
-   sessionDate.textContent=current?'Séance du '+fullDay(session.trade_date):aligned?'Dernière clôture vérifiée':'Règles vérifiées à la clôture du '+fullDay(figuresSnapshot.close_date);
-   monitor.dataset.state=current?'current':'stale';
-  }else if(figuresSnapshot){
-   sessionStatus.textContent='Aucun plan paper confirmé';
-   sessionDate.textContent='Indicateurs de la clôture du '+fullDay(figuresSnapshot.close_date);
-   monitor.dataset.state='stale';
+  const {trading,d,t,preliminary}=marketClock(asOf);
+  const showQuotes=!!live&&trading&&t>='09:31'&&t<preliminary;
+  quoteStrip.hidden=!showQuotes;
+  if(showQuotes){
+   const values=el('dl',undefined,'kh4-secondary-metrics');
+   for(const symbol of ['SOXX','SOXL','SOXS','QQQ']){
+    const q=live?.quotes?.find(x=>x.symbol===symbol&&marketClock(new Date(x.at)).d===d);
+    const time=q?marketClock(new Date(q.at)).t.replace(':',' h '):'';
+    values.append(fact(symbol+(q?' · '+time:''),q?simulationPrice.format(q.price):'—'));
+   }
+   quoteStrip.replaceChildren(el('p','Cours en séance · HE · Les signaux restent basés sur la clôture.','kh4-meta'),values);
+   indicators.firstElementChild?.append(quoteStrip);
   }
+  const rows=live?.rows??paperAlertHistory(legacy,asOf);
+  const key=JSON.stringify(rows);
+  if(key!==shownRows){displayJournal(alertHistory,rows);shownRows=key;}
+  const last=rows?.filter(r=>r.entry||r.status==='missing'||r.status==='corporate_action').at(-1);
+  lastTrade.hidden=!last;
+  if(last){
+   const closed=last.status==='closed';
+   lastTrade.replaceChildren(el('strong',last.rule+' · '+renderDay(last.trade_date)),el('span',rowLabel(last)));
+   if(last.entry)lastTrade.append(el('span',simulationPrice.format(last.entry)+(closed?' → '+simulationPrice.format(last.exit):'')));
+   if(closed)lastTrade.append(el('span','Net portefeuille'),returnValue(paperNet(last)));
+   else if(last.status==='open')lastTrade.append(el('span','Sortie prévue le '+stamp(last.scheduled_exit_at)));
+  }
+  sync.textContent=live?(view.late?'Suivi en retard':unreachable?'Dernier relevé reçu':'Suivi horaire')+' · '+stamp(live.checked_at)+' HE':
+   'Flux horaire indisponible · Dernier relevé vérifié';
+  monitor.dataset.state=current?'current':'stale';
+  reason.textContent='';
+  if(preview){
+   const signals=preview.trades.map(r=>r.rule+' à '+r.allocation_pct+' %');
+   sessionStatus.textContent='Provisoire · '+(signals.join(' et ')||'Aucune entrée');
+   sessionDate.textContent='Confirmation prévue à 17 h HE';
+   reason.textContent=exclusions(preview.metrics);
+  }else if(current){
+   const complete=session.trades.length&&!trades.length;
+   sessionStatus.textContent=trades.length?trades.map(t=>t.rule+' · '+t.allocation_pct+' %').join(' / '):
+    complete?'Suivi terminé pour la séance':'Aucune entrée';
+   sessionDate.textContent='Séance du '+fullDay(session.trade_date);
+   reason.textContent=exclusions(session.metrics)||(!session.trades.length?'Aucune des quatre règles ne remplit toutes ses conditions.':'');
+  }else if(figures){
+   sessionStatus.textContent=view?.late?'Suivi en retard · Entrées suspendues':
+    !aligned||live?.daily_pending||view&&!view.aligned?'Confirmation en attente':'Séance terminée';
+   sessionDate.textContent='Dernière clôture du '+fullDay(figures.close_date);
+   reason.textContent=live?.daily_pending?'Les données nécessaires au nouveau calcul sont incomplètes.':'';
+  }
+  reason.hidden=!reason.textContent;
   sessionArea.hidden=!trades.length;
   if(!trades.length){sessionArea.replaceChildren();return;}
   const plan=el('section',undefined,'kh4-plan'),hero=el('header',undefined,'kh4-plan-banner');
-  hero.append(el('h3','Plan de séance'),el('span','Paper uniquement','kh4-tag'),
-   el('p','Séance du '+(isoDay(session.trade_date)?fullDay(session.trade_date):session.trade_date)));
+  hero.append(el('h3','Plan de séance'),el('span','Paper uniquement','kh4-tag'),el('p','Séance du '+fullDay(session.trade_date)));
   const execution=el('div',undefined,'kh4-execution');
-  for(const trade of trades)execution.append(sessionTradeCard(trade));
+  for(const trade of trades)execution.append(sessionTradeCard(trade,session.metrics));
   plan.append(hero,execution,routine);
   sessionArea.replaceChildren(plan);
  }
  return ()=>{
   if(paperSession){draw(paperSession(),now());return;}
-  draw(saved,now(),automatic);
+  if(live||saved||automatic)draw(live?.plan??saved,now(),automatic);
   if(pending)return pending;
   const read=path=>fetch(new URL(path,document.baseURI),{cache:'no-store',signal:AbortSignal.timeout(12000)})
    .then(r=>r.ok?r.json():null).catch(()=>null);
   pending=Promise.all([
-   read('data/strategy-k-h4-session.json?v=20261211-k-h4-chiffres'),
+   read('data/strategy-k-h4-session.json?v=20261215-kh4-auto'),
    read('data/strategy-k-h4-indicators.json'),
    read('data/strategy-k-h4-alert-history.json'),
-  ]).then(([paper,feed,ledger])=>{
+   read(LIVE+'?v='+Math.floor(+now()/60000)),
+  ]).then(([paper,feed,ledger,hourly])=>{
    const time=now(), fresher=(a,b)=>!b||a.close_date>b.close_date||
      a.close_date===b.close_date&&Date.parse(a.verified_at)>=Date.parse(b.verified_at);
-   displayAlertHistory(alertHistory,paperAlertHistory(ledger,time));
+   if(paperAlertHistory(ledger,time))legacy=ledger;
    if(validSnapshot(paper,time)&&fresher(paper,saved))saved=paper;
    if(validIndicatorSnapshot(feed,time)&&fresher(feed,automatic))automatic=feed;
-   if(saved||automatic)draw(saved,time,automatic);
+   unreachable=!validFeed(hourly,time);
+   if(!unreachable&&(!live||Date.parse(hourly.checked_at)>=Date.parse(live.checked_at)&&
+       hourly.plan.close_date>=live.plan.close_date)){
+    live=hourly;
+    try{localStorage.setItem(CACHE,JSON.stringify(live));}catch{ /* Keep in memory for this visit. */ }
+   }
+   if(live||saved||automatic)draw(live?.plan??saved,time,automatic);
    else{
+    sync.textContent='Suivi horaire indisponible';
     sessionDate.textContent='Aucun relevé vérifié';
     indicators.replaceChildren(el('p','Indicateurs de séance indisponibles.','kh4-panel kh4-meta'));
    }
