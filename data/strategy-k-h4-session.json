@@ -2,28 +2,39 @@
   "strategy_version": "K-H4",
   "mode": "paper",
   "status": "verified",
-  "close_date": "2026-12-15",
-  "trade_date": "2026-12-16",
-  "verified_at": "2026-12-15T22:31:46.896Z",
-  "valid_until": "2026-12-16T20:55:00.000Z",
+  "close_date": "2026-12-17",
+  "trade_date": "2026-12-18",
+  "verified_at": "2026-12-17T22:01:41.275Z",
+  "valid_until": "2026-12-18T21:00:00.000Z",
   "source": "Yahoo Finance",
   "metrics": {
-    "soxx": 128.39999389648438,
-    "sma50": 152.35806671142578,
-    "ret1": -0.007421202143921168,
-    "ret2": -0.040000045633761694,
-    "ret3": -0.0026410717894348457,
-    "prior_ret5": -0.018959502414894858,
-    "prior_vs50": -0.15847067146453453,
-    "soxl3": -0.013743458234088513,
-    "soxs3": -0.006385737640008826,
-    "prior_rs3": -0.012178979704689397
+    "soxx": 148.77999877929688,
+    "sma50": 150.25533325195312,
+    "ret1": 0.08725520871780446,
+    "ret2": 0.158722787006071,
+    "ret3": 0.15012367097493118,
+    "prior_ret5": 0.009516733729915572,
+    "prior_vs50": -0.09476522084882832,
+    "soxl3": 0.4685770048402311,
+    "soxs3": -0.39610996487082684,
+    "prior_rs3": 0.025647392659440937
   },
-  "trades": [],
+  "trades": [
+    {
+      "rule": "MOM SOXL",
+      "allocation_pct": 50,
+      "conditional": false,
+      "status": "eligible",
+      "scheduled_exit_at": "2026-12-21T14:45:00.000Z",
+      "reference": 45.1,
+      "level": 43.97,
+      "entry_price": 43.97
+    }
+  ],
   "excluded": [
     {
-      "rule": "MOM SOXS",
-      "reason": "zero"
+      "rule": "REB SOXS",
+      "reason": "opposite"
     }
   ]
 }
