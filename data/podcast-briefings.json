@@ -6,7 +6,7 @@
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
-      "status": "fresh",
+      "status": "new",
       "episode": {
         "title": "Nvidia Under Pressure as Lutnick Faces Congress",
         "published_date": "2026-12-16",
@@ -25,7 +25,7 @@
       "id": "bloomberg-news-now",
       "name": "Bloomberg News Now",
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
-      "status": "fresh",
+      "status": "new",
       "episode": {
         "title": "Lutnick to Answer to Lawmakers, Burnham to Replace UK House of Lords, More",
         "published_date": "2026-12-17",
@@ -94,7 +94,7 @@
       "id": "paul-arcand",
       "name": "La revue de presse de Paul Arcand",
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
-      "status": "fresh",
+      "status": "new",
       "episode": {
         "title": "Les mensonges de la ministre Nguyen, les ennemis du Canada : l’Iran, la Russie et la Corée du Nord, et Trump et l’affaire Epstein",
         "published_date": "2026-12-17",
@@ -111,7 +111,7 @@
       "id": "wsj-whats-news",
       "name": "WSJ What’s News",
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
-      "status": "fresh",
+      "status": "new",
       "episode": {
         "title": "Trump Vetoes Latest Epstein Files Bill",
         "published_date": "2026-12-17",
@@ -129,7 +129,7 @@
       "id": "ft-news-briefing",
       "name": "FT News Briefing",
       "show_url": "https://shows.acast.com/ftnewsbriefing",
-      "status": "fresh",
+      "status": "new",
       "episode": {
         "title": "Alleged conman inserts himself in US-Iran talks",
         "published_date": "2026-12-17",
@@ -146,7 +146,7 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "fresh",
+      "status": "new",
       "episode": {
         "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
         "published_date": "2026-12-16",
@@ -165,7 +165,7 @@
       "id": "bloomberg-daybreak-us",
       "name": "Bloomberg Daybreak: US Edition",
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
-      "status": "fresh",
+      "status": "new",
       "episode": {
         "title": "Lutnick's High Stakes Nvidia Testimony, Trump Vetoes Epstein Bill",
         "published_date": "2026-12-17",
