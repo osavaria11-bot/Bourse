@@ -15,6 +15,13 @@
       "rule": "MOM SOXL",
       "allocation_pct": 50,
       "scheduled_exit_at": "2026-12-18T14:45:00Z"
+    },
+    {
+      "close_date": "2026-12-17",
+      "trade_date": "2026-12-18",
+      "rule": "MOM SOXL",
+      "allocation_pct": 50,
+      "scheduled_exit_at": "2026-12-21T14:45:00.000Z"
     }
   ]
 }
