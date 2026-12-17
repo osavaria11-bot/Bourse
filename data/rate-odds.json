@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "rate_odds",
-  "generated_at": "2026-12-17T17:22:02.940619+00:00",
+  "generated_at": "2026-12-17T18:38:22.069560+00:00",
   "decisions": [
     {
       "id": "fed",
       "label": "Fed",
       "meeting_date": "2027-01-27",
       "as_of": "2026-12-17",
-      "hike": 78,
-      "hold": 22,
+      "hike": 77,
+      "hold": 23,
       "cut": 0,
       "source": "BlueGamma",
       "source_url": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/federal-reserve-interest-rate-forecast",
@@ -22,7 +22,7 @@
       "meeting_date": "2027-01-27",
       "as_of": "2026-12-17",
       "hike": 16,
-      "hold": 85,
+      "hold": 84,
       "cut": 0,
       "source": "BlueGamma",
       "source_url": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-canada-interest-rate-forecast",
