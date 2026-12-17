@@ -91,6 +91,15 @@ test('unfilled requires every eligible minute and a scheduled MOM SOXS exit uses
  data.SOXS.bars.delete(day+' 10:01');
  assert.equal(p.settle(rows,at('15:56'),data)[0].status,'missing');
 });
+// Fixed fixtures for simulations evaluated at historical clocks. The published
+// plan and alert archive advance independently and are not test inputs.
+const seedPlan = {"strategy_version":"K-H4","mode":"paper","status":"verified","close_date":"2026-12-15","trade_date":"2026-12-16","verified_at":"2026-12-15T22:31:46.896Z","valid_until":"2026-12-16T20:55:00.000Z","source":"Yahoo Finance","metrics":{"soxx":128.39999389648438,"sma50":152.35806671142578,"ret1":-0.007421202143921168,"ret2":-0.040000045633761694,"ret3":-0.0026410717894348457,"prior_ret5":-0.018959502414894858,"prior_vs50":-0.15847067146453453,"soxl3":-0.013743458234088513,"soxs3":-0.006385737640008826,"prior_rs3":-0.012178979704689397},"trades":[],"excluded":[{"rule":"MOM SOXS","reason":"zero"}]};
+const seedHistory = {"schema_version":1,"kind":"kh4_paper_alert_history","rows":[{"close_date":"2026-12-11","trade_date":"2026-12-14","rule":"REB SOXS","allocation_pct":100,"scheduled_exit_at":"2026-12-15T14:45:00Z"}]};
+async function historicalSeed(){
+ const [,paper]=await modules;
+ return {schema_version:1,kind:'kh4_hourly',checked_at:seedPlan.verified_at,
+  plan:structuredClone(seedPlan),rows:paper.fromLegacy(seedHistory)};
+}
 async function chartFixture(){
  const [k,,,cal]=await modules;
  const dates=['2026-12-16'];
@@ -109,9 +118,9 @@ async function chartFixture(){
     [10,10,11],[10,10,11],[10,10.30,11]);
  };
 }
-test('round trip from public seed, final bars, preliminary/confirmed call, resume, no rollback or duplicates',async()=>{
+test('round trip from historical seed, final bars, preliminary/confirmed call, resume, no rollback or duplicates',async()=>{
  const [k,,h]=await modules,chart=await chartFixture(),d='2026-12-16';
- const first=await h.refresh(null,at('20:00',tomorrow),chart);
+ const first=await h.refresh(await historicalSeed(),at('20:00',tomorrow),chart);
  assert.equal(first.rows[0].status,'closed');assert.equal(first.rows[0].reconstructed,true);
  const preview=await h.refresh(first,at('16:05',d),chart);
  assert.equal(preview.preview.trades[0].rule,'MOM SOXL');assert.equal(preview.rows.length,1);
@@ -125,7 +134,7 @@ test('round trip from public seed, final bars, preliminary/confirmed call, resum
 });
 test('publisher reuses data branch and will not overwrite a malformed ledger',async()=>{
  const [,,h]=await modules,chart=await chartFixture(),now=at('20:00',tomorrow);
- const args={github:{rest:{repos:{},git:{getTree:async()=>({data:{tree:[]}})}}},repo:{},parent:'xyz',core:{info(){},warning(){}},now,run:(s,when)=>h.refresh(s,when,chart)};
+ const args={github:{rest:{repos:{},git:{getTree:async()=>({data:{tree:[]}})}}},repo:{},parent:'xyz',core:{info(){},warning(){}},now,run:async (s,when)=>h.refresh(s??await historicalSeed(),when,chart)};
  args.github.rest.repos.getContent=async()=>{throw Object.assign(new Error(),{status:404});};
  const out=await h.updateFile(args);
  assert.equal(out.path,'strategy-k-h4.json');assert.equal(JSON.parse(out.content).rows[0].status,'closed');
@@ -142,7 +151,7 @@ test('display distinguishes preliminaries, zero sizing, delayed feed, and a comp
  assert.equal(ui.liveView(feed,at('10:01')).orders.length,1);
  assert.equal(ui.liveView(feed,at('11:16')).orders.length,0);
  assert.equal(ui.liveView(feed,at('11:16')).late,true);
- const chart=await chartFixture(),d='2026-12-16',base=await h.refresh(null,at('20:05',tomorrow),chart);
+ const chart=await chartFixture(),d='2026-12-16',base=await h.refresh(await historicalSeed(),at('20:05',tomorrow),chart);
  assert.equal(ui.liveView(base,at('20:06',tomorrow)).orders.length,0);
  const preview=await h.refresh(base,at('16:06',d),chart);
  const pending=ui.liveView(preview,at('16:30',d));
@@ -159,7 +168,7 @@ test('live publish appends paper data to the quote tree only on a due pass, pres
   fetched_at:new Date(now).toISOString(),exchange_timezone:'America/New_York',session_date:tomorrow,
   market_state:'regular',fetch_status:'fresh'
  }]};
- const current=await h.refresh(null,new Date(checked_at),await chartFixture());
+ const current=await h.refresh(await historicalSeed(),new Date(checked_at),await chartFixture());
  let published=null, prior=current, warnings=[];
  const git={
   getRef:async()=>({data:{object:{sha:'before'}}}),getCommit:async()=>({data:{tree:{sha:'tree'}}}),
