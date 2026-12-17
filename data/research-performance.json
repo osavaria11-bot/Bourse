@@ -1,38 +1,73 @@
 {
   "schema_version": 1,
   "kind": "savy_finviz_performance",
-  "generated_at": "2026-12-08T01:15:58.300Z",
+  "generated_at": "2026-12-17T02:06:11.087Z",
   "currency": "USD",
   "return_basis": "price_return",
   "initial_capital": 10000,
   "launch_date": "2026-12-04",
-  "as_of": "2026-12-07",
-  "period_start": "2026-12-04",
+  "as_of": "2026-12-16",
+  "period_start": "2026-12-07",
   "dates": [
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
   ],
   "values": {
     "top5": [
       10000,
-      10000
+      10000,
+      10135.209847262626,
+      10225.785271653765,
+      9842.24582495361,
+      10285.806852366095,
+      10069.434569388686,
+      10039.06387102723,
+      10483.351723323807
     ],
     "others": [
       10000,
-      10000
+      10000,
+      10044.379864750756,
+      10266.753821328171,
+      9785.153794313906,
+      9885.840767291067,
+      9726.888818841082,
+      9612.467588513811,
+      10002.337162195503
     ],
     "spy": [
       10000,
-      10000
+      10000,
+      10044.651319940029,
+      10050.059423665769,
+      9755.38710527612,
+      9780.208914684,
+      9671.214824211405,
+      9548.353801108711,
+      9653.465150444878
     ]
   },
-  "method_note": "Série ouverte à 10 000 USD par poche et pour SPY à la clôture du 4 décembre 2026. Première exécution simulée à la clôture du 7 décembre. Rendement de cours en USD hors dividendes, frais et impôts. L’historique précédent est archivé.",
+  "method_note": "Clôtures en USD hors dividendes, frais et impôts. Départ le 4 décembre 2026 à 10 000 USD. Premier achat simulé le 7. Aucun rééquilibrage le 10. Les ordres du 17 restent en attente.",
   "rank_6_20": {
     "launch_date": "2026-12-04",
     "initial_capital": 10000,
     "values": [
       10000,
-      10000
+      10000,
+      10057.072615545958,
+      10285.595553654774,
+      9830.577692957846,
+      10052.70099341224,
+      9897.546574012013,
+      9733.160609136587,
+      10229.380228713506
     ]
   },
   "previous_series": {

@@ -857,6 +857,34 @@
       "type": "stock",
       "symbol": "CCLD",
       "financial": false
+    },
+    {
+      "id": "APP",
+      "title": "AppLovin",
+      "type": "stock",
+      "symbol": "APP",
+      "financial": false
+    },
+    {
+      "id": "RMBS",
+      "title": "Rambus",
+      "type": "stock",
+      "symbol": "RMBS",
+      "financial": false
+    },
+    {
+      "id": "BWXT",
+      "title": "BWX Technologies",
+      "type": "stock",
+      "symbol": "BWXT",
+      "financial": false
+    },
+    {
+      "id": "NLST",
+      "title": "Netlist",
+      "type": "stock",
+      "symbol": "NLST",
+      "financial": false
     }
   ],
   "research_editions": [
@@ -1083,6 +1111,53 @@
       ],
       "source": "reports/stocks/2026-12-04.pdf",
       "note": "Admissibles du 3 décembre, reclassés à la clôture du 4."
+    },
+    {
+      "date": "2026-12-16",
+      "tickers": [
+        "AVGO",
+        "MSFT",
+        "FORM",
+        "VRT",
+        "APH",
+        "APP",
+        "ASML",
+        "LRCX",
+        "ADSK",
+        "ATAT",
+        "FIX",
+        "ADI",
+        "RMBS",
+        "TSM",
+        "CRS",
+        "NVT",
+        "HTHT",
+        "CLS",
+        "AMAT",
+        "ASX",
+        "V",
+        "MLI",
+        "SEIC",
+        "ARIS",
+        "PUK",
+        "BWXT",
+        "WSE",
+        "BTG",
+        "STX",
+        "JBL",
+        "VST",
+        "CCLD",
+        "SKHY",
+        "HBM",
+        "GAU",
+        "PR",
+        "NLST",
+        "EXTR",
+        "MU",
+        "SCZM"
+      ],
+      "source": "reports/stocks/2026-12-16.pdf",
+      "note": "40 titres classés le 16 décembre 2026. Cours en USD à la clôture et rendements attendus à 24 mois."
     }
   ]
 }
