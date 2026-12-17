@@ -1,24 +1,23 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T13:01:02Z",
+  "checked_at": "2026-12-17T13:05:51.145Z",
   "shows": [
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
-      "status": "new",
+      "status": "fresh",
       "episode": {
-        "title": "AI Risks Take Center Stage at G20 as Chip Tensions Mount",
-        "published_date": "2026-12-15",
-        "url": "https://omny.fm/shows/bloomberg-tech/ai-risks-take-center-stage-at-g20-as-chip-tensions-mount",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/5d1ec7d9-fc43-47f3-b8f6-b521012670a3/transcript?format=TextWithTimestamps&t=1797357449",
+        "title": "Nvidia Under Pressure as Lutnick Faces Congress",
+        "published_date": "2026-12-16",
+        "url": "https://omny.fm/shows/bloomberg-tech/nvidia-under-pressure-as-lutnick-faces-congress",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d9708547-f436-4f2d-952c-b5220131ecae/transcript?format=TextWithTimestamps&t=1797446720",
         "source_kind": "transcript",
         "summary": [
-          "**Au G20, Trump expose deux visions opposées des exportations de puces.** Un camp veut que la Chine continue de dépendre de la technologie américaine plutôt que de fabriquer ses propres puces; l’autre veut bloquer les ventes. Trump s’est dit favorable au libre marché, mais Bloomberg relève que des membres de son administration invoquent la sécurité nationale. L’émission rapporte aussi que deux dirigeants ont averti des risques à court terme de l’IA lors des remarques d’ouverture.",
-          "**Des sénateurs demandent le retrait de licences de Nvidia.** Des élus de la commission bancaire ont demandé à Howard Lutnick de révoquer certaines licences de vente en Chine, avant son témoignage de jeudi. Le sénateur Josh Hawley propose des restrictions supplémentaires. Bloomberg juge peu probable que son texte avance avant la fin du Congrès actuel; ce n’est pas une mesure adoptée.",
-          "**Nvidia ne prévoit pas de demander de licences pour les successeurs du H200.** Bloomberg n’avait pas confirmé le reportage de Reuters sur une interruption des livraisons vers la Chine. L’émission rapporte environ ==2,5 milliards $ US== de ventes de H200 en Chine et une dépréciation de 400 millions $ US sur les stocks excédentaires. L’action a touché son plus bas niveau depuis mai 2025.",
-          "**Oracle a plus que doublé les ventes de son infrastructure infonuagique.** Des centres de données mis en service plus tôt ont avancé la comptabilisation de revenus, selon Bloomberg. Les permis locaux rendent encore incertains les calendriers de certains sites au Nouveau-Mexique et au Wisconsin. Bloomberg attribue une partie du recul du carnet de commandes aux restrictions sur la vente de puissance de calcul vers la Chine.",
-          "**Le financement pourrait pousser certains exploitants de centres de données à se regrouper.** Stephanie Aliaga, de J.P. Morgan Asset Management, estime que la demande de calcul reste forte mais que les entreprises les moins capitalisées pourraient céder des capacités à des groupes plus solides. Selon elle, facturer les services d’IA à un prix viable sera aussi un enjeu en 2027, au-delà de la construction des sites."
+          "**Pékin parle d’une ouverture sur les puces, sans préciser lesquelles.** Après le dîner Trump–Xi, le compte rendu chinois a évoqué davantage de coopération. Bloomberg n’avait pas de compte rendu américain équivalent au moment de l’émission. La discussion portait surtout sur les générations antérieures de puces, alors que des élus américains poussent dans l’autre sens : resserrer les contrôles. Le Sénat voulait demander au secrétaire au Commerce, Howard Lutnick, comment des puces avancées avaient pu parvenir en Chine.",
+          "**Nvidia à environ la moitié de son sommet.** Bloomberg relevait un cours d’environ 118 $ US pendant l’émission, contre une cible moyenne des analystes de 228,61 $ sur douze mois. Ce dernier chiffre est une moyenne de prévisions, pas une valeur acquise. Trump a maintenu son soutien à Jensen Huang malgré les inquiétudes de gouvernance rapportées. Janus Henderson a aussi discuté de l’entente de 8,5 G$ US entre Apple et Micron pour intégrer de la mémoire au modem cellulaire d’Apple.",
+          "**Ramp lève 3 G$ US à une valorisation de 78 G$ US.** Son cofondateur Eric Glyman a déclaré que la plateforme de gestion des dépenses servait plus de 100 000 organisations et que son volume de transactions avait augmenté de 170 % sur un an. Il a aussi avancé un chiffre d’affaires annualisé supérieur à 2,5 G$ US d’ici la fin de l’année.",
+          "**Anthropic discute d’un financement d’environ 17 G$ US pour des puces Nvidia.** Bloomberg rapporte que Goldman Sachs, Apollo et Blackstone participent aux discussions. Il s’agit de négociations avec des prêteurs, pas d’un financement conclu."
         ]
       }
     },
@@ -26,18 +25,18 @@
       "id": "bloomberg-news-now",
       "name": "Bloomberg News Now",
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
-      "status": "new",
+      "status": "fresh",
       "episode": {
-        "title": "Trump and Xi Talk Chips, Huang Reportedly Admits to More Affairs",
-        "published_date": "2026-12-16",
-        "url": "https://omny.fm/shows/bloomberg-news-now/trump-and-xi-talk-chips-huang-reportedly-admits-to-more-affairs",
+        "title": "Lutnick to Answer to Lawmakers, Burnham to Replace UK House of Lords, More",
+        "published_date": "2026-12-17",
+        "url": "https://omny.fm/shows/bloomberg-news-now/lutnick-to-answer-to-lawmakers-burnham-to-replace-uk-house-of-lords-more",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f0359771-c2a1-4f1f-a556-b52300d13d3b/transcript?format=TextWithTimestamps&t=1797511384",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/59854e8d-42f1-4404-971e-b52200cf9162/transcript?format=TextWithTimestamps&t=1797425038",
         "summary": [
-          "**Pékin dit que Trump et Xi ont parlé des exportations de puces.** La Chine évoque une possible coopération au terme du G20 à Miami, sans préciser les produits, les volumes ni l’échéancier. Washington n’avait pas encore publié son compte rendu. Le représentant américain au Commerce, Jameson Greer, s’attend à une prolongation de la trêve qui expire ==le 10 janvier==; elle n’était pas annoncée.",
-          "**Trump défend Jensen Huang.** Selon un article du New York Times relayé par Bloomberg, le PDG de Nvidia aurait évoqué à huis clos devant des élus d’autres relations personnelles avec des ressortissants étrangers. Bloomberg présente le dossier comme une question de gouvernance. Au moment du bulletin, Nvidia gagnait 1,2 % avant l’ouverture, mais restait environ 50 % sous son sommet, selon Bloomberg.",
-          "**Les contrats à terme américains montaient avant l’ouverture.** Le Nasdaq gagnait 1,1 % et le S&P 500, 0,6 %. Le taux américain à 10 ans était à 4,85 % et le brut NYMEX à 77,21 $ US, en hausse de 1,5 % au moment du bulletin.",
-          "**Mike Johnson fait ses adieux à la présidence de la Chambre.** Il n’a pas confirmé s’il terminerait son prochain mandat comme élu. En France, Sébastien Lecornu a survécu à une nouvelle motion de censure, ce qui permet au processus d’adoption du budget 2027 de se poursuivre."
+          "**Lutnick défend son bilan avant le Sénat.** Le secrétaire au Commerce a renvoyé une partie de la responsabilité sur son ancienne homologue Gina Raimondo. Le républicain Tom Tillis estime au contraire que les lacunes dans l’application des contrôles relèvent du secrétaire. Le démocrate Mark Warner a soulevé un autre risque : quand le fournisseur de puces finance aussi ses clients, un ralentissement des dépenses pourrait toucher plusieurs entreprises à la fois. C’était son avertissement, pas une mesure de l’effet économique.",
+          "**Burnham veut remplacer la Chambre des lords par un Sénat des nations et régions.** Le premier ministre britannique dit vouloir légiférer pendant la législature actuelle. La composition de la nouvelle chambre découlerait des suffrages exprimés aux prochaines élections générales. La Banque d’Angleterre a séparément maintenu son taux directeur à 4 %, dans une décision serrée.",
+          "**Moderna et Merck présentent des résultats préliminaires sur le cancer de la vessie.** Bloomberg rapporte que leur vaccin expérimental a montré des signes encourageants dans un essai de phase intermédiaire. Le bulletin relevait une hausse de 27 % de Moderna en préouverture; l’étude ne constitue pas une autorisation du traitement.",
+          "**Des employeurs américains resserrent la couverture santé des conjoints.** Disney et Albertsons figurent parmi les entreprises citées comme écartant des conjoints qui ont accès à un régime par leur propre employeur. Microsoft, elle, a relevé la tarification applicable aux conjoints."
         ]
       }
     },
@@ -95,18 +94,16 @@
       "id": "paul-arcand",
       "name": "La revue de presse de Paul Arcand",
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
-      "status": "new",
+      "status": "fresh",
       "episode": {
-        "title": "Doutes sur les diplômes de la ministre Nguyen, gardez-vous de l’argent comptant et 15 000$ de cônes orange inutiles",
-        "published_date": "2026-12-16",
-        "url": "https://www.985fm.ca/balados/328612/episode/822486/doutes-sur-les-diplomes-de-la-ministre-nguyen-gardez-vous-de-l-argent-comptant-et-15-000-de-cones-orange-inutiles",
+        "title": "Les mensonges de la ministre Nguyen, les ennemis du Canada : l’Iran, la Russie et la Corée du Nord, et Trump et l’affaire Epstein",
+        "published_date": "2026-12-17",
+        "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/les-mensonges-de-la-ministre-nguyen-les-ennemis-du-canada-l-iran-la-russie-et-la-cor-e-du-nord-et-trump-et-l-affaire-epstein",
+        "source_url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/les-mensonges-de-la-ministre-nguyen-les-ennemis-du-canada-l-iran-la-russie-et-la-cor-e-du-nord-et-trump-et-l-affaire-epstein",
         "source_kind": "notes",
-        "source_url": "https://www.985fm.ca/balados/328612/episode/822486/doutes-sur-les-diplomes-de-la-ministre-nguyen-gardez-vous-de-l-argent-comptant-et-15-000-de-cones-orange-inutiles",
         "summary": [
-          "**Le parcours de la ministre Anne Nguyen est contesté.** Selon une enquête de La Presse relayée par le 98.5 et fondée sur cinq sources, la ministre déléguée à l’Intelligence artificielle et au Numérique aurait embelli son CV. Le reportage affirme qu’elle aurait perdu un poste de cadre à Sainte-Justine dès sa première journée faute d’avoir pu présenter des preuves de certains diplômes. La ministre conteste cette version.",
-          "**Harvard : un certificat, pas un diplôme.** Le premier ministre Paul St-Pierre Plamondon avait cité le passage de sa députée à Harvard pour mettre en valeur son parcours. Selon le 98.5, il s’agissait d’un cours en ligne sanctionné par un certificat de réussite.",
-          "**Ottawa recommande de garder un peu de comptant.** Le guide fédéral de préparation aux urgences prévoit des petits billets et des pièces dans une trousse pour au moins 72 heures. Le reportage mentionne aussi des copies papier des documents importants. Le comptant peut servir si les paiements électroniques sont interrompus.",
-          "**15 000 $ en cônes orange.** La revue signale une dépense pour des cônes présentés comme inutiles. Les notes publiques ne précisent pas le chantier ni la justification de la dépense. Le résumé repose sur les notes du 98.5, sans transcription intégrale."
+          "**Deux enquêtes contestent la version d’Anne Nguyen sur son CV et son départ de Sainte-Justine.** D’après les notes du 98.5, La Presse rapporte que le CHU a mis fin à un contrat après avoir demandé des preuves de qualifications. La ministre dit avoir expliqué en entrevue qu’elle possédait une scolarité équivalente au baccalauréat et un certificat professionnel de Harvard. Radio-Canada conteste aussi sa version d’un départ d’un commun accord. Le premier ministre Paul St-Pierre Plamondon dit garder confiance en sa ministre.",
+          "**Trump bloque un texte sur de nouveaux dossiers Epstein.** La revue revient sur le veto présidentiel. Les notes de l’éditeur signalent aussi des segments sur l’Iran, la Russie et la Corée du Nord du point de vue du Canada, puis sur la progression de l’anglais et le recul du français. Elles ne précisent ni les conclusions détaillées de ces segments ni les chiffres linguistiques."
         ]
       }
     },
@@ -114,19 +111,17 @@
       "id": "wsj-whats-news",
       "name": "WSJ What’s News",
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
-      "status": "new",
+      "status": "fresh",
       "episode": {
-        "title": "New York Takes On Nvidia",
-        "published_date": "2026-12-16",
-        "url": "https://www.wsj.com/podcasts/whats-news/new-york-takes-on-nvidia/ca71ed92-996e-443d-acf9-6343041fff5f",
-        "source_url": "https://www.wsj.com/podcasts/whats-news/new-york-takes-on-nvidia/ca71ed92-996e-443d-acf9-6343041fff5f",
-        "source_kind": "transcript",
+        "title": "Trump Vetoes Latest Epstein Files Bill",
+        "published_date": "2026-12-17",
+        "url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/a456c0b6-386d-4e98-a2e6-b087a5a44fe0/audio/128/default.mp3",
+        "source_url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed",
+        "source_kind": "notes",
         "summary": [
-          "**New York ouvre une enquête sur Nvidia.** Le bureau de Letitia James a transmis une assignation à Nvidia en novembre. Il cherche à savoir ce que le conseil et la direction savaient des liens de Jensen Huang avec Megaspeed, une société de centres de données de Singapour soupçonnée d’avoir fait parvenir des puces en Chine. La Californie examine si des investisseurs ont été induits en erreur. Ce sont des enquêtes, pas des conclusions.",
-          "**Le G20 expose le désaccord sur l’Ukraine.** Donald Trump dit croire que Vladimir Poutine veut un accord et a critiqué Volodymyr Zelensky. Des dirigeants européens ont au contraire imputé à Moscou la responsabilité de mettre fin à la guerre; le chancelier allemand Friedrich Merz a interpellé le ministre russe Sergueï Lavrov.",
-          "**Le logiciel de conduite de Tesla franchit un vote européen.** L’adoption finale est attendue en janvier, après une autorisation partielle annoncée en Chine. Selon le WSJ, l’accès à l’Europe compte pour les abonnements logiciels de Tesla; l’effet sur les ventes de véhicules n’est pas établi.",
-          "**McDonald’s et ses franchisés négocient le coût des rénovations.** La chaîne veut notamment du matériel pour les boissons végétales et la commande par IA au service au volant. Les franchisés exploitent plus de 95 % des restaurants américains de la chaîne et doivent composer avec des travaux de plusieurs centaines de milliers de dollars par restaurant et un financement plus coûteux.",
-          "**Washington prolonge l’inscription à l’assurance santé.** Dans quelque 29 États, les personnes qui cherchent une couverture dès janvier via Healthcare.gov ont jusqu’au 22 décembre après des difficultés techniques. La Chambre a aussi adopté un texte limitant notamment les indemnités de départ des entraîneurs universitaires; le Sénat doit encore se prononcer."
+          "**Trump met son veto à un projet de loi bipartisan sur les dossiers Epstein.** L’édition du matin rapporte que le texte visait à rendre publics d’autres documents. Le projet est bloqué par le veto; il ne s’agit pas d’une décision sur le contenu de ces dossiers.",
+          "**Des sénateurs veulent savoir comment des puces Nvidia sont arrivées en Chine.** Le journal annonce des questions à Howard Lutnick sur les contrôles à l’exportation de son ministère. Dans l’enquête liée aux notes, le WSJ rapporte qu’un avertissement interne avait été donné sur le détournement présumé de puces. Cette édition précède son témoignage : elle ne donne pas ses réponses.",
+          "**La concurrence des voitures chinoises remet en question la semaine de 35 heures en Allemagne.** Le WSJ juxtapose l’arrivée de véhicules chinois à bas prix en Europe et les longues journées de travail rapportées dans certaines usines chinoises. Les notes du balado évoquent un débat sur les coûts et l’organisation du travail en Allemagne, pas un changement de règle déjà adopté."
         ]
       }
     },
@@ -134,17 +129,16 @@
       "id": "ft-news-briefing",
       "name": "FT News Briefing",
       "show_url": "https://shows.acast.com/ftnewsbriefing",
-      "status": "new",
+      "status": "fresh",
       "episode": {
-        "title": "Trump and Xi buddy up at the G20",
-        "published_date": "2026-12-16",
-        "url": "https://shows.acast.com/ftnewsbriefing/episodes/trump-and-xi-buddy-up-at-the-g20",
-        "source_url": "https://shows.acast.com/ftnewsbriefing/episodes/trump-and-xi-buddy-up-at-the-g20",
+        "title": "Alleged conman inserts himself in US-Iran talks",
+        "published_date": "2026-12-17",
+        "url": "https://shows.acast.com/ftnewsbriefing/episodes/alleged-conman-inserts-himself-in-us-iran-talks",
+        "source_url": "https://shows.acast.com/ftnewsbriefing/episodes/alleged-conman-inserts-himself-in-us-iran-talks",
         "source_kind": "notes",
         "summary": [
-          "**Trump et Xi se rencontrent pour la quatrième fois en douze mois.** Les deux présidents ont dîné mardi au G20. Le Financial Times relève que cette cordialité n’efface pas les tensions entre Washington et Pékin.",
-          "**Des investisseurs misent sur des baisses de taux en Australie et en Norvège.** Selon le FT, ils cherchent des obligations susceptibles de profiter d’un assouplissement en 2027 et misent sur ces deux pays pour renverser plus vite les hausses de taux de 2026. Ce sont des paris de marché, pas des décisions annoncées.",
-          "**Le financement de la BBC divise les travaillistes.** Des députés travaillistes reprochent à Lisa Nandy sa gestion du dossier, alors que le diffuseur public fait face à une crise de financement. Les notes officielles ne donnent pas le détail de ce désaccord ni les chiffres des paris de marché; la transcription intégrale est réservée aux abonnés."
+          "**Un ancien informateur du FBI s’est présenté comme intermédiaire entre Washington et Téhéran.** Le FT décrit son rôle comme une interposition dans les discussions, pas comme un mandat officiel des deux pays. L’épisode rapporte aussi une hausse des tensions autour du détroit d’Ormuz, où l’Iran cherche, selon le FT, à faire céder le blocus américain.",
+          "**Les procureurs britanniques enquêtent sur Evri.** Les notes du FT relient la procédure aux paiements des livreurs de l’entreprise de colis. L’ouverture d’une enquête ne tranche pas la question d’une fraude. Au Royaume-Uni, le premier ministre Andy Burnham doit également présenter son plan sur dix ans, dont le FT annonce un volet de réformes de l’aide sociale. Les modalités ne figurent pas dans les notes publiques; la transcription complète n’était pas accessible."
         ]
       }
     },
@@ -152,17 +146,18 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "unchanged",
+      "status": "fresh",
       "episode": {
-        "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
-        "published_date": "2026-12-11",
-        "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0",
-        "source_kind": "excerpts",
-        "source_url": "https://chorusmcp.com/episodes/all-in-podcast/2026-12-12-anthropic-captures-washington-regulatory-panic-open-source-targeted",
+        "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+        "published_date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=cvQpGNXe4kw",
+        "source_url": "https://realalpha.app/v/cvQpGNXe4kw/",
+        "source_kind": "transcript",
         "summary": [
-          "**Les modèles à poids ouverts grugent l’usage des modèles fermés (4:07).** Jason Calacanis cite OpenRouter : sur cette plateforme, leur part du volume aurait grimpé vers 80 %, alors que leur part des dépenses est passée d’environ 8 % à 29 % en un an. Ces chiffres ne couvrent pas l’usage sur des serveurs privés. David Friedberg dit que son équipe utilise des modèles ouverts pour certains travaux en volume et préfère Gemini pour ses tâches les plus exigeantes.",
-          "**David Sacks et Jason Calacanis reprochent à Anthropic de pousser des règles qui avantageraient les grands laboratoires (16:45–53:00).** Ils citent les propositions de Dario Amodei sur les tests et l’encadrement du calcul, et contestent le seuil proposé pour définir un modèle de pointe. Sacks estime qu’il engloberait des entreprises plus petites que ne le laisse entendre Anthropic. Il s’agit de l’accusation des participants, pas d’un constat établi. L’épisode distingue les propositions de l’entreprise et les projets de loi au Congrès.",
-          "**Le panel est partagé sur le risque de récession (1:05:31).** Chamath Palihapitiya et Calacanis décrivent un scénario où l’inflation persistante et d’autres hausses de la Fed renchériraient les hypothèques et le financement des centres de données. Sacks soutient que l’économie demeure solide et que les projections de la Fed n’annoncent pas de récession. Friedberg relie l’élargissement du coût de l’assurance contre le défaut de SoftBank au risque que la valeur de ses investissements IA baisse alors que sa dette demeure à rembourser."
+          "**Andy Jassy voit un chemin vers 1 000 G$ US de revenus annuels pour AWS dans 10 à 20 ans.** Le PDG présente ce chiffre comme une possibilité liée à l’essor de l’IA et à la réécriture d’applications, pas comme une prévision financière officielle. Il décrit deux poches de demande : les laboratoires d’IA et quelques applications qui consomment déjà énormément de calcul, puis les grandes entreprises, qui adoptent la technologie à des rythmes différents.",
+          "**Amazon veut vendre plusieurs couches de l’infrastructure d’IA, pas seulement des serveurs.** Jassy décrit la combinaison de puces internes, de centres de données, de modèles d’Amazon et d’autres fournisseurs, ainsi que d’outils pour déployer des agents. Il discute d’une construction d’infrastructure de l’ordre de 220 G$ US et explique que le capital sert notamment aux sites, aux serveurs et aux réseaux. Il préfère étaler les dépenses quand c’est possible, mais dit que la demande impose de construire plus vite.",
+          "**L’électricité est une contrainte, même quand les clients sont prêts à payer.** Jassy dit qu’Amazon participe au financement de nouvelles capacités. Il cite le nucléaire et les petits réacteurs modulaires comme apports possibles, sans les présenter comme des capacités déjà livrées. Il défend aussi le projet économique local des centres de données face aux objections sur les ressources et les réseaux.",
+          "**Jassy défend les modèles à poids ouverts.** Selon lui, concentrer l’accès aux modèles dans quelques entreprises créerait une dépendance. Il estime aussi que l’IA renforce la nécessité d’investir en cybersécurité et évoque la transition vers un chiffrement résistant à l’informatique quantique. Sur la livraison à New York, il conteste un projet qui toucherait le recours à des partenaires, au nom des coûts et du service."
         ]
       }
     },
@@ -170,18 +165,18 @@
       "id": "bloomberg-daybreak-us",
       "name": "Bloomberg Daybreak: US Edition",
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
-      "status": "new",
+      "status": "fresh",
       "episode": {
-        "title": "Trump, Xi Talk AI Chips; Jensen Huang's New Affairs",
-        "published_date": "2026-12-16",
-        "url": "https://omny.fm/shows/bloomberg-daybreak/trump-xi-talk-ai-chips-jensen-huangs-new-affairs",
+        "title": "Lutnick's High Stakes Nvidia Testimony, Trump Vetoes Epstein Bill",
+        "published_date": "2026-12-17",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/lutnicks-high-stakes-nvidia-testimony-trump-vetoes-epstein-bill",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8b2825dd-63a8-43c4-9297-b52300b1763f/transcript?format=TextWithTimestamps&t=1797504632",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/0e76a1d2-953b-4a96-a3d3-b52200b1aa1d/transcript?format=TextWithTimestamps&t=1797418161",
         "summary": [
-          "**Washington cherche une prolongation de la trêve, pas un nouvel accord global.** Le dîner Trump–Xi a duré plus de 2 h 30. Selon une source de Bloomberg, les deux présidents ont parlé des terres rares, des achats agricoles et du nouveau conseil commercial. Pékin évoque aussi les puces, sans préciser lesquelles. Jameson Greer veut prolonger la trêve qui expire le 10 janvier en misant sur le respect de l’accord existant.",
-          "**Le Congrès reste un obstacle à un compromis sur les puces.** Pékin a menacé de riposter si les élus américains durcissaient les contrôles. Terry Haynes, de Pangea Policy, estime qu’une prolongation de la trêve est plus probable que son expiration, mais qu’un compromis sur les puces ferait face à l’opposition du Congrès. Selon lui, les avancées avec l’Inde et le Vietnam ne sont pas encore des accords finalisés.",
-          "**Le Canada, le Mexique et le Brésil annoncent un rapprochement.** En marge du G20, les trois pays disent vouloir faire avancer leurs propres objectifs économiques et diplomatiques dans les Amériques.",
-          "**Elizabeth Warren conteste une charte bancaire liée à la famille Trump.** La sénatrice a critiqué son octroi à World Liberty Financial. Le contrôleur de la monnaie Jonathan Gould affirme que son agence a suivi ses vérifications habituelles, sans intervention extérieure."
+          "**Un responsable américain dit que la politique sur les puces et Taïwan n’a pas changé.** Bloomberg rapporte cette réponse après que Pékin a prêté à Trump une volonté d’exporter davantage de semi-conducteurs. La version chinoise ne nommait aucun modèle. Au Sénat, Elizabeth Warren décrit la recherche de réponses comme bipartisane; le républicain John Kennedy évoque la possibilité de retirer certaines responsabilités à Howard Lutnick si ses explications ne convainquent pas.",
+          "**Trump oppose son veto au projet de loi sur de nouveaux dossiers Epstein.** Le texte, adopté avec de fortes majorités dans les deux chambres, aurait permis à des victimes, à des procureurs généraux d’État et à des membres du Congrès de saisir les tribunaux pour obtenir d’autres documents du ministère de la Justice. Trump a invoqué notamment le risque de divulgation contre la volonté de victimes. Des élus des deux partis veulent passer outre au veto.",
+          "**Micron : la demande de mémoire pour l’IA et les prix élevés soutiennent les attentes.** Avant la publication, Bloomberg citait un consensus de 62,16 G$ US de ventes pour le trimestre. Le bulletin distinguait la demande actuelle, dans un marché marqué par la rareté de certaines puces, des indications à venir sur la croissance de long terme et d’éventuels rachats d’actions. Ce ne sont pas les résultats publiés.",
+          "**Le Royaume-Uni annonce des objectifs de logement et d’eau.** Bloomberg rapporte que le plan d’Andy Burnham cherche 20 G£ supplémentaires pour le logement public et prévoit une prise de contrôle publique d’une partie du secteur de l’eau. Le financement et le calendrier de mise en œuvre restaient à préciser."
         ]
       }
     }
