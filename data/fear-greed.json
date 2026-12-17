@@ -2,12 +2,12 @@
   "schema_version": 1,
   "kind": "cnn_fear_and_greed",
   "provider": "cnn",
-  "generated_at": "2026-12-17T00:07:19.837192Z",
+  "generated_at": "2026-12-17T05:54:59.705954Z",
   "source_label": "CNN",
   "source_url": "https://www.cnn.com/markets/fear-and-greed",
   "score": 22.5714285714286,
   "rating": "extreme fear",
-  "timestamp": "2026-12-16T23:47:25Z",
+  "timestamp": "2026-12-16T23:59:53Z",
   "previous_close": 22.0857142857143,
   "history": [
     [
@@ -1017,5 +1017,5 @@
   ],
   "history_status": "fresh",
   "fetch_status": "fresh",
-  "last_successful_fetch": "2026-12-17T00:07:19.837192Z"
+  "last_successful_fetch": "2026-12-17T05:54:59.705954Z"
 }
