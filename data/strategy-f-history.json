@@ -1,8 +1,83 @@
 {
   "schema_version": 3,
   "strategy_version": "K",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "rows": [
+    {
+      "plan": {
+        "schema_version": 3,
+        "strategy_version": "K",
+        "version_date": "2026-12-09",
+        "status": "verified",
+        "close_date": "2026-12-17",
+        "trade_date": "2026-12-18",
+        "calculated_at": "2026-12-18T00:53:23.233Z",
+        "source": "Yahoo Finance",
+        "currency": "USD",
+        "cutoff": "15:55",
+        "signal": "MOM_SOXL",
+        "orders": [
+          {
+            "id": "MOM_SOXL",
+            "symbol": "SOXL",
+            "mode": "primary",
+            "allocation_pct": 50,
+            "allocation_cap_pct": 50,
+            "requires_mom_fill": false,
+            "trigger": {
+              "type": "LIMIT",
+              "close": 45.099998474121094,
+              "limit": 43.97
+            },
+            "exit": {
+              "type": "MOO",
+              "date": "2026-12-21"
+            },
+            "stop_loss_pct": null,
+            "corporate_action": null
+          },
+          {
+            "id": "REB_SOXS",
+            "symbol": "SOXS",
+            "mode": "blocked_opposite",
+            "allocation_pct": 50,
+            "allocation_cap_pct": 0,
+            "requires_mom_fill": false,
+            "trigger": {
+              "type": "BUY_STOP_MARKET",
+              "open_multiplier": 1.03
+            },
+            "exit": {
+              "type": "MOO",
+              "date": "2026-12-21"
+            },
+            "stop_loss_pct": null,
+            "corporate_action": null
+          }
+        ],
+        "metrics": {
+          "soxx": 148.77999877929688,
+          "sma50": 150.03802780151366,
+          "ret1": 0.08725520871780446,
+          "ret2": 0.158722787006071,
+          "ret3": 0.15188674553244907,
+          "soxl3": 0.4685770048402311,
+          "soxs3": -0.39610996487082684,
+          "prior_ret5": 0.011064275573946958,
+          "prior_vs50": -0.09342632301266818,
+          "qqq3": 0.05633116103688662
+        },
+        "super_alert": true
+      },
+      "results": [
+        {
+          "status": "pending"
+        },
+        {
+          "status": "blocked_opposite"
+        }
+      ]
+    },
     {
       "plan": {
         "schema_version": 3,
@@ -71,7 +146,7 @@
       },
       "results": [
         {
-          "status": "pending"
+          "status": "unfilled"
         },
         {
           "status": "blocked_opposite"

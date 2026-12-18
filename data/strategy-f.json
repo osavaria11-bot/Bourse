@@ -3,9 +3,9 @@
   "strategy_version": "K",
   "version_date": "2026-12-09",
   "status": "verified",
-  "close_date": "2026-12-16",
-  "trade_date": "2026-12-17",
-  "calculated_at": "2026-12-16T21:22:35.746Z",
+  "close_date": "2026-12-17",
+  "trade_date": "2026-12-18",
+  "calculated_at": "2026-12-18T00:53:23.233Z",
   "source": "Yahoo Finance",
   "currency": "USD",
   "cutoff": "15:55",
@@ -20,12 +20,12 @@
       "requires_mom_fill": false,
       "trigger": {
         "type": "LIMIT",
-        "close": 35.959999084472656,
-        "limit": 35.06
+        "close": 45.099998474121094,
+        "limit": 43.97
       },
       "exit": {
         "type": "MOO",
-        "date": "2026-12-18"
+        "date": "2026-12-21"
       },
       "stop_loss_pct": null,
       "corporate_action": null
@@ -43,23 +43,23 @@
       },
       "exit": {
         "type": "MOO",
-        "date": "2026-12-18"
+        "date": "2026-12-21"
       },
       "stop_loss_pct": null,
       "corporate_action": null
     }
   ],
   "metrics": {
-    "soxx": 136.83999633789062,
-    "sma50": 150.94194747924806,
-    "ret1": 0.06573210936606855,
-    "ret2": 0.05944467894604477,
-    "ret3": 0.024671093223693097,
-    "soxl3": 0.06611323962349736,
-    "soxs3": -0.09625669288336125,
-    "prior_ret5": -0.017970069101825636,
-    "prior_vs50": -0.15597839303514638,
-    "qqq3": -0.0025446163013802536
+    "soxx": 148.77999877929688,
+    "sma50": 150.03802780151366,
+    "ret1": 0.08725520871780446,
+    "ret2": 0.158722787006071,
+    "ret3": 0.15188674553244907,
+    "soxl3": 0.4685770048402311,
+    "soxs3": -0.39610996487082684,
+    "prior_ret5": 0.011064275573946958,
+    "prior_vs50": -0.09342632301266818,
+    "qqq3": 0.05633116103688662
   },
   "super_alert": true
 }
