@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T13:05:51.145Z",
+  "checked_at": "2026-12-18T13:02:14.785Z",
   "shows": [
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Nvidia Under Pressure as Lutnick Faces Congress",
         "published_date": "2026-12-16",
@@ -27,16 +27,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Lutnick to Answer to Lawmakers, Burnham to Replace UK House of Lords, More",
-        "published_date": "2026-12-17",
-        "url": "https://omny.fm/shows/bloomberg-news-now/lutnick-to-answer-to-lawmakers-burnham-to-replace-uk-house-of-lords-more",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f0359771-c2a1-4f1f-a556-b52300d13d3b/transcript?format=TextWithTimestamps&t=1797511384",
+        "title": "Epstein Victims Sue DOJ After Override, Lutnick Points Fingers, More",
+        "published_date": "2026-12-18",
+        "url": "https://omny.fm/shows/bloomberg-news-now/epstein-victims-sue-doj-after-override-lutnick-points-fingers-more",
         "source_kind": "transcript",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/08ddc9ee-b763-45f2-8ee9-b52400d1aec8/transcript?format=TextWithTimestamps&t=1797598144",
         "summary": [
-          "**Lutnick défend son bilan avant le Sénat.** Le secrétaire au Commerce a renvoyé une partie de la responsabilité sur son ancienne homologue Gina Raimondo. Le républicain Tom Tillis estime au contraire que les lacunes dans l’application des contrôles relèvent du secrétaire. Le démocrate Mark Warner a soulevé un autre risque : quand le fournisseur de puces finance aussi ses clients, un ralentissement des dépenses pourrait toucher plusieurs entreprises à la fois. C’était son avertissement, pas une mesure de l’effet économique.",
-          "**Burnham veut remplacer la Chambre des lords par un Sénat des nations et régions.** Le premier ministre britannique dit vouloir légiférer pendant la législature actuelle. La composition de la nouvelle chambre découlerait des suffrages exprimés aux prochaines élections générales. La Banque d’Angleterre a séparément maintenu son taux directeur à 4 %, dans une décision serrée.",
-          "**Moderna et Merck présentent des résultats préliminaires sur le cancer de la vessie.** Bloomberg rapporte que leur vaccin expérimental a montré des signes encourageants dans un essai de phase intermédiaire. Le bulletin relevait une hausse de 27 % de Moderna en préouverture; l’étude ne constitue pas une autorisation du traitement.",
-          "**Des employeurs américains resserrent la couverture santé des conjoints.** Disney et Albertsons figurent parmi les entreprises citées comme écartant des conjoints qui ont accès à un régime par leur propre employeur. Microsoft, elle, a relevé la tarification applicable aux conjoints."
+          "**Deux recours contre le ministère de la Justice** Deux plaintes ont été déposées après que le Congrès a passé outre au veto de Donald Trump sur la divulgation des dossiers Epstein. À New York, la plainte allègue que le ministère n’a pas protégé les renseignements personnels de survivantes dans les documents déjà publiés. À Washington, une autre plainte reproche au ministère d’avoir retenu une partie importante des dossiers tout en exposant des identités. Ce sont les allégations des recours, pas des conclusions judiciaires.",
+          "**Lutnick attribue la décision à l’équipe commerciale** Le secrétaire au Commerce soutient que Scott Bessent et Jamieson Greer ont négocié avec Pékin le maintien de l’accès aux terres rares et que la décision de ne pas inscrire Megaspeed sur la liste de restrictions relevait de cette négociation. Il a contesté la version de Bessent devant Elizabeth Warren. Le procureur général Todd Blanche a déclaré que Nvidia et Jensen Huang ne sont pas visés par les enquêtes du ministère de la Justice.",
+          "**Micron et Nike reculent avant l’ouverture** Micron perdait plus de 5 % lors du bulletin, après des prévisions de ventes jugées décevantes par certains investisseurs. Nike reculait de plus de 2 % après avoir annoncé des ventes trimestrielles en baisse de ==11 %==, à 11 G$ US, sous les attentes. Bloomberg a signalé une faiblesse persistante chez Jordan, dans les vêtements sport et en Chine. Ces variations étaient des cours d’avant-séance, pas des clôtures."
         ]
       }
     },
@@ -96,14 +95,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
       "status": "new",
       "episode": {
-        "title": "Les mensonges de la ministre Nguyen, les ennemis du Canada : l’Iran, la Russie et la Corée du Nord, et Trump et l’affaire Epstein",
-        "published_date": "2026-12-17",
-        "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/les-mensonges-de-la-ministre-nguyen-les-ennemis-du-canada-l-iran-la-russie-et-la-cor-e-du-nord-et-trump-et-l-affaire-epstein",
-        "source_url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/les-mensonges-de-la-ministre-nguyen-les-ennemis-du-canada-l-iran-la-russie-et-la-cor-e-du-nord-et-trump-et-l-affaire-epstein",
+        "title": "Le flou persiste sur les diplômes de la ministre Nguyen, un patient meurt dans l’indifférence dans une salle d’urgence et c'est peut-être le début de la fin pour Trump",
+        "published_date": "2026-12-18",
+        "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/le-flou-persiste-sur-les-dipl-mes-de-la-ministre-nguyen-un-patient-meurt-dans-l-indiff-rence-dans-une-salle-d-urgence-et-cest-peut-tre-le-d-but-de-la-fin-pour-trump",
         "source_kind": "notes",
+        "source_url": "https://www.985fm.ca/balados/328612/episode/823066/le-flou-persiste-sur-les-diplomes-de-la-ministre-nguyen-un-patient-meurt-dans-l-indifference-dans-une-salle-d-urgence-et-c-est-peut-etre-le-debut-de-la-fin-pour-trump",
         "summary": [
-          "**Deux enquêtes contestent la version d’Anne Nguyen sur son CV et son départ de Sainte-Justine.** D’après les notes du 98.5, La Presse rapporte que le CHU a mis fin à un contrat après avoir demandé des preuves de qualifications. La ministre dit avoir expliqué en entrevue qu’elle possédait une scolarité équivalente au baccalauréat et un certificat professionnel de Harvard. Radio-Canada conteste aussi sa version d’un départ d’un commun accord. Le premier ministre Paul St-Pierre Plamondon dit garder confiance en sa ministre.",
-          "**Trump bloque un texte sur de nouveaux dossiers Epstein.** La revue revient sur le veto présidentiel. Les notes de l’éditeur signalent aussi des segments sur l’Iran, la Russie et la Corée du Nord du point de vue du Canada, puis sur la progression de l’anglais et le recul du français. Elles ne précisent ni les conclusions détaillées de ces segments ni les chiffres linguistiques."
+          "**Les entrevues d’Anne Nguyen ne règlent pas la question des diplômes** La ministre du Numérique a donné plusieurs entrevues après des accusations d’avoir embelli son CV. Selon la description de l’épisode, sa réponse n’a pas dissipé les zones grises. Les notes ne reproduisent pas ses réponses, ce qui empêche de préciser quelles pièces elle a présentées.",
+          "**Décès à l’urgence de Saint-Jérôme** La revue de presse revient sur le décès d’un patient dans la salle d’urgence de l’hôpital. Les notes du 98,5 ne donnent ni la chronologie des soins ni la conclusion d’une enquête.",
+          "**Trois revers pour Donald Trump, et Air Transat dans le rouge** L’émission revient sur trois revers qu’Arcand situe au 17 décembre et sur les difficultés financières d’Air Transat. Les notes de l’éditeur n’énumèrent ni les trois décisions ni les chiffres de la compagnie. Le détail de ces deux segments n’a pas pu être vérifié."
         ]
       }
     },
@@ -113,15 +113,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "Trump Vetoes Latest Epstein Files Bill",
-        "published_date": "2026-12-17",
-        "url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/a456c0b6-386d-4e98-a2e6-b087a5a44fe0/audio/128/default.mp3",
-        "source_url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed",
+        "title": "Cyberattacks Are Knocking Out State Unemployment Systems",
+        "published_date": "2026-12-18",
+        "url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/23b1a759-a701-40c6-b029-5f17028d7df4/audio/128/default.mp3",
         "source_kind": "notes",
+        "source_url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed",
         "summary": [
-          "**Trump met son veto à un projet de loi bipartisan sur les dossiers Epstein.** L’édition du matin rapporte que le texte visait à rendre publics d’autres documents. Le projet est bloqué par le veto; il ne s’agit pas d’une décision sur le contenu de ces dossiers.",
-          "**Des sénateurs veulent savoir comment des puces Nvidia sont arrivées en Chine.** Le journal annonce des questions à Howard Lutnick sur les contrôles à l’exportation de son ministère. Dans l’enquête liée aux notes, le WSJ rapporte qu’un avertissement interne avait été donné sur le détournement présumé de puces. Cette édition précède son témoignage : elle ne donne pas ses réponses.",
-          "**La concurrence des voitures chinoises remet en question la semaine de 35 heures en Allemagne.** Le WSJ juxtapose l’arrivée de véhicules chinois à bas prix en Europe et les longues journées de travail rapportées dans certaines usines chinoises. Les notes du balado évoquent un débat sur les coûts et l’organisation du travail en Allemagne, pas un changement de règle déjà adopté."
+          "**Les systèmes d’assurance-chômage de près de 40 États américains sont touchés** Selon le Wall Street Journal, les attaques perturbent les services d’assurance-chômage administrés par les États. Certains responsables demandent aussi aux citoyens de se préparer à de possibles perturbations des réseaux de communication ou des services publics. Il s’agit d’une mise en garde, pas d’une confirmation que ces réseaux ont eux aussi été touchés.",
+          "**Novo Nordisk obtient une nouvelle autorisation dans l’obésité** Le Journal identifie le traitement comme Glemway et rapporte un prix de ==300 $ US par mois== pour l’achat direct, avec un rabais le premier mois. Novo mise sur ce lancement pour regagner du terrain face à Eli Lilly, alors que Wegovy et Ozempic doivent perdre certaines protections de brevet au cours des prochaines années.",
+          "**Elizabeth Holmes demande l’annulation de sa condamnation** Les avocats de l’ancienne dirigeante de Theranos affirment avoir retrouvé des données qui auraient dû être versées au dossier au procès. La requête s’adresse à un tribunal fédéral; le Journal ne rapporte pas que la condamnation ait été annulée. Ces trois sujets sont confirmés par les notes de l’édition du matin, pas par une transcription intégrale."
         ]
       }
     },
@@ -131,14 +131,15 @@
       "show_url": "https://shows.acast.com/ftnewsbriefing",
       "status": "new",
       "episode": {
-        "title": "Alleged conman inserts himself in US-Iran talks",
-        "published_date": "2026-12-17",
-        "url": "https://shows.acast.com/ftnewsbriefing/episodes/alleged-conman-inserts-himself-in-us-iran-talks",
-        "source_url": "https://shows.acast.com/ftnewsbriefing/episodes/alleged-conman-inserts-himself-in-us-iran-talks",
+        "title": "US commerce secretary blames other Trump officials over Nvidia scandal",
+        "published_date": "2026-12-18",
+        "url": "https://shows.acast.com/ftnewsbriefing/episodes/us-commerce-secretary-blames-other-trump-officials-over-nvid",
         "source_kind": "notes",
+        "source_url": "https://shows.acast.com/ftnewsbriefing/episodes/us-commerce-secretary-blames-other-trump-officials-over-nvid",
         "summary": [
-          "**Un ancien informateur du FBI s’est présenté comme intermédiaire entre Washington et Téhéran.** Le FT décrit son rôle comme une interposition dans les discussions, pas comme un mandat officiel des deux pays. L’épisode rapporte aussi une hausse des tensions autour du détroit d’Ormuz, où l’Iran cherche, selon le FT, à faire céder le blocus américain.",
-          "**Les procureurs britanniques enquêtent sur Evri.** Les notes du FT relient la procédure aux paiements des livreurs de l’entreprise de colis. L’ouverture d’une enquête ne tranche pas la question d’une fraude. Au Royaume-Uni, le premier ministre Andy Burnham doit également présenter son plan sur dix ans, dont le FT annonce un volet de réformes de l’aide sociale. Les modalités ne figurent pas dans les notes publiques; la transcription complète n’était pas accessible."
+          "**Howard Lutnick met en cause d’autres responsables de l’administration** Le secrétaire américain au Commerce a contesté devant des sénateurs le reproche selon lequel son ministère aurait laissé passer des puces Nvidia destinées à la Chine. Le Financial Times identifie le secrétaire au Trésor Scott Bessent parmi les responsables que Lutnick met en cause. C’est la version donnée par Lutnick sur la répartition des responsabilités, pas un constat du comité.",
+          "**Le rebond technologique et le veto écarté** Les actions technologiques ont mené le rebond de Wall Street, selon le FT. À Washington, le Congrès a renversé le veto de Donald Trump sur un texte exigeant la publication de dossiers Epstein supplémentaires. Le FT le décrit comme le premier veto surmonté de son second mandat.",
+          "**Le palais demande des garanties sur le projet d’Andy Burnham** Le premier ministre britannique veut remplacer la Chambre des lords. Le FT relie ce dossier aux questions soulevées par le palais sur la mise en œuvre de la réforme. La transcription publiée par le FT n’était pas librement accessible; cette fiche couvre seulement les éléments vérifiables dans les notes et les articles associés."
         ]
       }
     },
@@ -146,7 +147,7 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
         "published_date": "2026-12-16",
@@ -167,16 +168,17 @@
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
       "status": "new",
       "episode": {
-        "title": "Lutnick's High Stakes Nvidia Testimony, Trump Vetoes Epstein Bill",
-        "published_date": "2026-12-17",
-        "url": "https://omny.fm/shows/bloomberg-daybreak/lutnicks-high-stakes-nvidia-testimony-trump-vetoes-epstein-bill",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8b2825dd-63a8-43c4-9297-b52300b1763f/transcript?format=TextWithTimestamps&t=1797504632",
+        "title": "Congress Overrides Epstein Veto; Lutnick Hearing Reveals Rifts in Trump’s Cabinet",
+        "published_date": "2026-12-18",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/congress-overrides-epstein-veto-lutnick-hearing-reveals-rifts-in-trump-s-cabinet",
         "source_kind": "transcript",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/fea51c7b-a3c7-4b8f-a7ec-b52400af1178/transcript?format=TextWithTimestamps&t=1797590487",
         "summary": [
-          "**Un responsable américain dit que la politique sur les puces et Taïwan n’a pas changé.** Bloomberg rapporte cette réponse après que Pékin a prêté à Trump une volonté d’exporter davantage de semi-conducteurs. La version chinoise ne nommait aucun modèle. Au Sénat, Elizabeth Warren décrit la recherche de réponses comme bipartisane; le républicain John Kennedy évoque la possibilité de retirer certaines responsabilités à Howard Lutnick si ses explications ne convainquent pas.",
-          "**Trump oppose son veto au projet de loi sur de nouveaux dossiers Epstein.** Le texte, adopté avec de fortes majorités dans les deux chambres, aurait permis à des victimes, à des procureurs généraux d’État et à des membres du Congrès de saisir les tribunaux pour obtenir d’autres documents du ministère de la Justice. Trump a invoqué notamment le risque de divulgation contre la volonté de victimes. Des élus des deux partis veulent passer outre au veto.",
-          "**Micron : la demande de mémoire pour l’IA et les prix élevés soutiennent les attentes.** Avant la publication, Bloomberg citait un consensus de 62,16 G$ US de ventes pour le trimestre. Le bulletin distinguait la demande actuelle, dans un marché marqué par la rareté de certaines puces, des indications à venir sur la croissance de long terme et d’éventuels rachats d’actions. Ce ne sont pas les résultats publiés.",
-          "**Le Royaume-Uni annonce des objectifs de logement et d’eau.** Bloomberg rapporte que le plan d’Andy Burnham cherche 20 G£ supplémentaires pour le logement public et prévoit une prise de contrôle publique d’une partie du secteur de l’eau. Le financement et le calendrier de mise en œuvre restaient à préciser."
+          "**Le Congrès écarte le veto sur les dossiers Epstein** La Chambre et le Sénat ont voté pour passer outre au veto de Donald Trump. Selon Bloomberg, la loi permet de saisir la justice pour demander la divulgation de documents restants au ministère de la Justice. Trump a contesté publiquement sa constitutionnalité.",
+          "**Les sénateurs réclament des réponses sur les licences Nvidia** Après une audience de plus de trois heures, le républicain Mike Rounds a dit que l’application des règles relevait du secrétaire au Commerce; le démocrate Ruben Gallego a reproché à l’administration de laisser à Nvidia un rôle dans des décisions qui touchent directement ses ventes. Bloomberg rapporte que le comité a envoyé des lettres à des responsables et souhaite entendre d’autres membres de l’administration. Ce sont des démarches de surveillance, pas des conclusions d’enquête.",
+          "**Nvidia propose de rester propriétaire de ses serveurs à l’étranger** Selon Bloomberg, le fabricant conserverait le contrôle des serveurs de centres de données durant leur vie utile et partagerait les revenus avec des fournisseurs infonuagiques. Le prix et le mode de facturation restent à déterminer. Vers 17 min, Dan Ives a estimé que le modèle pourrait ajouter des revenus récurrents, mais a soulevé deux obstacles : certains clients préfèrent posséder le matériel, et les régulateurs n’ont pas encore indiqué s’ils accepteraient le dispositif.",
+          "**Les prévisions de Micron ne suffisent pas à soutenir le titre** Micron vise environ ==68 G$ US== de ventes au trimestre se terminant en février, contre 67,3 G$ en moyenne chez les analystes, mais certaines attentes dépassaient 70 G$. Mandeep Singh, de Bloomberg Intelligence, juge que l’écart n’avait rien du dépassement marqué auquel le marché s’était habitué. Le titre cédait plus de 5 % avant l’ouverture, après un gain de plus de 7 % la veille.",
+          "**Le palais discute du remplacement de la Chambre des lords** Buckingham a dit discuter des modalités avec l’équipe d’Andy Burnham. Le premier ministre propose un Sénat élu dans son plan décennal; il défend le projet en rappelant que la réforme de la Chambre haute faisait partie du programme travailliste de 2024."
         ]
       }
     }
