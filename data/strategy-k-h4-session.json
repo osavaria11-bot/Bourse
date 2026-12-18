@@ -2,22 +2,22 @@
   "strategy_version": "K-H4",
   "mode": "paper",
   "status": "verified",
-  "close_date": "2026-12-17",
-  "trade_date": "2026-12-18",
-  "verified_at": "2026-12-17T22:01:41.275Z",
-  "valid_until": "2026-12-18T21:00:00.000Z",
+  "close_date": "2026-12-18",
+  "trade_date": "2026-12-21",
+  "verified_at": "2026-12-18T22:00:38.728Z",
+  "valid_until": "2026-12-21T21:00:00.000Z",
   "source": "Yahoo Finance",
   "metrics": {
-    "soxx": 148.77999877929688,
-    "sma50": 150.25533325195312,
-    "ret1": 0.08725520871780446,
-    "ret2": 0.158722787006071,
-    "ret3": 0.15012367097493118,
-    "prior_ret5": 0.009516733729915572,
-    "prior_vs50": -0.09476522084882832,
-    "soxl3": 0.4685770048402311,
-    "soxs3": -0.39610996487082684,
-    "prior_rs3": 0.025647392659440937
+    "soxx": 148.74000549316406,
+    "sma50": 149.4749334716797,
+    "ret1": -0.00026880821656771747,
+    "ret2": 0.08696294558419515,
+    "ret3": 0.15841131280019938,
+    "prior_ret5": 0.15566251694153377,
+    "prior_vs50": -0.009818849292905663,
+    "soxl3": 0.5019907556239573,
+    "soxs3": -0.4037825602909201,
+    "prior_rs3": 0.09379250993804455
   },
   "trades": [
     {
@@ -25,16 +25,11 @@
       "allocation_pct": 50,
       "conditional": false,
       "status": "eligible",
-      "scheduled_exit_at": "2026-12-21T14:45:00.000Z",
-      "reference": 45.1,
-      "level": 43.97,
-      "entry_price": 43.97
+      "scheduled_exit_at": "2026-12-22T14:45:00.000Z",
+      "reference": 45.27,
+      "level": 44.13,
+      "entry_price": 44.13
     }
   ],
-  "excluded": [
-    {
-      "rule": "REB SOXS",
-      "reason": "opposite"
-    }
-  ]
+  "excluded": []
 }
