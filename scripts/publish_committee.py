@@ -56,8 +56,19 @@ def publish(report_path, pdf_path, site_dir):
               'pdf_path': pdf_rel, 'sha256': digest(raw), 'pdf_sha256': digest(pdf)}
     editions = sorted([e for e in editions if e['date'] != day] + [record], key=lambda e: e['date'], reverse=True)
     index_raw = (json.dumps({'schema_version': 2, 'editions': editions}, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+    files = [(report_rel, raw), (pdf_rel, pdf)]
+    # GitHub renders this file in the committee folder. An archive correction
+    # must never replace the latest decision note with an older one.
+    if day == editions[0]['date']:
+        note = (f"# Comité d’investissement · {day}\n\n"
+                f"{report['sections']['summary'].strip()}\n\n"
+                "---\n\n"
+                "[Synthèse et historique dans SAVY](https://osavaria11-bot.github.io/Bourse/#view=portefeuilles&tab=analysis)"
+                f" · [Rapport complet en PDF](./{Path(pdf_rel).name})\n")
+        files.append(('reports/committee/README.md', note.encode('utf-8')))
+    files.append(('data/committee-reports.json', index_raw))
     # Validate all inputs before writing; the index is written last.
-    for relative, content in ((report_rel, raw), (pdf_rel, pdf), ('data/committee-reports.json', index_raw)):
+    for relative, content in files:
         destination = site / relative
         destination.parent.mkdir(parents=True, exist_ok=True)
         temporary = destination.with_suffix(destination.suffix + '.tmp')

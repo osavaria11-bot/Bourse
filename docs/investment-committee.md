@@ -40,6 +40,28 @@ des comptes. Les autres systèmes SAVY ne sont pas modifiés.
 
 ## Livraison par la tâche du jeudi
 
+La [fiche du comité](../reports/committee/README.md) reprend exactement la
+synthèse publique de la dernière édition. Le producteur la génère lors de la
+publication de cette édition. Inclure la fiche dans le même commit que les
+trois fichiers datés ou indexés et vérifier son contenu sur GitHub.
+
+Commencer par la décision et le motif déterminant pour chacun des trois
+mandats. Montrer en une minute ce que le changement apporterait par rapport
+au maintien, son risque et le signal qui ferait réviser la décision. Comparer
+le Sharpe et le ratio d’information face à FEQT, VBAL et VGRO sur une base
+commune, après coûts estimés. Qualifier les simulations et séparer les
+positions observées des poids reconstitués. Garder les calculs, la sensibilité
+et les sources dans le détail. Aucune cible chiffrée en l’absence des poids
+vérifiés, de l’encaisse et du contrôle du plafond cumulé.
+
+Pour le plan annuel, chercher d’abord le rendement total net au-dessus de
+l’indice et l’amélioration du Sharpe. Montrer le coût en rendement des
+réductions de risque. Après l’analyse ligne par ligne, distinguer les FNB
+stratégiques, les actions protégées et les décisions tactiques. Inclure les
+risques des lignes protégées sans les déplacer. Comparer à exposition actions
+proche et vérifier séparément le plafond de 5 % par mandat, liquidités et
+propositions en attente comprises.
+
 1. Repartir du `main` courant et appliquer le mandat analytique complet.
 2. Vérifier les données via les sources autorisées. Ne pas inventer de quantités,
    performances ou ratios. Indiquer les données manquantes ou périmées.
@@ -49,7 +71,7 @@ des comptes. Les autres systèmes SAVY ne sont pas modifiés.
    `python scripts/publish_committee.py --report /chemin/rapport.json --pdf /chemin/rapport.pdf`
    Le script utilise uniquement la bibliothèque standard Python. Il associe le
    PDF public à sa date et conserve toutes les autres dates de l’index.
-5. Publier les trois fichiers dans le dépôt existant. Les branches, corrections,
+5. Publier les trois fichiers et la fiche actualisée dans le dépôt existant. Les branches, corrections,
    tests, commits, fusions et publications sont déjà autorisés par le propriétaire;
    aucune confirmation de routine n’est nécessaire.
 6. Exécuter les tests pertinents et attendre la publication Pages réussie.

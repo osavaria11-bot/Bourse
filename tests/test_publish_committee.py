@@ -45,6 +45,27 @@ class PublicCommitteeTests(unittest.TestCase):
         self.run_publish()
         self.assertEqual(len(json.loads((self.site / 'data/committee-reports.json').read_text())['editions']), 2)
 
+    def test_github_summary_tracks_latest_public_edition_and_corrections(self):
+        note = self.site / 'reports/committee/README.md'
+        self.source['sections']['summary'] = '**OS** · Première synthèse'
+        self.run_publish()
+        self.assertIn(self.source['sections']['summary'], note.read_text(encoding='utf-8'))
+        self.source['date'] = '2026-11-12'
+        for label in ['Nouvelles décisions', 'Décisions corrigées']:
+            self.source['sections']['summary'] = label
+            self.run_publish()
+            text = note.read_text(encoding='utf-8')
+            self.assertIn(label, text)
+            self.assertIn('./2026-11-12-comite-investissement.pdf', text)
+            self.assertIn('#view=portefeuilles&tab=analysis', text)
+            self.assertNotIn('Première synthèse', text)
+            self.assertNotIn('Analyse complète os', text)
+            self.assertNotIn('chatgpt.com', text)
+        self.source['date'] = '2026-11-05'
+        self.source['sections']['summary'] = 'Ancienne édition corrigée'
+        self.run_publish()
+        self.assertEqual(note.read_text(encoding='utf-8'), text)
+
     def test_invalid_inputs_leave_published_history_unchanged(self):
         self.run_publish()
         before = {p.relative_to(self.site): p.read_bytes() for p in self.site.rglob('*') if p.is_file()}

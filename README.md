@@ -1,5 +1,7 @@
 # SAVY — Tableau macroéconomique
 
+**[Comité d’investissement · les décisions en une minute](reports/committee/README.md)** · [Ouvrir la synthèse dans SAVY](https://osavaria11-bot.github.io/Bourse/#view=portefeuilles&tab=analysis)
+
 Un tableau de bord en français pour suivre le cycle économique aux États-Unis et au Canada, à partir des observations publiées sur **FRED**, par la **Banque du Canada** et par **Statistique Canada**, ainsi que le prix spot de l’uranium publié par **Numerco**.
 
 ## Fonctions
