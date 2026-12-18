@@ -3865,12 +3865,41 @@
             "currency": null,
             "source_url": "https://finance.yahoo.com/calendar/earnings/?symbol=MU&size=100"
           },
-          "messages": [],
+          "messages": [
+            {
+              "text": "Pour le trimestre de février, Micron prévoit 68 G$ US de revenus et un BPA ajusté de 43,50 $ US au milieu des fourchettes. La marge brute ajustée prévue, autour de 87 %, reste au niveau du trimestre publié : à ce stade, la hausse du bénéfice repose surtout sur les ventes plutôt que sur une nouvelle expansion des marges.",
+              "language": "fr",
+              "source_url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Les volumes et prix de la mémoire à large bande passante sont fixés pour toute la production prévue en 2027. Micron s’attend à livrer plus de bits de HBM4 que de HBM3E dès le début de 2027. Le passage à la nouvelle génération reste un test d’exécution même si les débouchés sont déjà réservés.",
+              "language": "fr",
+              "source_url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Le nombre de contrats stratégiques signés est passé de 19 à 29 depuis la fin du trimestre précédent. Les obligations de prestation restantes liées aux cadres de prix établis totalisent environ 172 G$ US : ce sont des engagements aux prix minimums, qui améliorent la visibilité sur les commandes sans constituer des revenus déjà reconnus.",
+              "language": "fr",
+              "source_url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+              "kind": "reviewed_summary"
+            },
+            {
+              "text": "Micron a dégagé 36,52 G$ US de flux de trésorerie disponible ajusté au trimestre, après 11,73 G$ d’investissements nets. La direction prévoit environ 24 G$ d’investissements au premier semestre, sous son estimation antérieure, puis davantage au second. Le conseil a ouvert une capacité additionnelle de rachats de 36 G$ : une autorisation distincte des rachats exécutés.",
+              "language": "fr",
+              "source_url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+              "kind": "reviewed_summary"
+            }
+          ],
           "report_url": null,
           "sources": [
             {
               "label": "Yahoo Finance · calendrier et BPA",
               "url": "https://finance.yahoo.com/calendar/earnings/?symbol=MU&size=100"
+            },
+            {
+              "label": "Source des messages clés",
+              "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
             }
           ]
         }
@@ -6406,5 +6435,5 @@
     }
   },
   "errors": {},
-  "analysis_reviewed_at": "2026-12-11T10:13:48.145Z"
+  "analysis_reviewed_at": "2026-12-18T10:07:10Z"
 }
