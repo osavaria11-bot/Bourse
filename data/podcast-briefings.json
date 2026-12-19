@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T13:02:14.785Z",
+  "checked_at": "2026-12-19T13:01:58.613Z",
   "shows": [
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Nvidia Under Pressure as Lutnick Faces Congress",
-        "published_date": "2026-12-16",
-        "url": "https://omny.fm/shows/bloomberg-tech/nvidia-under-pressure-as-lutnick-faces-congress",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d9708547-f436-4f2d-952c-b5220131ecae/transcript?format=TextWithTimestamps&t=1797446720",
+        "title": "Nvidia Rethinks Overseas Business Amid Export Scrutiny",
+        "published_date": "2026-12-18",
+        "url": "https://omny.fm/shows/bloomberg-tech/nvidia-rethinks-overseas-business-amid-export-scrutiny",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/5bbbdfe4-5fa0-4a69-88ad-b52401245a20/transcript?format=TextWithTimestamps&t=1797616249",
         "source_kind": "transcript",
         "summary": [
-          "**Pékin parle d’une ouverture sur les puces, sans préciser lesquelles.** Après le dîner Trump–Xi, le compte rendu chinois a évoqué davantage de coopération. Bloomberg n’avait pas de compte rendu américain équivalent au moment de l’émission. La discussion portait surtout sur les générations antérieures de puces, alors que des élus américains poussent dans l’autre sens : resserrer les contrôles. Le Sénat voulait demander au secrétaire au Commerce, Howard Lutnick, comment des puces avancées avaient pu parvenir en Chine.",
-          "**Nvidia à environ la moitié de son sommet.** Bloomberg relevait un cours d’environ 118 $ US pendant l’émission, contre une cible moyenne des analystes de 228,61 $ sur douze mois. Ce dernier chiffre est une moyenne de prévisions, pas une valeur acquise. Trump a maintenu son soutien à Jensen Huang malgré les inquiétudes de gouvernance rapportées. Janus Henderson a aussi discuté de l’entente de 8,5 G$ US entre Apple et Micron pour intégrer de la mémoire au modem cellulaire d’Apple.",
-          "**Ramp lève 3 G$ US à une valorisation de 78 G$ US.** Son cofondateur Eric Glyman a déclaré que la plateforme de gestion des dépenses servait plus de 100 000 organisations et que son volume de transactions avait augmenté de 170 % sur un an. Il a aussi avancé un chiffre d’affaires annualisé supérieur à 2,5 G$ US d’ici la fin de l’année.",
-          "**Anthropic discute d’un financement d’environ 17 G$ US pour des puces Nvidia.** Bloomberg rapporte que Goldman Sachs, Apollo et Blackstone participent aux discussions. Il s’agit de négociations avec des prêteurs, pas d’un financement conclu."
+          "**Nvidia veut garder la propriété des serveurs qu’elle fournit à l’étranger (1:45).** Selon Bloomberg, Nvidia propose de conserver les équipements à son bilan et de se payer au fur et à mesure que les clients louent les puces. Dans la grille présentée à des fournisseurs de cloud, Nvidia toucherait les ==5 premiers dollars US par heure==, le fournisseur toucherait la tranche de 5 à 8 $, et les revenus au-delà seraient partagés. Ce sont des conditions proposées, pas des contrats conclus.",
+          "**Le coût des puces serait déplacé, pas éliminé (3:46).** Le modèle éviterait au fournisseur de cloud d’acheter tous ses accélérateurs d’avance, mais il devrait céder une partie de ses revenus de location. Bloomberg souligne aussi que Nvidia cherche à mieux savoir qui utilise ses puces pour limiter les détournements. Pour Philip Straehl, de Morningstar, la hausse du coût du capital depuis quelques mois touche particulièrement ces fournisseurs spécialisés, qui ont de gros besoins de financement.",
+          "**Lutnick évoque de lourdes amendes si Nvidia a mal vérifié ses clients (10:20).** Le secrétaire au Commerce présente cette conséquence comme conditionnelle à ce que les autorités établiraient. L’audition n’a pas réglé la question de savoir qui devait vérifier les acheteurs et prévenir les détournements; le reportage ne fait état d’aucune amende imposée.",
+          "**Micron recule malgré une prévision de ventes supérieure au trimestre écoulé (27:36).** Selon Bloomberg, les investisseurs attendaient davantage de la demande liée à l’IA. Pour situer l’écart, Micron a annoncé le 17 décembre des revenus trimestriels de 63,61 G$ US et prévoit 68 G$ US, à 1,5 G$ près, pour le prochain trimestre. Le deuxième chiffre est une prévision de la direction.",
+          "**Synopsys mise sur les puces conçues par les entreprises elles-mêmes (37:41).** Son PDG, Sassine Ghazi, dit que ces entreprises restent des clientes pour les outils de conception et les blocs de propriété intellectuelle intégrés aux puces. Il conteste l’idée que les progrès de l’IA rendent automatiquement ces outils logiciels moins utiles."
         ]
       }
     },
@@ -27,15 +28,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Epstein Victims Sue DOJ After Override, Lutnick Points Fingers, More",
-        "published_date": "2026-12-18",
-        "url": "https://omny.fm/shows/bloomberg-news-now/epstein-victims-sue-doj-after-override-lutnick-points-fingers-more",
+        "title": "US Sending Marines to Cuba, Trump Pushes S. Korea on Trade, More",
+        "published_date": "2026-12-19",
+        "url": "https://omny.fm/shows/bloomberg-news-now/us-sending-marines-to-cuba-trump-pushes-s-korea-on-trade-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/08ddc9ee-b763-45f2-8ee9-b52400d1aec8/transcript?format=TextWithTimestamps&t=1797598144",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/83d26c0b-675b-4cbd-8622-b52500d0a3a4/transcript?format=TextWithTimestamps&t=1797684063",
         "summary": [
-          "**Deux recours contre le ministère de la Justice** Deux plaintes ont été déposées après que le Congrès a passé outre au veto de Donald Trump sur la divulgation des dossiers Epstein. À New York, la plainte allègue que le ministère n’a pas protégé les renseignements personnels de survivantes dans les documents déjà publiés. À Washington, une autre plainte reproche au ministère d’avoir retenu une partie importante des dossiers tout en exposant des identités. Ce sont les allégations des recours, pas des conclusions judiciaires.",
-          "**Lutnick attribue la décision à l’équipe commerciale** Le secrétaire au Commerce soutient que Scott Bessent et Jamieson Greer ont négocié avec Pékin le maintien de l’accès aux terres rares et que la décision de ne pas inscrire Megaspeed sur la liste de restrictions relevait de cette négociation. Il a contesté la version de Bessent devant Elizabeth Warren. Le procureur général Todd Blanche a déclaré que Nvidia et Jensen Huang ne sont pas visés par les enquêtes du ministère de la Justice.",
-          "**Micron et Nike reculent avant l’ouverture** Micron perdait plus de 5 % lors du bulletin, après des prévisions de ventes jugées décevantes par certains investisseurs. Nike reculait de plus de 2 % après avoir annoncé des ventes trimestrielles en baisse de ==11 %==, à 11 G$ US, sous les attentes. Bloomberg a signalé une faiblesse persistante chez Jordan, dans les vêtements sport et en Chine. Ces variations étaient des cours d’avant-séance, pas des clôtures."
+          "**Washington accroît la pression sur Cuba et lie sa présence en Corée du Sud aux négociations commerciales (0:01).** Le Pentagone dit prévoir un déploiement à Cuba; Bloomberg rapporte une annonce, pas une opération déjà réalisée. Donald Trump a aussi menacé de retirer des troupes de Corée du Sud si sa rencontre avec le président Lee Jae-myung ne débouche pas sur une entente qui réduirait le déficit commercial américain.",
+          "**Un premier procès criminel sur l’usage allégué d’information privilégiée pour des paris se solde par un verdict de fraude (0:57).** Un soldat américain a été déclaré coupable de fraude électronique et acquitté d’autres chefs. Selon Bloomberg, ses 13 paris Polymarket liés à des événements au Venezuela lui ont rapporté plus de 400 000 $ US.",
+          "**Washington veut repérer les points faibles des chaînes d’approvisionnement en IA (2:18).** Le projet Ledger utiliserait des données publiques et privées pour identifier les goulots d’étranglement et les risques de pression économique. Le département d’État prévoit de solliciter des propositions pour ==30 M$ US==. Séparément, Taïwan dit vouloir examiner si des sociétés inscrites sur une liste noire américaine ont aussi enfreint ses propres règles d’exportation.",
+          "**Amazon prévoit de participer à un projet nucléaire en Pennsylvanie (4:25).** Le projet vise une douzaine de petits réacteurs sur un site de Vistra pour alimenter, entre autres, les activités d’IA d’Amazon. Ailleurs, Uber Eats a obtenu l’exclusivité de la livraison d’Olive Garden dans le cadre d’un déploiement graduel prévu pour 2027; la formule des pains à volonté ne s’appliquera pas aux livraisons."
         ]
       }
     },
@@ -93,7 +95,7 @@
       "id": "paul-arcand",
       "name": "La revue de presse de Paul Arcand",
       "show_url": "https://podcasts.apple.com/ca/podcast/la-revue-de-presse-de-paul-arcand/id1529516768",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Le flou persiste sur les diplômes de la ministre Nguyen, un patient meurt dans l’indifférence dans une salle d’urgence et c'est peut-être le début de la fin pour Trump",
         "published_date": "2026-12-18",
@@ -113,15 +115,14 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "Cyberattacks Are Knocking Out State Unemployment Systems",
-        "published_date": "2026-12-18",
-        "url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/23b1a759-a701-40c6-b029-5f17028d7df4/audio/128/default.mp3",
+        "title": "The Movies Actually Worth Your Time This 2026 Holiday Season",
+        "published_date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=TCHJIVczWhU",
         "source_kind": "notes",
-        "source_url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed",
+        "source_url": "https://video-api.wsj.com/podcast/rss/wsj/whats-news",
         "summary": [
-          "**Les systèmes d’assurance-chômage de près de 40 États américains sont touchés** Selon le Wall Street Journal, les attaques perturbent les services d’assurance-chômage administrés par les États. Certains responsables demandent aussi aux citoyens de se préparer à de possibles perturbations des réseaux de communication ou des services publics. Il s’agit d’une mise en garde, pas d’une confirmation que ces réseaux ont eux aussi été touchés.",
-          "**Novo Nordisk obtient une nouvelle autorisation dans l’obésité** Le Journal identifie le traitement comme Glemway et rapporte un prix de ==300 $ US par mois== pour l’achat direct, avec un rabais le premier mois. Novo mise sur ce lancement pour regagner du terrain face à Eli Lilly, alors que Wegovy et Ozempic doivent perdre certaines protections de brevet au cours des prochaines années.",
-          "**Elizabeth Holmes demande l’annulation de sa condamnation** Les avocats de l’ancienne dirigeante de Theranos affirment avoir retrouvé des données qui auraient dû être versées au dossier au procès. La requête s’adresse à un tribunal fédéral; le Journal ne rapporte pas que la condamnation ait été annulée. Ces trois sujets sont confirmés par les notes de l’édition du matin, pas par une transcription intégrale."
+          "**Dune : troisième partie sort le 18 décembre.** Le guide cinéma lié par le WSJ donne cette date pour le film de Denis Villeneuve avec Timothée Chalamet. Le numéro de fin de semaine, publié dans le flux audio samedi à 6 h au Québec, porte sur les sorties du temps des Fêtes.",
+          "**Le guide du WSJ couvre aussi les nouveautés en diffusion.** Il indique par exemple que The Man With the Bag est disponible sur Prime Video depuis le 2 décembre. Les notes du balado ne permettent pas de vérifier la liste de films retenus à l’antenne ni les avis individuels."
         ]
       }
     },
@@ -129,7 +130,7 @@
       "id": "ft-news-briefing",
       "name": "FT News Briefing",
       "show_url": "https://shows.acast.com/ftnewsbriefing",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "US commerce secretary blames other Trump officials over Nvidia scandal",
         "published_date": "2026-12-18",
@@ -147,18 +148,18 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
-        "published_date": "2026-12-16",
-        "url": "https://www.youtube.com/watch?v=cvQpGNXe4kw",
-        "source_url": "https://realalpha.app/v/cvQpGNXe4kw/",
-        "source_kind": "transcript",
+        "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+        "published_date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=5MY_uE3aTmk",
+        "source_url": "https://allin.com/episodes",
+        "source_kind": "notes",
         "summary": [
-          "**Andy Jassy voit un chemin vers 1 000 G$ US de revenus annuels pour AWS dans 10 à 20 ans.** Le PDG présente ce chiffre comme une possibilité liée à l’essor de l’IA et à la réécriture d’applications, pas comme une prévision financière officielle. Il décrit deux poches de demande : les laboratoires d’IA et quelques applications qui consomment déjà énormément de calcul, puis les grandes entreprises, qui adoptent la technologie à des rythmes différents.",
-          "**Amazon veut vendre plusieurs couches de l’infrastructure d’IA, pas seulement des serveurs.** Jassy décrit la combinaison de puces internes, de centres de données, de modèles d’Amazon et d’autres fournisseurs, ainsi que d’outils pour déployer des agents. Il discute d’une construction d’infrastructure de l’ordre de 220 G$ US et explique que le capital sert notamment aux sites, aux serveurs et aux réseaux. Il préfère étaler les dépenses quand c’est possible, mais dit que la demande impose de construire plus vite.",
-          "**L’électricité est une contrainte, même quand les clients sont prêts à payer.** Jassy dit qu’Amazon participe au financement de nouvelles capacités. Il cite le nucléaire et les petits réacteurs modulaires comme apports possibles, sans les présenter comme des capacités déjà livrées. Il défend aussi le projet économique local des centres de données face aux objections sur les ressources et les réseaux.",
-          "**Jassy défend les modèles à poids ouverts.** Selon lui, concentrer l’accès aux modèles dans quelques entreprises créerait une dépendance. Il estime aussi que l’IA renforce la nécessité d’investir en cybersécurité et évoque la transition vers un chiffrement résistant à l’informatique quantique. Sur la livraison à New York, il conteste un projet qui toucherait le recours à des partenaires, au nom des coûts et du service."
+          "**Le panel conteste la façon dont les sénateurs ont interrogé Howard Lutnick (0:20).** Les intervenants discutent de sa réfutation des accusations concernant les contrôles à l’exportation et le détournement de puces. Ils estiment que l’audition partait d’une présomption de culpabilité. C’est la lecture du panel, pas une conclusion d’enquête sur les exportations.",
+          "**Le débat oppose le frein aux exportations vers la Chine à l’expansion des capacités américaines (23:22).** Une approche mise sur les restrictions pour ralentir l’accès chinois aux puces; l’autre privilégie la capacité de calcul, l’électricité et les infrastructures aux États-Unis. Les notes situent ce débat pendant un rebond de Nvidia et ne chiffrent pas les effets attendus des deux approches.",
+          "**Le différend Amazon–New York touche les chauffeurs des sous-traitants (40:35).** La discussion porte sur la responsabilité d’Amazon à l’égard des chauffeurs employés par ses partenaires de livraison. Les conditions précises du résultat évoqué par le panel ne sont pas établies dans les notes publiques.",
+          "**Le panel débat de philanthropie à partir d’un document attribué à Warren Buffett (49:55).** Il compare la transmission d’un héritage, le legs à des organismes exonérés d’impôt et des dons faits du vivant du donateur dont les résultats peuvent être mesurés. Le montant de 160 G$ US est celui évoqué par l’émission à propos d’un testament présenté comme ayant fuité; il n’est pas confirmé par ces notes."
         ]
       }
     },
@@ -166,7 +167,7 @@
       "id": "bloomberg-daybreak-us",
       "name": "Bloomberg Daybreak: US Edition",
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Congress Overrides Epstein Veto; Lutnick Hearing Reveals Rifts in Trump’s Cabinet",
         "published_date": "2026-12-18",
