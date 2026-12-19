@@ -3,100 +3,93 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-18",
-  "generated_at": "2026-12-18T10:07:10Z",
-  "editorial_note": "Le rebond des actions de jeudi arrive alors que les taux longs repartent à la hausse. Micron permet de distinguer les commandes de mémoire et les attentes déjà intégrées dans le cours. À 10 h, heure de Montréal, l’enquête finale de l’Université du Michigan permettra de vérifier si les attentes d’inflation des ménages se sont raffermies.",
+  "edition_date": "2026-12-19",
+  "generated_at": "2026-12-19T10:04:33Z",
+  "editorial_note": "Le rebond de vendredi s’étend aux autres secteurs américains alors que la consommation donne deux signaux distincts : confiance en hausse aux États-Unis en décembre et ventes en baisse au Canada en octobre. Le prochain repère pour les taux américains est l’inflation PCE de novembre, le mercredi 23 décembre à 8 h 30, heure de Montréal.",
   "stories": [
     {
-      "topic": "Semi-conducteurs · résultats",
-      "title": "Micron dépasse les attentes, mais recule après la clôture",
-      "summary": "Pour son premier trimestre fiscal 2027 clos le 3 décembre, Micron a dégagé un bénéfice ajusté de 39,93 $ US par action, contre 38,44 $ attendus, sur 63,61 G$ US de revenus, contre 62,16 G$ attendus. Sanjay Mehrotra a confirmé que les prix et volumes de mémoire à large bande passante pour 2027 sont déjà fixés. Pour le prochain trimestre, le fabricant vise 68 G$ de revenus et 43,50 $ de bénéfice ajusté par action au milieu des fourchettes, au-dessus des attentes de 67,4 G$ et 42,25 $. La marge brute ajustée reste toutefois attendue autour de 87 %, comme au trimestre publié. Le titre, qui avait clôturé en hausse de 7,24 % au Nasdaq le 17 décembre, a reculé d’environ 6 % en séance prolongée après les résultats.",
-      "impact": "Ma lecture : la réservation des volumes améliore la visibilité à court terme, mais la progression du bénéfice dépend davantage des ventes si la marge plafonne. Le recul après la clôture est compatible avec des attentes élevées après un bond de 4,1 % du Nasdaq composite; il ne suffit pas à démontrer que les commandes d’IA ralentissent. Le prochain test sera de voir si la nouvelle génération de mémoire se vend dans les délais et si les prix des mémoires classiques tiennent lorsque l’offre augmente.",
-      "source_label": "Investing.com · résultats et consensus",
-      "source_url": "https://ca.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5019773",
-      "published_date": "2026-12-17"
-    },
-    {
-      "topic": "Banques centrales · Japon et Europe",
-      "title": "Le Japon et la zone euro relèvent leurs taux; Londres attend",
-      "summary": "Le 18 décembre, la Banque du Japon a annoncé la hausse attendue d’un quart de point à 1,50 %, applicable le 21 décembre. Le gouverneur Kazuo Ueda a défendu une progression mesurée : vers 3 h 05 à Montréal, le taux japonais à dix ans restait à 2,69 %, en hausse de 3,5 points de base, après avoir touché 2,72 %. La veille, la Banque centrale européenne avait annoncé une hausse attendue de 25 points de base, à 2,75 % pour les dépôts à compter du 23 décembre, et relevé sa prévision d’inflation pour 2027 à 3,1 %. En revanche, la Banque d’Angleterre a gardé son taux à 4 % par cinq voix contre quatre, alors que les marchés penchaient pour une hausse.",
-      "impact": "Ma lecture : la décision japonaise compte surtout si les prochains relèvements font remonter rapidement le yen. Les investisseurs qui empruntent dans cette devise pour détenir des actifs plus risqués pourraient alors réduire ces positions. Le repli des rendements japonais après leur sommet de séance invite à distinguer une hausse déjà attendue d’une accélération du resserrement. En Europe, la transmission du pétrole aux prix hors énergie dira si les coûts de financement doivent encore monter; une détente durable des coûts d’énergie affaiblirait cette lecture.",
-      "source_label": "Reuters via MarketScreener · réaction japonaise",
-      "source_url": "https://www.marketscreener.com/news/japan-yields-retreat-from-highs-yen-pares-gains-on-boj-s-measured-tone-ce7850ddd18cf327",
+      "topic": "États-Unis · ménages et inflation",
+      "title": "La confiance américaine rebondit; les attentes d’inflation se tassent",
+      "summary": "L’indice final de confiance de l’Université du Michigan a atteint 56,4 en décembre, contre 55,7 au préliminaire et au consensus Reuters, et 51,5 en novembre. Les jugements sur la situation actuelle comme les attentes ont progressé; l’enquête relève notamment que les rabais des Fêtes ont amélioré la perception des conditions d’achat de biens durables. L’inflation attendue sur douze mois a reculé de 3,7 % à 3,5 % par rapport à novembre, mais elle n’a pas bougé depuis le préliminaire. Celle à cinq ans est passée de 3,3 % à 3,2 % sur un mois.",
+      "impact": "Ma lecture : cette combinaison réduit le risque d’un ménage qui s’attend à la fois à une économie plus faible et à des prix plus élevés. Elle n’établit pas que les dépenses accélèrent : des rabais peuvent aider les volumes et comprimer les marges. Le vrai test de prix sera l’inflation des dépenses de consommation (PCE) de novembre, mercredi 23 décembre à 8 h 30, heure de Montréal. Le consensus Reuters est de 3,3 % sur un an hors aliments et énergie. Une surprise haussière, surtout mensuelle, pourrait soutenir les taux courts et le dollar américain et comprimer les multiples. Une surprise baissière aiderait les obligations; pour les actions, il faudrait distinguer une baisse des pressions de prix d’un affaiblissement de la demande.",
+      "source_label": "Reuters · résultat final et consensus",
+      "source_url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
       "published_date": "2026-12-18"
     },
     {
-      "topic": "Pétrole · Canada",
-      "title": "Le pétrole rebondit de 4 % et soutient Toronto",
-      "summary": "Le 17 décembre, les contrats à terme sur le pétrole ont gagné environ 4 % : le brut américain WTI a terminé à 81,51 $ US le baril et le Brent à 89,66 $ US. Reuters rapporte de nouvelles attaques contre des pétroliers au Moyen-Orient, qui ravivent le risque de retards d’acheminement. À la clôture, le TSX a gagné 0,8 %, avec l’énergie en hausse de 1,5 % et les matériaux de 1,8 %. La remontée des minières montre que la séance canadienne ne s’explique pas seulement par le brut.",
-      "impact": "Ma lecture : une hausse entretenue par le coût du transport ou de l’assurance peut soutenir les producteurs canadiens tout en comprimant les marges des transporteurs et des autres gros consommateurs de carburant. Elle n’annonce pas à elle seule une demande mondiale plus forte. Une normalisation du trafic et du fret, sans baisse des stocks, enlèverait une partie de l’appui aux titres d’énergie. Si la perturbation dure, surveillons plutôt son passage aux coûts du diesel, du kérosène et du transport des biens.",
-      "source_label": "Reuters via MarketScreener · clôture de Toronto",
-      "source_url": "https://ca.marketscreener.com/news/tsx-ends-higher-as-hopes-of-santa-claus-rally-grow-ce7850dddc89f321",
-      "published_date": "2026-12-17"
+      "topic": "Canada · consommation",
+      "title": "Les ventes au détail canadiennes plient au-delà de l’automobile",
+      "summary": "Les ventes au détail d’octobre ont diminué de 1,0 % sur un mois, une baisse moins forte que les 1,5 % attendus par les économistes sondés par Reuters. Elles sont passées de 75,1 G$ CA en septembre révisé à 74,4 G$ en octobre. Les concessionnaires automobiles et les marchands de pièces ont mené le recul (−2,5 %), mais les ventes hors automobile et carburant ont aussi diminué (−0,7 %). En volume, le recul de l’ensemble atteint 1,3 %. Statistique Canada estime une nouvelle baisse de 0,2 % en novembre : ce chiffre avancé, en dollars courants, est sujet à révision.",
+      "impact": "Ma lecture : la surprise favorable par rapport au consensus ne suffit pas à écarter un tassement de la demande. Comme les volumes fléchissent et que la baisse déborde l’auto, les détaillants exposés aux achats reportables pourraient devoir accorder davantage de rabais. Pour la Banque du Canada, une autre contraction en volume réduirait la pression pour resserrer de nouveau, si l’inflation le permet. Un rebond des volumes hors auto en novembre affaiblirait cette lecture, même si le chiffre nominal restait faible à cause des prix du carburant.",
+      "source_label": "Statistique Canada · Le Quotidien",
+      "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm",
+      "published_date": "2026-12-18"
     },
     {
-      "topic": "États-Unis · activité et taux",
-      "title": "Le logement américain ralentit, même si les demandes de chômage baissent",
-      "summary": "Les mises en chantier de novembre ont reculé à 1,191 million en rythme annualisé, en dessous des 1,254 million attendus selon Reuters et des 1,282 million d’octobre révisés. La marge d’erreur du recul mensuel est large, mais les permis ont aussi diminué de 8,2 %. Les nouvelles demandes d’assurance-chômage sont tombées à 181 000 pour la semaine du 12 décembre, contre 195 000 attendues et autant la semaine précédente révisée. Reuters signale que des interruptions de portails d’inscription ont pu retarder des demandes; les demandes continues ont augmenté de 30 000 sur leur dernière semaine disponible. Le dix ans américain a fini le 17 à 4,99 % selon le relevé du Trésor, contre 4,90 % la veille.",
-      "impact": "Ma lecture : les permis suggèrent que les taux élevés freinent déjà la construction, même si les inscriptions au chômage ne signalent pas le même ralentissement. Ce décalage expose les constructeurs et les fournisseurs de matériaux sans donner à la Fed une raison claire d’assouplir. La version finale de l’enquête du Michigan est attendue aujourd’hui à 10 h, heure de Montréal. Une révision à la hausse des attentes d’inflation appuierait les taux courts et pourrait peser sur les multiples; une révision à la baisse ferait l’inverse si elle ne s’accompagne pas d’une dégradation marquée de la confiance. L’enquête ne mesure pas les dépenses réelles.",
-      "source_label": "Reuters · mises en chantier et consensus",
-      "source_url": "https://www.reuters.com/business/finance/us-single-family-housing-starts-dive-6-12-year-low-november-2026-12-17/",
-      "published_date": "2026-12-17"
+      "topic": "Actions · Wall Street",
+      "title": "Le rebond s’élargit à Wall Street malgré le recul de Micron",
+      "summary": "Vendredi 18 décembre, le S&P 500 a clôturé en hausse de 1,46 % et le Nasdaq composite de 1,92 %. Les onze secteurs du S&P 500 ont progressé; sur le New York Stock Exchange, Reuters dénombre environ 2,6 titres en hausse pour un en baisse. En revanche, l’indice des semi-conducteurs de Philadelphie n’a gagné que 0,1 %, et Micron a perdu 6,2 % à la clôture du Nasdaq. Ce recul prolonge la baisse en séance prolongée de jeudi, après des résultats au-dessus des attentes et des mises en garde de la direction sur les restrictions à l’exportation et les règles entourant certains centres de données.",
+      "impact": "Ma lecture : la participation des autres secteurs rend la séance moins dépendante d’un seul groupe de titres. Mais l’échéance trimestrielle de contrats dérivés a gonflé le volume; il faut voir si la participation se maintient pendant des séances ordinaires avant d’y lire un changement durable. Pour les semi-conducteurs, le contraste rappelle que la demande d’IA, l’accès aux clients et le financement des centres de données ne bougent pas forcément de concert. Si les taux longs repartent à la hausse et que seules quelques grandes valeurs tiennent, le signal de participation de vendredi perdra de sa force.",
+      "source_label": "Reuters · clôture américaine",
+      "source_url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
+      "published_date": "2026-12-18"
+    },
+    {
+      "topic": "Toronto · énergie",
+      "title": "À Toronto, l’énergie avance alors que le brut américain marque une pause",
+      "summary": "Le TSX a gagné 0,7 % à la clôture du 18 décembre et termine la semaine en hausse de 0,2 %, après un recul de 2,1 % la semaine précédente. Le secteur de l’énergie s’est apprécié de 2,4 % vendredi, alors que le contrat sur le brut américain WTI a cédé 0,3 %, à 81,25 $ US le baril. Le WTI a néanmoins conservé une bonne partie de son rebond de la semaine. Le Brent a terminé à 90,02 $ US, en légère hausse, et le secteur canadien des matériaux a reculé de 0,2 %.",
+      "impact": "Ma lecture : les actions des producteurs peuvent monter alors que le contrat le plus proche du WTI baisse. Les investisseurs regardent les prix encaissés sur plusieurs trimestres, les couvertures et les coûts; la réaction d’un jour ne permet pas d’isoler ces effets. Le test est de voir si le redressement s’étend aux échéances plus éloignées et aux prix réellement encaissés par les producteurs canadiens. Si la circulation des pétroliers se normalise et que la hausse des échéances éloignées s’efface, le soutien aux flux de trésorerie sera plus limité qu’un rebond du secteur ne le suggère.",
+      "source_label": "Reuters · clôture de Toronto et WTI",
+      "source_url": "https://www.reuters.com/markets/europe/tsx-futures-dragged-down-by-weakness-commodities-2026-12-18/",
+      "published_date": "2026-12-18"
     }
   ],
   "fred_watch": [
     {
       "series_id": "DGS10",
-      "title": "Le dix ans américain s’approche de 5 %",
-      "explanation": "Le 17 décembre, le rendement nominal du Trésor américain à dix ans a atteint 4,99 %, contre 4,90 % le 16. Cette hausse de neuf points de base augmente le taux de référence pour les nouveaux financements à long terme et réduit, toutes choses égales par ailleurs, la valeur des obligations existantes à taux fixe.",
-      "observation_date": "2026-12-17",
+      "title": "Le dix ans américain reste près de 5 %",
+      "explanation": "Le 18 décembre, le taux nominal du Trésor américain à dix ans est passé de 4,99 % à 4,98 %. Cette petite détente laisse le taux de référence des financements longs près de 5 %. Une seule séance ne suffit pas à conclure que les conditions de refinancement s’assouplissent.",
+      "observation_date": "2026-12-18",
       "source_url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
-      "series_id": "DFII10",
-      "title": "Le taux réel à dix ans monte aussi",
-      "explanation": "Le 17 décembre, le rendement réel américain à dix ans a grimpé de 2,81 % à 2,86 %. Environ cinq des neuf points de base de hausse du dix ans nominal se retrouvent dans le taux réel. La remontée du nominal ne s’explique donc pas uniquement par une révision de la compensation exigée pour l’inflation.",
-      "observation_date": "2026-12-17",
-      "source_url": "https://fred.stlouisfed.org/series/DFII10"
-    },
-    {
       "series_id": "BAMLH0A0HYM2",
-      "title": "La prime du crédit à haut rendement se resserre légèrement",
-      "explanation": "Au dernier relevé, le 16 décembre, l’écart ajusté des options sur les obligations américaines à haut rendement était de 3,89 points de pourcentage contre 3,91 la veille. Cette détente de deux points de base n’implique pas que le coût d’emprunt total ait baissé : le taux de référence peut augmenter. Ce relevé précède la séance du 17.",
-      "observation_date": "2026-12-16",
+      "title": "La prime du haut rendement recule",
+      "explanation": "Au dernier relevé disponible, le 17 décembre, la prime des obligations américaines à haut rendement, ajustée pour les options, est tombée à 3,71 points de pourcentage contre 3,89 le 16. Le recul de 18 points de base indique que les prêteurs exigeaient une prime moindre, indépendamment de ce qui arrivait au taux du Trésor. Cette observation ne couvre pas la séance du 18.",
+      "observation_date": "2026-12-17",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     {
-      "series_id": "NASDAQXAU",
-      "title": "Les minières d’or et d’argent montent",
-      "explanation": "Le 17 décembre, l’indice PHLX des minières d’or et d’argent a atteint 307,79 points contre 301,42 le 16, soit une progression de 2,1 %. C’est un mouvement des actions minières cotées, qui peuvent amplifier la variation des métaux en raison de leurs coûts de production. L’indice ne mesure ni le prix de l’or ni le rendement du secteur des matériaux à Toronto.",
-      "observation_date": "2026-12-17",
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQXAU"
+      "series_id": "RRSFS",
+      "title": "Les ventes américaines en volume ont peu bougé en novembre",
+      "explanation": "En novembre, les ventes au détail et de restauration aux États-Unis, corrigées de l’inflation, ont atteint 222 048 millions de dollars constants (base IPC 1982–1984), contre 221 851 millions en octobre dans la série, soit environ +0,1 % sur un mois. Il s’agit de ventes observées pour le commerce de détail et la restauration, une mesure plus étroite que la consommation totale. Le regain de confiance déclaré en décembre relève d’une période et d’une mesure différentes.",
+      "observation_date": "2026-11-01",
+      "source_url": "https://fred.stlouisfed.org/series/RRSFS"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-18",
-    "source_generated_at": "2026-12-18T10:07:10Z",
-    "intro": "Bonjour. Voici le briefing SAVY du vendredi dix-huit décembre, préparé vers 5 h 07, heure de Montréal. On revient sur la séance de jeudi et sur la décision annoncée au Japon pendant la nuit. La version finale de l’enquête sur la confiance des ménages américains est encore attendue ce matin.",
+    "edition_date": "2026-12-19",
+    "source_generated_at": "2026-12-19T10:04:33Z",
+    "intro": "Bonjour. Voici le briefing SAVY du samedi dix-neuf décembre, préparé vers 5 h 04, heure de Montréal. On revient sur la clôture de vendredi et sur les indices de consommation au Canada et aux États-Unis. Puis, on regarde ce qui pourrait faire bouger les taux avant Noël.",
     "stories": [
       {
-        "title": "Micron dépasse les attentes, mais recule après la clôture",
-        "text": "Jeudi, les actions techno ont fait bondir le Nasdaq de plus de quatre pour cent. Micron avait déjà gagné plus de sept pour cent avant de présenter ses résultats. Puis, dans les échanges après la clôture, le titre a rendu l’essentiel de ce gain. Il faut bien séparer ces deux moments. Les résultats ont dépassé les attentes, y compris sur le bénéfice ajusté par action. Et le fabricant prévoit encore un trimestre record. Sanjay Mehrotra a expliqué que les volumes et les prix de la mémoire à large bande passante pour deux mille vingt-sept sont fixés. C’est la mémoire qui permet aux puces d’intelligence artificielle de traiter beaucoup de données rapidement. Ça donne à Micron de la visibilité sur une partie de ses ventes. Mais la marge brute ajustée annoncée pour le prochain trimestre se situe autour du même niveau qu’au dernier, à quatre-vingt-sept pour cent. Ma lecture : avec des attentes déjà élevées, les investisseurs vont surveiller les livraisons de la nouvelle génération de mémoire et les prix des autres puces. Le repli du titre, à lui seul, ne nous dit pas que les clients ont réduit leurs commandes."
+        "title": "La confiance américaine rebondit; les attentes d’inflation se tassent",
+        "text": "On commence aux États-Unis, avec la confiance des ménages. Vendredi, l’Université du Michigan a publié son résultat final de décembre. Il est un peu meilleur que prévu et remonte clairement par rapport à novembre. Les rabais des Fêtes ont aidé : les gens jugent que c’est un meilleur moment pour acheter des biens durables. Ça ne veut pas dire qu’ils dépensent déjà plus, ni que les détaillants font de meilleures marges. Du côté des prix, les gens s’attendent à trois et demi pour cent d’inflation sur un an. C’est moins qu’en novembre, mais c’est le même chiffre que dans le sondage préliminaire. Ma lecture : on voit un peu de répit, sans preuve d’une désinflation durable. Mercredi, à huit heures et demie, on aura l’indice des prix des dépenses de consommation. C’est une des mesures suivies par la Réserve fédérale. Les économistes attendent environ trois virgule trois pour cent sur douze mois pour la version sans les aliments et l’énergie. Si le chiffre mensuel surprend à la hausse, les taux courts et le dollar peuvent remonter. Si les prix ralentissent, ça peut aider les obligations. Pour les actions, il faut encore se demander si la demande tient."
       },
       {
-        "title": "Le Japon et la zone euro relèvent leurs taux; Londres attend",
-        "text": "Pendant ce temps, au Japon, la banque centrale a fait ce que le marché attendait. Elle a annoncé un taux directeur d’un et demi pour cent, à compter de lundi. Le rendement des obligations japonaises à dix ans a d’abord monté plus haut, puis il est revenu à deux virgule soixante-neuf pour cent après les commentaires du gouverneur. Ce va-et-vient compte. Une hausse déjà anticipée et un signal que les taux vont monter beaucoup plus vite n’ont pas le même effet sur les marchés. Hier, la Banque centrale européenne a aussi resserré sa politique. Elle s’attend notamment à ce que l’inflation reste au-dessus de sa cible l’an prochain. En Grande-Bretagne, la banque centrale a fait une pause, par un vote de cinq contre quatre. Ma lecture : pour les marchés mondiaux, je surveillerais le yen. S’il s’apprécie vite, emprunter en yens pour financer d’autres placements devient moins intéressant. Et en Europe, si le prix de l’énergie se calme durablement avant de se refléter dans le reste des prix, ça peut réduire la pression sur les banques centrales."
+        "title": "Les ventes au détail canadiennes plient au-delà de l’automobile",
+        "text": "Au Canada, on a des ventes observées, mais elles datent d’octobre. Elles ont baissé d’un pour cent. Les économistes s’attendaient à un recul plus fort. En regardant de près, ce sont surtout les concessionnaires qui ont moins vendu, mais le reste du commerce a aussi fléchi : même sans les autos et les carburants, les ventes sont en baisse. Et quand on enlève l’effet des prix, le recul est plus prononcé. Ma lecture : les détaillants qui vendent des articles qu’on peut remettre à plus tard pourraient avoir besoin de promotions. Le chiffre avancé pour novembre laisse entrevoir une autre petite baisse des ventes en dollars. Ça ne nous dit pas encore combien de marchandises ont été vendues. Si le prochain relevé montre un rebond des volumes hors auto, l’argument d’un ralentissement large sera plus faible. Dans le cas contraire, le frein de la demande pèsera davantage dans la prochaine décision de la Banque du Canada."
       },
       {
-        "title": "Le pétrole rebondit de 4 % et soutient Toronto",
-        "text": "Ce risque lié à l’énergie est bien visible au Canada. Le pétrole a rebondi d’environ quatre pour cent jeudi. Le brut américain a fini au-dessus de quatre-vingt-un dollars américains le baril, et le Brent près de quatre-vingt-dix. De nouvelles attaques contre des pétroliers au Moyen-Orient ont ravivé les inquiétudes sur le transport du brut. À Toronto, l’énergie a progressé, mais les minières aussi. L’indice a fini en hausse de près d’un pour cent. Ma lecture : il faut distinguer un baril qui monte parce que l’offre arrive moins facilement et un baril soutenu par une hausse de la demande. Dans le premier cas, les producteurs peuvent y gagner, tandis que les transporteurs paient leur carburant plus cher. Pour savoir si ça dure, je regarderais la circulation des navires, le coût du fret et les stocks."
+        "title": "Le rebond s’élargit à Wall Street malgré le recul de Micron",
+        "text": "Ce portrait mitigé n’a pas empêché Wall Street de finir la semaine en hausse. Vendredi, tous les grands secteurs du S et P cinq cents ont avancé. Le Nasdaq a gagné près de deux pour cent. L’indice des semi-conducteurs, lui, a à peine bougé. Micron a perdu un peu plus de six pour cent pendant la séance normale, après avoir déjà reculé dans les échanges prolongés de jeudi. C’est le même message que ses résultats nous invitaient à séparer : il peut y avoir une forte demande de mémoire, mais certains clients ou projets demeurent plus exposés aux restrictions et au coût du financement. Ma lecture : le fait que d’autres secteurs participent est encourageant. Il faut quand même tenir compte des échéances trimestrielles de contrats vendredi, qui ont gonflé le volume. Le signal sera plus solide si on retrouve plusieurs secteurs en hausse lors d’une séance ordinaire. Si les taux remontent et que la progression dépend de nouveau de quelques titres, le rebond sera moins convaincant."
       },
       {
-        "title": "Le logement américain ralentit, même si les demandes de chômage baissent",
-        "text": "Aux États-Unis, les données d’hier envoient deux signaux différents. Le nombre de mises en chantier de novembre est inférieur aux attentes. Le chiffre d’un seul mois est imprécis, mais les permis baissent aussi, ce qui appuie le signal de faiblesse dans la construction. En revanche, les nouvelles demandes d’assurance-chômage ont reculé à cent quatre-vingt-un mille, au-dessous des attentes. Des interruptions de service ont pu retarder certaines demandes et le nombre de demandes continues a augmenté sur la dernière semaine connue. Il serait donc prématuré de conclure que les embauches accélèrent. Ma lecture : le logement ressent le coût du crédit depuis longtemps. Ça peut peser sur la construction pendant que la Réserve fédérale attend de voir comment évoluent l’inflation et l’emploi. À dix heures, la publication finale de l’enquête du Michigan donnera un autre indice. Si les ménages s’attendent à davantage d’inflation, ça peut raffermir les taux courts et augmenter la pression sur les valorisations. S’ils revoient leurs attentes à la baisse, ce sera potentiellement favorable pour les obligations. Il faudra aussi regarder pourquoi la confiance évolue. Une enquête ne nous dit pas ce que les ménages ont réellement dépensé."
+        "title": "À Toronto, l’énergie avance alors que le brut américain marque une pause",
+        "text": "On termine à Toronto. Le marché a progressé de sept dixièmes de pour cent vendredi. L’énergie a fait mieux, même si le baril américain a terminé un peu sous son cours de la veille, autour de quatre-vingt-un dollars américains. Le Brent, lui, a fini près de quatre-vingt-dix dollars, en légère hausse. Ma lecture : la valeur d’un producteur dépend de ce qu’il peut encaisser sur plusieurs mois, après ses coûts et ses couvertures. Elle ne suit pas forcément le contrat qui arrive à échéance le plus tôt. Le prochain test, ce sont les prix des livraisons plus loin dans le temps. Si ces prix retombent avec l’amélioration du trafic maritime, il sera difficile de conclure que les flux de trésorerie se sont améliorés autant que les actions vendredi."
       }
     ],
-    "watch": "Dans les graphiques, regardez d’abord le rendement des obligations américaines à dix ans. Le dix-sept décembre, il s’est approché de cinq pour cent. Le taux réel à dix ans a aussi augmenté ce jour-là. Donc ce n’est pas seulement la compensation exigée pour l’inflation qui a bougé. La prime de crédit sur les obligations plus risquées avait un peu baissé au dernier relevé du seize décembre. C’est une prime par-dessus un taux de référence, et son léger recul n’efface pas une hausse des taux. Enfin, le dix-sept, l’indice nord-américain des minières d’or et d’argent a progressé d’un peu plus de deux pour cent. Il suit les actions de ces producteurs, dont les coûts amplifient parfois les mouvements des métaux.",
-    "outro": "On se reparle après les prochaines données. Les sources, les dates et les graphiques sont dans le briefing écrit sur SAVY."
+    "watch": "Dans les graphiques, le taux américain à dix ans est resté tout près de cinq pour cent le dix-huit décembre. La prime de crédit sur les obligations américaines plus risquées, elle, s’était repliée au relevé du dix-sept, le dernier disponible. Cette prime mesure l’écart avec le taux de référence : une baisse ne garantit pas que le coût total d’emprunt baisse. Enfin, les ventes au détail américaines, une fois corrigées de l’inflation, ont à peine progressé en novembre. C’est un chiffre de ventes observées; le regain de confiance dont on a parlé plus tôt peut évoluer autrement.",
+    "outro": "On garde surtout les prix de consommation de mercredi en tête. Les sources, les périodes et les graphiques sont dans le briefing écrit sur SAVY."
   }
 }
