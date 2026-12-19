@@ -1,8 +1,62 @@
 {
   "schema_version": 3,
   "strategy_version": "K",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "rows": [
+    {
+      "plan": {
+        "schema_version": 3,
+        "strategy_version": "K",
+        "version_date": "2026-12-09",
+        "status": "verified",
+        "close_date": "2026-12-18",
+        "trade_date": "2026-12-21",
+        "calculated_at": "2026-12-19T00:46:59.311Z",
+        "source": "Yahoo Finance",
+        "currency": "USD",
+        "cutoff": "15:55",
+        "signal": "MOM_SOXL",
+        "orders": [
+          {
+            "id": "MOM_SOXL",
+            "symbol": "SOXL",
+            "mode": "primary",
+            "allocation_pct": 50,
+            "allocation_cap_pct": 50,
+            "requires_mom_fill": false,
+            "trigger": {
+              "type": "LIMIT",
+              "close": 45.27000045776367,
+              "limit": 44.13
+            },
+            "exit": {
+              "type": "MOO",
+              "date": "2026-12-22"
+            },
+            "stop_loss_pct": null,
+            "corporate_action": null
+          }
+        ],
+        "metrics": {
+          "soxx": 148.74000549316406,
+          "sma50": 149.2633757019043,
+          "ret1": -0.00026880821656771747,
+          "ret2": 0.08696294558419515,
+          "ret3": 0.15841131280019938,
+          "soxl3": 0.5019907556239573,
+          "soxs3": -0.4037825602909201,
+          "prior_ret5": 0.157434108509648,
+          "prior_vs50": -0.00838473446132637,
+          "qqq3": 0.08199127370612636
+        },
+        "super_alert": false
+      },
+      "results": [
+        {
+          "status": "pending"
+        }
+      ]
+    },
     {
       "plan": {
         "schema_version": 3,
