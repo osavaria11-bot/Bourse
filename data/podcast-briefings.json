@@ -48,16 +48,17 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-this-weekend/id1878739308",
       "status": "unchanged",
       "episode": {
-        "title": "Trump Refers to China as Top Chipmaker in Slight to Taiwan",
-        "published_date": "2026-12-19",
-        "url": "https://omny.fm/shows/bloomberg-this-weekend/trump-refers-to-china-as-top-chipmaker-in-slight-to-taiwan",
+        "title": "Trump Enters 2027 as a Lame Duck With His Own Party Pushing Back",
+        "published_date": "2026-12-20",
+        "url": "https://omny.fm/shows/bloomberg-this-weekend/trump-enters-2027-as-a-lame-duck-with-his-own-party-pushing-back",
         "source_kind": "transcript",
-        "source_url": "https://omny.fm/shows/bloomberg-this-weekend/trump-refers-to-china-as-top-chipmaker-in-slight-to-taiwan",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/c150086c-8dc0-4243-857b-b52600fd5d6b/transcript?format=TextWithTimestamps&t=1797780769",
         "summary": [
-          "**Taïwan conteste les propos de Trump sur la fabrication des puces.** Vendredi, en Floride, le président américain a présenté la Chine comme le lieu de fabrication des puces, avant de préciser qu’il parlait de Taïwan. Le ministère taïwanais des Affaires étrangères a rejeté cet amalgame samedi. Adam Farrar, de Bloomberg Economics, souligne que TSMC fabrique à Taïwan une grande partie des puces avancées conçues par Nvidia. Son équipe évalue à ==plus de 10 000 milliards de dollars== le coût mondial sur un an dans un scénario de rupture d’approvisionnement lié à une crise à Taïwan.",
-          "**Trump lie la présence américaine en Corée du Sud au déficit commercial.** Selon Jeff Mason, le président a évoqué la possibilité d’un retrait si les deux pays ne trouvent pas d’entente commerciale. Il a aussi parlé d’une rencontre avec Kim Jong-un en 2027, sans donner de lieu. Mason rappelle que la rencontre que Trump souhaitait lors de son dernier déplacement en Asie n’avait pas eu lieu.",
-          "**Emily Harding veut renforcer le contrôle des exportations de puces à plusieurs niveaux.** La chercheuse du CSIS estime qu’une loi ne suffit pas : les fabricants doivent vérifier leurs ventes et les autorités doivent faire appliquer les règles. Elle souligne que la localisation des puces peut servir de contrôle supplémentaire, mais ne remplacerait pas les autres vérifications.",
-          "**Sofar Sounds affirme organiser des concerts dans plus de 300 villes.** Son PDG, Warren Webster, dit que des producteurs locaux choisissent les artistes émergents et montent des spectacles dans de petits lieux, parfois avec une programmation surprise. Selon lui, les coûts de salle moins élevés permettent de consacrer une plus grande part des recettes aux artistes."
+          "**Des républicains ont voté pour passer outre au veto de Trump sur les dossiers Epstein.** Jeff Mason cite ce vote avec les démocrates et les questions de républicains à Howard Lutnick et à Jensen Huang sur les puces Nvidia. Selon lui, ces désaccords montrent que Trump aura moins de latitude en 2027, alors que les démocrates contrôleront les deux chambres du Congrès.",
+          "**Glenn Ivey demande le départ de Howard Lutnick.** Le représentant démocrate du Maryland dit que les restrictions américaines n’ont pas empêché des puces avancées d’arriver en Chine, directement ou par des intermédiaires. Il veut une loi plus stricte, mais insiste sur deux mesures distinctes : que le département du Commerce applique les règles et que Nvidia vérifie mieux la conformité de ses partenaires. Son accusation de traitement préférentiel reste son appréciation.",
+          "**Le projet bipartisan Safe Access to Cash Act vise les vols de guichets hors des banques.** Ivey explique qu’un guichet situé dans un commerce ne bénéficie pas du même cadre fédéral qu’un guichet bancaire. Le texte vise à combler cet écart pour permettre aux autorités fédérales de participer aux poursuites. Il présente aussi une éventuelle réduction des droits de douane comme un test de coopération au Congrès.",
+          "**J.D. Vance demande aux dirigeants d’entreprise de consacrer plus de temps et d’argent à leurs employés.** Lors d’un rassemblement de Turning Point USA, où des participants l’ont interrompu, il a aussi dit que les républicains ne devaient pas accorder leur appui aux entreprises sans contrepartie. Mason y voit une prise de distance avec Trump en vue d’une éventuelle candidature en 2028, qui n’est pas annoncée.",
+          "**Bloomberg Pursuits et Kayak publient une liste de ==27 destinations== pour 2027.** L’outil compare les tarifs à partir de l’aéroport de départ. Parmi les exemples : un circuit de safari dans la portion angolaise du bassin de l’Okavango et le salar d’Uyuni en Bolivie, où le reportage oppose la préservation du site à l’exploitation du lithium."
         ]
       },
       "weekend_editions": {
@@ -75,17 +76,17 @@
           ]
         },
         "sunday": {
-          "title": "G20 in Focus; AI Rent Boom",
-          "published_date": "2026-12-13",
-          "url": "https://omny.fm/shows/bloomberg-this-weekend/g20-in-focus-ai-rent-boom",
+          "title": "Trump Enters 2027 as a Lame Duck With His Own Party Pushing Back",
+          "published_date": "2026-12-20",
+          "url": "https://omny.fm/shows/bloomberg-this-weekend/trump-enters-2027-as-a-lame-duck-with-his-own-party-pushing-back",
           "source_kind": "transcript",
-          "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/80baedfd-e617-4937-9f9f-b51f01059e2c/transcript?format=TextWithTimestamps&t=1797177435",
+          "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/c150086c-8dc0-4243-857b-b52600fd5d6b/transcript?format=TextWithTimestamps&t=1797780769",
           "summary": [
-            "**Trump prévoit un dîner en tête-à-tête avec Xi après le G20 (2:21).** Bloomberg situe la rencontre mardi, après les travaux du sommet. La Maison-Blanche dit ne pas prévoir de discussion sur les restrictions d’exportation de puces; la rédaction de Bloomberg à Washington juge le sujet difficile à éviter. La participation à distance de Vladimir Poutine restait à organiser, tandis qu’une éventuelle trêve des Fêtes en Ukraine était toujours en discussion.",
-            "**Christopher Waller estime que la Fed pourrait relever ses taux deux à trois fois en 2027 (5:39).** Il avait envisagé une hausse de 50 points de base en décembre, mais a accepté la hausse de 25 points après que la Fed a signalé que d’autres suivraient probablement. Selon lui, la probabilité d’une hausse en janvier intégrée par les marchés est passée d’environ 70 % à 75 % autour de la décision. Il ne s’agit pas d’une décision pour janvier.",
-            "**À San Francisco, une famille a reçu un avis faisant passer son loyer de 4 250 à 8 000 $ US par mois (15:27).** Sarah Holder rapporte que la famille a négocié un étalement et que le plein montant est désormais prévu en mai. Elle relie les surenchères à la richesse créée par l’IA, notamment après l’entrée en Bourse d’Anthropic. Selon Redfin, le prix de vente médian avoisinait ==1,7 M$ US==, en hausse de plus de 19 % sur un an.",
-            "**La hausse des loyers s’étend au-delà de San Francisco (20:15).** Holder rapporte des augmentations annuelles à deux chiffres dans certaines villes voisines et estime qu’environ 70 % des locataires de San Francisco sont protégés par le contrôle des loyers. Elle donne aussi l’exemple de propriétaires qui paient des locataires pour partir, parce qu’un logement vacant peut se revendre plus cher.",
-            "**Disney veut vendre des biens numériques dans un univers conçu avec Epic Games (24:41).** Le projet vise à attirer les jeunes déjà présents sur Fortnite avec des personnages de Disney, des Simpson et de Star Wars. Bloomberg rappelle qu’Epic a modifié Fortnite après des règlements aux États-Unis liés à la protection des enfants, mais fait encore face à des poursuites qui allèguent que certains mécanismes encouragent un usage compulsif."
+            "**Des républicains ont voté pour passer outre au veto de Trump sur les dossiers Epstein.** Jeff Mason cite ce vote avec les démocrates et les questions de républicains à Howard Lutnick et à Jensen Huang sur les puces Nvidia. Selon lui, ces désaccords montrent que Trump aura moins de latitude en 2027, alors que les démocrates contrôleront les deux chambres du Congrès.",
+            "**Glenn Ivey demande le départ de Howard Lutnick.** Le représentant démocrate du Maryland dit que les restrictions américaines n’ont pas empêché des puces avancées d’arriver en Chine, directement ou par des intermédiaires. Il veut une loi plus stricte, mais insiste sur deux mesures distinctes : que le département du Commerce applique les règles et que Nvidia vérifie mieux la conformité de ses partenaires. Son accusation de traitement préférentiel reste son appréciation.",
+            "**Le projet bipartisan Safe Access to Cash Act vise les vols de guichets hors des banques.** Ivey explique qu’un guichet situé dans un commerce ne bénéficie pas du même cadre fédéral qu’un guichet bancaire. Le texte vise à combler cet écart pour permettre aux autorités fédérales de participer aux poursuites. Il présente aussi une éventuelle réduction des droits de douane comme un test de coopération au Congrès.",
+            "**J.D. Vance demande aux dirigeants d’entreprise de consacrer plus de temps et d’argent à leurs employés.** Lors d’un rassemblement de Turning Point USA, où des participants l’ont interrompu, il a aussi dit que les républicains ne devaient pas accorder leur appui aux entreprises sans contrepartie. Mason y voit une prise de distance avec Trump en vue d’une éventuelle candidature en 2028, qui n’est pas annoncée.",
+            "**Bloomberg Pursuits et Kayak publient une liste de ==27 destinations== pour 2027.** L’outil compare les tarifs à partir de l’aéroport de départ. Parmi les exemples : un circuit de safari dans la portion angolaise du bassin de l’Okavango et le salar d’Uyuni en Bolivie, où le reportage oppose la préservation du site à l’exploitation du lithium."
           ]
         }
       }
