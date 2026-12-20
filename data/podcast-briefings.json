@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T13:01:58.613Z",
+  "checked_at": "2026-12-20T13:00:51.263Z",
   "shows": [
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Nvidia Rethinks Overseas Business Amid Export Scrutiny",
         "published_date": "2026-12-18",
@@ -28,16 +28,17 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "US Sending Marines to Cuba, Trump Pushes S. Korea on Trade, More",
-        "published_date": "2026-12-19",
-        "url": "https://omny.fm/shows/bloomberg-news-now/us-sending-marines-to-cuba-trump-pushes-s-korea-on-trade-more",
+        "title": "Senate Passes Slew of Late-Night Legislation, Vance Speech Booed, More",
+        "published_date": "2026-12-20",
+        "url": "https://omny.fm/shows/bloomberg-news-now/senate-passes-slew-of-late-night-legislation-vance-speech-booed-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/83d26c0b-675b-4cbd-8622-b52500d0a3a4/transcript?format=TextWithTimestamps&t=1797684063",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2f4b3973-7d31-483e-9593-b52600d23718/transcript?format=TextWithTimestamps&t=1797770794",
         "summary": [
-          "**Washington accroît la pression sur Cuba et lie sa présence en Corée du Sud aux négociations commerciales (0:01).** Le Pentagone dit prévoir un déploiement à Cuba; Bloomberg rapporte une annonce, pas une opération déjà réalisée. Donald Trump a aussi menacé de retirer des troupes de Corée du Sud si sa rencontre avec le président Lee Jae-myung ne débouche pas sur une entente qui réduirait le déficit commercial américain.",
-          "**Un premier procès criminel sur l’usage allégué d’information privilégiée pour des paris se solde par un verdict de fraude (0:57).** Un soldat américain a été déclaré coupable de fraude électronique et acquitté d’autres chefs. Selon Bloomberg, ses 13 paris Polymarket liés à des événements au Venezuela lui ont rapporté plus de 400 000 $ US.",
-          "**Washington veut repérer les points faibles des chaînes d’approvisionnement en IA (2:18).** Le projet Ledger utiliserait des données publiques et privées pour identifier les goulots d’étranglement et les risques de pression économique. Le département d’État prévoit de solliciter des propositions pour ==30 M$ US==. Séparément, Taïwan dit vouloir examiner si des sociétés inscrites sur une liste noire américaine ont aussi enfreint ses propres règles d’exportation.",
-          "**Amazon prévoit de participer à un projet nucléaire en Pennsylvanie (4:25).** Le projet vise une douzaine de petits réacteurs sur un site de Vistra pour alimenter, entre autres, les activités d’IA d’Amazon. Ailleurs, Uber Eats a obtenu l’exclusivité de la livraison d’Olive Garden dans le cadre d’un déploiement graduel prévu pour 2027; la formule des pains à volonté ne s’appliquera pas aux livraisons."
+          "**Le Sénat américain adopte un projet qui limiterait les transferts d’athlètes universitaires (0:10).** Le Protect College Sports Act plafonnerait aussi les indemnités de rachat des contrats d’entraîneurs. Bloomberg rapporte que le Sénat a également voté une prolongation de six mois des pouvoirs de surveillance prévus par la FISA et confirmé plus de 100 nominations de Donald Trump, dont la direction du bureau de protection financière des consommateurs et deux sièges à la SEC.",
+          "**Les démocrates de la Chambre veulent revenir sur les compressions à Medicaid et abroger les tarifs de Trump (1:22).** Le programme annoncé par Hakeem Jeffries pour les 100 premières heures du nouveau Congrès comprend le rétablissement de crédits d’impôt pour l’assurance maladie, l’annulation des coupes à l’aide alimentaire SNAP et un plafond sur le coût de l’insuline. Ce sont des propositions, pas des mesures adoptées.",
+          "**UniUni suspend les nouveaux envois américains (3:03).** Bloomberg rapporte qu’environ ==100 000 colis== sont immobilisés dans des entrepôts à quelques jours de Noël. L’entreprise attribue l’arriéré à une demande qui dépasse la capacité de ses livreurs.",
+          "**Anthropic doit intégrer le Nasdaq-100 lundi avant l’ouverture (segment à partir de 3:03).** Bloomberg indique que le titre a gagné environ 90 % depuis son entrée en Bourse un mois plus tôt. La semaine écourtée par Noël doit aussi livrer l’indice des prix PCE mercredi, la mesure d’inflation privilégiée par la Réserve fédérale.",
+          "**Avengers: Doomsday récolte 180 M$ US à sa première journée (4:42).** Bloomberg rapporte que ce total dépasse les 168 M$ US du précédent record nord-américain, détenu par Spider-Man: Brand New Day. Les recettes du premier jour ne représentent pas un bénéfice pour le studio."
         ]
       }
     },
@@ -113,14 +114,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "The Movies Actually Worth Your Time This 2026 Holiday Season",
-        "published_date": "2026-12-19",
-        "url": "https://www.youtube.com/watch?v=TCHJIVczWhU",
+        "title": "A Third of Everything Is Now Made in China",
+        "published_date": "2026-12-20",
+        "url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/f3a403bb-028b-4b70-96f9-99af6936f103/audio/128/default.mp3",
         "source_kind": "notes",
-        "source_url": "https://video-api.wsj.com/podcast/rss/wsj/whats-news",
+        "source_url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed",
         "summary": [
-          "**Dune : troisième partie sort le 18 décembre.** Le guide cinéma lié par le WSJ donne cette date pour le film de Denis Villeneuve avec Timothée Chalamet. Le numéro de fin de semaine, publié dans le flux audio samedi à 6 h au Québec, porte sur les sorties du temps des Fêtes.",
-          "**Le guide du WSJ couvre aussi les nouveautés en diffusion.** Il indique par exemple que The Man With the Bag est disponible sur Prime Video depuis le 2 décembre. Les notes du balado ne permettent pas de vérifier la liste de films retenus à l’antenne ni les avis individuels."
+          "**La Chine représente environ 30 % de la production manufacturière mondiale, contre 5 % en 2000.** Le Wall Street Journal distingue le poids de la Chine dans ce qu’on fabrique de sa part des seules exportations. Son épisode décrit comment Pékin a continué d’accroître sa production d’acier, de batteries et d’autres biens pour les vendre à l’étranger malgré les tarifs américains.",
+          "**La pression touche aussi des industries hors des États-Unis.** Dans le reportage associé, le Journal rapporte que l’industrie japonaise de la construction navale a perdu plus de 20 % de ses emplois de 2016 à 2023. Il relève aussi que les ventes d’acier d’ArcelorMittal ont baissé de plus de 7 G$ US, soit environ 12 %, de 2023 à 2025. Ces chiffres illustrent les difficultés rapportées, sans attribuer la totalité des baisses à la Chine.",
+          "**Le Royaume-Uni paie pour conserver une capacité de production d’acier.** Le Journal cite une estimation parlementaire d’environ ==1,7 M$ US par jour== pour maintenir cette capacité et limiter la dépendance aux importations. Le chiffre vient du reportage lié à l’épisode. La transcription intégrale n’a pas été vérifiée; le détail des échanges entre les journalistes n’est donc pas repris."
         ]
       }
     },
@@ -146,7 +148,7 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
         "published_date": "2026-12-18",
