@@ -3,93 +3,93 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-19",
-  "generated_at": "2026-12-19T10:04:33Z",
-  "editorial_note": "Le rebond de vendredi s’étend aux autres secteurs américains alors que la consommation donne deux signaux distincts : confiance en hausse aux États-Unis en décembre et ventes en baisse au Canada en octobre. Le prochain repère pour les taux américains est l’inflation PCE de novembre, le mercredi 23 décembre à 8 h 30, heure de Montréal.",
+  "edition_date": "2026-12-20",
+  "generated_at": "2026-12-20T10:09:50Z",
+  "editorial_note": "Trois faits à distinguer avant la réouverture : un incident de transport énergétique dont l’effet sur l’offre reste à mesurer, un remboursement douanier potentiel et un accord commercial à signer. Mercredi, les publications simultanées du PIB canadien et du PCE américain donneront de nouveaux repères pour les taux et le change.",
   "stories": [
     {
-      "topic": "États-Unis · ménages et inflation",
-      "title": "La confiance américaine rebondit; les attentes d’inflation se tassent",
-      "summary": "L’indice final de confiance de l’Université du Michigan a atteint 56,4 en décembre, contre 55,7 au préliminaire et au consensus Reuters, et 51,5 en novembre. Les jugements sur la situation actuelle comme les attentes ont progressé; l’enquête relève notamment que les rabais des Fêtes ont amélioré la perception des conditions d’achat de biens durables. L’inflation attendue sur douze mois a reculé de 3,7 % à 3,5 % par rapport à novembre, mais elle n’a pas bougé depuis le préliminaire. Celle à cinq ans est passée de 3,3 % à 3,2 % sur un mois.",
-      "impact": "Ma lecture : cette combinaison réduit le risque d’un ménage qui s’attend à la fois à une économie plus faible et à des prix plus élevés. Elle n’établit pas que les dépenses accélèrent : des rabais peuvent aider les volumes et comprimer les marges. Le vrai test de prix sera l’inflation des dépenses de consommation (PCE) de novembre, mercredi 23 décembre à 8 h 30, heure de Montréal. Le consensus Reuters est de 3,3 % sur un an hors aliments et énergie. Une surprise haussière, surtout mensuelle, pourrait soutenir les taux courts et le dollar américain et comprimer les multiples. Une surprise baissière aiderait les obligations; pour les actions, il faudrait distinguer une baisse des pressions de prix d’un affaiblissement de la demande.",
-      "source_label": "Reuters · résultat final et consensus",
-      "source_url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+      "topic": "Énergie · commerce maritime",
+      "title": "Un incident sur la mer Rouge ravive le risque de transport de l’énergie",
+      "summary": "Dimanche 20 décembre, la coalition dirigée par l’Arabie saoudite a dit qu’une installation de stockage et de conditionnement de gaz de pétrole liquéfié à Djeddah avait été touchée. Elle attribue l’incident aux Houthis, qui ne l’avaient pas revendiqué au moment du compte rendu de Reuters. La veille, le groupe avait menacé des ports saoudiens de la mer Rouge. Aucun arrêt confirmé des exportations saoudiennes de brut n’est établi par ce compte rendu. Vendredi, avant ces développements, le WTI avait terminé à 81,25 $ US le baril et le Brent à 90,02 $ US.",
+      "impact": "Ma lecture : le premier effet à surveiller est une hausse des coûts d’assurance et de fret ou des retards de livraison. Des exportations de brut effectivement réduites soutiendraient davantage les prix mondiaux et pourraient prolonger la hausse des flux de trésorerie des producteurs nord-américains, tout en pesant sur les transporteurs. Une installation de gaz touchée ne suffit toutefois pas à conclure à une perte de barils. Si les volumes expédiés tiennent et que le fret n’augmente pas, une hausse du pétrole à la réouverture serait moins convaincante.",
+      "source_label": "Reuters · compte rendu du 20 décembre",
+      "source_url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/",
+      "published_date": "2026-12-20"
+    },
+    {
+      "topic": "États-Unis · droits de douane et trésorerie",
+      "title": "Les États-Unis doivent ouvrir le système de remboursement à plus d’importateurs",
+      "summary": "Le Tribunal américain du commerce international a ordonné le 18 décembre aux autorités douanières de programmer et de tester, dans les 60 jours, une extension de leur système de remboursement de certains droits perçus en vertu de la loi sur les pouvoirs économiques d’urgence. L’élargissement vise notamment des importateurs qui n’ont pas intenté leur propre poursuite; l’administration envisage encore un appel d’une décision antérieure. Selon Reuters, l’élargissement pourrait permettre à de plus petits importateurs de récupérer jusqu’à 30 G$ US. C’est un potentiel, et le délai de 60 jours concerne le système, pas le versement. Les droits instaurés sous d’autres lois ne sont pas visés par cette décision.",
+      "impact": "Ma lecture : pour une entreprise admissible, un remboursement peut libérer de la trésorerie immobilisée et réduire son recours au crédit à court terme. Cela ne réduit pas automatiquement les droits sur ses prochaines commandes ni n’améliore sa marge récurrente. Le prochain jalon utile est l’avis officiel indiquant que le système accepte les demandes supplémentaires. Tant que les critères et les délais effectifs ne sont pas connus, les sommes potentielles ne devraient pas être traitées comme des liquidités reçues.",
+      "source_label": "Reuters · ordonnance et montant potentiel",
+      "source_url": "https://www.reuters.com/legal/government/us-agrees-extend-trump-tariff-refunds-smaller-importers-2026-12-18/",
       "published_date": "2026-12-18"
     },
     {
-      "topic": "Canada · consommation",
-      "title": "Les ventes au détail canadiennes plient au-delà de l’automobile",
-      "summary": "Les ventes au détail d’octobre ont diminué de 1,0 % sur un mois, une baisse moins forte que les 1,5 % attendus par les économistes sondés par Reuters. Elles sont passées de 75,1 G$ CA en septembre révisé à 74,4 G$ en octobre. Les concessionnaires automobiles et les marchands de pièces ont mené le recul (−2,5 %), mais les ventes hors automobile et carburant ont aussi diminué (−0,7 %). En volume, le recul de l’ensemble atteint 1,3 %. Statistique Canada estime une nouvelle baisse de 0,2 % en novembre : ce chiffre avancé, en dollars courants, est sujet à révision.",
-      "impact": "Ma lecture : la surprise favorable par rapport au consensus ne suffit pas à écarter un tassement de la demande. Comme les volumes fléchissent et que la baisse déborde l’auto, les détaillants exposés aux achats reportables pourraient devoir accorder davantage de rabais. Pour la Banque du Canada, une autre contraction en volume réduirait la pression pour resserrer de nouveau, si l’inflation le permet. Un rebond des volumes hors auto en novembre affaiblirait cette lecture, même si le chiffre nominal restait faible à cause des prix du carburant.",
-      "source_label": "Statistique Canada · Le Quotidien",
-      "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm",
-      "published_date": "2026-12-18"
+      "topic": "Canada · commerce avec l’Inde",
+      "title": "Canada–Inde : le chiffre des investissements reste à confirmer",
+      "summary": "Après la fin des négociations commerciales annoncée le 12 décembre, le ministre indien du Commerce a évoqué un engagement de 250 G$ US d’investissements directs sur quinze ans. Le 19 décembre, l’opposition canadienne a demandé de voir le texte. Le communiqué conjoint confirme que l’accord vise à stimuler les investissements, mais ne confirme pas ce montant. Il donne une autre cible : porter le commerce bilatéral à 70 G$ CA d’ici 2030. La signature est visée en 2027; le communiqué ne rend pas de nouvelles réductions tarifaires immédiatement applicables.",
+      "impact": "Ma lecture : pour les exportateurs canadiens, les volumes de légumineuses visés par les contingents et les baisses de droits sur certains produits aérospatiaux sont plus concrets à suivre que le chiffre d’investissement annoncé. La diversification pourrait soutenir de nouveaux débouchés, mais son effet dépendra du calendrier d’application, des règles d’accès et des commandes obtenues. Le texte final et les annexes tarifaires diront ce qui est contraignant et à quelle date. En attendant, ni les 250 G$ US ni les gains commerciaux ne sont des flux réalisés.",
+      "source_label": "The Indian Express · réaction du 19 décembre",
+      "source_url": "https://indianexpress.com/article/business/canadian-opposition-leaders-question-250-billion-investment-commitment-under-india-pm-modi-deal-11012434/",
+      "published_date": "2026-12-19"
     },
     {
-      "topic": "Actions · Wall Street",
-      "title": "Le rebond s’élargit à Wall Street malgré le recul de Micron",
-      "summary": "Vendredi 18 décembre, le S&P 500 a clôturé en hausse de 1,46 % et le Nasdaq composite de 1,92 %. Les onze secteurs du S&P 500 ont progressé; sur le New York Stock Exchange, Reuters dénombre environ 2,6 titres en hausse pour un en baisse. En revanche, l’indice des semi-conducteurs de Philadelphie n’a gagné que 0,1 %, et Micron a perdu 6,2 % à la clôture du Nasdaq. Ce recul prolonge la baisse en séance prolongée de jeudi, après des résultats au-dessus des attentes et des mises en garde de la direction sur les restrictions à l’exportation et les règles entourant certains centres de données.",
-      "impact": "Ma lecture : la participation des autres secteurs rend la séance moins dépendante d’un seul groupe de titres. Mais l’échéance trimestrielle de contrats dérivés a gonflé le volume; il faut voir si la participation se maintient pendant des séances ordinaires avant d’y lire un changement durable. Pour les semi-conducteurs, le contraste rappelle que la demande d’IA, l’accès aux clients et le financement des centres de données ne bougent pas forcément de concert. Si les taux longs repartent à la hausse et que seules quelques grandes valeurs tiennent, le signal de participation de vendredi perdra de sa force.",
-      "source_label": "Reuters · clôture américaine",
-      "source_url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
-      "published_date": "2026-12-18"
-    },
-    {
-      "topic": "Toronto · énergie",
-      "title": "À Toronto, l’énergie avance alors que le brut américain marque une pause",
-      "summary": "Le TSX a gagné 0,7 % à la clôture du 18 décembre et termine la semaine en hausse de 0,2 %, après un recul de 2,1 % la semaine précédente. Le secteur de l’énergie s’est apprécié de 2,4 % vendredi, alors que le contrat sur le brut américain WTI a cédé 0,3 %, à 81,25 $ US le baril. Le WTI a néanmoins conservé une bonne partie de son rebond de la semaine. Le Brent a terminé à 90,02 $ US, en légère hausse, et le secteur canadien des matériaux a reculé de 0,2 %.",
-      "impact": "Ma lecture : les actions des producteurs peuvent monter alors que le contrat le plus proche du WTI baisse. Les investisseurs regardent les prix encaissés sur plusieurs trimestres, les couvertures et les coûts; la réaction d’un jour ne permet pas d’isoler ces effets. Le test est de voir si le redressement s’étend aux échéances plus éloignées et aux prix réellement encaissés par les producteurs canadiens. Si la circulation des pétroliers se normalise et que la hausse des échéances éloignées s’efface, le soutien aux flux de trésorerie sera plus limité qu’un rebond du secteur ne le suggère.",
-      "source_label": "Reuters · clôture de Toronto et WTI",
-      "source_url": "https://www.reuters.com/markets/europe/tsx-futures-dragged-down-by-weakness-commodities-2026-12-18/",
+      "topic": "Macro · croissance et inflation",
+      "title": "Mercredi, le PIB canadien et les prix américains testeront deux risques différents",
+      "summary": "Mercredi 23 décembre à 8 h 30, heure de Montréal, Statistique Canada publiera le PIB par industrie d’octobre et le Bureau of Economic Analysis publiera les prix des dépenses de consommation (PCE) de novembre. Au Canada, l’estimation avancée était de +0,2 % après −0,3 % en septembre; RBC prévoit plutôt +0,1 %, les gains attendus dans la fabrication et le pétrole étant freinés par le commerce. Aux États-Unis, le consensus Reuters vise 3,3 % sur douze mois pour le PCE hors alimentation et énergie. Ces chiffres restent des attentes.",
+      "impact": "Ma lecture : au Canada, le détail sectoriel compte autant que le total. Un rebond limité au pétrole et à la fabrication n’aurait pas les mêmes implications pour la demande et les taux courts qu’une reprise plus large dans les services. Un PIB plus faible que prévu pourrait peser sur le dollar canadien via les anticipations de taux; un rebond généralisé ferait l’inverse si les écarts de taux se resserrent. Aux États-Unis, une surprise haussière des prix sur un mois pourrait relever les taux courts et peser sur les multiples. Une surprise baissière aiderait les obligations, avec un effet plus mitigé sur les actions si elle traduit une demande qui faiblit. Les deux annonces sortent à la même heure, ce qui rendra la réaction du change plus difficile à attribuer.",
+      "source_label": "RBC Économie · perspectives PIB et PCE",
+      "source_url": "https://www.rbc.com/en/economics/forward-guidance/canadian-economy-stabilizes-in-october-but-q4-momentum-looks-soft/",
       "published_date": "2026-12-18"
     }
   ],
   "fred_watch": [
     {
-      "series_id": "DGS10",
-      "title": "Le dix ans américain reste près de 5 %",
-      "explanation": "Le 18 décembre, le taux nominal du Trésor américain à dix ans est passé de 4,99 % à 4,98 %. Cette petite détente laisse le taux de référence des financements longs près de 5 %. Une seule séance ne suffit pas à conclure que les conditions de refinancement s’assouplissent.",
+      "series_id": "T10Y3M",
+      "title": "La pente américaine à dix ans moins trois mois s’aplatit",
+      "explanation": "Le 18 décembre, l’écart entre les rendements du Trésor américain à dix ans et à trois mois est revenu à 0,56 point de pourcentage, contre 0,59 le 17. Le taux long reste au-dessus du taux court. Le mouvement indique un resserrement de l’écart de trois points de base, sans renseigner à lui seul sur la prochaine décision de la Réserve fédérale.",
       "observation_date": "2026-12-18",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10"
+      "source_url": "https://fred.stlouisfed.org/series/T10Y3M"
     },
     {
-      "series_id": "BAMLH0A0HYM2",
-      "title": "La prime du haut rendement recule",
-      "explanation": "Au dernier relevé disponible, le 17 décembre, la prime des obligations américaines à haut rendement, ajustée pour les options, est tombée à 3,71 points de pourcentage contre 3,89 le 16. Le recul de 18 points de base indique que les prêteurs exigeaient une prime moindre, indépendamment de ce qui arrivait au taux du Trésor. Cette observation ne couvre pas la séance du 18.",
-      "observation_date": "2026-12-17",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+      "series_id": "PCEPILFE",
+      "title": "Avant la publication de mercredi, le dernier PCE sous-jacent",
+      "explanation": "Le dernier mois observé dans la série est octobre : les prix des dépenses de consommation hors alimentation et énergie étaient en hausse de 3,26 % sur douze mois, contre 3,14 % en septembre. Ce sont des variations annuelles, pas les variations mensuelles. Le chiffre de novembre sera publié le 23 décembre.",
+      "observation_date": "2026-10-01",
+      "source_url": "https://fred.stlouisfed.org/series/PCEPILFE"
     },
     {
-      "series_id": "RRSFS",
-      "title": "Les ventes américaines en volume ont peu bougé en novembre",
-      "explanation": "En novembre, les ventes au détail et de restauration aux États-Unis, corrigées de l’inflation, ont atteint 222 048 millions de dollars constants (base IPC 1982–1984), contre 221 851 millions en octobre dans la série, soit environ +0,1 % sur un mois. Il s’agit de ventes observées pour le commerce de détail et la restauration, une mesure plus étroite que la consommation totale. Le regain de confiance déclaré en décembre relève d’une période et d’une mesure différentes.",
+      "series_id": "INDPRO",
+      "title": "La production industrielle américaine recule légèrement",
+      "explanation": "En novembre, l’indice désaisonnalisé de la production industrielle américaine était de 102,29 points, contre 102,42 en octobre (base 2022 = 100), soit un recul d’environ 0,12 %. Il couvre les usines, les mines et les services publics. Il n’indique pas à lui seul un repli de toute l’économie.",
       "observation_date": "2026-11-01",
-      "source_url": "https://fred.stlouisfed.org/series/RRSFS"
+      "source_url": "https://fred.stlouisfed.org/series/INDPRO"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-19",
-    "source_generated_at": "2026-12-19T10:04:33Z",
-    "intro": "Bonjour. Voici le briefing SAVY du samedi dix-neuf décembre, préparé vers 5 h 04, heure de Montréal. On revient sur la clôture de vendredi et sur les indices de consommation au Canada et aux États-Unis. Puis, on regarde ce qui pourrait faire bouger les taux avant Noël.",
+    "edition_date": "2026-12-20",
+    "source_generated_at": "2026-12-20T10:09:50Z",
+    "intro": "Bonjour. Voici le briefing SAVY du dimanche vingt décembre, préparé vers 5 h 09, heure de Montréal. On fait le point sur le pétrole et le commerce. Puis on prépare les deux publications qui pourraient faire bouger les taux mercredi matin.",
     "stories": [
       {
-        "title": "La confiance américaine rebondit; les attentes d’inflation se tassent",
-        "text": "On commence aux États-Unis, avec la confiance des ménages. Vendredi, l’Université du Michigan a publié son résultat final de décembre. Il est un peu meilleur que prévu et remonte clairement par rapport à novembre. Les rabais des Fêtes ont aidé : les gens jugent que c’est un meilleur moment pour acheter des biens durables. Ça ne veut pas dire qu’ils dépensent déjà plus, ni que les détaillants font de meilleures marges. Du côté des prix, les gens s’attendent à trois et demi pour cent d’inflation sur un an. C’est moins qu’en novembre, mais c’est le même chiffre que dans le sondage préliminaire. Ma lecture : on voit un peu de répit, sans preuve d’une désinflation durable. Mercredi, à huit heures et demie, on aura l’indice des prix des dépenses de consommation. C’est une des mesures suivies par la Réserve fédérale. Les économistes attendent environ trois virgule trois pour cent sur douze mois pour la version sans les aliments et l’énergie. Si le chiffre mensuel surprend à la hausse, les taux courts et le dollar peuvent remonter. Si les prix ralentissent, ça peut aider les obligations. Pour les actions, il faut encore se demander si la demande tient."
+        "title": "Un incident sur la mer Rouge ravive le risque de transport de l’énergie",
+        "text": "On commence avec l’énergie. La coalition dirigée par l’Arabie saoudite rapporte qu’une installation de stockage et de conditionnement de gaz a été touchée à Djeddah. L’annonce est de dimanche. Elle arrive après des menaces contre des ports saoudiens, mais on n’a pas de confirmation que la production ou les expéditions de pétrole ont reculé. Les dernières clôtures datent de vendredi, avant cette annonce. Le brut américain se situait autour de quatre-vingt-un dollars le baril et le Brent autour de quatre-vingt-dix. Ma lecture : le premier risque, c’est un transport plus coûteux. Des primes d’assurance plus élevées ou des retards peuvent peser sur le prix payé par un raffineur, même sans manque immédiat de pétrole. Avant de conclure à un choc d’offre qui durerait, je regarderais surtout le volume livré et le prix du fret."
       },
       {
-        "title": "Les ventes au détail canadiennes plient au-delà de l’automobile",
-        "text": "Au Canada, on a des ventes observées, mais elles datent d’octobre. Elles ont baissé d’un pour cent. Les économistes s’attendaient à un recul plus fort. En regardant de près, ce sont surtout les concessionnaires qui ont moins vendu, mais le reste du commerce a aussi fléchi : même sans les autos et les carburants, les ventes sont en baisse. Et quand on enlève l’effet des prix, le recul est plus prononcé. Ma lecture : les détaillants qui vendent des articles qu’on peut remettre à plus tard pourraient avoir besoin de promotions. Le chiffre avancé pour novembre laisse entrevoir une autre petite baisse des ventes en dollars. Ça ne nous dit pas encore combien de marchandises ont été vendues. Si le prochain relevé montre un rebond des volumes hors auto, l’argument d’un ralentissement large sera plus faible. Dans le cas contraire, le frein de la demande pèsera davantage dans la prochaine décision de la Banque du Canada."
+        "title": "Les États-Unis doivent ouvrir le système de remboursement à plus d’importateurs",
+        "text": "Aux États-Unis, la nouvelle sur les droits de douane touche les liquidités. Les autorités doivent adapter leur système pour que davantage d’importateurs puissent demander le remboursement de certains droits perçus sous les pouvoirs d’urgence. On parle d’un potentiel de plusieurs milliards de dollars. Le délai de soixante jours vise la préparation et les tests du système; il ne dit pas quand les importateurs toucheront l’argent. Ma lecture : si une entreprise récupère ces sommes, elle peut notamment avoir moins besoin d’emprunter pour financer ses stocks. Ce qui change est la trésorerie, pas forcément le coût des prochains achats. D’autres droits de douane demeurent en vigueur. Le bon point de suivi sera l’avis officiel précisant quand les nouvelles demandes seront acceptées."
       },
       {
-        "title": "Le rebond s’élargit à Wall Street malgré le recul de Micron",
-        "text": "Ce portrait mitigé n’a pas empêché Wall Street de finir la semaine en hausse. Vendredi, tous les grands secteurs du S et P cinq cents ont avancé. Le Nasdaq a gagné près de deux pour cent. L’indice des semi-conducteurs, lui, a à peine bougé. Micron a perdu un peu plus de six pour cent pendant la séance normale, après avoir déjà reculé dans les échanges prolongés de jeudi. C’est le même message que ses résultats nous invitaient à séparer : il peut y avoir une forte demande de mémoire, mais certains clients ou projets demeurent plus exposés aux restrictions et au coût du financement. Ma lecture : le fait que d’autres secteurs participent est encourageant. Il faut quand même tenir compte des échéances trimestrielles de contrats vendredi, qui ont gonflé le volume. Le signal sera plus solide si on retrouve plusieurs secteurs en hausse lors d’une séance ordinaire. Si les taux remontent et que la progression dépend de nouveau de quelques titres, le rebond sera moins convaincant."
+        "title": "Canada–Inde : le chiffre des investissements reste à confirmer",
+        "text": "Autre dossier commercial, cette fois entre le Canada et l’Inde. Après la fin des négociations, le ministre indien du Commerce a parlé d’investissements directs canadiens sur quinze ans. Samedi, l’opposition a demandé de voir le texte. L’annonce commune vise bien à favoriser l’investissement et le commerce, mais elle ne confirme pas le montant annoncé. Elle dit que les deux gouvernements travaillent vers une signature en deux mille vingt-sept. Ma lecture : pour les entreprises d’ici, les débouchés sont plus faciles à évaluer quand on connaît les volumes autorisés, les droits applicables et la date d’entrée en vigueur. Les exportateurs de légumineuses et certains fabricants du secteur aéronautique ont donc intérêt à regarder les annexes de l’accord quand elles seront disponibles. Une annonce d’investissement et des ventes effectivement réalisées, ce sont deux étapes différentes."
       },
       {
-        "title": "À Toronto, l’énergie avance alors que le brut américain marque une pause",
-        "text": "On termine à Toronto. Le marché a progressé de sept dixièmes de pour cent vendredi. L’énergie a fait mieux, même si le baril américain a terminé un peu sous son cours de la veille, autour de quatre-vingt-un dollars américains. Le Brent, lui, a fini près de quatre-vingt-dix dollars, en légère hausse. Ma lecture : la valeur d’un producteur dépend de ce qu’il peut encaisser sur plusieurs mois, après ses coûts et ses couvertures. Elle ne suit pas forcément le contrat qui arrive à échéance le plus tôt. Le prochain test, ce sont les prix des livraisons plus loin dans le temps. Si ces prix retombent avec l’amélioration du trafic maritime, il sera difficile de conclure que les flux de trésorerie se sont améliorés autant que les actions vendredi."
+        "title": "Mercredi, le PIB canadien et les prix américains testeront deux risques différents",
+        "text": "Mercredi, on aura deux chiffres importants à huit heures et demie, heure de Montréal. D’abord, la croissance canadienne d’octobre. L’estimation de départ montre un petit rebond après le recul de septembre. RBC s’attend à une hausse un peu plus faible que cette première estimation. Ma lecture : un redressement porté par les services nous dirait autre chose qu’un redressement limité au pétrole et aux usines. Si la reprise reste étroite, la Banque du Canada pourrait demeurer plus prudente. Le deuxième chiffre est américain : les prix des dépenses de consommation, une mesure suivie par la Réserve fédérale. Si les prix hors alimentation et énergie accélèrent sur un mois, les taux courts américains peuvent monter. Un ralentissement peut aider les obligations, mais il faut voir si les ménages dépensent moins par la même occasion. Et comme les deux rapports seront publiés à la même heure, une variation du dollar canadien pourrait refléter autant ce qui se passe ici que chez nos voisins."
       }
     ],
-    "watch": "Dans les graphiques, le taux américain à dix ans est resté tout près de cinq pour cent le dix-huit décembre. La prime de crédit sur les obligations américaines plus risquées, elle, s’était repliée au relevé du dix-sept, le dernier disponible. Cette prime mesure l’écart avec le taux de référence : une baisse ne garantit pas que le coût total d’emprunt baisse. Enfin, les ventes au détail américaines, une fois corrigées de l’inflation, ont à peine progressé en novembre. C’est un chiffre de ventes observées; le regain de confiance dont on a parlé plus tôt peut évoluer autrement.",
-    "outro": "On garde surtout les prix de consommation de mercredi en tête. Les sources, les périodes et les graphiques sont dans le briefing écrit sur SAVY."
+    "watch": "Dans les graphiques, le dix-huit décembre, l’écart entre le taux américain à dix ans et le taux à trois mois a un peu diminué, tout en restant positif. La pente seule ne nous dit pas ce que la banque centrale fera. Pour les prix de consommation américains sans les aliments et l’énergie, le dernier chiffre du graphique se rapporte à octobre. Il est en hausse de trois virgule vingt-six pour cent sur douze mois. Le résultat de novembre est encore à venir. Enfin, la production des usines, des mines et des services publics a reculé légèrement en novembre. Cet indice mesure une partie de l’activité, pas l’ensemble de l’économie.",
+    "outro": "On surveille les expéditions d’énergie et, mercredi, le détail des publications du Canada et des États-Unis. Les liens et les graphiques sont dans le briefing écrit sur SAVY."
   }
 }
