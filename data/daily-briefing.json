@@ -3,93 +3,80 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-20",
-  "generated_at": "2026-12-20T10:09:50Z",
-  "editorial_note": "Trois faits à distinguer avant la réouverture : un incident de transport énergétique dont l’effet sur l’offre reste à mesurer, un remboursement douanier potentiel et un accord commercial à signer. Mercredi, les publications simultanées du PIB canadien et du PCE américain donneront de nouveaux repères pour les taux et le change.",
+  "edition_date": "2026-12-21",
+  "generated_at": "2026-12-21T10:02:03Z",
+  "editorial_note": "À l’ouverture, distinguer ce qui a été décidé de ce qui reste à voter : le Sénat a avancé sur les puces, mais la Chambre doit se prononcer. Les prix du pétrole sont des cotations en séance. Le PIB canadien et les prix des dépenses de consommation américains sont toujours attendus mercredi 23 décembre à 8 h 30, heure de Montréal.",
   "stories": [
     {
-      "topic": "Énergie · commerce maritime",
-      "title": "Un incident sur la mer Rouge ravive le risque de transport de l’énergie",
-      "summary": "Dimanche 20 décembre, la coalition dirigée par l’Arabie saoudite a dit qu’une installation de stockage et de conditionnement de gaz de pétrole liquéfié à Djeddah avait été touchée. Elle attribue l’incident aux Houthis, qui ne l’avaient pas revendiqué au moment du compte rendu de Reuters. La veille, le groupe avait menacé des ports saoudiens de la mer Rouge. Aucun arrêt confirmé des exportations saoudiennes de brut n’est établi par ce compte rendu. Vendredi, avant ces développements, le WTI avait terminé à 81,25 $ US le baril et le Brent à 90,02 $ US.",
-      "impact": "Ma lecture : le premier effet à surveiller est une hausse des coûts d’assurance et de fret ou des retards de livraison. Des exportations de brut effectivement réduites soutiendraient davantage les prix mondiaux et pourraient prolonger la hausse des flux de trésorerie des producteurs nord-américains, tout en pesant sur les transporteurs. Une installation de gaz touchée ne suffit toutefois pas à conclure à une perte de barils. Si les volumes expédiés tiennent et que le fret n’augmente pas, une hausse du pétrole à la réouverture serait moins convaincante.",
-      "source_label": "Reuters · compte rendu du 20 décembre",
-      "source_url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/",
+      "topic": "Technologie · commerce",
+      "title": "Le Sénat américain approuve de nouvelles restrictions sur les puces",
+      "summary": "Dimanche 20 décembre, le Sénat américain a approuvé trois textes qui resserreraient le contrôle des exportations de puces avancées et de matériel servant à les fabriquer. Selon Associated Press, l’ensemble renforcerait le rôle du Congrès dans le contrôle de certaines ventes et la coordination des restrictions avec les alliés. La Chambre doit examiner des mesures similaires lundi; le texte n’est pas encore une loi. Le vote est intervenu après la dernière clôture régulière du Nasdaq, vendredi. Il est donc trop tôt pour attribuer un mouvement de clôture de Nvidia à ce vote.",
+      "impact": "Ma lecture : la première incidence serait sur les ventes que les fabricants américains peuvent réellement livrer en Chine et sur les débouchés des équipementiers si leurs pays harmonisent les règles. Une partie de la demande pourrait se reporter vers d’autres fournisseurs; elle ne disparaît pas automatiquement. La portée de la version votée par la Chambre et les délais d’application comptent davantage pour les prévisions de bénéfices qu’un titre annonçant des restrictions. Si les licences existantes sont peu touchées ou si le texte final est plus étroit, l’effet à court terme pourrait rester limité.",
+      "source_label": "Associated Press · vote du Sénat",
+      "source_url": "https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac",
       "published_date": "2026-12-20"
     },
     {
-      "topic": "États-Unis · droits de douane et trésorerie",
-      "title": "Les États-Unis doivent ouvrir le système de remboursement à plus d’importateurs",
-      "summary": "Le Tribunal américain du commerce international a ordonné le 18 décembre aux autorités douanières de programmer et de tester, dans les 60 jours, une extension de leur système de remboursement de certains droits perçus en vertu de la loi sur les pouvoirs économiques d’urgence. L’élargissement vise notamment des importateurs qui n’ont pas intenté leur propre poursuite; l’administration envisage encore un appel d’une décision antérieure. Selon Reuters, l’élargissement pourrait permettre à de plus petits importateurs de récupérer jusqu’à 30 G$ US. C’est un potentiel, et le délai de 60 jours concerne le système, pas le versement. Les droits instaurés sous d’autres lois ne sont pas visés par cette décision.",
-      "impact": "Ma lecture : pour une entreprise admissible, un remboursement peut libérer de la trésorerie immobilisée et réduire son recours au crédit à court terme. Cela ne réduit pas automatiquement les droits sur ses prochaines commandes ni n’améliore sa marge récurrente. Le prochain jalon utile est l’avis officiel indiquant que le système accepte les demandes supplémentaires. Tant que les critères et les délais effectifs ne sont pas connus, les sommes potentielles ne devraient pas être traitées comme des liquidités reçues.",
-      "source_label": "Reuters · ordonnance et montant potentiel",
-      "source_url": "https://www.reuters.com/legal/government/us-agrees-extend-trump-tariff-refunds-smaller-importers-2026-12-18/",
-      "published_date": "2026-12-18"
+      "topic": "Énergie · contrats à terme",
+      "title": "Le Brent rend sa hausse initiale malgré les tensions au Moyen-Orient",
+      "summary": "À 2 h 37, heure de Montréal, le Brent se négociait lundi à 89,87 $ US le baril, soit 15 cents de moins que vendredi, après avoir commencé la séance en hausse. Le contrat américain de janvier, qui expire aujourd’hui, montait de deux cents à 81,27 $ US, tandis que celui de février, plus actif, baissait de quatre cents à 80,65 $ US. Ces chiffres portent sur des contrats à terme en séance. Ils ne confirment pas qu’un volume de brut a été perdu à la suite des incidents signalés pendant le week-end.",
+      "impact": "Ma lecture : la réaction initiale n’a pas suffi à installer une hausse des prix sur les contrats suivis. Pour l’énergie canadienne, le contrat de février et les prix réellement obtenus par les producteurs sont plus utiles que le contrat de janvier à son expiration. Une hausse durable du fret ou une baisse confirmée des volumes exportés changerait l’analyse; si les livraisons tiennent, le marché peut continuer de dissocier les coûts de transport de l’offre mondiale de brut.",
+      "source_label": "Reuters · cotations à 07 h 37 UTC",
+      "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+      "published_date": "2026-12-21"
     },
     {
-      "topic": "Canada · commerce avec l’Inde",
-      "title": "Canada–Inde : le chiffre des investissements reste à confirmer",
-      "summary": "Après la fin des négociations commerciales annoncée le 12 décembre, le ministre indien du Commerce a évoqué un engagement de 250 G$ US d’investissements directs sur quinze ans. Le 19 décembre, l’opposition canadienne a demandé de voir le texte. Le communiqué conjoint confirme que l’accord vise à stimuler les investissements, mais ne confirme pas ce montant. Il donne une autre cible : porter le commerce bilatéral à 70 G$ CA d’ici 2030. La signature est visée en 2027; le communiqué ne rend pas de nouvelles réductions tarifaires immédiatement applicables.",
-      "impact": "Ma lecture : pour les exportateurs canadiens, les volumes de légumineuses visés par les contingents et les baisses de droits sur certains produits aérospatiaux sont plus concrets à suivre que le chiffre d’investissement annoncé. La diversification pourrait soutenir de nouveaux débouchés, mais son effet dépendra du calendrier d’application, des règles d’accès et des commandes obtenues. Le texte final et les annexes tarifaires diront ce qui est contraignant et à quelle date. En attendant, ni les 250 G$ US ni les gains commerciaux ne sont des flux réalisés.",
-      "source_label": "The Indian Express · réaction du 19 décembre",
-      "source_url": "https://indianexpress.com/article/business/canadian-opposition-leaders-question-250-billion-investment-commitment-under-india-pm-modi-deal-11012434/",
-      "published_date": "2026-12-19"
-    },
-    {
-      "topic": "Macro · croissance et inflation",
-      "title": "Mercredi, le PIB canadien et les prix américains testeront deux risques différents",
-      "summary": "Mercredi 23 décembre à 8 h 30, heure de Montréal, Statistique Canada publiera le PIB par industrie d’octobre et le Bureau of Economic Analysis publiera les prix des dépenses de consommation (PCE) de novembre. Au Canada, l’estimation avancée était de +0,2 % après −0,3 % en septembre; RBC prévoit plutôt +0,1 %, les gains attendus dans la fabrication et le pétrole étant freinés par le commerce. Aux États-Unis, le consensus Reuters vise 3,3 % sur douze mois pour le PCE hors alimentation et énergie. Ces chiffres restent des attentes.",
-      "impact": "Ma lecture : au Canada, le détail sectoriel compte autant que le total. Un rebond limité au pétrole et à la fabrication n’aurait pas les mêmes implications pour la demande et les taux courts qu’une reprise plus large dans les services. Un PIB plus faible que prévu pourrait peser sur le dollar canadien via les anticipations de taux; un rebond généralisé ferait l’inverse si les écarts de taux se resserrent. Aux États-Unis, une surprise haussière des prix sur un mois pourrait relever les taux courts et peser sur les multiples. Une surprise baissière aiderait les obligations, avec un effet plus mitigé sur les actions si elle traduit une demande qui faiblit. Les deux annonces sortent à la même heure, ce qui rendra la réaction du change plus difficile à attribuer.",
-      "source_label": "RBC Économie · perspectives PIB et PCE",
-      "source_url": "https://www.rbc.com/en/economics/forward-guidance/canadian-economy-stabilizes-in-october-but-q4-momentum-looks-soft/",
-      "published_date": "2026-12-18"
+      "topic": "Chine · crédit et demande",
+      "title": "La Chine maintient ses taux de prêt pour un dix-neuvième mois",
+      "summary": "La Chine a maintenu lundi le taux de référence des prêts à un an à 3,00 % et celui à cinq ans à 3,50 %. Les 26 participants au sondage Reuters attendaient tous ce maintien, le dix-neuvième de suite. Le taux à cinq ans sert notamment de référence pour les prêts hypothécaires. Reuters souligne que les données de novembre montrent une économie plus dépendante de ses exportations alors que la demande intérieure et l’investissement faiblissent. Le maintien annoncé ne change pas directement le coût de référence des nouveaux prêts.",
+      "impact": "Ma lecture : pour les matières premières et les producteurs canadiens, cette décision n’apporte pas à elle seule de raison de relever les attentes de demande chinoise. Il faudrait voir une amélioration de l’activité intérieure ou un changement des conditions réelles de financement. Les prochains volumes de crédit et d’activité donneront un meilleur test : si le crédit ou les mesures ciblées relancent la demande, les métaux industriels pourraient en tirer davantage que de la seule stabilité des taux affichés.",
+      "source_label": "Reuters · taux et sondage",
+      "source_url": "https://www.reuters.com/markets/asia/china-holds-lending-benchmarks-december-19th-successive-month-2026-12-21/",
+      "published_date": "2026-12-21"
     }
   ],
   "fred_watch": [
     {
-      "series_id": "T10Y3M",
-      "title": "La pente américaine à dix ans moins trois mois s’aplatit",
-      "explanation": "Le 18 décembre, l’écart entre les rendements du Trésor américain à dix ans et à trois mois est revenu à 0,56 point de pourcentage, contre 0,59 le 17. Le taux long reste au-dessus du taux court. Le mouvement indique un resserrement de l’écart de trois points de base, sans renseigner à lui seul sur la prochaine décision de la Réserve fédérale.",
+      "series_id": "DFII10",
+      "title": "Le rendement réel américain à dix ans se détend peu",
+      "explanation": "Le 18 décembre, le rendement réel des titres du Trésor à dix ans indexés sur l’inflation s’établissait à 2,84 %, contre 2,86 % le 17. Deux points de base en moins n’effacent pas le coût réel élevé du financement des projets de longue durée.",
       "observation_date": "2026-12-18",
-      "source_url": "https://fred.stlouisfed.org/series/T10Y3M"
+      "source_url": "https://fred.stlouisfed.org/series/DFII10"
     },
     {
-      "series_id": "PCEPILFE",
-      "title": "Avant la publication de mercredi, le dernier PCE sous-jacent",
-      "explanation": "Le dernier mois observé dans la série est octobre : les prix des dépenses de consommation hors alimentation et énergie étaient en hausse de 3,26 % sur douze mois, contre 3,14 % en septembre. Ce sont des variations annuelles, pas les variations mensuelles. Le chiffre de novembre sera publié le 23 décembre.",
-      "observation_date": "2026-10-01",
-      "source_url": "https://fred.stlouisfed.org/series/PCEPILFE"
+      "series_id": "BAMLH0A0HYM2",
+      "title": "Le crédit à haut rendement exige une prime moindre",
+      "explanation": "Au relevé du 17 décembre, dernier disponible dans le tableau, l’écart ajusté des options du crédit américain à haut rendement est de 3,71 points de pourcentage, contre 3,89 le 16. Ce recul de 18 points de base traduit une baisse de la prime de risque observée, distincte du niveau du taux du Trésor.",
+      "observation_date": "2026-12-17",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     {
-      "series_id": "INDPRO",
-      "title": "La production industrielle américaine recule légèrement",
-      "explanation": "En novembre, l’indice désaisonnalisé de la production industrielle américaine était de 102,29 points, contre 102,42 en octobre (base 2022 = 100), soit un recul d’environ 0,12 %. Il couvre les usines, les mines et les services publics. Il n’indique pas à lui seul un repli de toute l’économie.",
+      "series_id": "RRSFS",
+      "title": "Les ventes américaines réelles ont peu accéléré",
+      "explanation": "En novembre, les ventes américaines de détail et de restauration corrigées de l’inflation atteignaient 222 048 millions de dollars constants, base IPC 1982–1984, contre 221 851 millions en octobre. Ce gain d’environ 0,1 % sur un mois n’est pas une mesure de toute la consommation; le rapport sur les dépenses de consommation de mercredi a un périmètre plus large.",
       "observation_date": "2026-11-01",
-      "source_url": "https://fred.stlouisfed.org/series/INDPRO"
+      "source_url": "https://fred.stlouisfed.org/series/RRSFS"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-20",
-    "source_generated_at": "2026-12-20T10:09:50Z",
-    "intro": "Bonjour. Voici le briefing SAVY du dimanche vingt décembre, préparé vers 5 h 09, heure de Montréal. On fait le point sur le pétrole et le commerce. Puis on prépare les deux publications qui pourraient faire bouger les taux mercredi matin.",
+    "edition_date": "2026-12-21",
+    "source_generated_at": "2026-12-21T10:02:03Z",
+    "intro": "Bonjour. Voici le briefing SAVY du lundi vingt et un décembre, préparé vers 5 h 02, heure de Montréal. La Chambre des représentants américaine doit encore examiner les mesures sur les puces. On revient aussi sur le pétrole et sur la décision en Chine.",
     "stories": [
       {
-        "title": "Un incident sur la mer Rouge ravive le risque de transport de l’énergie",
-        "text": "On commence avec l’énergie. La coalition dirigée par l’Arabie saoudite rapporte qu’une installation de stockage et de conditionnement de gaz a été touchée à Djeddah. L’annonce est de dimanche. Elle arrive après des menaces contre des ports saoudiens, mais on n’a pas de confirmation que la production ou les expéditions de pétrole ont reculé. Les dernières clôtures datent de vendredi, avant cette annonce. Le brut américain se situait autour de quatre-vingt-un dollars le baril et le Brent autour de quatre-vingt-dix. Ma lecture : le premier risque, c’est un transport plus coûteux. Des primes d’assurance plus élevées ou des retards peuvent peser sur le prix payé par un raffineur, même sans manque immédiat de pétrole. Avant de conclure à un choc d’offre qui durerait, je regarderais surtout le volume livré et le prix du fret."
+        "title": "Le Sénat américain approuve de nouvelles restrictions sur les puces",
+        "text": "Le premier dossier, ce sont les puces avancées. Dimanche, le Sénat des États-Unis a approuvé des textes qui resserreraient les règles sur les exportations. La Chambre doit encore examiner des mesures similaires aujourd’hui. Ce n’est donc pas une loi en vigueur. Et la dernière clôture de Nvidia remonte à vendredi, avant le vote. Ma lecture : pour estimer l’effet sur les résultats, il faut savoir quels produits, quelles licences et quels clients seraient visés. Les fabricants de puces pourraient perdre l’accès à certains acheteurs. Les entreprises qui fabriquent l’équipement de production pourraient aussi être touchées si les pays alliés adoptent les mêmes restrictions. Une version finale plus étroite ou une mise en œuvre graduelle changerait le diagnostic."
       },
       {
-        "title": "Les États-Unis doivent ouvrir le système de remboursement à plus d’importateurs",
-        "text": "Aux États-Unis, la nouvelle sur les droits de douane touche les liquidités. Les autorités doivent adapter leur système pour que davantage d’importateurs puissent demander le remboursement de certains droits perçus sous les pouvoirs d’urgence. On parle d’un potentiel de plusieurs milliards de dollars. Le délai de soixante jours vise la préparation et les tests du système; il ne dit pas quand les importateurs toucheront l’argent. Ma lecture : si une entreprise récupère ces sommes, elle peut notamment avoir moins besoin d’emprunter pour financer ses stocks. Ce qui change est la trésorerie, pas forcément le coût des prochains achats. D’autres droits de douane demeurent en vigueur. Le bon point de suivi sera l’avis officiel précisant quand les nouvelles demandes seront acceptées."
+        "title": "Le Brent rend sa hausse initiale malgré les tensions au Moyen-Orient",
+        "text": "Le pétrole a bougé cette nuit, mais le premier mouvement n’a pas tenu. Vers deux heures trente-sept, heure de Montréal, le Brent était légèrement sous son dernier règlement. Aux États-Unis, le contrat de janvier, qui se termine aujourd’hui, était à peu près stable. Celui de février, plus actif, reculait un peu. Ce sont des prix du matin, pas des clôtures. Ma lecture : pour les producteurs canadiens, je regarderais davantage les contrats qui couvrent les prochains mois et les prix qu’ils encaissent. Les inquiétudes sur les livraisons sont bien présentes. Une hausse du fret ou moins de pétrole effectivement livré changerait la donne. Tant que les volumes tiennent, il faut éviter de lire chaque variation du prix comme un manque de brut."
       },
       {
-        "title": "Canada–Inde : le chiffre des investissements reste à confirmer",
-        "text": "Autre dossier commercial, cette fois entre le Canada et l’Inde. Après la fin des négociations, le ministre indien du Commerce a parlé d’investissements directs canadiens sur quinze ans. Samedi, l’opposition a demandé de voir le texte. L’annonce commune vise bien à favoriser l’investissement et le commerce, mais elle ne confirme pas le montant annoncé. Elle dit que les deux gouvernements travaillent vers une signature en deux mille vingt-sept. Ma lecture : pour les entreprises d’ici, les débouchés sont plus faciles à évaluer quand on connaît les volumes autorisés, les droits applicables et la date d’entrée en vigueur. Les exportateurs de légumineuses et certains fabricants du secteur aéronautique ont donc intérêt à regarder les annexes de l’accord quand elles seront disponibles. Une annonce d’investissement et des ventes effectivement réalisées, ce sont deux étapes différentes."
-      },
-      {
-        "title": "Mercredi, le PIB canadien et les prix américains testeront deux risques différents",
-        "text": "Mercredi, on aura deux chiffres importants à huit heures et demie, heure de Montréal. D’abord, la croissance canadienne d’octobre. L’estimation de départ montre un petit rebond après le recul de septembre. RBC s’attend à une hausse un peu plus faible que cette première estimation. Ma lecture : un redressement porté par les services nous dirait autre chose qu’un redressement limité au pétrole et aux usines. Si la reprise reste étroite, la Banque du Canada pourrait demeurer plus prudente. Le deuxième chiffre est américain : les prix des dépenses de consommation, une mesure suivie par la Réserve fédérale. Si les prix hors alimentation et énergie accélèrent sur un mois, les taux courts américains peuvent monter. Un ralentissement peut aider les obligations, mais il faut voir si les ménages dépensent moins par la même occasion. Et comme les deux rapports seront publiés à la même heure, une variation du dollar canadien pourrait refléter autant ce qui se passe ici que chez nos voisins."
+        "title": "La Chine maintient ses taux de prêt pour un dix-neuvième mois",
+        "text": "En Chine, les taux de référence des prêts n’ont pas bougé ce matin. Le taux à un an demeure à trois pour cent, et celui à cinq ans, qui sert entre autres de repère pour les hypothèques, à trois et demi pour cent. C’est exactement ce que les économistes et participants interrogés attendaient. Ma lecture : si on cherche un signal pour les producteurs de métaux, ce maintien n’envoie pas beaucoup d’information nouvelle. Le test sera de voir si davantage de crédit fait repartir la demande intérieure ou si la croissance reste surtout portée par les exportations. Ce n’est pas le même effet sur les secteurs exposés à la construction et sur les entreprises qui profitent d’une hausse du commerce."
       }
     ],
-    "watch": "Dans les graphiques, le dix-huit décembre, l’écart entre le taux américain à dix ans et le taux à trois mois a un peu diminué, tout en restant positif. La pente seule ne nous dit pas ce que la banque centrale fera. Pour les prix de consommation américains sans les aliments et l’énergie, le dernier chiffre du graphique se rapporte à octobre. Il est en hausse de trois virgule vingt-six pour cent sur douze mois. Le résultat de novembre est encore à venir. Enfin, la production des usines, des mines et des services publics a reculé légèrement en novembre. Cet indice mesure une partie de l’activité, pas l’ensemble de l’économie.",
-    "outro": "On surveille les expéditions d’énergie et, mercredi, le détail des publications du Canada et des États-Unis. Les liens et les graphiques sont dans le briefing écrit sur SAVY."
+    "watch": "Pour les graphiques, le taux réel américain à dix ans a légèrement baissé vendredi dix-huit décembre, à deux virgule quatre-vingt-quatre pour cent. La prime exigée pour le crédit à haut rendement avait baissé au relevé du dix-sept. Ça aide les emprunteurs à la marge, sans faire disparaître le coût du taux de base. Enfin, les ventes réelles de détail et de restauration ont à peine augmenté en novembre. Mercredi matin, le rapport américain couvrira une part plus large de la consommation. On aura aussi le PIB du Canada à la même heure.",
+    "outro": "On surveille le vote de la Chambre et les livraisons de pétrole. Tu trouveras les sources et les dates des observations dans le briefing écrit sur SAVY."
   }
 }
