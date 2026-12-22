@@ -3,80 +3,80 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-21",
-  "generated_at": "2026-12-21T10:02:03Z",
-  "editorial_note": "À l’ouverture, distinguer ce qui a été décidé de ce qui reste à voter : le Sénat a avancé sur les puces, mais la Chambre doit se prononcer. Les prix du pétrole sont des cotations en séance. Le PIB canadien et les prix des dépenses de consommation américains sont toujours attendus mercredi 23 décembre à 8 h 30, heure de Montréal.",
+  "edition_date": "2026-12-22",
+  "generated_at": "2026-12-22T10:00:38Z",
+  "editorial_note": "Le vote américain sur les puces est passé à la Chambre; la mise en œuvre et la réaction des alliés restent à suivre. À 10 h, heure de Montréal, le Conference Board doit publier la confiance des consommateurs américains. Une hausse des attentes de revenu et d’emploi serait plus parlante pour la demande qu’un seul rebond de l’indice; une baisse de ces composantes affaiblirait le signal. Il s’agit d’un sondage, avant la publication du PIB canadien et des dépenses de consommation américaines mercredi à 8 h 30.",
   "stories": [
     {
-      "topic": "Technologie · commerce",
-      "title": "Le Sénat américain approuve de nouvelles restrictions sur les puces",
-      "summary": "Dimanche 20 décembre, le Sénat américain a approuvé trois textes qui resserreraient le contrôle des exportations de puces avancées et de matériel servant à les fabriquer. Selon Associated Press, l’ensemble renforcerait le rôle du Congrès dans le contrôle de certaines ventes et la coordination des restrictions avec les alliés. La Chambre doit examiner des mesures similaires lundi; le texte n’est pas encore une loi. Le vote est intervenu après la dernière clôture régulière du Nasdaq, vendredi. Il est donc trop tôt pour attribuer un mouvement de clôture de Nvidia à ce vote.",
-      "impact": "Ma lecture : la première incidence serait sur les ventes que les fabricants américains peuvent réellement livrer en Chine et sur les débouchés des équipementiers si leurs pays harmonisent les règles. Une partie de la demande pourrait se reporter vers d’autres fournisseurs; elle ne disparaît pas automatiquement. La portée de la version votée par la Chambre et les délais d’application comptent davantage pour les prévisions de bénéfices qu’un titre annonçant des restrictions. Si les licences existantes sont peu touchées ou si le texte final est plus étroit, l’effet à court terme pourrait rester limité.",
-      "source_label": "Associated Press · vote du Sénat",
-      "source_url": "https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac",
-      "published_date": "2026-12-20"
+      "topic": "Semi-conducteurs · commerce",
+      "title": "La Chambre adopte les restrictions sur les puces; l’Europe conteste",
+      "summary": "La Chambre américaine a adopté le 21 décembre, par 331 voix contre zéro, le texte sur les exportations de puces déjà approuvé par le Sénat. Il a été transmis au président; sa signature et les modalités d’application restent à confirmer. Mardi matin, l’Union européenne et les Pays-Bas ont contesté la portée des mesures visant les équipementiers. ASML dit que le vote ne modifie pas immédiatement ses activités, mais qu’un resserrement pourrait compliquer l’entretien de machines déjà vendues en Chine. Nvidia a clôturé lundi au Nasdaq à 141,44 $ US, en hausse d’environ 0,16 %, sans que ce mouvement mesure l’effet de la réaction européenne de mardi.",
+      "impact": "Ma lecture : le principal risque dépasse la vente d’une nouvelle machine. Si les règles touchent les contrats d’entretien, les équipementiers pourraient aussi perdre des revenus sur leur parc installé. Le prochain test sera le périmètre des licences et ce que les Pays-Bas accepteront d’appliquer. Des exceptions pour le service atténueraient le risque à court terme; des restrictions plus larges toucheraient aussi la capacité des clients chinois à maintenir leur production.",
+      "source_label": "Associated Press · réaction européenne",
+      "source_url": "https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3",
+      "published_date": "2026-12-22"
     },
     {
-      "topic": "Énergie · contrats à terme",
-      "title": "Le Brent rend sa hausse initiale malgré les tensions au Moyen-Orient",
-      "summary": "À 2 h 37, heure de Montréal, le Brent se négociait lundi à 89,87 $ US le baril, soit 15 cents de moins que vendredi, après avoir commencé la séance en hausse. Le contrat américain de janvier, qui expire aujourd’hui, montait de deux cents à 81,27 $ US, tandis que celui de février, plus actif, baissait de quatre cents à 80,65 $ US. Ces chiffres portent sur des contrats à terme en séance. Ils ne confirment pas qu’un volume de brut a été perdu à la suite des incidents signalés pendant le week-end.",
-      "impact": "Ma lecture : la réaction initiale n’a pas suffi à installer une hausse des prix sur les contrats suivis. Pour l’énergie canadienne, le contrat de février et les prix réellement obtenus par les producteurs sont plus utiles que le contrat de janvier à son expiration. Une hausse durable du fret ou une baisse confirmée des volumes exportés changerait l’analyse; si les livraisons tiennent, le marché peut continuer de dissocier les coûts de transport de l’offre mondiale de brut.",
-      "source_label": "Reuters · cotations à 07 h 37 UTC",
-      "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+      "topic": "Électricité · investissement",
+      "title": "Amazon sécurise de l’électricité nucléaire et finance un projet à l’étude",
+      "summary": "Vistra, Amazon et X-energy ont annoncé le 21 décembre des accords pour étudier jusqu’à 960 mégawatts de nouvelle capacité nucléaire à Beaver Valley, en Pennsylvanie. Amazon finance une partie du développement et conclurait un contrat d’achat à long terme pour la nouvelle installation si sa faisabilité était confirmée. Séparément, Amazon a déjà signé un contrat d’achat de vingt ans pour la centrale existante. Lundi en séance régulière, Vistra a terminé en hausse de 6,5 % à New York et X-energy de 9,2 % au Nasdaq, selon Reuters.",
+      "impact": "Ma lecture : le contrat sur la centrale en activité rend ses ventes plus prévisibles; les 960 mégawatts représentent encore un potentiel. Pour les centres de données, le coût et la disponibilité d’une alimentation fiable sont une contrainte aussi concrète que l’achat de puces. Une étude favorable peut rapprocher le projet de la décision d’investissement, mais seulement si le coût de construction, les autorisations et le prix contractuel concordent. Un retard réglementaire ou un coût trop élevé repousserait les bénéfices attendus.",
+      "source_label": "Vistra · communiqué des partenaires",
+      "source_url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm",
       "published_date": "2026-12-21"
     },
     {
-      "topic": "Chine · crédit et demande",
-      "title": "La Chine maintient ses taux de prêt pour un dix-neuvième mois",
-      "summary": "La Chine a maintenu lundi le taux de référence des prêts à un an à 3,00 % et celui à cinq ans à 3,50 %. Les 26 participants au sondage Reuters attendaient tous ce maintien, le dix-neuvième de suite. Le taux à cinq ans sert notamment de référence pour les prêts hypothécaires. Reuters souligne que les données de novembre montrent une économie plus dépendante de ses exportations alors que la demande intérieure et l’investissement faiblissent. Le maintien annoncé ne change pas directement le coût de référence des nouveaux prêts.",
-      "impact": "Ma lecture : pour les matières premières et les producteurs canadiens, cette décision n’apporte pas à elle seule de raison de relever les attentes de demande chinoise. Il faudrait voir une amélioration de l’activité intérieure ou un changement des conditions réelles de financement. Les prochains volumes de crédit et d’activité donneront un meilleur test : si le crédit ou les mesures ciblées relancent la demande, les métaux industriels pourraient en tirer davantage que de la seule stabilité des taux affichés.",
-      "source_label": "Reuters · taux et sondage",
-      "source_url": "https://www.reuters.com/markets/asia/china-holds-lending-benchmarks-december-19th-successive-month-2026-12-21/",
+      "topic": "Toronto · pétrole et actions",
+      "title": "Toronto monte avec l’énergie; le contrat de février confirme le rebond du brut",
+      "summary": "Le TSX a terminé le 21 décembre en hausse de 0,5 %, à 34 956,56, sa meilleure clôture depuis le 9 décembre. Les secteurs de l’énergie et de l’industrie ont chacun gagné 0,7 %. Le pétrole avait hésité avant l’ouverture, mais le contrat américain de février a finalement gagné 95 cents US pour terminer à 81,64 $ US. Le WTI de janvier, arrivé à échéance lundi, a terminé à 81,94 $ US; le Brent a terminé à 90,61 $ US, en hausse de 0,66 %.",
+      "impact": "Ma lecture : la remontée du contrat de février indique que le mouvement ne s’est pas limité à l’expiration de janvier. Pour les producteurs canadiens, un prix qui tient au-delà de la première échéance est plus pertinent pour les recettes à venir. Une hausse à la clôture ne confirme toutefois pas un manque durable de brut. Si les expéditions reprennent sans pression persistante sur le fret ni baisse des stocks, l’avantage pour l’énergie pourrait s’atténuer.",
+      "source_label": "Reuters via MarketScreener · clôture de Toronto",
+      "source_url": "https://ca.marketscreener.com/news/tsx-flat-as-energy-tech-gains-offset-mining-losses-us-inflation-data-in-focus-ce7850d3db81f521",
       "published_date": "2026-12-21"
     }
   ],
   "fred_watch": [
     {
+      "series_id": "DGS10",
+      "title": "Le taux américain à dix ans repasse au-dessus de 5 %",
+      "observation_date": "2026-12-21",
+      "explanation": "Le rendement nominal du Trésor américain à dix ans a atteint 5,02 % le 21 décembre, contre 4,98 % le 18. Quatre points de base de plus augmentent, toutes choses égales par ailleurs, le taux de référence pour les emprunts à long terme. Le seuil de 5 % ne suffit pas à prévoir la prochaine décision de la banque centrale.",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
       "series_id": "DFII10",
-      "title": "Le rendement réel américain à dix ans se détend peu",
-      "explanation": "Le 18 décembre, le rendement réel des titres du Trésor à dix ans indexés sur l’inflation s’établissait à 2,84 %, contre 2,86 % le 17. Deux points de base en moins n’effacent pas le coût réel élevé du financement des projets de longue durée.",
-      "observation_date": "2026-12-18",
+      "title": "La hausse du dix ans est surtout réelle",
+      "observation_date": "2026-12-21",
+      "explanation": "Le rendement réel à dix ans a monté de 2,84 % le 18 décembre à 2,87 % le 21, soit trois points de base, contre quatre pour le taux nominal. L’écart suggère que l’essentiel de la variation vient du taux réel mesuré, sans permettre d’identifier précisément les anticipations d’inflation ou les primes de marché.",
       "source_url": "https://fred.stlouisfed.org/series/DFII10"
     },
     {
       "series_id": "BAMLH0A0HYM2",
-      "title": "Le crédit à haut rendement exige une prime moindre",
-      "explanation": "Au relevé du 17 décembre, dernier disponible dans le tableau, l’écart ajusté des options du crédit américain à haut rendement est de 3,71 points de pourcentage, contre 3,89 le 16. Ce recul de 18 points de base traduit une baisse de la prime de risque observée, distincte du niveau du taux du Trésor.",
-      "observation_date": "2026-12-17",
+      "title": "Le dernier écart de crédit se resserre",
+      "observation_date": "2026-12-18",
+      "explanation": "Au relevé du 18 décembre, l’écart ajusté des options sur le crédit américain à haut rendement s’établit à 3,65 points de pourcentage, contre 3,71 le 17. La prime était plus faible avant la hausse du Trésor du 21. Les dates diffèrent : le chiffre ne prouve pas que le coût total d’emprunt a diminué lundi.",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-    },
-    {
-      "series_id": "RRSFS",
-      "title": "Les ventes américaines réelles ont peu accéléré",
-      "explanation": "En novembre, les ventes américaines de détail et de restauration corrigées de l’inflation atteignaient 222 048 millions de dollars constants, base IPC 1982–1984, contre 221 851 millions en octobre. Ce gain d’environ 0,1 % sur un mois n’est pas une mesure de toute la consommation; le rapport sur les dépenses de consommation de mercredi a un périmètre plus large.",
-      "observation_date": "2026-11-01",
-      "source_url": "https://fred.stlouisfed.org/series/RRSFS"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-21",
-    "source_generated_at": "2026-12-21T10:02:03Z",
-    "intro": "Bonjour. Voici le briefing SAVY du lundi vingt et un décembre, préparé vers 5 h 02, heure de Montréal. La Chambre des représentants américaine doit encore examiner les mesures sur les puces. On revient aussi sur le pétrole et sur la décision en Chine.",
+    "edition_date": "2026-12-22",
+    "source_generated_at": "2026-12-22T10:00:38Z",
+    "intro": "Bonjour. Voici le briefing SAVY du mardi vingt-deux décembre, préparé vers 5 h 00, heure de Montréal. On revient sur les puces, l’approvisionnement en électricité des centres de données et le pétrole. La confiance des ménages américains est encore attendue à dix heures.",
     "stories": [
       {
-        "title": "Le Sénat américain approuve de nouvelles restrictions sur les puces",
-        "text": "Le premier dossier, ce sont les puces avancées. Dimanche, le Sénat des États-Unis a approuvé des textes qui resserreraient les règles sur les exportations. La Chambre doit encore examiner des mesures similaires aujourd’hui. Ce n’est donc pas une loi en vigueur. Et la dernière clôture de Nvidia remonte à vendredi, avant le vote. Ma lecture : pour estimer l’effet sur les résultats, il faut savoir quels produits, quelles licences et quels clients seraient visés. Les fabricants de puces pourraient perdre l’accès à certains acheteurs. Les entreprises qui fabriquent l’équipement de production pourraient aussi être touchées si les pays alliés adoptent les mêmes restrictions. Une version finale plus étroite ou une mise en œuvre graduelle changerait le diagnostic."
+        "title": "La Chambre adopte les restrictions sur les puces; l’Europe conteste",
+        "text": "On reprend le dossier des puces. Hier, la Chambre des représentants a approuvé le texte à l’unanimité des voix exprimées, après le Sénat. La prochaine étape est à la Maison-Blanche. Ce matin, l’Union européenne et les Pays-Bas ont marqué leur désaccord. Le cas d’ASML montre pourquoi. Ce fabricant vend des machines, mais assure aussi l’entretien de celles qui sont déjà installées chez ses clients. Pour l’instant, l’entreprise ne signale aucun changement immédiat de ses activités. Ma lecture : il faudra regarder les licences en détail. Si des exceptions permettent de continuer le service, une partie du risque s’atténue. Si l’entretien est aussi restreint, cela pourrait peser sur les revenus du fabricant et sur la capacité de ses clients à garder leurs machines en marche. La petite hausse de Nvidia à la clôture d’hier ne dit pas comment les marchés réagiront aux commentaires européens de ce matin."
       },
       {
-        "title": "Le Brent rend sa hausse initiale malgré les tensions au Moyen-Orient",
-        "text": "Le pétrole a bougé cette nuit, mais le premier mouvement n’a pas tenu. Vers deux heures trente-sept, heure de Montréal, le Brent était légèrement sous son dernier règlement. Aux États-Unis, le contrat de janvier, qui se termine aujourd’hui, était à peu près stable. Celui de février, plus actif, reculait un peu. Ce sont des prix du matin, pas des clôtures. Ma lecture : pour les producteurs canadiens, je regarderais davantage les contrats qui couvrent les prochains mois et les prix qu’ils encaissent. Les inquiétudes sur les livraisons sont bien présentes. Une hausse du fret ou moins de pétrole effectivement livré changerait la donne. Tant que les volumes tiennent, il faut éviter de lire chaque variation du prix comme un manque de brut."
+        "title": "Amazon sécurise de l’électricité nucléaire et finance un projet à l’étude",
+        "text": "Restons dans l’intelligence artificielle, mais passons de la puce à ce qu’il faut pour l’alimenter. Amazon, Vistra et X-energy veulent étudier un projet nucléaire en Pennsylvanie qui pourrait produire presque un gigawatt. Le financement de l’étude est annoncé. L’engagement d’acheter du courant du nouveau site dépend toutefois de la faisabilité du projet. Il existe aussi un deuxième accord, déjà signé, pour acheter pendant vingt ans de l’électricité de la centrale existante. Cette différence compte. Ma lecture : le premier résultat commercial est de donner plus de visibilité à une installation qui fonctionne déjà. Pour la nouvelle capacité, il faut encore que la conception, les autorisations et les coûts tiennent la route. Les actions des deux sociétés ont monté hier, mais la progression en Bourse ne rend pas l’investissement définitif."
       },
       {
-        "title": "La Chine maintient ses taux de prêt pour un dix-neuvième mois",
-        "text": "En Chine, les taux de référence des prêts n’ont pas bougé ce matin. Le taux à un an demeure à trois pour cent, et celui à cinq ans, qui sert entre autres de repère pour les hypothèques, à trois et demi pour cent. C’est exactement ce que les économistes et participants interrogés attendaient. Ma lecture : si on cherche un signal pour les producteurs de métaux, ce maintien n’envoie pas beaucoup d’information nouvelle. Le test sera de voir si davantage de crédit fait repartir la demande intérieure ou si la croissance reste surtout portée par les exportations. Ce n’est pas le même effet sur les secteurs exposés à la construction et sur les entreprises qui profitent d’une hausse du commerce."
+        "title": "Toronto monte avec l’énergie; le contrat de février confirme le rebond du brut",
+        "text": "À Toronto, le marché a gagné environ un demi pour cent lundi. L’énergie et l’industrie ont aidé. Le pétrole avait hésité le matin, puis le contrat américain de février a fini en hausse à un peu moins de quatre-vingt-deux dollars. C’est un meilleur repère que le contrat de janvier, qui est arrivé à échéance hier. Ma lecture : il y a un soutien pour les producteurs si la hausse se maintient sur plusieurs échéances, parce que leurs ventes ne dépendent pas d’une seule livraison. Il reste à voir si le coût du fret augmente, si les expéditions sont vraiment perturbées et si les stocks baissent. Si ces signes ne se confirment pas, le prix du brut pourrait rendre une partie de son gain."
       }
     ],
-    "watch": "Pour les graphiques, le taux réel américain à dix ans a légèrement baissé vendredi dix-huit décembre, à deux virgule quatre-vingt-quatre pour cent. La prime exigée pour le crédit à haut rendement avait baissé au relevé du dix-sept. Ça aide les emprunteurs à la marge, sans faire disparaître le coût du taux de base. Enfin, les ventes réelles de détail et de restauration ont à peine augmenté en novembre. Mercredi matin, le rapport américain couvrira une part plus large de la consommation. On aura aussi le PIB du Canada à la même heure.",
-    "outro": "On surveille le vote de la Chambre et les livraisons de pétrole. Tu trouveras les sources et les dates des observations dans le briefing écrit sur SAVY."
+    "watch": "Dans les graphiques, le taux américain à dix ans est repassé juste au-dessus de cinq pour cent le vingt et un décembre. Le taux réel a fait l’essentiel du mouvement par rapport à vendredi. C’est un taux de référence plus élevé pour les projets qui prennent du temps avant de rapporter. La prime exigée pour les obligations plus risquées, elle, s’était resserrée au dernier relevé disponible, celui du dix-huit. Comme les dates sont différentes, on ne peut pas en conclure que le crédit a coûté moins cher lundi.",
+    "outro": "À surveiller : l’application des règles sur les puces et les prochains chiffres de consommation. Le briefing écrit contient les liens et les dates de chaque observation."
   }
 }
