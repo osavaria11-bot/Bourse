@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T20:16:33.993701+00:00",
-  "last_successful_update": "2026-12-23T20:16:33.993701+00:00",
+  "generated_at": "2026-12-23T22:59:21.429356+00:00",
+  "last_successful_update": "2026-12-23T22:59:21.429356+00:00",
   "update_status": "fresh_data",
   "coverage": {
     "total": 42,
@@ -10,7 +10,7 @@
     "unavailable": 0
   },
   "data_provider": "FRED / Banque du Canada / Statistique Canada / Numerco / Fed de New York / U.S. Treasury",
-  "briefing_paragraph": "Dernières observations publiées — Inflation CPI · annuelle : 3,73 % (période : 2026-11-01); Inflation PCE sous-jacente · annuelle : 3,41 % (période : 2026-11-01); Inflation Canada · IPC global annuel : 2,4 % (période : 2026-11-01); Inflation Canada · CPI-trim annuel : 1,7 % (période : 2026-11-01); Inflation Canada · CPI-median annuel : 2,0 % (période : 2026-11-01); Taux de chômage · États-Unis : 4,00 % (période : 2026-11-01); Taux de chômage · Canada : 6,40 % (période : 2026-11-01); Assurance-chômage US · demandes initiales : 181000 demandes (période : 2026-12-12); Assurance-chômage US · moyenne de 4 semaines : 187000 demandes (période : 2026-12-12); Créations nettes d’emplois · mensuelles : -6 milliers (période : 2026-11-01); Croissance du PIB réel · trimestre annualisé : 4,25 % (période : 2026-07-01); Taux directeur américain · borne inférieure : 4,00 % (période : 2026-12-23); Taux directeur américain · borne supérieure : 4,25 % (période : 2026-12-23); Trésor américain · 10 ans : 5,02 % (période : 2026-12-22); Taux réel américain · 10 ans (TIPS) : 2,86 % (période : 2026-12-22); Courbe des taux · 10 ans – 2 ans : 0,17 pt (période : 2026-12-22); Volatilité anticipée · VIX : 17,35 points (période : 2026-12-22); USD/CAD · dollars canadiens pour 1 $ US : 1,4418 $ CA/$ US (période : 2026-12-18); Taux directeur canadien : 2,75 % (période : 2026-12-22).",
+  "briefing_paragraph": "Dernières observations publiées — Inflation CPI · annuelle : 3,73 % (période : 2026-11-01); Inflation PCE sous-jacente · annuelle : 3,41 % (période : 2026-11-01); Inflation Canada · IPC global annuel : 2,4 % (période : 2026-11-01); Inflation Canada · CPI-trim annuel : 1,7 % (période : 2026-11-01); Inflation Canada · CPI-median annuel : 2,0 % (période : 2026-11-01); Taux de chômage · États-Unis : 4,00 % (période : 2026-11-01); Taux de chômage · Canada : 6,40 % (période : 2026-11-01); Assurance-chômage US · demandes initiales : 181000 demandes (période : 2026-12-12); Assurance-chômage US · moyenne de 4 semaines : 187000 demandes (période : 2026-12-12); Créations nettes d’emplois · mensuelles : -6 milliers (période : 2026-11-01); Croissance du PIB réel · trimestre annualisé : 4,25 % (période : 2026-07-01); Taux directeur américain · borne inférieure : 4,00 % (période : 2026-12-23); Taux directeur américain · borne supérieure : 4,25 % (période : 2026-12-23); Trésor américain · 10 ans : 5,03 % (période : 2026-12-23); Taux réel américain · 10 ans (TIPS) : 2,86 % (période : 2026-12-23); Courbe des taux · 10 ans – 2 ans : 0,17 pt (période : 2026-12-23); Volatilité anticipée · VIX : 17,35 points (période : 2026-12-22); USD/CAD · dollars canadiens pour 1 $ US : 1,4418 $ CA/$ US (période : 2026-12-18); Taux directeur canadien : 2,75 % (période : 2026-12-22).",
   "news_digest_note": "Veille complémentaire. Les données suivent le calendrier de publication de chaque source.",
   "news_sources": [
     {
@@ -38,10 +38,10 @@
     {
       "id": "T10Y2Y",
       "title": "Courbe des taux · 10 ans – 2 ans",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "value": 0.17,
-      "previous_value": 0.16,
-      "previous_date": "2026-12-21",
+      "previous_value": 0.17,
+      "previous_date": "2026-12-22",
       "unit": "pt",
       "fetch_status": "fresh"
     },
@@ -68,20 +68,20 @@
     {
       "id": "DGS10",
       "title": "Trésor américain · 10 ans",
-      "date": "2026-12-22",
-      "value": 5.02,
+      "date": "2026-12-23",
+      "value": 5.03,
       "previous_value": 5.02,
-      "previous_date": "2026-12-21",
+      "previous_date": "2026-12-22",
       "unit": "%",
       "fetch_status": "fresh"
     },
     {
       "id": "DFII10",
       "title": "Taux réel américain · 10 ans (TIPS)",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "value": 2.86,
-      "previous_value": 2.87,
-      "previous_date": "2026-12-21",
+      "previous_value": 2.86,
+      "previous_date": "2026-12-22",
       "unit": "%",
       "fetch_status": "fresh"
     },
