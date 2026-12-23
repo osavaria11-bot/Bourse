@@ -1,8 +1,62 @@
 {
   "schema_version": 3,
   "strategy_version": "K",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "rows": [
+    {
+      "plan": {
+        "schema_version": 3,
+        "strategy_version": "K",
+        "version_date": "2026-12-09",
+        "status": "verified",
+        "close_date": "2026-12-22",
+        "trade_date": "2026-12-23",
+        "calculated_at": "2026-12-23T01:32:35.405Z",
+        "source": "Yahoo Finance",
+        "currency": "USD",
+        "cutoff": "15:55",
+        "signal": "MOM_SOXS",
+        "orders": [
+          {
+            "id": "MOM_SOXS",
+            "symbol": "SOXS",
+            "mode": "virtual",
+            "allocation_pct": 0,
+            "allocation_cap_pct": 0,
+            "requires_mom_fill": false,
+            "trigger": {
+              "type": "LIMIT",
+              "close": 37.7599983215332,
+              "limit": 36.81
+            },
+            "exit": {
+              "type": "MOC",
+              "date": "2026-12-23"
+            },
+            "stop_loss_pct": 8,
+            "corporate_action": null
+          }
+        ],
+        "metrics": {
+          "soxx": 140.61000061035156,
+          "sma50": 147.67557693481444,
+          "ret1": -0.04684112975855803,
+          "ret2": -0.05465916755789113,
+          "ret3": -0.05491328294110853,
+          "soxl3": -0.1541019331127068,
+          "soxs3": 0.1694022065937908,
+          "prior_ret5": 0.14213159710002454,
+          "prior_vs50": -0.006533405265193082,
+          "qqq3": 0.004446900082809124
+        },
+        "super_alert": false
+      },
+      "results": [
+        {
+          "status": "pending"
+        }
+      ]
+    },
     {
       "plan": {
         "schema_version": 3,
@@ -83,7 +137,11 @@
       },
       "results": [
         {
-          "status": "pending"
+          "status": "closed",
+          "entry": 44.13,
+          "exit": 37.95,
+          "return_pct": -0.14004078857919777,
+          "exit_type": "MOO"
         }
       ]
     },

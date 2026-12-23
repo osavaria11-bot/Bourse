@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
   "strategy_version": "K",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "trades": [
+    {
+      "signal": "MOM_SOXL",
+      "entry_date": "2026-12-21",
+      "exit_date": "2026-12-22",
+      "entry": 44.13,
+      "exit": 37.95,
+      "return_pct": -0.14004078857919777,
+      "exit_type": "MOO"
+    },
     {
       "signal": "MOM_SOXL",
       "entry_date": "2026-12-18",
