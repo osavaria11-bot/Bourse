@@ -58,6 +58,25 @@ class MarketHistoryTests(unittest.TestCase):
             self.assertEqual(markets.complete_etf_history({**definition, "currency": "USD"}, history, NOW, "ETF"), (history, None))
             fetch.assert_not_called()
 
+    def test_fills_an_internal_cboe_gap_only_between_matching_official_anchors(self):
+        definition = next(d for d in markets.definitions() if d["id"] == "FEQT")
+        now = datetime(2026, 12, 22, 23, tzinfo=timezone.utc)
+        history = [["2026-12-17", 18.41], ["2026-12-18", None], ["2026-12-22", 18.57]]
+        official = {day: {"close": close, "source_url": "https://money.tmx.com/en/quote/FEQT%3ACC"}
+                    for day, close in [("2026-12-17", 18.41), ("2026-12-18", 18.54),
+                                       ("2026-12-21", 18.57), ("2026-12-22", 18.57)]}
+        with patch.object(markets.daily, "tmx_closes", return_value=official) as fetch:
+            merged, source = markets.complete_etf_history(definition, history, now)
+            self.assertEqual(source["dates"], ["2026-12-18", "2026-12-21"])
+            self.assertEqual(markets.macro.summarize(definition, merged, now)["change"], 0)
+            self.assertEqual(history[1][1], None)
+            fetch.return_value = {**official, "2026-12-22": {"close": 17}}
+            with self.assertRaisesRegex(markets.macro.SourceError, "ancrages"):
+                markets.complete_etf_history(definition, history, now)
+            fetch.return_value = {**official, "2026-12-21": {"close": None}}
+            with self.assertRaisesRegex(markets.macro.SourceError, "manquante"):
+                markets.complete_etf_history(definition, history, now)
+
     def test_reviewed_anchor_unlocks_the_next_close_only_on_the_confirmed_basis(self):
         definition = next(d for d in markets.definitions() if d["id"] == "FEQT")
         history = [["2026-10-07", 60.0], ["2026-10-08", 61.3]]

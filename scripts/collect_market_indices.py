@@ -139,7 +139,34 @@ def complete_etf_history(definition: dict, history: list[list], now: datetime, i
                 official = daily.tmx_closes(daily.Client(), tm_symbol, last, last)
                 if not market_close_agrees(official.get(last, {}).get("close"), close):
                     raise macro.SourceError(symbol + ": cours Yahoo répété après correction et non confirmé au " + last)
-        return history, None
+        if last != expected.isoformat() or not prior:
+            return history, None
+        anchor_day = datetime.fromisoformat(prior[0]).date()
+        if (expected - anchor_day).days > 10 or daily.next_session(anchor_day) == expected:
+            return history, None
+        official = daily.tmx_closes(daily.Client(), tm_symbol, prior[0], last)
+        # An internal gap is safe to fill only when the two dated market
+        # closes bracketing it agree on this exact listing and price basis.
+        if not market_close_agrees(official.get(prior[0], {}).get("close"), prior[1]) or not market_close_agrees(
+                official.get(last, {}).get("close"), close):
+            raise macro.SourceError(symbol + ": désaccord sur les ancrages de la lacune Yahoo/TMX")
+        merged = dict(history)
+        days = []
+        day = daily.next_session(anchor_day)
+        while day < expected:
+            key = day.isoformat()
+            value = official.get(key, {}).get("close")
+            if not isinstance(value, (int, float)) or isinstance(value, bool) or not math.isfinite(value) or value <= 0:
+                raise macro.SourceError(symbol + ": clôture officielle manquante au " + key)
+            if merged.get(key) is None:
+                merged[key] = round(value, 6)
+                days.append(key)
+            day = daily.next_session(day)
+        return [[day, value] for day, value in sorted(merged.items())], {
+            "id": "tmx_closing_history", "source_url": official[last]["source_url"], "date": last,
+            "checked_at": now.isoformat(), "anchor_date": prior[0], "anchor_close": prior[1],
+            "dates": days, "history_source_url": definition["source_url"],
+        }
     if (expected - datetime.fromisoformat(last).date()).days > 10:
         raise macro.SourceError(symbol + ": historique trop ancien pour compléter les clôtures")
     client = daily.Client()
