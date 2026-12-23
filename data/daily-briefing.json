@@ -3,80 +3,93 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-22",
-  "generated_at": "2026-12-22T10:00:38Z",
-  "editorial_note": "Le vote américain sur les puces est passé à la Chambre; la mise en œuvre et la réaction des alliés restent à suivre. À 10 h, heure de Montréal, le Conference Board doit publier la confiance des consommateurs américains. Une hausse des attentes de revenu et d’emploi serait plus parlante pour la demande qu’un seul rebond de l’indice; une baisse de ces composantes affaiblirait le signal. Il s’agit d’un sondage, avant la publication du PIB canadien et des dépenses de consommation américaines mercredi à 8 h 30.",
+  "edition_date": "2026-12-23",
+  "generated_at": "2026-12-23T10:11:41Z",
+  "editorial_note": "À 8 h 30, heure de Montréal, la priorité est de lire ensemble les prix et les dépenses réelles aux États-Unis, puis la composition du PIB canadien d’octobre. La troisième estimation du PIB américain du troisième trimestre paraît au même moment. Aucun de ces chiffres n’était encore publié à la préparation. Un ralentissement des prix avec des dépenses réelles qui tiennent et un rebond canadien qui dépasse le pétrole donneraient des signaux plus solides que les seuls chiffres d’ensemble.",
   "stories": [
     {
-      "topic": "Semi-conducteurs · commerce",
-      "title": "La Chambre adopte les restrictions sur les puces; l’Europe conteste",
-      "summary": "La Chambre américaine a adopté le 21 décembre, par 331 voix contre zéro, le texte sur les exportations de puces déjà approuvé par le Sénat. Il a été transmis au président; sa signature et les modalités d’application restent à confirmer. Mardi matin, l’Union européenne et les Pays-Bas ont contesté la portée des mesures visant les équipementiers. ASML dit que le vote ne modifie pas immédiatement ses activités, mais qu’un resserrement pourrait compliquer l’entretien de machines déjà vendues en Chine. Nvidia a clôturé lundi au Nasdaq à 141,44 $ US, en hausse d’environ 0,16 %, sans que ce mouvement mesure l’effet de la réaction européenne de mardi.",
-      "impact": "Ma lecture : le principal risque dépasse la vente d’une nouvelle machine. Si les règles touchent les contrats d’entretien, les équipementiers pourraient aussi perdre des revenus sur leur parc installé. Le prochain test sera le périmètre des licences et ce que les Pays-Bas accepteront d’appliquer. Des exceptions pour le service atténueraient le risque à court terme; des restrictions plus larges toucheraient aussi la capacité des clients chinois à maintenir leur production.",
-      "source_label": "Associated Press · réaction européenne",
-      "source_url": "https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3",
+      "topic": "États-Unis · demande et taux",
+      "title": "La confiance décroche aux États-Unis avant le chiffre d’inflation",
+      "summary": "L’indice du Conference Board est tombé à 92,2 en décembre, contre 102,4 en novembre après révision et 102,0 attendus dans le sondage Reuters. Le recul vient notamment de l’emploi : l’écart entre les ménages qui jugent les emplois abondants et ceux qui les trouvent difficiles à obtenir s’est resserré de 12,2 à 5,9 points. Les attentes de revenu ont toutefois tenu. L’enquête s’est terminée le 16 décembre et ne mesure pas les achats. Le Bureau of Economic Analysis publie à 8 h 30, heure de Montréal, les dépenses et les prix de novembre ainsi que la troisième estimation du PIB du troisième trimestre. RBC attend une inflation des dépenses de consommation hors aliments et énergie de 3,3 % sur un an.",
+      "impact": "Ma lecture : une inflation de base au-dessus des attentes, surtout si les services accélèrent et que la dépense réelle tient, peut relever les taux courts américains, soutenir le dollar et peser sur les multiples des actions. Une inflation plus faible avec des volumes solides favoriserait davantage les obligations et les actions sensibles aux taux. Si la surprise basse vient avec une dépense réelle faible, le répit sur les taux ne protégera pas forcément les marges des détaillants ni le crédit à la consommation. Les dépenses de novembre précèdent le sondage de décembre. Il faudra donc des données d’activité et d’emploi plus récentes pour confirmer que le pessimisme se transmet effectivement aux achats.",
+      "source_label": "Reuters, repris par MarketScreener",
+      "source_url": "https://www.marketscreener.com/news/us-consumer-confidence-falls-in-december-as-midterm-elections-euphoria-fizzles-ce7959dad981f427",
       "published_date": "2026-12-22"
     },
     {
-      "topic": "Électricité · investissement",
-      "title": "Amazon sécurise de l’électricité nucléaire et finance un projet à l’étude",
-      "summary": "Vistra, Amazon et X-energy ont annoncé le 21 décembre des accords pour étudier jusqu’à 960 mégawatts de nouvelle capacité nucléaire à Beaver Valley, en Pennsylvanie. Amazon finance une partie du développement et conclurait un contrat d’achat à long terme pour la nouvelle installation si sa faisabilité était confirmée. Séparément, Amazon a déjà signé un contrat d’achat de vingt ans pour la centrale existante. Lundi en séance régulière, Vistra a terminé en hausse de 6,5 % à New York et X-energy de 9,2 % au Nasdaq, selon Reuters.",
-      "impact": "Ma lecture : le contrat sur la centrale en activité rend ses ventes plus prévisibles; les 960 mégawatts représentent encore un potentiel. Pour les centres de données, le coût et la disponibilité d’une alimentation fiable sont une contrainte aussi concrète que l’achat de puces. Une étude favorable peut rapprocher le projet de la décision d’investissement, mais seulement si le coût de construction, les autorisations et le prix contractuel concordent. Un retard réglementaire ou un coût trop élevé repousserait les bénéfices attendus.",
-      "source_label": "Vistra · communiqué des partenaires",
-      "source_url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm",
-      "published_date": "2026-12-21"
+      "topic": "Canada · croissance",
+      "title": "Le PIB canadien d’octobre dira si le rebond dépasse les usines et le pétrole",
+      "summary": "Statistique Canada publie à 8 h 30, heure de Montréal, le PIB réel par industrie d’octobre. Son estimation provisoire donnait une hausse de 0,2 % après un recul de 0,3 % en septembre. RBC prévoit plutôt un gain de 0,1 %. Les ventes manufacturières en volume ont augmenté de 1,1 %, et RBC relève aussi un redressement probable de la production pétrolière albertaine après des travaux de maintenance. À l’inverse, les volumes du commerce de gros et de détail ont reculé. Ces éléments éclairent la prévision; le PIB d’octobre reste à publier.",
+      "impact": "Ma lecture : un rebond supérieur aux attentes aurait plus de portée s’il s’étend aux services et au commerce. Cela pourrait soutenir le dollar canadien et faire remonter les rendements canadiens à court terme. Un chiffre faible, ou un gain concentré dans le retour en service des installations pétrolières, donnerait moins de raisons de revoir à la hausse les perspectives de demande et de bénéfices domestiques. Le détail sectoriel, la révision de septembre et l’indication provisoire de novembre seront plus utiles que le seul total. Le chiffre américain publié à la même heure peut aussi dominer la réaction du change.",
+      "source_label": "RBC Économique",
+      "source_url": "https://www.rbc.com/en/economics/forward-guidance/canadian-economy-stabilizes-in-october-but-q4-momentum-looks-soft/",
+      "published_date": "2026-12-18"
     },
     {
-      "topic": "Toronto · pétrole et actions",
-      "title": "Toronto monte avec l’énergie; le contrat de février confirme le rebond du brut",
-      "summary": "Le TSX a terminé le 21 décembre en hausse de 0,5 %, à 34 956,56, sa meilleure clôture depuis le 9 décembre. Les secteurs de l’énergie et de l’industrie ont chacun gagné 0,7 %. Le pétrole avait hésité avant l’ouverture, mais le contrat américain de février a finalement gagné 95 cents US pour terminer à 81,64 $ US. Le WTI de janvier, arrivé à échéance lundi, a terminé à 81,94 $ US; le Brent a terminé à 90,61 $ US, en hausse de 0,66 %.",
-      "impact": "Ma lecture : la remontée du contrat de février indique que le mouvement ne s’est pas limité à l’expiration de janvier. Pour les producteurs canadiens, un prix qui tient au-delà de la première échéance est plus pertinent pour les recettes à venir. Une hausse à la clôture ne confirme toutefois pas un manque durable de brut. Si les expéditions reprennent sans pression persistante sur le fret ni baisse des stocks, l’avantage pour l’énergie pourrait s’atténuer.",
-      "source_label": "Reuters via MarketScreener · clôture de Toronto",
-      "source_url": "https://ca.marketscreener.com/news/tsx-flat-as-energy-tech-gains-offset-mining-losses-us-inflation-data-in-focus-ce7850d3db81f521",
-      "published_date": "2026-12-21"
+      "topic": "Énergie · pétrole",
+      "title": "Le brut rend une partie de son bond après les tensions à Ormuz",
+      "summary": "Après des attaques signalées contre des navires et des installations énergétiques au Moyen-Orient, les contrats de brut ont gagné plus de 3 % à leur règlement du 22 décembre. Le 23 à 3 h 53, heure de Montréal, le Brent revenait à 91,48 $ US le baril (−2,6 %) et le WTI à 82,41 $ US (−2,3 %), en cours de séance. Washington a indiqué ne pas prévoir d’action militaire immédiate contre l’Iran. Reuters rapporte aussi une hausse de près de 2,5 millions de barils des stocks américains de brut selon l’American Petroleum Institute, alors que les analystes interrogés attendaient une baisse de 800 000 barils. La statistique officielle américaine reste à paraître.",
+      "impact": "Ma lecture : ce retournement traduit un répit dans le prix payé pour le risque d’interruption, mais il ne renseigne pas à lui seul sur les volumes qui transitent. Des flux réguliers et des stocks officiels en hausse affaibliraient l’argument d’un brut durablement plus cher. Une baisse confirmée des cargaisons ou une hausse persistante des coûts de transport changerait la donne : les producteurs dont les volumes restent intacts pourraient bénéficier de prix plus élevés, tandis que le transport, les marges des entreprises consommatrices de carburant et la désinflation en subiraient le coût.",
+      "source_label": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
+      "published_date": "2026-12-23"
+    },
+    {
+      "topic": "Québec · aéronautique",
+      "title": "Bombardier reporte des Challenger à 2027 et maintient sa cible de trésorerie",
+      "summary": "Après des perturbations dans deux sites de la région montréalaise avant la ratification d’une convention collective, Bombardier prévoit pour 2026 des livraisons de 5 à 7 % sous son ancienne cible de plus de 157 avions et un chiffre d’affaires de 3 à 4 % sous l’objectif de plus de 10 milliards $ US. L’entreprise prévoit de livrer les Challenger touchés au premier trimestre de 2027. Elle maintient des flux de trésorerie disponibles supérieurs à 1,3 milliard $ US et un bénéfice avant intérêts, impôts et amortissements ajusté supérieur à 1,625 milliard $ US, citant la contribution d’autres activités et la maîtrise des coûts. L’action BBD.B a reculé de 5,3 % à la clôture du 22 décembre à Toronto, selon Reuters.",
+      "impact": "Ma lecture : le report réduit les livraisons et les revenus de fin d’année. La cible de trésorerie maintenue limite l’alarme immédiate, mais ne prouve pas encore que les encaissements prévus se matérialiseront. Le test est double : à la publication annuelle, rapprocher la trésorerie réalisée des objectifs et de la variation des stocks; au premier trimestre, vérifier que les avions sont acceptés et livrés au nouveau calendrier. Un nouveau report, des annulations ou une trésorerie sous la cible remettraient en cause la lecture d’un simple décalage.",
+      "source_label": "Bombardier, communiqué diffusé par GlobeNewswire",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3425852/0/en/bombardier-adjusts-delivery-and-revenue-guidance-following-medium-category-jet-revision-reiterates-2026-fcf-and-ebitda-targets.html",
+      "published_date": "2026-12-22"
     }
   ],
   "fred_watch": [
     {
-      "series_id": "DGS10",
-      "title": "Le taux américain à dix ans repasse au-dessus de 5 %",
-      "observation_date": "2026-12-21",
-      "explanation": "Le rendement nominal du Trésor américain à dix ans a atteint 5,02 % le 21 décembre, contre 4,98 % le 18. Quatre points de base de plus augmentent, toutes choses égales par ailleurs, le taux de référence pour les emprunts à long terme. Le seuil de 5 % ne suffit pas à prévoir la prochaine décision de la banque centrale.",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10"
+      "series_id": "PCEPILFE",
+      "title": "Inflation de base américaine : octobre donne le point de départ",
+      "observation_date": "2026-10-01",
+      "explanation": "En octobre 2026, le graphique du déflateur des dépenses personnelles hors aliments et énergie indique +3,26 % sur douze mois, après +3,14 % en septembre. C’est la variation annuelle de l’indice mensuel désaisonnalisé. Une variation annuelle peut ralentir par effet de base même si les prix du mois progressent; le chiffre mensuel de novembre permettra de départager les deux.",
+      "source_url": "https://fred.stlouisfed.org/series/PCEPILFE"
     },
     {
-      "series_id": "DFII10",
-      "title": "La hausse du dix ans est surtout réelle",
-      "observation_date": "2026-12-21",
-      "explanation": "Le rendement réel à dix ans a monté de 2,84 % le 18 décembre à 2,87 % le 21, soit trois points de base, contre quatre pour le taux nominal. L’écart suggère que l’essentiel de la variation vient du taux réel mesuré, sans permettre d’identifier précisément les anticipations d’inflation ou les primes de marché.",
-      "source_url": "https://fred.stlouisfed.org/series/DFII10"
+      "series_id": "ICSA",
+      "title": "Assurance-chômage : les nouvelles demandes ne confirment pas le repli du sentiment",
+      "observation_date": "2026-12-12",
+      "explanation": "La semaine terminée le 12 décembre, les États-Unis ont enregistré 181 000 nouvelles demandes d’assurance-chômage, contre 195 000 la semaine précédente, après correction des variations saisonnières. Le recul tempère le signal du sondage de confiance. Les demandes mesurent l’entrée au chômage indemnisé et ne disent pas si les entreprises embauchent; une semaine de décembre ne suffit pas à établir une tendance.",
+      "source_url": "https://fred.stlouisfed.org/series/ICSA"
     },
     {
       "series_id": "BAMLH0A0HYM2",
-      "title": "Le dernier écart de crédit se resserre",
-      "observation_date": "2026-12-18",
-      "explanation": "Au relevé du 18 décembre, l’écart ajusté des options sur le crédit américain à haut rendement s’établit à 3,65 points de pourcentage, contre 3,71 le 17. La prime était plus faible avant la hausse du Trésor du 21. Les dates diffèrent : le chiffre ne prouve pas que le coût total d’emprunt a diminué lundi.",
+      "title": "Crédit américain : la prime du haut rendement s’était resserrée",
+      "observation_date": "2026-12-21",
+      "explanation": "Le 21 décembre, l’écart de rendement ajusté des options sur les obligations américaines à haut rendement était de 3,57 points de pourcentage, contre 3,65 le 18. Cette baisse de huit points de base concerne la prime par rapport aux titres du Trésor, pas le coût total d’emprunt. La dernière observation est antérieure au bond du pétrole du 22; les prochains relevés diront si le crédit absorbe ce choc.",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-22",
-    "source_generated_at": "2026-12-22T10:00:38Z",
-    "intro": "Bonjour. Voici le briefing SAVY du mardi vingt-deux décembre, préparé vers 5 h 00, heure de Montréal. On revient sur les puces, l’approvisionnement en électricité des centres de données et le pétrole. La confiance des ménages américains est encore attendue à dix heures.",
+    "edition_date": "2026-12-23",
+    "source_generated_at": "2026-12-23T10:11:41Z",
+    "intro": "Bonjour. On est le mercredi vingt-trois décembre. Je prépare ce briefing à cinq heures onze, heure de Montréal. Les chiffres américains sur les dépenses, les prix et le produit intérieur brut, ainsi que le chiffre de la croissance canadienne, sont encore attendus à huit heures trente. On regarde aussi ce qui a fait bouger le pétrole et ce que Bombardier vient de changer dans ses prévisions.",
     "stories": [
       {
-        "title": "La Chambre adopte les restrictions sur les puces; l’Europe conteste",
-        "text": "On reprend le dossier des puces. Hier, la Chambre des représentants a approuvé le texte à l’unanimité des voix exprimées, après le Sénat. La prochaine étape est à la Maison-Blanche. Ce matin, l’Union européenne et les Pays-Bas ont marqué leur désaccord. Le cas d’ASML montre pourquoi. Ce fabricant vend des machines, mais assure aussi l’entretien de celles qui sont déjà installées chez ses clients. Pour l’instant, l’entreprise ne signale aucun changement immédiat de ses activités. Ma lecture : il faudra regarder les licences en détail. Si des exceptions permettent de continuer le service, une partie du risque s’atténue. Si l’entretien est aussi restreint, cela pourrait peser sur les revenus du fabricant et sur la capacité de ses clients à garder leurs machines en marche. La petite hausse de Nvidia à la clôture d’hier ne dit pas comment les marchés réagiront aux commentaires européens de ce matin."
+        "title": "La confiance décroche aux États-Unis avant le chiffre d’inflation",
+        "text": "On commence aux États-Unis. En décembre, la confiance des ménages est tombée à quatre-vingt-douze, alors que les économistes sondés par Reuters s’attendaient à cent deux. L’enjeu, c’est surtout l’emploi. Il y a moins de gens qui trouvent que les postes sont faciles à décrocher, mais leurs attentes de revenu ont tenu. Ce qu’on a en main, c’est donc un sondage sur des perceptions. À huit heures trente, on va voir ce que les ménages ont dépensé en novembre et comment les prix ont bougé. Ma lecture : si les prix, surtout dans les services, surprennent à la hausse alors que les achats tiennent, les taux américains à court terme et le dollar peuvent monter, au détriment des actions sensibles au coût de l’argent. Si les prix ralentissent sans que les volumes baissent, les obligations et ces mêmes actions seraient mieux placées. Mais si la surprise vient d’achats plus faibles, des taux plus bas n’effaceront pas le risque pour les détaillants et les prêteurs. Les dépenses de novembre précèdent le sondage. Pour vérifier que le malaise de décembre atteint les achats, ça prendra des données plus récentes."
       },
       {
-        "title": "Amazon sécurise de l’électricité nucléaire et finance un projet à l’étude",
-        "text": "Restons dans l’intelligence artificielle, mais passons de la puce à ce qu’il faut pour l’alimenter. Amazon, Vistra et X-energy veulent étudier un projet nucléaire en Pennsylvanie qui pourrait produire presque un gigawatt. Le financement de l’étude est annoncé. L’engagement d’acheter du courant du nouveau site dépend toutefois de la faisabilité du projet. Il existe aussi un deuxième accord, déjà signé, pour acheter pendant vingt ans de l’électricité de la centrale existante. Cette différence compte. Ma lecture : le premier résultat commercial est de donner plus de visibilité à une installation qui fonctionne déjà. Pour la nouvelle capacité, il faut encore que la conception, les autorisations et les coûts tiennent la route. Les actions des deux sociétés ont monté hier, mais la progression en Bourse ne rend pas l’investissement définitif."
+        "title": "Le PIB canadien d’octobre dira si le rebond dépasse les usines et le pétrole",
+        "text": "Au Canada, la question est de savoir d’où viendrait le rebond d’octobre. Septembre avait reculé de trois dixièmes. Statistique Canada avait donné un premier aperçu de deux dixièmes de hausse pour octobre; RBC n’en prévoit qu’un. La fabrication et le pétrole albertain ont de quoi tirer la production vers le haut. Du côté des commerces, les volumes ont baissé. Ma lecture : si ça monte aussi dans les services et le commerce, le marché aura de meilleures raisons de penser que la demande repart. Ça peut soutenir le dollar canadien et les rendements à court terme. En revanche, si l’essentiel vient des installations pétrolières qui reprennent leur activité, ça change moins la perspective pour les entreprises qui vendent ici. Je regarderai ce qui est révisé en septembre et l’aperçu de novembre. Et comme les chiffres américains sortent à la même heure, il faudra garder les deux en tête avant d’expliquer un mouvement du huard."
       },
       {
-        "title": "Toronto monte avec l’énergie; le contrat de février confirme le rebond du brut",
-        "text": "À Toronto, le marché a gagné environ un demi pour cent lundi. L’énergie et l’industrie ont aidé. Le pétrole avait hésité le matin, puis le contrat américain de février a fini en hausse à un peu moins de quatre-vingt-deux dollars. C’est un meilleur repère que le contrat de janvier, qui est arrivé à échéance hier. Ma lecture : il y a un soutien pour les producteurs si la hausse se maintient sur plusieurs échéances, parce que leurs ventes ne dépendent pas d’une seule livraison. Il reste à voir si le coût du fret augmente, si les expéditions sont vraiment perturbées et si les stocks baissent. Si ces signes ne se confirment pas, le prix du brut pourrait rendre une partie de son gain."
+        "title": "Le brut rend une partie de son bond après les tensions à Ormuz",
+        "text": "Le pétrole donne justement un exemple de la vitesse à laquelle le marché révise ses attentes. Mardi, les contrats ont gagné plus de trois pour cent après des attaques signalées au Moyen-Orient. Avant quatre heures ce matin, le Brent reculait de deux virgule six pour cent, autour de quatre-vingt-onze dollars américains le baril. Le brut américain baissait aussi. Washington a dit ne pas prévoir d’intervention militaire immédiate contre l’Iran. En parallèle, un relevé de l’industrie montre une hausse des stocks américains, alors que les analystes attendaient une baisse. Le chiffre officiel est encore à venir. Ma lecture : la baisse de ce matin réduit la prime de risque dans le prix du baril, mais la question des livraisons reste ouverte. Si les cargaisons circulent et que les stocks montent, le prix a moins de raisons de rester élevé. Si le transport se complique durablement, les producteurs qui continuent de livrer peuvent en profiter, pendant que le carburant coûte plus cher aux transporteurs et ralentit le retour de l’inflation vers la cible."
+      },
+      {
+        "title": "Bombardier reporte des Challenger à 2027 et maintient sa cible de trésorerie",
+        "text": "On termine du côté de Montréal. Bombardier a revu à la baisse les livraisons et les revenus qu’elle attend pour deux mille vingt-six. Il y a eu des perturbations dans deux de ses sites avant la ratification d’une convention collective, et la compagnie prévoit de livrer les Challenger touchés au premier trimestre de l’an prochain. Elle pense néanmoins dégager plus d’un milliard trois cents millions de dollars américains de flux de trésorerie disponibles, comme elle le prévoyait déjà. À Toronto, l’action a perdu un peu plus de cinq pour cent mardi à la clôture. Ma lecture : on pourra parler d’un décalage si les avions sont livrés selon le nouvel échéancier et si la trésorerie suit. À la publication annuelle, je regarderai aussi les stocks. Des avions prêts qui attendent leur livraison, ça immobilise de l’argent. Un autre report ou un écart sur la trésorerie rendrait le scénario moins rassurant."
       }
     ],
-    "watch": "Dans les graphiques, le taux américain à dix ans est repassé juste au-dessus de cinq pour cent le vingt et un décembre. Le taux réel a fait l’essentiel du mouvement par rapport à vendredi. C’est un taux de référence plus élevé pour les projets qui prennent du temps avant de rapporter. La prime exigée pour les obligations plus risquées, elle, s’était resserrée au dernier relevé disponible, celui du dix-huit. Comme les dates sont différentes, on ne peut pas en conclure que le crédit a coûté moins cher lundi.",
-    "outro": "À surveiller : l’application des règles sur les puces et les prochains chiffres de consommation. Le briefing écrit contient les liens et les dates de chaque observation."
+    "watch": "Trois graphiques pour garder le fil. D’abord, aux États-Unis, les prix des dépenses de consommation hors aliments et énergie montaient de trois virgule vingt-six pour cent sur douze mois en octobre. Le chiffre annoncé ce matin portera sur novembre. Ensuite, pour la semaine terminée le douze décembre, les nouvelles demandes d’assurance-chômage, corrigées pour la saison, ont baissé à cent quatre-vingt-un mille. Ça nuance le sondage de confiance, mais ça ne nous renseigne pas sur les embauches. Enfin, le vingt et un décembre, la prime des obligations américaines à haut rendement avait reculé à trois virgule cinquante-sept points de pourcentage. Ce relevé précède la hausse du pétrole de mardi : il ne nous dit pas encore comment le crédit y a réagi.",
+    "outro": "Voilà pour ce matin. Les sources et les graphiques sont dans le briefing écrit. Bonne journée."
   }
 }
