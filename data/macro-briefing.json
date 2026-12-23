@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T06:03:48.393225+00:00",
-  "last_successful_update": "2026-12-23T06:03:48.393225+00:00",
+  "generated_at": "2026-12-23T18:15:11.764362+00:00",
+  "last_successful_update": "2026-12-23T18:15:11.764362+00:00",
   "update_status": "fresh_data",
   "coverage": {
     "total": 42,
@@ -10,7 +10,7 @@
     "unavailable": 0
   },
   "data_provider": "FRED / Banque du Canada / Statistique Canada / Numerco / Fed de New York / U.S. Treasury",
-  "briefing_paragraph": "Dernières observations publiées — Inflation CPI · annuelle : 3,73 % (période : 2026-11-01); Inflation PCE sous-jacente · annuelle : 3,26 % (période : 2026-10-01); Inflation Canada · IPC global annuel : 2,4 % (période : 2026-11-01); Inflation Canada · CPI-trim annuel : 1,7 % (période : 2026-11-01); Inflation Canada · CPI-median annuel : 2,0 % (période : 2026-11-01); Taux de chômage · États-Unis : 4,00 % (période : 2026-11-01); Taux de chômage · Canada : 6,40 % (période : 2026-11-01); Assurance-chômage US · demandes initiales : 181000 demandes (période : 2026-12-12); Assurance-chômage US · moyenne de 4 semaines : 187000 demandes (période : 2026-12-12); Créations nettes d’emplois · mensuelles : -6 milliers (période : 2026-11-01); Croissance du PIB réel · trimestre annualisé : 4,28 % (période : 2026-07-01); Taux directeur américain · borne inférieure : 4,00 % (période : 2026-12-22); Taux directeur américain · borne supérieure : 4,25 % (période : 2026-12-22); Trésor américain · 10 ans : 5,02 % (période : 2026-12-22); Taux réel américain · 10 ans (TIPS) : 2,86 % (période : 2026-12-22); Courbe des taux · 10 ans – 2 ans : 0,17 pt (période : 2026-12-22); Volatilité anticipée · VIX : 17,00 points (période : 2026-12-21); USD/CAD · dollars canadiens pour 1 $ US : 1,4418 $ CA/$ US (période : 2026-12-18); Taux directeur canadien : 2,75 % (période : 2026-12-21).",
+  "briefing_paragraph": "Dernières observations publiées — Inflation CPI · annuelle : 3,73 % (période : 2026-11-01); Inflation PCE sous-jacente · annuelle : 3,41 % (période : 2026-11-01); Inflation Canada · IPC global annuel : 2,4 % (période : 2026-11-01); Inflation Canada · CPI-trim annuel : 1,7 % (période : 2026-11-01); Inflation Canada · CPI-median annuel : 2,0 % (période : 2026-11-01); Taux de chômage · États-Unis : 4,00 % (période : 2026-11-01); Taux de chômage · Canada : 6,40 % (période : 2026-11-01); Assurance-chômage US · demandes initiales : 181000 demandes (période : 2026-12-12); Assurance-chômage US · moyenne de 4 semaines : 187000 demandes (période : 2026-12-12); Créations nettes d’emplois · mensuelles : -6 milliers (période : 2026-11-01); Croissance du PIB réel · trimestre annualisé : 4,25 % (période : 2026-07-01); Taux directeur américain · borne inférieure : 4,00 % (période : 2026-12-23); Taux directeur américain · borne supérieure : 4,25 % (période : 2026-12-23); Trésor américain · 10 ans : 5,02 % (période : 2026-12-22); Taux réel américain · 10 ans (TIPS) : 2,86 % (période : 2026-12-22); Courbe des taux · 10 ans – 2 ans : 0,17 pt (période : 2026-12-22); Volatilité anticipée · VIX : 17,35 points (période : 2026-12-22); USD/CAD · dollars canadiens pour 1 $ US : 1,4418 $ CA/$ US (période : 2026-12-18); Taux directeur canadien : 2,75 % (période : 2026-12-22).",
   "news_digest_note": "Veille complémentaire. Les données suivent le calendrier de publication de chaque source.",
   "news_sources": [
     {
@@ -48,20 +48,20 @@
     {
       "id": "DFEDTARU",
       "title": "Taux directeur américain · borne supérieure",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "value": 4.25,
       "previous_value": 4.25,
-      "previous_date": "2026-12-21",
+      "previous_date": "2026-12-22",
       "unit": "%",
       "fetch_status": "fresh"
     },
     {
       "id": "DFEDTARL",
       "title": "Taux directeur américain · borne inférieure",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "value": 4.0,
       "previous_value": 4.0,
-      "previous_date": "2026-12-21",
+      "previous_date": "2026-12-22",
       "unit": "%",
       "fetch_status": "fresh"
     },
@@ -98,10 +98,10 @@
     {
       "id": "PCEPILFE",
       "title": "Inflation PCE sous-jacente · annuelle",
-      "date": "2026-10-01",
-      "value": 3.261117,
-      "previous_value": 3.142429,
-      "previous_date": "2026-09-01",
+      "date": "2026-11-01",
+      "value": 3.413079,
+      "previous_value": 3.320096,
+      "previous_date": "2026-10-01",
       "unit": "%",
       "fetch_status": "fresh"
     },
@@ -189,7 +189,7 @@
       "id": "GDPC1",
       "title": "Croissance du PIB réel · trimestre annualisé",
       "date": "2026-07-01",
-      "value": 4.281933,
+      "value": 4.250803,
       "previous_value": 2.220208,
       "previous_date": "2026-04-01",
       "unit": "%",
@@ -198,10 +198,10 @@
     {
       "id": "VIXCLS",
       "title": "Volatilité anticipée · VIX",
-      "date": "2026-12-21",
-      "value": 17.0,
-      "previous_value": 17.39,
-      "previous_date": "2026-12-18",
+      "date": "2026-12-22",
+      "value": 17.35,
+      "previous_value": 17.0,
+      "previous_date": "2026-12-21",
       "unit": "points",
       "fetch_status": "fresh"
     },
@@ -218,10 +218,10 @@
     {
       "id": "V39079",
       "title": "Taux directeur canadien",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": 2.75,
       "previous_value": 2.75,
-      "previous_date": "2026-12-18",
+      "previous_date": "2026-12-21",
       "unit": "%",
       "fetch_status": "fresh"
     }
