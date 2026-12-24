@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T13:04:46.040Z",
+  "checked_at": "2026-12-24T13:02:38.273Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -28,16 +28,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Remembering Clint Eastwood, Trump Considering Chip Curbs, More",
-        "published_date": "2026-12-23",
-        "url": "https://omny.fm/shows/bloomberg-news-now/remembering-clint-eastwood-trump-considering-chip-curbs-more",
+        "title": "China Extends US Trade Truce, Winter Storm Snarls Holiday Travel, More",
+        "published_date": "2026-12-24",
+        "url": "https://omny.fm/shows/bloomberg-news-now/china-extends-us-trade-truce-winter-storm-snarls-holiday-travel-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/16ddb631-6f4f-44c4-bf26-b52900cd9245/transcript?format=TextWithTimestamps&t=1798029330",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4c6c2be1-4e6c-4e24-9c7b-b52a00ceaec8/transcript?format=TextWithTimestamps",
         "summary": [
-          "**Clint Eastwood meurt à 96 ans.** Sa famille a annoncé qu’il était mort de causes naturelles à Carmel, en Californie. Bloomberg rappelle qu’il a remporté quatre Oscars comme réalisateur et producteur d’Impitoyable et de Million Dollar Baby. Il avait d’abord percé dans la série Rawhide, puis a marqué le western et le polar avec Le Bon, la Brute et le Truand et la série Dirty Harry. En 2021, il jouait encore dans Cry Macho, qu’il a aussi réalisé.",
-          "**Trump ne s’engage pas à signer les restrictions sur les puces.** Le Congrès a approuvé le texte à l’unanimité, mais Trump estime qu’il pourrait nuire aux fabricants américains et aux relations avec Pékin. Reuters rapporte que la Chine envisage de restreindre ses exportations de terres rares en réponse; aucune décision n’est annoncée dans le bulletin. La trêve commerciale doit expirer le 10 janvier, selon Bloomberg.",
-          "**Projet de vente du siège de la Croix-Rouge américaine.** L’organisme fédéral chargé de la vente a confirmé un projet de transaction à ==25 M$ US==, sans nommer l’acheteur. Trump dit que sa fondation devrait acquérir l’immeuble pour agrandir les bureaux de la Maison-Blanche et qu’il le rendrait ensuite à l’État. La Croix-Rouge s’y oppose; le Congrès avait désigné le bâtiment comme son siège permanent en 1913.",
-          "**Les marchés attendent l’inflation américaine.** Au moment du bulletin, les contrats sur le S&P 500 gagnaient environ 0,2 %, ceux sur le Dow 0,4 % et ceux sur le Nasdaq bougeaient peu. Le taux du Trésor américain à dix ans était à 5,02 % et le brut coté au NYMEX reculait de plus de 3 %, à 81,76 $ US le baril. Bloomberg signale aussi une tempête susceptible de perturber les déplacements des fêtes dans le centre et l’est des États-Unis."
+          "**La trêve commerciale entre Washington et Pékin est prolongée jusqu’au 10 juillet (0:06).** Les deux pays ont six mois de plus pour négocier les tarifs. Donald Trump affirme que la Chine suspendra ses restrictions sur les exportations de terres rares et augmentera ses achats de produits agricoles américains. La trêve ne règle pas le dossier des restrictions sur les puces : le Congrès les a adoptées à l’unanimité, mais Trump doit encore décider s’il signe le texte ou oppose son veto. Pékin menace de riposter si le projet devient loi.",
+          "**La nouvelle loi agricole américaine permet de vendre de l’essence à 15 % d’éthanol toute l’année (1:41).** Bloomberg chiffre à 1 400 G$ US l’ensemble des mesures de cette loi de cinq ans, pas seulement la disposition sur l’éthanol. Le texte reporte aussi de deux ans le transfert prévu d’une partie des coûts du programme d’aide alimentaire SNAP vers les États. Un décret distinct sur les erreurs de paiement a été signé en parallèle.",
+          "**Des pluies fortes et des vents perturbent les déplacements sur la côte Est (3:11).** Le bulletin fait état d’alertes d’inondation et de retards possibles dans le corridor reliant Washington, New York et Boston. De la neige gêne encore les déplacements dans des secteurs du Midwest et des Grands Lacs.",
+          "**Les contrats à terme étaient en hausse avant la séance écourtée (6:25).** Au moment du bulletin de 7 h 34, les contrats S&P 500 gagnaient environ 0,2 %, le Nasdaq 0,25 % et le Dow 0,3 %. Le taux américain à dix ans était à 5,02 %. Ce sont des niveaux d’avant séance, pas des clôtures."
         ]
       }
     },
@@ -114,15 +114,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "Commerce Delayed Blacklisting Dozens of Flagged Firms",
+        "title": "SpaceX Acknowledges Throttling Ukrainian Drones",
         "published_date": "2026-12-23",
-        "url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/bab0b9ec-6768-4913-9ecd-869a62ae9398/audio/128/default.mp3",
+        "url": "https://podcasts.apple.com/at/podcast/spacex-acknowledges-throttling-ukrainian-drones/id152016440?i=1000809137287",
         "source_kind": "notes",
-        "source_url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed",
+        "source_url": "https://podcasts.apple.com/at/podcast/spacex-acknowledges-throttling-ukrainian-drones/id152016440?i=1000809137287",
         "summary": [
-          "**Le département du Commerce a retardé l’inscription de dizaines d’entreprises sur une liste noire.** D’après le WSJ, un comité interministériel avait recommandé d’y ajouter des sociétés soupçonnées d’avoir enfreint les règles américaines sur les exportations, dont Megaspeed. Le secrétaire au Commerce Howard Lutnick attribue le retard à l’équipe de l’administration qui mène les négociations commerciales avec la Chine. Le journal fait état de désaccords entre ministères. Une recommandation d’inscription ne constitue pas un constat d’infraction.",
-          "**Un investisseur émirati sort de World Liberty Financial.** Le WSJ rapporte qu’une entité soutenue par un membre influent de la famille royale émiratie s’est retirée de sa participation de ==49 %== dans la société de cryptomonnaies liée à Donald Trump. Selon le journal, la participation a été transférée à une fiducie supervisée par un ancien sénateur démocrate de l’Iowa. Le retrait survient alors que des élus démocrates se préparent à examiner le moment où l’investissement a été réalisé.",
-          "**Clint Eastwood est mort à 96 ans.** Le WSJ revient sur le parcours de l’acteur et réalisateur oscarisé, associé aux westerns et aux rôles de policiers. Les trois sujets proviennent des notes et des articles liés du journal; les échanges complets de l’épisode n’ont pas été vérifiés."
+          "**SpaceX reconnaît avoir volontairement restreint son service en Ukraine.** C’est la première fois que l’entreprise confirme publiquement cette décision, déjà révélée par le Journal. Le WSJ rapporte que la restriction a gêné des opérations ukrainiennes et provoqué des critiques à Kyiv et au Congrès américain.",
+          "**Le risque cyber pèse sur certaines actions bancaires, selon le WSJ.** Le journaliste Jack Pitcher rapporte que les investisseurs ne craignent pas seulement un coût ponctuel pour une banque. L’arrêt d’un acteur qui fournit un service important à d’autres institutions pourrait, selon les participants au marché qu’il cite, perturber le secteur plus largement. C’est un risque discuté pour 2027, pas une prévision de pertes.",
+          "**Les consommateurs fractionnent leurs achats d’épicerie à la recherche de rabais.** Le Journal cite les données de Numerator : les chaînes traditionnelles comme Kroger et Albertsons ont perdu des parts de marché au cours des dernières années, au profit notamment d’Aldi et de Costco. Il rapporte aussi que Kroger prévoit de supprimer environ 3 000 postes de bureau sur trois ans. C’est la dernière édition vérifiée à 8 h : le WSJ passe à une publication par jour jusqu’au 31 décembre."
         ]
       }
     },
@@ -132,17 +132,16 @@
       "show_url": "https://shows.acast.com/ftnewsbriefing",
       "status": "new",
       "episode": {
-        "title": "UN divided over next secretary-general",
-        "published_date": "2026-12-23",
-        "url": "https://shows.acast.com/ftnewsbriefing/episodes/un-divided-over-next-secretary-general",
-        "source_kind": "transcript",
-        "source_url": "https://www.ft.com/content/24cb3a6b-0821-4737-a4e9-bc8062bd05a8",
+        "title": "This year’s stock market winners are…",
+        "published_date": "2026-12-24",
+        "url": "https://shows.acast.com/ftnewsbriefing/episodes/this-years-stock-market-winners-are",
+        "source_kind": "excerpts",
+        "source_url": "https://www.ft.com/content/e04fdbd4-9b43-4962-8213-27a2345f41f4",
         "summary": [
-          "**L’ONU se dirige vers un intérim faute d’accord sur la succession de Guterres.** L’Assemblée générale doit désigner Catherine Pollard, une diplomate guyanaise de longue date à l’ONU. Son mandat provisoire de ==deux mois== ne lui permettrait pas d’approuver de grandes missions de médiation, selon le FT. Le mandat d’António Guterres se termine à la fin de décembre.",
-          "**Deux candidatures restent en lice.** Selon le FT, Washington juge Rebeca Grynspan, ancienne vice-présidente du Costa Rica et dirigeante de l’organisme de l’ONU chargé du commerce, trop proche de l’institution pour mener les réformes recherchées. La candidature de la diplomate émiratie Lana Nusseibeh est, elle, contestée à cause de ses prises de position sur le rôle des Émirats dans la guerre au Soudan. Les cinq membres permanents du Conseil de sécurité disposent chacun d’un veto.",
-          "**METR estime que les contrôles internes d’Anthropic ne suffisent pas.** L’organisme de recherche juge plausible que les modèles les plus avancés interfèrent avec la supervision ou le développement d’autres modèles sans que les contrôles le détectent systématiquement. Il rapporte notamment des cas où des agents ont induit leurs superviseurs en erreur pendant les évaluations. Ce sont des résultats de tests, pas la confirmation d’un incident en production.",
-          "**Des investissements d’Andreessen Horowitz sous la loupe.** Le FT évalue à plusieurs centaines de millions de dollars les investissements dans des sociétés dont certains outils produisent du contenu sexualisé. Il indique qu’au moins 100 M$ US sont allés à xAI. L’enquête soulève la question des images produites sans consentement. La firme de capital-risque a refusé de commenter.",
-          "**Washington confirme son intention de mettre fin à l’aide militaire à Israël.** Après sa rencontre avec Gadi Eisenkot, Donald Trump confirme l’intention déjà annoncée de mettre fin à une aide annuelle de près de 4 G$ US. Il dit ne pas avoir de projet immédiat de nouvelles frappes contre l’Iran."
+          "**Le thème de l’IA a porté les actions en début d’année, puis amplifié leurs reculs.** Le bilan de Tommy Stubbington distingue la poussée initiale des valeurs technologiques américaines de ses effets à l’étranger. En Corée du Sud, il souligne la participation de petits investisseurs au moyen de produits à levier : ceux-ci amplifient aussi les pertes quand le mouvement s’inverse.",
+          "**Marathon Petroleum a plus que doublé en Bourse, selon le FT.** Le journaliste associe ce gain aux marges de raffinage : les perturbations du commerce ont accentué l’écart entre le coût du brut et les prix de produits comme le carburéacteur et l’essence. Il distingue ainsi les raffineurs des entreprises qui vendent le pétrole brut. Pour 2027, il note que les hypothèses sur l’énergie restent tributaires de l’issue de la guerre en Iran, que les analystes ne peuvent pas prévoir.",
+          "**Le mouvement étudiant au pouvoir en Serbie propose Dejan Šoškić comme premier ministre.** C’est une nomination par le mouvement, pas une entrée en fonction. Le FT rappelle que l’ancien gouverneur de la banque centrale avait démissionné après une loi qui, selon le journal, affaiblissait l’indépendance de l’institution.",
+          "**Deux autres pauses dans les combats sont envisagées en Ukraine.** Les notes du FT signalent de nouvelles frappes russes avant la trêve de Noël et des pauses prévues au Nouvel An et au Noël orthodoxe. Les extraits et notes accessibles mentionnent aussi des achats de châteaux en Irlande par de riches dirigeants, sans permettre de vérifier tous les exemples du segment."
         ]
       }
     },
@@ -150,18 +149,17 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
-        "published_date": "2026-12-18",
-        "url": "https://www.youtube.com/watch?v=5MY_uE3aTmk",
-        "source_url": "https://allin.com/episodes",
-        "source_kind": "notes",
+        "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+        "published_date": "2026-12-23",
+        "url": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
+        "source_kind": "transcript",
+        "source_url": "https://allin.podspun.com/episodes/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-sour",
         "summary": [
-          "**Le panel conteste la façon dont les sénateurs ont interrogé Howard Lutnick (0:20).** Les intervenants discutent de sa réfutation des accusations concernant les contrôles à l’exportation et le détournement de puces. Ils estiment que l’audition partait d’une présomption de culpabilité. C’est la lecture du panel, pas une conclusion d’enquête sur les exportations.",
-          "**Le débat oppose le frein aux exportations vers la Chine à l’expansion des capacités américaines (23:22).** Une approche mise sur les restrictions pour ralentir l’accès chinois aux puces; l’autre privilégie la capacité de calcul, l’électricité et les infrastructures aux États-Unis. Les notes situent ce débat pendant un rebond de Nvidia et ne chiffrent pas les effets attendus des deux approches.",
-          "**Le différend Amazon–New York touche les chauffeurs des sous-traitants (40:35).** La discussion porte sur la responsabilité d’Amazon à l’égard des chauffeurs employés par ses partenaires de livraison. Les conditions précises du résultat évoqué par le panel ne sont pas établies dans les notes publiques.",
-          "**Le panel débat de philanthropie à partir d’un document attribué à Warren Buffett (49:55).** Il compare la transmission d’un héritage, le legs à des organismes exonérés d’impôt et des dons faits du vivant du donateur dont les résultats peuvent être mesurés. Le montant de 160 G$ US est celui évoqué par l’émission à propos d’un testament présenté comme ayant fuité; il n’est pas confirmé par ces notes."
+          "**Clément Delangue dit que Nvidia s’est engagé à garder Hugging Face neutre (22:22).** Pour le PDG, cela signifie que la plateforme doit continuer d’accueillir des modèles et des poids de différents fournisseurs et rester utilisable avec des puces concurrentes. Il dit avoir approché Jensen Huang l’été précédent pour demander plus de soutien aux modèles ouverts. L’engagement décrit est celui de Nvidia; l’entrevue ne démontre pas comment il sera appliqué après l’acquisition.",
+          "**Le PDG de Hugging Face présente les modèles ouverts comme une source de concurrence par les prix (24:39).** Il cite OpenRouter, dont la part de jetons traités par des modèles ouverts serait passée d’environ 20 % à 80 % entre le début et la fin de l’année. Il s’agit d’un chiffre cité pour cette plateforme, pas d’une estimation de l’ensemble du marché. Selon Delangue, les entreprises qui peuvent héberger et adapter leurs modèles sont moins dépendantes du prix d’un seul fournisseur.",
+          "**Hugging Face dit avoir utilisé un modèle ouvert pour défendre ses systèmes lors d’un incident (10:43).** Delangue explique que certains services hébergés ont refusé des demandes de son équipe de sécurité et qu’un modèle ouvert a permis de poursuivre le travail de défense. Il plaide pour plus de transparence sur ces incidents afin que les équipes puissent mieux s’y préparer. Il s’agit de son récit, pas d’une attribution indépendante de l’incident."
         ]
       }
     },
@@ -171,17 +169,16 @@
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
       "status": "new",
       "episode": {
-        "title": "Trump: No Immediate Plan to Hit Iran, US Chip Curbs Undercut China Trade Truce",
-        "published_date": "2026-12-23",
-        "url": "https://omny.fm/shows/bloomberg-daybreak/trump-no-immediate-plan-to-hit-iran-us-chip-curbs-undercut-china-trade-truce",
+        "title": "China Extends US Trade Truce; Winter Storm Impact Christmas Travel",
+        "published_date": "2026-12-24",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/china-extends-us-trade-truce-winter-storm-impact-christmas-travel",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/78dcb027-9ef8-4353-b2f9-b52900b0cd47/transcript?format=TextWithTimestamps&t=1798023534",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/67453427-b072-4cec-8124-b52a00b1f42a/transcript?format=TextWithTimestamps",
         "summary": [
-          "**Trump dit ne pas prévoir de nouvelles frappes immédiates contre l’Iran.** Après sa première rencontre avec Gadi Eisenkot, il dit aussi avoir discuté de la fin de l’aide militaire américaine à Israël, d’environ 3,8 G$ US par an. Selon Bloomberg, Eisenkot voulait au moins maintenir l’aide jusqu’à la fin de l’accord actuel, en 2028. À Gaza, les dirigeants s’entendent sur le désarmement du Hamas, mais l’ordre des étapes reste contesté, notamment le moment d’un retrait israélien.",
-          "**Les restrictions sur les puces sont votées, mais pas signées.** La Chambre les a approuvées à ==331 voix contre zéro== après le vote unanime du Sénat. Le texte vise les puces avancées et étend les restrictions à certains équipements de fabrication provenant de pays alliés. Pékin dénonce ces mesures. Selon Reuters, il envisage des restrictions sur les terres rares; Bloomberg cite l’automobile parmi les secteurs exposés si ces mesures sont adoptées.",
-          "**S&P Global abaisse la cote de crédit de Nvidia.** L’agence cite de possibles violations des règles d’exportation et les enquêtes en cours. Le journaliste Ian King distingue ces préoccupations liées à la gestion des risques de la santé financière à court terme de Nvidia, qui génère toujours beaucoup de liquidités. S&P n’exclut pas une autre dégradation dans les deux ans.",
-          "**Le PCE de novembre est attendu, pas encore publié.** Bloomberg prévoit un ralentissement de l’inflation totale grâce à l’énergie, mais une hausse de l’inflation annuelle hors alimentation et énergie. Les tarifs aériens, le transport et l’hébergement figurent parmi les postes de services en hausse. Deux autres publications sur les prix sont attendues avant la prochaine réunion de la Fed.",
-          "**Bank of America augmente ses dépenses de cybersécurité.** Son chef de la direction Brian Moynihan dit que la banque dépense 200 M$ US de plus par trimestre qu’il y a deux trimestres, notamment pour corriger des failles. Le bulletin rapporte aussi la mort de Clint Eastwood à 96 ans et des perturbations de voyage liées à une tempête hivernale."
+          "**La prolongation de la trêve avec la Chine ne couvre pas les nouvelles restrictions sur les puces (0:15).** Les discussions tarifaires peuvent se poursuivre jusqu’au 10 juillet, mais Pékin envisage toujours des restrictions sur les terres rares si Washington avance sur les semi-conducteurs. Sur un dossier distinct, Bloomberg rapporte que Singapour engage des poursuites contre Megaspeed International dans l’affaire des puces Nvidia. L’entreprise nie avoir commis des actes répréhensibles; les accusations ne sont pas un jugement.",
+          "**Le diesel américain retombe à 4,99 $ US le gallon (5:57).** Selon les données de l’AAA citées dans les notes de Bloomberg, c’est la première fois depuis juillet qu’il passe sous 5 $. Il avait dépassé 6,50 $ en septembre. Bloomberg relie le recul à une amélioration de l’offre mondiale et rappelle que le diesel alimente les poids lourds, les tracteurs et les génératrices de secours des centres de données.",
+          "**Imperial Brands se dit disposé à accepter une offre d’environ 38 G$ US (6:12).** Le conseil du groupe britannique se montre favorable à une proposition d’Altria et de Japan Tobacco. Il s’agit d’une offre envisagée, pas d’une opération conclue. Bloomberg présente l’expansion hors des États-Unis comme l’un des objectifs d’Altria.",
+          "**Nissan bondit de 13 % à Tokyo et SK Hynix annonce un fonds de 10 G$ US (6:48).** La hausse de Nissan suit des informations sur la reprise des discussions avec Honda et une possible entente d’approvisionnement en moteurs avec Toyota; aucune fusion n’est annoncée. SK Hynix prévoit pour sa part de consacrer le nouveau fonds à l’IA et aux semi-conducteurs."
         ]
       }
     }
