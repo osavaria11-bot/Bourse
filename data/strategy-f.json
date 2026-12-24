@@ -3,45 +3,25 @@
   "strategy_version": "K",
   "version_date": "2026-12-09",
   "status": "verified",
-  "close_date": "2026-12-22",
-  "trade_date": "2026-12-23",
-  "calculated_at": "2026-12-23T01:32:35.405Z",
+  "close_date": "2026-12-23",
+  "trade_date": "2026-12-24",
+  "calculated_at": "2026-12-24T01:39:40.013Z",
   "source": "Yahoo Finance",
   "currency": "USD",
-  "cutoff": "15:55",
-  "signal": "MOM_SOXS",
-  "orders": [
-    {
-      "id": "MOM_SOXS",
-      "symbol": "SOXS",
-      "mode": "virtual",
-      "allocation_pct": 0,
-      "allocation_cap_pct": 0,
-      "requires_mom_fill": false,
-      "trigger": {
-        "type": "LIMIT",
-        "close": 37.7599983215332,
-        "limit": 36.81
-      },
-      "exit": {
-        "type": "MOC",
-        "date": "2026-12-23"
-      },
-      "stop_loss_pct": 8,
-      "corporate_action": null
-    }
-  ],
+  "cutoff": "12:55",
+  "signal": null,
+  "orders": [],
   "metrics": {
-    "soxx": 140.61000061035156,
-    "sma50": 147.67557693481444,
-    "ret1": -0.04684112975855803,
-    "ret2": -0.05465916755789113,
-    "ret3": -0.05491328294110853,
-    "soxl3": -0.1541019331127068,
-    "soxs3": 0.1694022065937908,
-    "prior_ret5": 0.14213159710002454,
-    "prior_vs50": -0.006533405265193082,
-    "qqq3": 0.004446900082809124
+    "soxx": 143.1300048828125,
+    "sma50": 146.91772689819337,
+    "ret1": 0.017921941977969258,
+    "ret2": -0.029758671790304225,
+    "ret3": -0.03771682400945853,
+    "soxl3": -0.11530817689240624,
+    "soxs3": 0.10594390198284365,
+    "prior_ret5": 0.09509351475289662,
+    "prior_vs50": -0.04784525966390296,
+    "qqq3": 0.0007993783915294372
   },
   "super_alert": false
 }
