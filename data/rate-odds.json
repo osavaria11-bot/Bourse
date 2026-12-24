@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "rate_odds",
-  "generated_at": "2026-12-24T06:09:13.853139+00:00",
+  "generated_at": "2026-12-24T17:57:24.344437+00:00",
   "decisions": [
     {
       "id": "fed",
@@ -20,9 +20,9 @@
       "id": "canada",
       "label": "Banque du Canada",
       "meeting_date": "2027-01-27",
-      "as_of": "2026-12-23",
-      "hike": 11,
-      "hold": 89,
+      "as_of": "2026-12-24",
+      "hike": 9,
+      "hold": 91,
       "cut": 0,
       "source": "BlueGamma",
       "source_url": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-canada-interest-rate-forecast",
