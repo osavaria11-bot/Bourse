@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "status": "retrying",
-  "checked_at": "2026-12-23T20:52:52-05:00",
+  "checked_at": "2026-12-23T21:36:21-05:00",
   "expected_session": "2026-12-23",
   "message": "Clôtures incomplètes : dernier historique validé conservé. Reprise automatique.",
-  "error": "Unconfirmed historical close revision: FGRO; Public source unavailable: https://fidcaapi.fidelity.ca/FidcaAPI/api/fund/historicalPrices/EN?locale=EN&historical_from=2026-12-21&historical_to=2026-12-23&fund_code=FGRO: HTTP Error 503: Service Unavailable"
+  "error": "Unconfirmed historical close revision: FGRO; Incomplete Fidelity history or archived price disagreement"
 }
