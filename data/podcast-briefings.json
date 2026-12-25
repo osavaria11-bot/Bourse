@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T13:02:38.273Z",
+  "checked_at": "2026-12-25T13:00:15.406Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -28,16 +28,16 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "China Extends US Trade Truce, Winter Storm Snarls Holiday Travel, More",
-        "published_date": "2026-12-24",
-        "url": "https://omny.fm/shows/bloomberg-news-now/china-extends-us-trade-truce-winter-storm-snarls-holiday-travel-more",
+        "title": "Finland Downs 'Likely' Russian Missile, Trump to Sign Chip Bill, More",
+        "published_date": "2026-12-25",
+        "url": "https://omny.fm/shows/bloomberg-news-now/finland-downs-likely-russian-missile-trump-to-sign-chip-bill-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4c6c2be1-4e6c-4e24-9c7b-b52a00ceaec8/transcript?format=TextWithTimestamps",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/57055a10-7eea-49e6-8115-b52b00cee7ab/transcript?format=TextWithTimestamps&t=1798202071",
         "summary": [
-          "**La trêve commerciale entre Washington et Pékin est prolongée jusqu’au 10 juillet (0:06).** Les deux pays ont six mois de plus pour négocier les tarifs. Donald Trump affirme que la Chine suspendra ses restrictions sur les exportations de terres rares et augmentera ses achats de produits agricoles américains. La trêve ne règle pas le dossier des restrictions sur les puces : le Congrès les a adoptées à l’unanimité, mais Trump doit encore décider s’il signe le texte ou oppose son veto. Pékin menace de riposter si le projet devient loi.",
-          "**La nouvelle loi agricole américaine permet de vendre de l’essence à 15 % d’éthanol toute l’année (1:41).** Bloomberg chiffre à 1 400 G$ US l’ensemble des mesures de cette loi de cinq ans, pas seulement la disposition sur l’éthanol. Le texte reporte aussi de deux ans le transfert prévu d’une partie des coûts du programme d’aide alimentaire SNAP vers les États. Un décret distinct sur les erreurs de paiement a été signé en parallèle.",
-          "**Des pluies fortes et des vents perturbent les déplacements sur la côte Est (3:11).** Le bulletin fait état d’alertes d’inondation et de retards possibles dans le corridor reliant Washington, New York et Boston. De la neige gêne encore les déplacements dans des secteurs du Midwest et des Grands Lacs.",
-          "**Les contrats à terme étaient en hausse avant la séance écourtée (6:25).** Au moment du bulletin de 7 h 34, les contrats S&P 500 gagnaient environ 0,2 %, le Nasdaq 0,25 % et le Dow 0,3 %. Le taux américain à dix ans était à 5,02 %. Ce sont des niveaux d’avant séance, pas des clôtures."
+          "**Helsinki juge le projectile probablement russe, sans conclure à une attaque délibérée (0:01).** Le président finlandais dit ne pas voir de menace militaire directe pour son pays, mais juge l’incident grave et exceptionnel. La Finlande poursuit son enquête et reste en contact avec le secrétaire général de l’OTAN et ses alliés.",
+          "**Trump dit qu’il signera les restrictions sur l’accès chinois aux puces d’IA (1:20).** Le texte n’est pas encore signé au moment du bulletin. Trump souligne qu’une partie des modalités relève du président. Pékin menace de riposter si la mesure devient loi, malgré l’accord conclu cette semaine pour prolonger la trêve commerciale.",
+          "**Le S&P 500 a gagné 1,8 % sur la semaine (2:07).** Il a progressé lors de six des sept dernières séances, et ses onze secteurs ont monté sur la semaine. L’immobilier, les communications et les financières ont mené les gains. Le Nasdaq 100 a gagné environ 0,6 %. Le volume du S&P 500 était toutefois ==environ 40 % sous sa moyenne de 30 jours==, selon Bloomberg.",
+          "**Le taux hypothécaire fixe américain à 30 ans remonte à 7,21 % (4:08).** Le chiffre vient de Freddie Mac. Dans un autre dossier, Charter demande à un tribunal de confirmer qu’elle n’est pas obligée de diffuser les matchs des Lakers. L’entreprise affirme que son activité de chaînes sportives régionales s’est fortement détériorée depuis l’accord de 2011, dont les droits étaient alors évalués à 3 G$ US. L’équipe dit vouloir éviter une interruption."
         ]
       }
     },
@@ -114,15 +114,15 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "SpaceX Acknowledges Throttling Ukrainian Drones",
-        "published_date": "2026-12-23",
-        "url": "https://podcasts.apple.com/at/podcast/spacex-acknowledges-throttling-ukrainian-drones/id152016440?i=1000809137287",
+        "title": "Trump Is Weighing Strikes on Cuba",
+        "published_date": "2026-12-24",
+        "url": "https://podcasts.apple.com/ca/podcast/trump-is-weighing-strikes-on-cuba/id152016440?i=1000809263130",
         "source_kind": "notes",
-        "source_url": "https://podcasts.apple.com/at/podcast/spacex-acknowledges-throttling-ukrainian-drones/id152016440?i=1000809137287",
+        "source_url": "https://podcasts.apple.com/ca/podcast/trump-is-weighing-strikes-on-cuba/id152016440?i=1000809263130",
         "summary": [
-          "**SpaceX reconnaît avoir volontairement restreint son service en Ukraine.** C’est la première fois que l’entreprise confirme publiquement cette décision, déjà révélée par le Journal. Le WSJ rapporte que la restriction a gêné des opérations ukrainiennes et provoqué des critiques à Kyiv et au Congrès américain.",
-          "**Le risque cyber pèse sur certaines actions bancaires, selon le WSJ.** Le journaliste Jack Pitcher rapporte que les investisseurs ne craignent pas seulement un coût ponctuel pour une banque. L’arrêt d’un acteur qui fournit un service important à d’autres institutions pourrait, selon les participants au marché qu’il cite, perturber le secteur plus largement. C’est un risque discuté pour 2027, pas une prévision de pertes.",
-          "**Les consommateurs fractionnent leurs achats d’épicerie à la recherche de rabais.** Le Journal cite les données de Numerator : les chaînes traditionnelles comme Kroger et Albertsons ont perdu des parts de marché au cours des dernières années, au profit notamment d’Aldi et de Costco. Il rapporte aussi que Kroger prévoit de supprimer environ 3 000 postes de bureau sur trois ans. C’est la dernière édition vérifiée à 8 h : le WSJ passe à une publication par jour jusqu’au 31 décembre."
+          "**Trump envisage une intervention militaire à Cuba, mais n’a pas arrêté de calendrier.** Selon le journaliste du Wall Street Journal Alexander Ward, des responsables américains préparent plusieurs propositions et de hauts conseillers recommandent la prudence. Le dossier reste au stade des discussions : les notes de l’épisode ne font état ni d’une décision ni d’une opération annoncée.",
+          "**Washington et Pékin prolongent leur trêve commerciale de six mois.** Le Journal distingue la prolongation de l’accord commercial des autres tensions entre les deux pays. Il s’agit d’un sursis, pas d’un règlement définitif des différends.",
+          "**Le Journal examine la politique étrangère américaine à l’approche du nouveau Congrès.** Les responsables de sa couverture internationale discutent de la façon dont Washington pourrait répondre aux conflits à l’étranger avec l’arrivée des démocrates au Congrès. Les notes ne détaillent pas leurs positions dossier par dossier. C’est l’édition du 24 décembre; le WSJ annonce une pause le jour de Noël."
         ]
       }
     },
@@ -130,7 +130,7 @@
       "id": "ft-news-briefing",
       "name": "FT News Briefing",
       "show_url": "https://shows.acast.com/ftnewsbriefing",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "This year’s stock market winners are…",
         "published_date": "2026-12-24",
@@ -149,7 +149,7 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
         "published_date": "2026-12-23",
@@ -167,7 +167,7 @@
       "id": "bloomberg-daybreak-us",
       "name": "Bloomberg Daybreak: US Edition",
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "China Extends US Trade Truce; Winter Storm Impact Christmas Travel",
         "published_date": "2026-12-24",
