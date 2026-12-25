@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "portfolio_exposures",
-  "generated_at": "2026-12-24T22:58:01.661393+00:00",
+  "generated_at": "2026-12-25T06:03:54.875627+00:00",
   "benchmark": "FEQT",
   "methodology": "Pondérations par valeur de marché en CAD; FNB décomposés; secteurs GICS; pays de risque ou pays publié par l’émetteur. Aucun calcul selon les devises ou le chiffre d’affaires géographique. Solde non détaillé conservé explicitement. Arrondis de collecte harmonisés à 100 %.",
   "labels": {
@@ -3473,54 +3473,54 @@
     {
       "id": "XBB",
       "title": "iShares Core Canadian Universe Bond Index ETF",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-23",
       "sectors": [
         {
           "id": "bonds",
-          "weight": 99.90815757
+          "weight": 99.86263846
         },
         {
           "id": "other_assets",
-          "weight": 0.09184243
+          "weight": 0.13736154
         }
       ],
       "geography": [
         {
           "id": "canada",
-          "weight": 95.8170511
+          "weight": 95.80322628
         },
         {
           "id": "france",
-          "weight": 0.13738188
+          "weight": 0.14039407
         },
         {
           "id": "germany",
-          "weight": 0.23470337
+          "weight": 0.23839713
         },
         {
           "id": "luxembourg",
-          "weight": 0.01827539
+          "weight": 0.01813421
         },
         {
           "id": "supranational",
-          "weight": 0.49879332
+          "weight": 0.49956232
         },
         {
           "id": "switzerland",
-          "weight": 0.04920037
+          "weight": 0.04896999
         },
         {
           "id": "united_kingdom",
-          "weight": 0.09917205
+          "weight": 0.09845261
         },
         {
           "id": "united_states",
-          "weight": 3.145422520000006
+          "weight": 3.15286339
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239493/ishares-canadian-universe-bond-index-etf",
       "note": "Secteurs GICS et pays de risque; pondérations des placements sous-jacents, obligations et liquidités incluses.",
-      "checked_at": "2026-12-18T05:26:19.720395+00:00",
+      "checked_at": "2026-12-25T06:03:54.875627+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
@@ -5187,246 +5187,246 @@
     {
       "id": "ACWV",
       "title": "iShares MSCI Global Min Vol Factor ETF",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-23",
       "sectors": [
         {
           "id": "communication_services",
-          "weight": 11.12067095
+          "weight": 11.17138762
         },
         {
           "id": "consumer_discretionary",
-          "weight": 5.01635287
+          "weight": 4.91353859
         },
         {
           "id": "consumer_staples",
-          "weight": 10.25154805
+          "weight": 10.08737022
         },
         {
           "id": "energy",
-          "weight": 5.66666751
+          "weight": 5.867758
         },
         {
           "id": "financials",
-          "weight": 13.48122669
+          "weight": 13.43825669
         },
         {
           "id": "health_care",
-          "weight": 13.48762455
+          "weight": 13.35204173
         },
         {
           "id": "industrials",
-          "weight": 6.94894398
+          "weight": 6.92473791
         },
         {
           "id": "materials",
-          "weight": 0.82468458
+          "weight": 0.80097992
         },
         {
           "id": "other_assets",
-          "weight": 0.17814654
+          "weight": 0.19711171
         },
         {
           "id": "real_estate",
-          "weight": 0.71343269
+          "weight": 0.71803003
         },
         {
           "id": "technology",
-          "weight": 24.90588663
+          "weight": 25.17407114
         },
         {
           "id": "utilities",
-          "weight": 7.404814960000007
+          "weight": 7.354716440000002
         }
       ],
       "geography": [
         {
           "id": "australia",
-          "weight": 0.40010459
+          "weight": 0.39861911
         },
         {
           "id": "austria",
-          "weight": 0.15572541
+          "weight": 0.15653599
         },
         {
           "id": "belgium",
-          "weight": 0.51923106
+          "weight": 0.50949162
         },
         {
           "id": "brazil",
-          "weight": 0.14264969
+          "weight": 0.13826447
         },
         {
           "id": "canada",
-          "weight": 1.21004103
+          "weight": 1.19363475
         },
         {
           "id": "chile",
-          "weight": 0.00376072
+          "weight": 0.00365449
         },
         {
           "id": "china",
-          "weight": 6.61039305
+          "weight": 6.60059728
         },
         {
           "id": "czech_republic",
-          "weight": 0.00016027
+          "weight": 0.00015536
         },
         {
           "id": "denmark",
-          "weight": 0.00017053
+          "weight": 0.00016509
         },
         {
           "id": "european_union",
-          "weight": 0.01798394
+          "weight": 0.00365968
         },
         {
           "id": "finland",
-          "weight": 0.40176848
+          "weight": 0.41256268
         },
         {
           "id": "france",
-          "weight": 1.27339126
+          "weight": 1.28121004
         },
         {
           "id": "germany",
-          "weight": 0.70463658
+          "weight": 0.73290291
         },
         {
           "id": "greece",
-          "weight": 0.05760577
+          "weight": 0.05889681
         },
         {
           "id": "hong_kong",
-          "weight": 1.22285804
+          "weight": 1.1869862
         },
         {
           "id": "hungary",
-          "weight": 0.05280065
+          "weight": 0.05265338
         },
         {
           "id": "india",
-          "weight": 4.95934701
+          "weight": 4.64738313
         },
         {
           "id": "indonesia",
-          "weight": 0.00039496
+          "weight": 0.00038215
         },
         {
           "id": "ireland",
-          "weight": 0.05271571
+          "weight": 0.05284512
         },
         {
           "id": "israel",
-          "weight": 0.63903184
+          "weight": 0.65497326
         },
         {
           "id": "italy",
-          "weight": 0.38927048
+          "weight": 0.4107529
         },
         {
           "id": "japan",
-          "weight": 10.12923986
+          "weight": 10.12396324
         },
         {
           "id": "korea_south",
-          "weight": 0.10395585
+          "weight": 0.10262578
         },
         {
           "id": "kuwait",
-          "weight": 0.21435184
+          "weight": 0.20230807
         },
         {
           "id": "malaysia",
-          "weight": 0.31967903
+          "weight": 0.31020286
         },
         {
           "id": "mexico",
-          "weight": 0.33068979
+          "weight": 0.34030299
         },
         {
           "id": "netherlands",
-          "weight": 0.87000062
+          "weight": 0.86916515
         },
         {
           "id": "new_zealand",
-          "weight": 0.09003643
+          "weight": 0.0930056
         },
         {
           "id": "norway",
-          "weight": 0.00016542
+          "weight": 0.00016326
         },
         {
           "id": "peru",
-          "weight": 0.05194368
+          "weight": 0.0508616
         },
         {
           "id": "philippines",
-          "weight": 0.0600584
+          "weight": 0.05286177
         },
         {
           "id": "poland",
-          "weight": 0.00014744
+          "weight": 0.00014405
         },
         {
           "id": "portugal",
-          "weight": 0.05065069
+          "weight": 0.05050313
         },
         {
           "id": "qatar",
-          "weight": 0.18887761
+          "weight": 0.17219055
         },
         {
           "id": "russian_federation",
-          "weight": 4.4e-07
+          "weight": 4.3e-07
         },
         {
           "id": "saudi_arabia",
-          "weight": 0.86970504
+          "weight": 0.83750709
         },
         {
           "id": "singapore",
-          "weight": 1.07104347
+          "weight": 1.03497966
         },
         {
           "id": "spain",
-          "weight": 0.63035275
+          "weight": 0.63209361
         },
         {
           "id": "sweden",
-          "weight": 0.18256265
+          "weight": 0.190448
         },
         {
           "id": "switzerland",
-          "weight": 1.6673658
+          "weight": 1.66073458
         },
         {
           "id": "taiwan",
-          "weight": 3.58805271
+          "weight": 3.4311331
         },
         {
           "id": "thailand",
-          "weight": 0.30630424
+          "weight": 0.29762355
         },
         {
           "id": "turkey",
-          "weight": 0.11769703
+          "weight": 0.12082053
         },
         {
           "id": "united_arab_emirates",
-          "weight": 0.57305947
+          "weight": 0.54531178
         },
         {
           "id": "united_kingdom",
-          "weight": 0.57619959
+          "weight": 0.57591641
         },
         {
           "id": "united_states",
-          "weight": 59.19381908
+          "weight": 59.80880679
         }
       ],
       "source_url": "https://www.ishares.com/us/products/239605/ishares-msci-global-min-vol-factor-etf",
       "note": "Secteurs GICS et pays des placements sous-jacents publiés par iShares.",
-      "checked_at": "2026-12-18T05:26:19.720395+00:00",
+      "checked_at": "2026-12-25T06:03:54.875627+00:00",
       "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
