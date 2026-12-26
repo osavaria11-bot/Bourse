@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T13:00:15.406Z",
+  "checked_at": "2026-12-26T13:05:06Z",
   "shows": [
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "show_url": "https://podcasts.apple.com/us/podcast/bloomberg-tech/id1611767434",
-      "status": "unavailable",
+      "status": "unchanged",
       "episode": {
         "title": "Nvidia Rethinks Overseas Business Amid Export Scrutiny",
         "published_date": "2026-12-18",
@@ -28,16 +28,18 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Finland Downs 'Likely' Russian Missile, Trump to Sign Chip Bill, More",
-        "published_date": "2026-12-25",
-        "url": "https://omny.fm/shows/bloomberg-news-now/finland-downs-likely-russian-missile-trump-to-sign-chip-bill-more",
+        "title": "Russia Renews Ukraine Attacks, China Warns of Chip Bill 'Chaos,' More",
+        "published_date": "2026-12-26",
+        "url": "https://omny.fm/shows/bloomberg-news-now/russia-renews-ukraine-attacks-china-warns-of-chip-bill-chaos-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/57055a10-7eea-49e6-8115-b52b00cee7ab/transcript?format=TextWithTimestamps&t=1798202071",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/52919a4b-b378-400c-8da6-b52c00cee297/transcript?format=TextWithTimestamps&t=1798288514",
         "summary": [
-          "**Helsinki juge le projectile probablement russe, sans conclure à une attaque délibérée (0:01).** Le président finlandais dit ne pas voir de menace militaire directe pour son pays, mais juge l’incident grave et exceptionnel. La Finlande poursuit son enquête et reste en contact avec le secrétaire général de l’OTAN et ses alliés.",
-          "**Trump dit qu’il signera les restrictions sur l’accès chinois aux puces d’IA (1:20).** Le texte n’est pas encore signé au moment du bulletin. Trump souligne qu’une partie des modalités relève du président. Pékin menace de riposter si la mesure devient loi, malgré l’accord conclu cette semaine pour prolonger la trêve commerciale.",
-          "**Le S&P 500 a gagné 1,8 % sur la semaine (2:07).** Il a progressé lors de six des sept dernières séances, et ses onze secteurs ont monté sur la semaine. L’immobilier, les communications et les financières ont mené les gains. Le Nasdaq 100 a gagné environ 0,6 %. Le volume du S&P 500 était toutefois ==environ 40 % sous sa moyenne de 30 jours==, selon Bloomberg.",
-          "**Le taux hypothécaire fixe américain à 30 ans remonte à 7,21 % (4:08).** Le chiffre vient de Freddie Mac. Dans un autre dossier, Charter demande à un tribunal de confirmer qu’elle n’est pas obligée de diffuser les matchs des Lakers. L’entreprise affirme que son activité de chaînes sportives régionales s’est fortement détériorée depuis l’accord de 2011, dont les droits étaient alors évalués à 3 G$ US. L’équipe dit vouloir éviter une interruption."
+          "**La Russie a repris ses frappes sur Kyiv après la trêve de Noël.** Bloomberg rapporte qu’une centrale de chauffage et d’électricité a été visée dans la capitale ukrainienne. Deux autres pauses sont prévues, autour du Nouvel An puis du Noël orthodoxe.",
+          "**Pékin menace de riposter si Washington durcit les contrôles sur les puces.** Le ministère chinois du Commerce affirme que le projet pourrait perturber les chaînes de production mondiales. Donald Trump s’était dit préoccupé par les effets du texte, puis a indiqué qu’il pourrait le signer. Le bulletin ne rapporte pas de signature.",
+          "**Trump n’a pas annoncé de décision sur Cuba.** Il dit vouloir trancher dans les prochaines semaines sur d’éventuelles opérations militaires et indique que le secrétaire d’État Marco Rubio mène les négociations.",
+          "**Le Pentagone veut partager de l’information sur les cybermenaces avec le privé.** La stratégie publique publiée la veille de Noël prévoit une collaboration en temps réel avec des entreprises, notamment pour détecter les menaces et renforcer la défense. Bloomberg décrit un élargissement du rôle envisagé pour les entreprises, pas des contrats déjà attribués.",
+          "**Le diesel américain repasse sous les 5 $ US le gallon.** L’AAA donnait une moyenne nationale de ==4,94 $ US==, contre 3,76 $ US au début de la guerre en Iran. Le bulletin rapporte aussi que le bitcoin est retourné autour de 49 000 $ US après avoir dépassé 50 000 $ US à Noël.",
+          "**Les grandes banques américaines ouvriront la saison des résultats le 14 janvier.** JPMorgan, Wells Fargo, Morgan Stanley et Citigroup doivent publier ce jour-là. Selon l’analyste Herman Chan, les investissements pour protéger les systèmes bancaires face aux risques du calcul quantique pourraient alourdir les coûts."
         ]
       }
     },
@@ -112,7 +114,7 @@
       "id": "wsj-whats-news",
       "name": "WSJ What’s News",
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Trump Is Weighing Strikes on Cuba",
         "published_date": "2026-12-24",
