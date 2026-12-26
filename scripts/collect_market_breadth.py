@@ -22,6 +22,11 @@ from urllib.parse import quote, urlencode, urlparse
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
+try:
+    from .fnb_sources import previous_trading_day as tsx_session
+except ImportError:
+    from fnb_sources import previous_trading_day as tsx_session
+
 ROOT = Path(__file__).resolve().parents[1]
 WINDOWS = [20, 50, 100, 200]
 MIN_COVERAGE = .90
@@ -41,6 +46,50 @@ MARKETS = [
     {"id":"europe", "name":"Europe", "index":"MSCI Europe IMI", "proxy":"IEUR", "product":"https://www.ishares.com/us/products/264617/ishares-core-msci-europe-etf", "minimum":700},
     {"id":"emerging", "name":"Marchés émergents", "index":"MSCI Emerging Markets", "proxy":"EEM", "product":"https://www.ishares.com/us/products/239637/ishares-msci-emerging-markets-etf", "minimum":700},
 ]
+
+def us_session(day):
+    # Regular equity sessions, not the overnight venue. NYSE calendar:
+    # https://www.nyse.com/trade/hours-calendars
+    def closed(d):
+        y = d.year
+        if d.weekday() >= 5:
+            return True
+
+        def weekday_in_month(m, weekday, n):
+            first = date(y, m, 1)
+            return first + timedelta(days=(weekday-first.weekday()) % 7 + 7*(n-1))
+
+        def observed(m, n):
+            actual = date(y, m, n)
+            return actual + timedelta(days={5: -1, 6: 1}.get(actual.weekday(), 0))
+
+        may_end = date(y, 5, 31)
+        # Good Friday is also a regular TSX holiday, and the only regular
+        # TSX holiday within its possible Gregorian date range.
+        good_friday = (date(y, 3, 20) <= d <= date(y, 4, 23)
+                       and d.weekday() == 4 and tsx_session(d) != d)
+        new_year = date(y, 1, 1)
+        if new_year.weekday() == 6:
+            new_year += timedelta(days=1)
+        return good_friday or d in {
+            new_year, weekday_in_month(1, 0, 3), weekday_in_month(2, 0, 3),
+            may_end-timedelta(days=may_end.weekday()), observed(7, 4),
+            weekday_in_month(9, 0, 1), weekday_in_month(11, 3, 4), observed(12, 25),
+        } or (y >= 2022 and d == observed(6, 19))
+
+    while closed(day):
+        day -= timedelta(days=1)
+    return day
+
+
+def completed_cutoffs(now):
+    local = now.astimezone(ZoneInfo('America/Toronto'))
+    day = local.date() - timedelta(days=int(local.hour < 19))
+    us, ca = us_session(day).isoformat(), tsx_session(day).isoformat()
+    # IEUR and EEM are US-listed publication anchors; their underlying
+    # holdings still use the existing individual local-close lag rules.
+    return {m['id']: ca if m['id'] == 'tsx' else us for m in MARKETS}
+
 
 def atomic_json(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -406,8 +455,8 @@ def main(argv=None):
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output',type=Path,default=ROOT/'data/market-breadth.json');parser.add_argument('--cache',type=Path,default=ROOT/'.cache/market-breadth');parser.add_argument('--check',action='store_true');parser.add_argument('--workers',type=int,default=12);parser.add_argument('--due',action='store_true')
     args=parser.parse_args(argv)
     if args.check:validate(json.loads(args.output.read_text()));print('Validated four breadth universes and daily SMA counts');return 0
-    now=datetime.now(ZoneInfo('America/Toronto'));cutoff=(now.date() if now.hour>=19 else now.date()-timedelta(days=1)).isoformat()
-    while date.fromisoformat(cutoff).weekday()>=5:cutoff=(date.fromisoformat(cutoff)-timedelta(days=1)).isoformat()
+    now=datetime.now(ZoneInfo('America/Toronto'))
+    cutoffs=completed_cutoffs(now);global_cutoff=max(cutoffs.values())
     previous=json.loads(args.output.read_text()) if args.output.exists() else {};old={m['id']:m for m in previous.get('markets',[])}
     baseline_file=ROOT/'data/market-breadth-accepted-baseline.json'
     baseline=json.loads(baseline_file.read_text()) if baseline_file.exists() else {}
@@ -415,15 +464,15 @@ def main(argv=None):
         raise ValueError('Invalid accepted breadth baseline')
     seed_date=baseline.get('seed_revised_at') or next((r['revised_at'][:10] for r in reversed(previous.get('history_revisions',[])) if r.get('to_method')=='current_survivor_cohort_v2'),None)
     if args.due:
-        print('false' if previous.get('expected_cutoff')==cutoff and previous.get('method_version')=='current_survivor_cohort_v2' and all(source_is_current(old.get(m['id'],{}),cutoff) for m in MARKETS) else 'true');return 0
-    result={'schema_version':1,'generated_at':now.isoformat(timespec='seconds'),'expected_cutoff':cutoff,'windows':WINDOWS,'minimum_coverage':MIN_COVERAGE,
-        'max_local_lag_days':MAX_LOCAL_LAG_DAYS,'history_years':HISTORY_YEARS,'history_start':years_before(cutoff,HISTORY_YEARS),'rsi_period':RSI_PERIOD,'method_version':'current_survivor_cohort_v2','history_revisions':previous.get('history_revisions',[]),
+        print('false' if previous.get('expected_cutoff')==global_cutoff and previous.get('method_version')=='current_survivor_cohort_v2' and all(source_is_current(old.get(m['id'],{}),cutoffs[m['id']]) for m in MARKETS) else 'true');return 0
+    result={'schema_version':1,'generated_at':now.isoformat(timespec='seconds'),'expected_cutoff':global_cutoff,'windows':WINDOWS,'minimum_coverage':MIN_COVERAGE,
+        'max_local_lag_days':MAX_LOCAL_LAG_DAYS,'history_years':HISTORY_YEARS,'history_start':years_before(global_cutoff,HISTORY_YEARS),'rsi_period':RSI_PERIOD,'method_version':'current_survivor_cohort_v2','history_revisions':previous.get('history_revisions',[]),
         'method':'Nombre de titres au-dessus de leur propre SMA en séances locales, sans pondération. Cohorte historique des composantes courantes dont la première cotation indiquée par Yahoo précède la date; dates inconnues conservées au dénominateur de couverture. Historique reconstitué avec biais de survivance, pas les membres historiques officiels des indices. Couverture minimale 90 % de cette cohorte; effectifs variables affichés. Dernière clôture locale depuis 3 jours calendaires maximum; aucun prix répété dans les SMA. Cours ajustés Yahoo Finance. Univers iShares / BlackRock.', 'markets':[]}
     args.cache.mkdir(parents=True,exist_ok=True)
     universes={};all_symbols=set()
     for definition in MARKETS:
         try:
-            dated,holdings,url=collect_holdings(definition,cutoff)
+            dated,holdings,url=collect_holdings(definition,cutoffs[definition['id']])
             prior_count=old.get(definition['id'],{}).get('universe_size')
             if prior_count and abs(len(holdings)/prior_count-1)>.15:raise ValueError('Unexpected change of more than 15% in disclosed equity count')
             universes[definition['id']]=(dated,holdings,url)
@@ -432,7 +481,7 @@ def main(argv=None):
     all_symbols.update(r['symbol'] for r in RSI_SOURCES.values())
     histories={};failures=[];stop=threading.Event()
     with ThreadPoolExecutor(max_workers=max(1,min(args.workers,16))) as executor:
-        futures={executor.submit(stock_prices,symbol,cutoff,args.cache,stop):symbol for symbol in sorted(all_symbols)}
+        futures={executor.submit(stock_prices,symbol,global_cutoff,args.cache,stop):symbol for symbol in sorted(all_symbols)}
         for index,future in enumerate(as_completed(futures),1):
             symbol=futures[future]
             try:
@@ -445,14 +494,14 @@ def main(argv=None):
         saved=json.loads((args.cache/(hashlib.sha256(symbol.encode()).hexdigest()+'.json')).read_text())
         if saved.get('first_trade_date'):first_trade_dates[symbol]=saved['first_trade_date']
     for definition in MARKETS:
-        key=definition['id'];prior=old.get(key,{});entry=universes[key]
+        key=definition['id'];cutoff=cutoffs[key];prior=old.get(key,{});entry=universes[key]
         preserved=[p for p in baseline.get('markets',{}).get(key,[]) if p['date']<=cutoff]
         item={**prior,**definition,'history':merge_accepted_history(prior.get('history',[]),prior.get('history',[]),seed_date,preserved)}
         if key == 'emerging' and prior.get('history'):
             # Do not revise an already presented observation, even an older
             # reconstructed point with only some of the four windows.
             item['history'] = prior['history']
-        source=RSI_SOURCES[key];rsi=rsi_history(histories.get(source['symbol'],[]),result['history_start'])
+        source=RSI_SOURCES[key];rsi=rsi_history([p for p in histories.get(source['symbol'],[]) if p[0]<=cutoff],result['history_start'])
         item.update(rsi_symbol=source['symbol'],rsi_label=source['label'],rsi_source_url='https://finance.yahoo.com/quote/'+quote(source['symbol'],safe='')+'/history/',rsi_history=rsi or prior.get('rsi_history',[]),rsi_status='current' if rsi and rsi[-1]['value'] is not None and rsi[-1]['date']==cutoff else 'stale')
         try:
             if isinstance(entry,str):raise ValueError(entry)
@@ -502,6 +551,6 @@ def main(argv=None):
         result['markets'].append(item);print(key,item['status'],item['latest_date'],len(item['history']),'points',flush=True)
     result['quote_failures_count']=len(failures);result['rate_limited']=stop.is_set()
     validate(result);atomic_json(args.output,result)
-    return 0 if all(source_is_current(m,cutoff) for m in result['markets']) else 1
+    return 0 if all(source_is_current(m,cutoffs[m['id']]) for m in result['markets']) else 1
 
 if __name__=='__main__':raise SystemExit(main())

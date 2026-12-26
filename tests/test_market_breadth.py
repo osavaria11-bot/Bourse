@@ -8,6 +8,21 @@ from unittest.mock import patch
 from scripts import collect_market_breadth as B
 
 class BreadthTests(unittest.TestCase):
+    def test_cutoffs_respect_separate_us_and_canadian_holidays(self):
+        def observed(utc):
+            return B.completed_cutoffs(datetime.fromisoformat(utc))
+        christmas = dict.fromkeys(('sp500', 'tsx', 'europe', 'emerging'), '2026-12-24')
+        self.assertEqual(observed('2026-12-26T12:45:00+00:00'), christmas)
+        self.assertEqual(observed('2026-12-28T23:59:59+00:00'), christmas)
+        self.assertEqual(observed('2026-12-29T00:45:00+00:00'), {
+            **christmas, 'sp500': '2026-12-28', 'europe': '2026-12-28', 'emerging': '2026-12-28',
+        })
+        self.assertEqual(observed('2027-01-02T13:00:00+00:00')['sp500'], '2026-12-31')
+        self.assertEqual(observed('2027-11-26T01:00:00+00:00')['sp500'], '2027-11-24')
+        self.assertEqual(observed('2027-11-26T01:00:00+00:00')['tsx'], '2027-11-25')
+        self.assertEqual(observed('2028-01-01T02:00:00+00:00')['sp500'], '2027-12-31')
+        self.assertEqual(observed('2027-03-27T02:00:00+00:00')['sp500'], '2027-03-25')
+
     def test_counts_are_equal_weighted_and_use_each_stocks_own_sma(self):
         from datetime import date,timedelta
         dates=[(date(2025,1,1)+timedelta(days=i)).isoformat() for i in range(220)]
