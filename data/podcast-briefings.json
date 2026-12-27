@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T13:05:06Z",
+  "checked_at": "2026-12-27T13:06:26Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -28,18 +28,18 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Russia Renews Ukraine Attacks, China Warns of Chip Bill 'Chaos,' More",
-        "published_date": "2026-12-26",
-        "url": "https://omny.fm/shows/bloomberg-news-now/russia-renews-ukraine-attacks-china-warns-of-chip-bill-chaos-more",
+        "title": "Waltz Slams Cuba as 'Shaky' as Pressure Grows, Israel Protests, more",
+        "published_date": "2026-12-27",
+        "url": "https://omny.fm/shows/bloomberg-news-now/waltz-slams-cuba-as-shaky-as-pressure-grows-israel-protests-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/52919a4b-b378-400c-8da6-b52c00cee297/transcript?format=TextWithTimestamps&t=1798288514",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8ed9930d-a8b8-4238-a60d-b52d00cd4df5/transcript?format=TextWithTimestamps&t=1798374543",
         "summary": [
-          "**La Russie a repris ses frappes sur Kyiv après la trêve de Noël.** Bloomberg rapporte qu’une centrale de chauffage et d’électricité a été visée dans la capitale ukrainienne. Deux autres pauses sont prévues, autour du Nouvel An puis du Noël orthodoxe.",
-          "**Pékin menace de riposter si Washington durcit les contrôles sur les puces.** Le ministère chinois du Commerce affirme que le projet pourrait perturber les chaînes de production mondiales. Donald Trump s’était dit préoccupé par les effets du texte, puis a indiqué qu’il pourrait le signer. Le bulletin ne rapporte pas de signature.",
-          "**Trump n’a pas annoncé de décision sur Cuba.** Il dit vouloir trancher dans les prochaines semaines sur d’éventuelles opérations militaires et indique que le secrétaire d’État Marco Rubio mène les négociations.",
-          "**Le Pentagone veut partager de l’information sur les cybermenaces avec le privé.** La stratégie publique publiée la veille de Noël prévoit une collaboration en temps réel avec des entreprises, notamment pour détecter les menaces et renforcer la défense. Bloomberg décrit un élargissement du rôle envisagé pour les entreprises, pas des contrats déjà attribués.",
-          "**Le diesel américain repasse sous les 5 $ US le gallon.** L’AAA donnait une moyenne nationale de ==4,94 $ US==, contre 3,76 $ US au début de la guerre en Iran. Le bulletin rapporte aussi que le bitcoin est retourné autour de 49 000 $ US après avoir dépassé 50 000 $ US à Noël.",
-          "**Les grandes banques américaines ouvriront la saison des résultats le 14 janvier.** JPMorgan, Wells Fargo, Morgan Stanley et Citigroup doivent publier ce jour-là. Selon l’analyste Herman Chan, les investissements pour protéger les systèmes bancaires face aux risques du calcul quantique pourraient alourdir les coûts."
+          "**La République dominicaine a saisi une cargaison de diesel destinée à Cuba.** Des agences américaines ont aidé à l’opération, alors que l’île subit déjà des pénuries de carburant et des pannes prolongées. Mike Waltz, ambassadeur américain à l’ONU, décrit le gouvernement cubain comme affaibli et isolé. Le bulletin ne rapporte pas de décision d’intervention militaire.",
+          "**Des manifestants ont affronté la police à Tel-Aviv.** Le rassemblement contre le gouvernement de Gadi Eisenkot avait été appelé par l’ancien premier ministre Benjamin Netanyahu. Avant la manifestation, Eisenkot a dénoncé des propos incendiaires et annoncé des arrestations liées à des menaces contre des élus.",
+          "**La Serbie élit son président.** Le mouvement de contestation mené par des étudiants cherche à achever la transition politique après plus de dix ans sous Aleksandar Vučić. Le bulletin ne donne pas de résultat.",
+          "**Le Congrès a passé outre le veto de Trump sur les dossiers Epstein.** Trump attribue la défection de certains républicains à des préoccupations électorales. Mick Mulvaney, ancien chef de cabinet par intérim, estime que l’épisode pourrait plutôt peser sur les négociations intérieures; c’est son analyse, pas une décision annoncée.",
+          "**SK Hynix lance la production de sa mémoire HBM4E.** Le fabricant sud-coréen annonce une efficacité énergétique supérieure de ==plus de 20 %== à celle de la génération précédente, sans donner de date de livraison. Counterpoint Research prévoit que Samsung pourrait le dépasser sur le marché de la mémoire à haute bande passante en 2027.",
+          "**Plus de 1 000 vols ont été annulés aux États-Unis dimanche matin.** La FAA cite le manque de personnel et de nouvelles tempêtes sur les deux côtes pendant le retour des voyageurs après Noël."
         ]
       }
     },
