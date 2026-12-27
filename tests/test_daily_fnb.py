@@ -167,15 +167,15 @@ class PermanentTracking(unittest.TestCase):
             "timestamp":[stamp(F.START),stamp("2026-10-20")],"indicators":{"quote":[{"close":[99.99,101.]}],"adjclose":[{"adjclose":[99.99,101.]}]}}]}}
         class Client:
             def json(self,url):return payload
-        official={day:{"close":p,"adjusted_close":p,"source_url":"https://money.tmx.com/en/quote/FBAL%3ACC"} for day,p in [(F.START,99.99),("2026-10-20",101.)]}
-        cfg={"funds":{"FBAL":{"quote_symbol":symbol}}}
+        official={day:{"close":p,"adjusted_close":p,"source_url":"https://money.tmx.com/en/quote/FBAL%3AAQL"} for day,p in [(F.START,99.99),("2026-10-20",101.)]}
+        cfg={"funds":{"FBAL":{"quote_symbol":symbol,"provider":"fidelity"}}}
         # A one-cent correction exceeds the accepted nominal tolerance at $15,
         # represented here by a 0.02 correction at the fixture's $100 price.
         for source in [payload["chart"]["result"][0]["indicators"]["quote"][0]["close"],payload["chart"]["result"][0]["indicators"]["adjclose"][0]["adjclose"]]:source[0]=99.98
         official[F.START].update(close=99.98,adjusted_close=99.98)
         with patch.object(F,"tmx_closes",return_value=official) as fallback:
             collected=F.collect(cfg,{"FBAL"},F.START,"2026-10-20",Client(),anchors={"FBAL":{"date":F.START,"close":100.}})["FBAL"]
-        self.assertEqual(fallback.call_args.args[1],"FBAL:CC")
+        self.assertEqual(fallback.call_args.args[1],"FBAL:AQL")
         # Apply this verified observation to the existing FEQT fixture account.
         q["FEQT"]=collected
         archive=self.root / "data/fnb-performance/days/2026-10-19.json";frozen=archive.read_bytes()

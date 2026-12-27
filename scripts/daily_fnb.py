@@ -430,8 +430,14 @@ def collect(config, tickers, first, last, client=None, preferred_tmx=(), anchors
                 except ValueError as exchange_error:
                     raise ValueError(str(exc) + "; " + str(exchange_error)) from exchange_error
         if ticker in preferred_tmx or revised or any(day not in parsed for day in expected):
-            # TMX identifies Canadian Cboe listings with :CC, not the bare TSX symbol.
-            market_symbol = ticker + ":CC" if symbol.endswith(".NE") else ticker
+            # TMX migrated these verified CAD Cboe listings to its NEO-L
+            # quote identity. The old :CC may return history but no identity.
+            # Keep other listings and all historical price checks unchanged.
+            market_symbol = ticker
+            if symbol.endswith(".NE"):
+                market_symbol += ":AQL" if fidelity_cboe and ticker in {
+                    "FBAL", "FCIN", "FCMO", "FCUL", "FEQT", "FGRO", "FINN",
+                } else ":CC"
             try:
                 official = tmx_closes(client, market_symbol, first, last)
                 if any(day not in official for day in expected):
