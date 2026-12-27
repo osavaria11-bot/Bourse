@@ -3,93 +3,80 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-26",
-  "generated_at": "2026-12-26T10:13:09Z",
-  "editorial_note": "La séance écourtée du 24 décembre s’est terminée en hausse à Toronto et à New York. La Bourse de New York reprend lundi 28; Toronto et Cboe Canada reprennent mardi 29, après le congé du lendemain de Noël. À la reprise, le premier test est de voir si le regain d’appétit pour les actions tient en séance complète avec des taux américains encore élevés, alors que les règles d’application de la trêve restent à préciser.",
+  "edition_date": "2026-12-27",
+  "generated_at": "2026-12-27T10:09:25Z",
+  "editorial_note": "La dernière clôture à Toronto et à New York remonte au 24 décembre. New York rouvre lundi 28 et Toronto mardi 29. Le premier chiffre de la semaine, lundi à 8 h 30, est l’estimation avancée du commerce de marchandises et des stocks aux États-Unis. Mercredi à 14 h paraîtra le compte rendu de la Fed. Les deux publications sont encore à venir; les heures sont celles de Montréal.",
   "stories": [
     {
-      "topic": "États-Unis · inflation et taux",
-      "title": "L’essence freine les prix américains; la demande et les services tiennent",
-      "summary": "Publié le 23 décembre, l’indice des prix des dépenses de consommation (PCE) de novembre a progressé de 0,1 % sur un mois après 0,3 % en octobre. L’essence a baissé de 7,9 %, mais les prix des services ont augmenté de 0,3 % pour un deuxième mois. Hors aliments et énergie, les prix ont monté de 0,2 % sur un mois, comme prévu, et de 3,4 % sur un an, contre 3,3 % en octobre révisé. Le consensus Econoday était aussi de 3,4 % sur un an; pour l’indice total, le réalisé de 3,8 % dépassait en revanche l’attente de 3,7 %. Les dépenses réelles ont rebondi de 0,3 % après −0,1 % en octobre. La croissance du PIB du troisième trimestre a par ailleurs été confirmée à 4,3 % en rythme annualisé. Le rendement de référence du Trésor américain à dix ans est passé de 5,02 % le 22 à 5,03 % le 23; plusieurs chiffres ont été publiés dans la même matinée.",
-      "impact": "Ma lecture : les prix ont moins monté en novembre, mais la baisse de l’essence masque une partie de la pression persistante dans les services. Tant que les dépenses réelles tiennent, la Réserve fédérale a moins de raisons d’assouplir sa politique. Des taux durablement élevés soutiendraient le dollar et renchériraient le financement, en particulier pour les entreprises qui comptent sur des bénéfices lointains ou doivent bientôt refinancer leur dette. Le signal deviendrait plus favorable aux obligations si les prix des services ralentissaient plusieurs mois sans que les dépenses réelles décrochent. Le rebond de novembre ne tranche pas la question de la demande de décembre.",
+      "topic": "Chine · bénéfices et matières premières",
+      "title": "Les bénéfices industriels chinois ralentissent malgré l’essor de l’électronique",
+      "summary": "Les bénéfices des entreprises industrielles suivies par le Bureau national des statistiques chinois ont progressé de 4,9 % sur un an en novembre, contre 20,1 % en octobre. De janvier à novembre, la hausse totale atteint 14,8 %. Sur ces onze mois, les bénéfices des fabricants d’ordinateurs, de matériel de communication et d’autres produits électroniques ont plus que doublé (+103,1 %), tandis que ceux des constructeurs automobiles ont reculé de 28,5 %. Le statisticien chargé du secteur relie une partie de l’essor de l’électronique à la demande liée à l’intelligence artificielle. Les données sont parues dimanche, avant la réouverture des principales places chinoises.",
+      "impact": "Ma lecture : la demande d’équipements pour l’intelligence artificielle peut soutenir certains fournisseurs sans annoncer de reprise généralisée de la consommation chinoise. Pour les exportateurs de matières premières, le signal le plus utile sera de voir si les nouvelles commandes remontent dans plusieurs industries. Une reprise généralisée des commandes rendrait plus crédible un rebond de la demande de métaux; des commandes qui restent faibles en dehors de l’électronique limiteraient cette lecture. Le prochain indice officiel des directeurs d’achat manufacturiers est attendu le 31 décembre à Pékin, soit le 30 à 20 h 30 à Montréal.",
       "source_label": "Reuters",
-      "source_url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
-      "published_date": "2026-12-23"
+      "source_url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/",
+      "published_date": "2026-12-27"
     },
     {
-      "topic": "Canada · croissance et dollar",
-      "title": "Le pétrole ramène le PIB canadien en hausse; les services reculent",
-      "summary": "Le PIB réel canadien a augmenté de 0,2 % en octobre après −0,3 % en septembre. Le résultat correspond à l’estimation provisoire de Statistique Canada et au consensus Reuters. La production de biens a monté de 1,2 %, en partie parce que l’extraction de pétrole et de gaz a rebondi de 4,0 % après des travaux d’entretien. Les services ont reculé de 0,2 %, avec des baisses dans le commerce de gros et de détail. Le premier aperçu de novembre indique −0,1 %, avec un repli de l’extraction et des services publics; Statistique Canada prévient que cette estimation pourrait être plus révisée qu’à l’habitude. Dans la matinée du 23, Reuters relevait 1,4373 $ CA pour 1 $ US, un huard plus faible; les chiffres américains sortis à la même heure empêchent d’isoler le rôle du PIB canadien.",
-      "impact": "Ma lecture : un retour à la normale des installations pétrolières améliore la production mesurée sans élargir forcément la demande intérieure. Si le commerce et les services restent faibles, la Banque du Canada a moins de raisons de relever son taux et les bénéfices des secteurs tournés vers le consommateur demeurent plus vulnérables. À l’inverse, le premier aperçu de novembre montre déjà du mieux dans le commerce : une reprise confirmée dans plusieurs services réduirait le risque d’un trimestre faible. La prochaine décision de taux est prévue le 27 janvier; le détail officiel de novembre arrive le 29. Il faudra donc suivre les données disponibles d’ici la décision plutôt que de traiter l’estimation provisoire comme un fait acquis.",
-      "source_label": "Statistique Canada",
-      "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-fra.htm",
-      "published_date": "2026-12-23"
-    },
-    {
-      "topic": "Commerce · tarifs, métaux et puces",
-      "title": "La trêve sino-américaine gagne six mois; le risque sur les puces reste entier",
-      "summary": "Washington a annoncé le 23 décembre et Pékin a confirmé le 24 la prolongation de la trêve commerciale jusqu’au 10 juillet 2027, alors qu’elle devait expirer le 10 janvier. Elle maintient des plafonds tarifaires et la suspension de certaines restrictions chinoises sur les terres rares. Séparément, Donald Trump a annoncé le 24 son intention de signer le texte adopté par le Congrès qui resserre l’accès de la Chine à des puces avancées. Pékin a évoqué des contre-mesures possibles. À la clôture écourtée du 24, le S&P 500 a gagné 0,71 %, mais les valeurs de semi-conducteurs ont évolué en ordre dispersé.",
-      "impact": "Ma lecture : la prolongation atténue le risque d’une hausse généralisée des coûts à court terme pour les importateurs et les fabricants qui dépendent de ces intrants. Elle laisse toutefois les équipementiers et les vendeurs de puces exposés à des règles sectorielles plus strictes. Le signal à vérifier, à la reprise des séances complètes, est la publication des règles et le traitement effectif des licences. Si les autorisations chinoises deviennent plus lentes ou si les mesures américaines sont plus larges qu’anticipé, les délais d’approvisionnement et les revenus à l’exportation pourraient se détériorer malgré la trêve.",
-      "source_label": "S&P Global",
-      "source_url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/122426-us-china-extend-their-trade-truce-by-six-months-suspending-rare-earth-restrictions",
+      "topic": "États-Unis · taux et commerce",
+      "title": "Les minutes de la Fed préciseront le débat au-delà de la hausse déjà anticipée en janvier",
+      "summary": "La Réserve fédérale publiera mercredi 30 décembre à 14 h, heure de Montréal, le compte rendu de sa réunion des 8 et 9 décembre. Le comité avait alors relevé sa fourchette de 25 points de base, à 4,00–4,25 %, à l’unanimité. Dans le relevé BlueGamma daté du 24 décembre, les swaps sur le taux de financement au jour le jour garanti donnaient une probabilité de 81 % à une hausse le 27 janvier. Il s’agit d’une estimation de marché. Avant cela, lundi 28 à 8 h 30, le Census Bureau publiera une première estimation du commerce de marchandises et des stocks de gros et de détail de novembre.",
+      "impact": "Ma lecture : avec une hausse de janvier déjà largement intégrée, le compte rendu comptera surtout s’il révèle une volonté de relever les taux au-delà de janvier, ou une ouverture à attendre si l’emploi faiblit. Dans le premier cas, les rendements à court terme et le dollar pourraient monter, ce qui pèserait sur les entreprises qui doivent refinancer leur dette. Dans le second, les obligations pourraient souffler. Pour les chiffres du 28, je distinguerai une hausse des importations qui accompagne des ventes solides d’une hausse des stocks parce que les ventes déçoivent. Le compte rendu décrit une réunion passée; les nouvelles données peuvent encore changer la décision de janvier.",
+      "source_label": "Associated Press",
+      "source_url": "https://apnews.com/article/federal-reserve-inflation-interest-rates-jobs-7e08ac5fc9aae1319b448aaea741e803",
       "published_date": "2026-12-24"
     },
     {
-      "topic": "Japon · budget, obligations et yen",
-      "title": "Le Japon approuve un projet de budget record alors que les prix accélèrent à Tokyo",
-      "summary": "Le gouvernement japonais a approuvé le 25 décembre un projet de budget de 151 700 milliards de yens pour l’exercice 2027. Il prévoit 39 500 milliards de nouvelles émissions obligataires et mise sur une forte progression des recettes fiscales. C’est un projet du gouvernement, pas une dépense déjà engagée. Dans la région de Tokyo, l’inflation de décembre hors produits frais, mais énergie comprise, est montée de 2,8 % à 3,1 % sur un an, légèrement sous les 3,2 % attendus dans le sondage Reuters. En excluant aussi l’énergie, elle est passée de 2,5 % à 2,6 %. Le Nikkei a perdu environ 0,6 % pendant la séance du 25, dans des échanges peu nourris.",
-      "impact": "Ma lecture : une inflation qui s’élargit et un budget qui soutient l’activité peuvent maintenir la pression sur les rendements japonais. Si les salaires et les prix à l’échelle nationale confirment cette tendance, un resserrement de la Banque du Japon pourrait soutenir le yen et rendre les obligations locales plus attrayantes pour les investisseurs japonais. Une hausse des rendements liée surtout à la crainte de déficits plus élevés ne soutiendrait pas nécessairement le yen. La suite dépend autant de la crédibilité des prévisions de recettes que des prochains chiffres de prix et de salaires.",
-      "source_label": "Jiji Press, repris par Nippon.com",
-      "source_url": "https://www.nippon.com/en/articles/-/59546",
-      "published_date": "2026-12-25"
+      "topic": "Europe · taux et change",
+      "title": "À la BCE, une voix en faveur d’une pause malgré le risque énergétique",
+      "summary": "Dans un entretien publié le 24 décembre, Yannis Stournaras, gouverneur de la Banque de Grèce et membre du Conseil des gouverneurs de la Banque centrale européenne, a estimé probable une pause lors de la prochaine réunion. Cette opinion ne préjuge pas du vote du 4 février. La banque avait relevé son taux de dépôt de 25 points de base, à 2,75 %, à compter du 23 décembre. Les projections de ses services pour l’inflation moyenne en 2027 sont passées de 2,5 % en septembre à 3,1 % en décembre, surtout à cause des prix de l’énergie et de leur transmission aux autres prix.",
+      "impact": "Ma lecture : si d’autres membres confirment qu’ils veulent attendre et que l’énergie se calme, les rendements européens à court terme pourraient se stabiliser. Face à une Réserve fédérale qui continue de resserrer, cela pourrait limiter le soutien à l’euro. En revanche, une remontée de l’énergie qui passe dans les prix des services rendrait la pause moins probable. La probabilité tirée des swaps américains et les propos d’un gouverneur européen sont des signaux de nature différente : le test est de voir si les prochaines données renforcent ce contraste.",
+      "source_label": "Reuters",
+      "source_url": "https://www.reuters.com/business/finance/ecb-likely-pause-rate-hikes-next-meeting-stournaras-says-2026-12-24/",
+      "published_date": "2026-12-24"
     }
   ],
   "fred_watch": [
     {
-      "series_id": "DGS10",
-      "title": "Dix ans américain : le taux de référence reste au-dessus de 5 %",
-      "explanation": "Le 24 décembre, le rendement du Trésor américain à dix ans à échéance constante était de 5,04 %, contre 5,03 % le 23. Un point de base sur une séance écourtée ne fait pas une tendance. Le niveau du taux, lui, compte pour refinancer la dette et pour la valeur des bénéfices éloignés. Ce rendement de marché est distinct du taux directeur.",
+      "series_id": "T10Y2Y",
+      "title": "Courbe américaine : dix ans et deux ans restent proches",
+      "explanation": "Le 24 décembre, le dix ans du Trésor américain rapportait 0,19 point de pourcentage de plus que le deux ans, contre 0,17 le 23. L’écart est légèrement positif. Après le compte rendu de la Fed, un mouvement du deux ans renseignerait davantage sur les attentes de taux directeurs; un mouvement surtout du dix ans pourrait aussi refléter le risque de détenir de la dette plus longtemps.",
       "observation_date": "2026-12-24",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10"
+      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y"
     },
     {
-      "series_id": "ICSA",
-      "title": "Demandes d’assurance-chômage : deux semaines au même niveau",
-      "explanation": "La semaine terminée le 19 décembre, les nouvelles demandes américaines s’établissaient à 181 000 après correction des variations saisonnières, comme la semaine du 12. Ce relevé ne signale pas une accélération immédiate des mises à pied. Il ne mesure ni les embauches ni la difficulté à retrouver un emploi; le prochain relevé permettra de vérifier si la stabilité se prolonge.",
-      "observation_date": "2026-12-19",
-      "source_url": "https://fred.stlouisfed.org/series/ICSA"
+      "series_id": "NFCI",
+      "title": "Conditions financières : l’indice reste sous la moyenne historique",
+      "explanation": "Pour la semaine terminée le 18 décembre, l’indice des conditions financières de la Réserve fédérale de Chicago s’établissait à −0,438, contre −0,433 le 11. Zéro représente la moyenne historique; un indice négatif indique des conditions globalement plus souples que d’habitude. Le mouvement hebdomadaire est faible et ne signifie pas que chaque emprunteur obtient du crédit à meilleur coût.",
+      "observation_date": "2026-12-18",
+      "source_url": "https://fred.stlouisfed.org/series/NFCI"
     },
     {
-      "series_id": "BAMLH0A0HYM2",
-      "title": "Crédit à haut rendement : la prime n’a pas suivi le taux du Trésor",
-      "explanation": "Au 23 décembre, l’écart de rendement ajusté des options du crédit américain à haut rendement était de 3,55 points de pourcentage, contre 3,58 le 22. La prime de crédit s’est resserrée de trois points de base sur cette observation, même si le dix ans du Trésor montait légèrement. Une prime plus étroite n’efface pas le coût du taux de référence au moment de refinancer.",
-      "observation_date": "2026-12-23",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+      "series_id": "INDPRO",
+      "title": "Production industrielle américaine : léger recul en novembre",
+      "explanation": "En novembre 2026, l’indice américain de production industrielle désaisonnalisé, base 100 en 2022, s’est établi à 102,29, contre 102,42 en octobre. Le recul est d’environ 0,12 % sur un mois. L’indice mesure les volumes dans les usines, les mines et les services publics; un gain des dépenses des ménages ne se répercute pas nécessairement aussitôt sur cet ensemble.",
+      "observation_date": "2026-11-01",
+      "source_url": "https://fred.stlouisfed.org/series/INDPRO"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-26",
-    "source_generated_at": "2026-12-26T10:13:09Z",
-    "intro": "Bonjour, c’est le briefing du samedi vingt-six décembre, préparé à cinq heures treize, heure de Montréal. La dernière séance à Toronto et à New York était celle, écourtée, de la veille de Noël. New York rouvre lundi; Toronto, mardi. D’ici là, voici ce qui a changé dans les chiffres américains et canadiens, dans la trêve avec la Chine et du côté du Japon.",
+    "edition_date": "2026-12-27",
+    "source_generated_at": "2026-12-27T10:09:25Z",
+    "intro": "Bonjour. Voici le briefing du dimanche vingt-sept décembre, préparé à cinq heures neuf, heure de Montréal. Les Bourses américaines rouvrent lundi et Toronto, mardi. Les chiffres américains du commerce et les détails de la dernière réunion de la Réserve fédérale sont encore attendus. En attendant, on a de nouveaux chiffres sur les entreprises industrielles chinoises.",
     "stories": [
       {
-        "title": "L’essence freine les prix américains; la demande et les services tiennent",
-        "text": "On commence aux États-Unis. En novembre, l’essence a coûté moins cher. Ça a calmé l’inflation du mois, mais les services renchérissaient encore au même rythme qu’en octobre. Et sur douze mois, l’inflation hors aliments et énergie a remonté à trois virgule quatre pour cent, comme le prévoyait le consensus Econoday. Autre point : quand on retire l’inflation, les dépenses ont repris de la vigueur en novembre. Le sondage de confiance de décembre, lui, porte sur une période plus récente. Il faudra attendre d’autres chiffres pour voir si ce pessimisme change les achats. Ma lecture : tant que les gens continuent de dépenser et que les prix des services montent, la Réserve fédérale peut garder des taux élevés. Ça soutient le dollar et complique le refinancement des entreprises. Un ralentissement des prix des services pendant plusieurs mois, avec une demande qui tient, changerait le portrait pour les obligations."
+        "title": "Les bénéfices industriels chinois ralentissent malgré l’essor de l’électronique",
+        "text": "On commence avec la Chine. Le chiffre publié dimanche montre que les profits des entreprises industrielles suivies par le bureau statistique sont encore en hausse par rapport à l’an dernier, mais qu’ils montent beaucoup moins vite qu’en octobre. Le plus intéressant, c’est l’écart entre les secteurs. Sur les onze premiers mois de l’année, les profits de l’électronique ont plus que doublé. Les constructeurs automobiles, eux, ont encaissé un recul. Ma lecture : les commandes liées à l’intelligence artificielle peuvent faire une vraie différence pour les fournisseurs d’équipement. Ça ne suffit pas pour dire que les ménages chinois recommencent à dépenser dans tous les secteurs, ni que la demande de matières premières va repartir partout. Le prochain test sera le sondage des directeurs d’achat manufacturiers, mercredi soir à Montréal. Je regarderai les nouvelles commandes. Si le redressement s’étend à plus d’industries, on aura un meilleur argument pour une remontée de la demande de métaux."
       },
       {
-        "title": "Le pétrole ramène le PIB canadien en hausse; les services reculent",
-        "text": "Au Canada, le produit intérieur brut d’octobre a augmenté de deux dixièmes de pour cent, comme prévu. Regardons ce qu’il y a derrière. Une partie du gain vient des installations pétrolières qui ont repris leurs activités après des travaux. Pendant ce temps, les services ont reculé, notamment le commerce de gros et le commerce de détail. Le premier aperçu de novembre donne un léger recul de l’ensemble, même si le commerce y montre du mieux. Statistique Canada prévient que cet aperçu pourrait bouger plus qu’à l’habitude. Ma lecture : quand la production remonte parce que des installations redémarrent, ça ne veut pas dire que les ménages dépensent plus. Si la faiblesse des services persiste, ça réduit les raisons de relever le taux canadien. Si l’amélioration du commerce s’étend au reste des services, la lecture change. La Banque du Canada se prononce le vingt-sept janvier, deux jours avant le chiffre officiel de novembre."
+        "title": "Les minutes de la Fed préciseront le débat au-delà de la hausse déjà anticipée en janvier",
+        "text": "Aux États-Unis, rendez-vous mercredi à deux heures de l’après-midi pour le compte rendu de la Réserve fédérale. On connaît déjà le résultat de la réunion de décembre : une hausse d’un quart de point, à l’unanimité. Ce qu’on veut comprendre, c’est dans quelles conditions les responsables seraient prêts à continuer après janvier. Le relevé des swaps du vingt-quatre décembre montrait que les investisseurs accordaient déjà beaucoup de poids à une hausse à la prochaine réunion. Ma lecture : si plusieurs responsables voulaient poursuivre au-delà, ça pourrait pousser les taux courts et le dollar vers le haut. Si le comité était plus disposé à attendre quand l’emploi faiblit, les obligations pourraient reprendre un peu de terrain. Lundi, les premiers chiffres américains du commerce de marchandises et des stocks donnent un autre repère. Des importations qui montent avec les ventes, ce n’est pas le même signal que des stocks qui s’accumulent faute d’acheteurs."
       },
       {
-        "title": "La trêve sino-américaine gagne six mois; le risque sur les puces reste entier",
-        "text": "Côté commerce, Washington et Pékin ont repoussé à juillet l’expiration de leur trêve. Ça donne du temps aux entreprises qui importent de Chine ou qui ont besoin de terres rares. Mais sur un autre dossier, celui des puces avancées, le président américain a dit qu’il comptait signer le texte adopté par le Congrès. Pékin a évoqué la possibilité de répondre. Je distinguerais donc les deux effets. Le risque d’une remontée générale des tarifs diminue à court terme. Pour les fabricants de puces et d’équipement, le risque sur les licences et l’accès aux clients chinois reste entier. Le grand indice américain a monté pendant la courte séance de la veille de Noël, alors que les fabricants de puces ont évolué en ordre dispersé. Ma lecture : la vraie confirmation viendra des règles qui seront publiées et des délais d’approvisionnement. Si les licences deviennent plus difficiles à obtenir, des coûts et des retards peuvent réapparaître même pendant la trêve."
-      },
-      {
-        "title": "Le Japon approuve un projet de budget record alors que les prix accélèrent à Tokyo",
-        "text": "On termine au Japon. Le gouvernement a approuvé un projet de budget record pour le prochain exercice. Il compte sur des recettes fiscales plus élevées pour limiter ses nouvelles émissions de dette. Le même jour, les données de Tokyo ont montré que l’inflation avait repris de la vitesse, même en retirant l’énergie et les produits frais. Le Nikkei, un des principaux indices de Tokyo, a perdu environ six dixièmes durant cette séance de Noël. Ma lecture : il y a deux raisons possibles pour que les rendements japonais remontent, et elles n’ont pas le même effet sur le yen. Si les salaires et les prix du pays justifient un resserrement de la Banque du Japon, le yen peut se raffermir. Si les taux montent surtout parce que les investisseurs craignent que le gouvernement doive emprunter davantage, le yen pourrait ne pas en profiter. Les prochains chiffres nationaux et les recettes effectivement encaissées aideront à faire la différence."
+        "title": "À la BCE, une voix en faveur d’une pause malgré le risque énergétique",
+        "text": "Puis, du côté de l’Europe, le gouverneur de la Banque de Grèce croit qu’une pause est probable à la prochaine réunion de la Banque centrale européenne. C’est son appréciation. La banque a relevé ses taux en décembre et ses économistes ont revu à la hausse leur prévision d’inflation pour l’an prochain, surtout à cause de l’énergie. Ma lecture : si d’autres membres privilégient aussi l’attente et que l’énergie se calme, les taux courts européens pourraient se stabiliser. Ça donnerait moins de soutien à l’euro si les taux américains remontent au même moment. En revanche, si la hausse de l’énergie continue de se transmettre aux prix des services, le cas pour une pause devient moins solide. Avant la décision du quatre février, je regarderai donc surtout si les pressions se diffusent au-delà des prix de l’énergie."
       }
     ],
-    "watch": "Trois graphiques pour situer la suite. Le vingt-quatre décembre, le dix ans américain était encore juste au-dessus de cinq pour cent. Un mouvement d’un point de base en séance écourtée n’est pas une tendance, mais le niveau continue de compter pour le financement. Pour la semaine terminée le dix-neuf décembre, les nouvelles demandes d’assurance-chômage corrigées pour la saison sont restées à cent quatre-vingt-un mille, comme la semaine précédente. Ça ne veut pas dire qu’on embauche plus. Enfin, le vingt-trois décembre, la prime du crédit américain à haut rendement s’était un peu resserrée, à trois virgule cinquante-cinq points de pourcentage. La prime baisse légèrement, mais le taux du Trésor sur lequel elle s’ajoute reste élevé.",
-    "outro": "Vous trouverez les sources et les graphiques dans le briefing écrit. Bonne fin de semaine."
+    "watch": "Trois graphiques pour préparer la reprise. Le vingt-quatre décembre, le taux américain à dix ans dépassait celui à deux ans de dix-neuf points de base. On verra si les deux durées réagissent de la même façon après le compte rendu. Pour la semaine du dix-huit décembre, l’indice des conditions financières de Chicago était sous zéro, donc plus souple que sa moyenne historique. Ça ne dit pas que le crédit coûte moins cher à tout le monde. Enfin, en novembre, la production industrielle américaine corrigée pour la saison a légèrement reculé. Les volumes des usines, des mines et des services publics peuvent évoluer autrement que les achats des ménages.",
+    "outro": "Les liens vers les sources et les graphiques sont dans le briefing écrit. Bon dimanche."
   }
 }
