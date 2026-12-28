@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-27T13:06:26Z",
+  "checked_at": "2026-12-28T12:59:40Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -26,20 +26,18 @@
       "id": "bloomberg-news-now",
       "name": "Bloomberg News Now",
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
-      "status": "new",
+      "status": "updated",
       "episode": {
-        "title": "Waltz Slams Cuba as 'Shaky' as Pressure Grows, Israel Protests, more",
-        "published_date": "2026-12-27",
-        "url": "https://omny.fm/shows/bloomberg-news-now/waltz-slams-cuba-as-shaky-as-pressure-grows-israel-protests-more",
+        "title": "US Strikes Cuba, Trump to Let China Curbs Become Law,  Winter Storm, More",
+        "published_date": "2026-12-28",
+        "url": "https://omny.fm/shows/bloomberg-news-now/us-strikes-cuba-trump-to-let-china-curbs-become-law-winter-storm-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8ed9930d-a8b8-4238-a60d-b52d00cd4df5/transcript?format=TextWithTimestamps&t=1798374543",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/e88583cd-c314-40e9-a6a8-b52e00d1c3aa/transcript?format=TextWithTimestamps&t=1798462520",
         "summary": [
-          "**La République dominicaine a saisi une cargaison de diesel destinée à Cuba.** Des agences américaines ont aidé à l’opération, alors que l’île subit déjà des pénuries de carburant et des pannes prolongées. Mike Waltz, ambassadeur américain à l’ONU, décrit le gouvernement cubain comme affaibli et isolé. Le bulletin ne rapporte pas de décision d’intervention militaire.",
-          "**Des manifestants ont affronté la police à Tel-Aviv.** Le rassemblement contre le gouvernement de Gadi Eisenkot avait été appelé par l’ancien premier ministre Benjamin Netanyahu. Avant la manifestation, Eisenkot a dénoncé des propos incendiaires et annoncé des arrestations liées à des menaces contre des élus.",
-          "**La Serbie élit son président.** Le mouvement de contestation mené par des étudiants cherche à achever la transition politique après plus de dix ans sous Aleksandar Vučić. Le bulletin ne donne pas de résultat.",
-          "**Le Congrès a passé outre le veto de Trump sur les dossiers Epstein.** Trump attribue la défection de certains républicains à des préoccupations électorales. Mick Mulvaney, ancien chef de cabinet par intérim, estime que l’épisode pourrait plutôt peser sur les négociations intérieures; c’est son analyse, pas une décision annoncée.",
-          "**SK Hynix lance la production de sa mémoire HBM4E.** Le fabricant sud-coréen annonce une efficacité énergétique supérieure de ==plus de 20 %== à celle de la génération précédente, sans donner de date de livraison. Counterpoint Research prévoit que Samsung pourrait le dépasser sur le marché de la mémoire à haute bande passante en 2027.",
-          "**Plus de 1 000 vols ont été annulés aux États-Unis dimanche matin.** La FAA cite le manque de personnel et de nouvelles tempêtes sur les deux côtes pendant le retour des voyageurs après Noël."
+          "**Les États-Unis annoncent une frappe contre Cuba; les contrats boursiers reculent.** Donald Trump a annoncé l’intervention, que Bloomberg décrit comme une escalade après le resserrement des pressions sur l’approvisionnement en pétrole de l’île. Pékin a condamné la frappe et demandé l’arrêt des opérations américaines. Au moment du bulletin, les contrats à terme perdaient ==1,1 % sur le Nasdaq== et 0,6 % sur le S&P 500; le pétrole américain variait peu, autour de 81 $ US le baril.",
+          "**Trump laissera les restrictions sur les puces devenir loi sans les signer.** Bloomberg indique que le texte a été adopté à l’unanimité dans les deux chambres du Congrès. Trump juge les restrictions existantes suffisantes; le Congrès estime qu’il faut des mesures supplémentaires pour réduire le détournement de semi-conducteurs avancés vers la Chine.",
+          "**Singapour dépose deux chefs d’accusation contre Megaspeed.** Les autorités reprochent à l’entreprise son rôle présumé dans une opération concernant des serveurs équipés de puces Nvidia évaluées à environ 162 M$ US. Selon Bloomberg, les accusations portent sur le traitement de produits d’activités criminelles. L’entreprise nie avoir commis des actes répréhensibles et a obtenu un délai avant la prochaine audience en février.",
+          "**Une tempête côtière perturbe les retours des Fêtes.** Des vols étaient déjà annulés au moment du bulletin. Bloomberg prévoyait de fortes pluies sur l’axe Washington–New York–Boston, sur des sols déjà saturés, avec des vents forts et un risque d’inondations côtières. La neige devait surtout toucher les secteurs en altitude."
         ]
       }
     },
@@ -170,18 +168,18 @@
       "id": "bloomberg-daybreak-us",
       "name": "Bloomberg Daybreak: US Edition",
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
-      "status": "unchanged",
+      "status": "updated",
       "episode": {
-        "title": "China Extends US Trade Truce; Winter Storm Impact Christmas Travel",
-        "published_date": "2026-12-24",
-        "url": "https://omny.fm/shows/bloomberg-daybreak/china-extends-us-trade-truce-winter-storm-impact-christmas-travel",
+        "title": "Trump Strikes Cuba in Dramatic Escalation; Chips Restriction Bill Goes Ahead",
+        "published_date": "2026-12-28",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/trump-strikes-cuba-in-dramatic-escalation-chips-restriction-bill-goes-ahead",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/67453427-b072-4cec-8124-b52a00b1f42a/transcript?format=TextWithTimestamps",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/86b5ecc6-bd62-4441-af6a-b52e00b03c7d/transcript?format=TextWithTimestamps&t=1798454656",
         "summary": [
-          "**La prolongation de la trêve avec la Chine ne couvre pas les nouvelles restrictions sur les puces (0:15).** Les discussions tarifaires peuvent se poursuivre jusqu’au 10 juillet, mais Pékin envisage toujours des restrictions sur les terres rares si Washington avance sur les semi-conducteurs. Sur un dossier distinct, Bloomberg rapporte que Singapour engage des poursuites contre Megaspeed International dans l’affaire des puces Nvidia. L’entreprise nie avoir commis des actes répréhensibles; les accusations ne sont pas un jugement.",
-          "**Le diesel américain retombe à 4,99 $ US le gallon (5:57).** Selon les données de l’AAA citées dans les notes de Bloomberg, c’est la première fois depuis juillet qu’il passe sous 5 $. Il avait dépassé 6,50 $ en septembre. Bloomberg relie le recul à une amélioration de l’offre mondiale et rappelle que le diesel alimente les poids lourds, les tracteurs et les génératrices de secours des centres de données.",
-          "**Imperial Brands se dit disposé à accepter une offre d’environ 38 G$ US (6:12).** Le conseil du groupe britannique se montre favorable à une proposition d’Altria et de Japan Tobacco. Il s’agit d’une offre envisagée, pas d’une opération conclue. Bloomberg présente l’expansion hors des États-Unis comme l’un des objectifs d’Altria.",
-          "**Nissan bondit de 13 % à Tokyo et SK Hynix annonce un fonds de 10 G$ US (6:48).** La hausse de Nissan suit des informations sur la reprise des discussions avec Honda et une possible entente d’approvisionnement en moteurs avec Toyota; aucune fusion n’est annoncée. SK Hynix prévoit pour sa part de consacrer le nouveau fonds à l’IA et aux semi-conducteurs."
+          "**Cuba : Trump n’annonce pas de deuxième frappe, mais n’exclut pas une riposte.** Selon l’entretien de Bloomberg, la pression américaine s’était déjà intensifiée par les sanctions et les restrictions sur l’approvisionnement en carburant. L’administration présente l’intervention comme une réponse à une menace; des élus démocrates en contestent la légalité. La rédaction souligne que les démocrates s’apprêtent à prendre le contrôle des deux chambres du Congrès.",
+          "**Les restrictions américaines sur les puces d’IA incluent un suivi des semi-conducteurs.** Le dossier regroupe plusieurs projets de loi, dont l’AI Overwatch Act, le Chip Security Act et le Match Act. Trump dit qu’il laissera le texte devenir loi sans le signer. Pékin affirme que ces mesures contreviennent à l’entente entre les deux présidents et menace de répliquer si elles sont mises en œuvre.",
+          "**Le Brent réagit peu à l’escalade au Liban.** Bloomberg rapporte la mort d’un haut commandant du Hezbollah dans une frappe israélienne et décrit l’épisode comme la plus forte escalade depuis la trêve de juin. La correspondante relève une réaction limitée du marché pétrolier durant ce bulletin, alors que la reprise des exportations du Golfe reste, selon elle, vulnérable aux tensions autour du détroit d’Ormuz.",
+          "**Avengers: Doomsday reste premier au box-office nord-américain.** Bloomberg rapporte ==118 M$ US== de recettes aux États-Unis et au Canada pour le deuxième week-end, en baisse de 68 % sur l’ouverture. À l’échelle mondiale, le film avait franchi le milliard de dollars en quatre jours selon le bulletin."
         ]
       }
     }
