@@ -3,80 +3,93 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-27",
-  "generated_at": "2026-12-27T10:09:25Z",
-  "editorial_note": "La dernière clôture à Toronto et à New York remonte au 24 décembre. New York rouvre lundi 28 et Toronto mardi 29. Le premier chiffre de la semaine, lundi à 8 h 30, est l’estimation avancée du commerce de marchandises et des stocks aux États-Unis. Mercredi à 14 h paraîtra le compte rendu de la Fed. Les deux publications sont encore à venir; les heures sont celles de Montréal.",
+  "edition_date": "2026-12-28",
+  "generated_at": "2026-12-28T10:09:46Z",
+  "editorial_note": "New York reprend aujourd’hui à l’heure habituelle; Toronto et Cboe Canada restent fermés pour le congé du lendemain de Noël observé et rouvrent mardi 29. À 8 h 30, heure de Montréal, le Census Bureau doit publier l’estimation avancée des échanges de marchandises et des stocks américains de novembre. Elle n’était pas encore disponible à la préparation. Une hausse des stocks accompagnée d’importations en hausse peut signaler une reconstitution; des stocks qui montent alors que la demande faiblit pèseraient plutôt sur les commandes futures. À l’ouverture, il faudra aussi vérifier si la faiblesse des semi-conducteurs observée en Asie et en Europe se prolonge aux États-Unis.",
   "stories": [
     {
-      "topic": "Chine · bénéfices et matières premières",
-      "title": "Les bénéfices industriels chinois ralentissent malgré l’essor de l’électronique",
-      "summary": "Les bénéfices des entreprises industrielles suivies par le Bureau national des statistiques chinois ont progressé de 4,9 % sur un an en novembre, contre 20,1 % en octobre. De janvier à novembre, la hausse totale atteint 14,8 %. Sur ces onze mois, les bénéfices des fabricants d’ordinateurs, de matériel de communication et d’autres produits électroniques ont plus que doublé (+103,1 %), tandis que ceux des constructeurs automobiles ont reculé de 28,5 %. Le statisticien chargé du secteur relie une partie de l’essor de l’électronique à la demande liée à l’intelligence artificielle. Les données sont parues dimanche, avant la réouverture des principales places chinoises.",
-      "impact": "Ma lecture : la demande d’équipements pour l’intelligence artificielle peut soutenir certains fournisseurs sans annoncer de reprise généralisée de la consommation chinoise. Pour les exportateurs de matières premières, le signal le plus utile sera de voir si les nouvelles commandes remontent dans plusieurs industries. Une reprise généralisée des commandes rendrait plus crédible un rebond de la demande de métaux; des commandes qui restent faibles en dehors de l’électronique limiteraient cette lecture. Le prochain indice officiel des directeurs d’achat manufacturiers est attendu le 31 décembre à Pékin, soit le 30 à 20 h 30 à Montréal.",
-      "source_label": "Reuters",
-      "source_url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/",
+      "topic": "États-Unis · semi-conducteurs",
+      "title": "Les restrictions américaines sur les puces avancent sans signature présidentielle",
+      "summary": "Donald Trump a déclaré dimanche 27 décembre qu’il ne signerait plus le texte adopté par le Congrès sur les exportations de puces avancées vers la Chine, mais qu’il le laisserait devenir loi. C’est un changement depuis la veille de Noël, où il disait vouloir le signer. La mesure devrait devenir loi le 1er janvier si aucun veto n’intervient; les modalités d’application restent à préciser. Lundi, le KOSPI de Séoul a clôturé en baisse de 2,05 %. À Amsterdam, ASML perdait environ 1,2 % en cours de séance européenne, au pointage de Reuters. Ces mouvements ne mesurent pas à eux seuls l’impact de la future réglementation.",
+      "impact": "Ma lecture : le changement de posture ne relâche pas les restrictions. Le risque pour les fabricants américains et les équipementiers alliés se joue dans le périmètre des puces et du matériel soumis à autorisation, puis dans le nombre de licences effectivement accordées. Si les règles touchent plus de produits que prévu, certaines ventes et livraisons pourraient être reportées ou perdues. Des licences prévisibles pour des produits clairement délimités atténueraient ce risque. La trêve sur les droits de douane peut tenir pendant que les restrictions technologiques se resserrent.",
+      "source_label": "CBS News",
+      "source_url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
       "published_date": "2026-12-27"
     },
     {
-      "topic": "États-Unis · taux et commerce",
-      "title": "Les minutes de la Fed préciseront le débat au-delà de la hausse déjà anticipée en janvier",
-      "summary": "La Réserve fédérale publiera mercredi 30 décembre à 14 h, heure de Montréal, le compte rendu de sa réunion des 8 et 9 décembre. Le comité avait alors relevé sa fourchette de 25 points de base, à 4,00–4,25 %, à l’unanimité. Dans le relevé BlueGamma daté du 24 décembre, les swaps sur le taux de financement au jour le jour garanti donnaient une probabilité de 81 % à une hausse le 27 janvier. Il s’agit d’une estimation de marché. Avant cela, lundi 28 à 8 h 30, le Census Bureau publiera une première estimation du commerce de marchandises et des stocks de gros et de détail de novembre.",
-      "impact": "Ma lecture : avec une hausse de janvier déjà largement intégrée, le compte rendu comptera surtout s’il révèle une volonté de relever les taux au-delà de janvier, ou une ouverture à attendre si l’emploi faiblit. Dans le premier cas, les rendements à court terme et le dollar pourraient monter, ce qui pèserait sur les entreprises qui doivent refinancer leur dette. Dans le second, les obligations pourraient souffler. Pour les chiffres du 28, je distinguerai une hausse des importations qui accompagne des ventes solides d’une hausse des stocks parce que les ventes déçoivent. Le compte rendu décrit une réunion passée; les nouvelles données peuvent encore changer la décision de janvier.",
-      "source_label": "Associated Press",
-      "source_url": "https://apnews.com/article/federal-reserve-inflation-interest-rates-jobs-7e08ac5fc9aae1319b448aaea741e803",
-      "published_date": "2026-12-24"
+      "topic": "Japon · taux et devises",
+      "title": "La Banque du Japon voit dans le yen faible un risque pour les prix",
+      "summary": "Le résumé publié lundi des discussions de la Banque du Japon des 17 et 18 décembre montre que plusieurs responsables craignaient qu’un yen faible fasse monter les prix en renchérissant les importations. Certains voulaient poursuivre le relèvement des taux; d’autres jugeaient préférable d’attendre de voir si les salaires et la consommation s’amélioraient. La banque avait porté son taux directeur à 1,50 % à cette réunion. En séance asiatique lundi, Reuters relevait un passage autour de 162,4 yens par dollar américain, alors le niveau le plus faible du yen depuis la fin de juillet.",
+      "impact": "Ma lecture : le coût des importations, notamment de l’énergie, peut justifier des taux japonais plus élevés même si la demande des ménages reste fragile. Si la hausse des salaires confirme que la demande peut absorber un nouveau relèvement, les rendements japonais pourraient monter et le yen se raffermir, surtout si l’écart de taux avec les États-Unis se réduit. Si les taux américains restent élevés et que les salaires japonais déçoivent, la faiblesse du yen peut persister. Je surveillerai séparément les prix des services et les signes d’intervention sur le change, qui n’équivaut pas à une hausse de taux.",
+      "source_label": "Banque du Japon",
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "published_date": "2026-12-28"
     },
     {
-      "topic": "Europe · taux et change",
-      "title": "À la BCE, une voix en faveur d’une pause malgré le risque énergétique",
-      "summary": "Dans un entretien publié le 24 décembre, Yannis Stournaras, gouverneur de la Banque de Grèce et membre du Conseil des gouverneurs de la Banque centrale européenne, a estimé probable une pause lors de la prochaine réunion. Cette opinion ne préjuge pas du vote du 4 février. La banque avait relevé son taux de dépôt de 25 points de base, à 2,75 %, à compter du 23 décembre. Les projections de ses services pour l’inflation moyenne en 2027 sont passées de 2,5 % en septembre à 3,1 % en décembre, surtout à cause des prix de l’énergie et de leur transmission aux autres prix.",
-      "impact": "Ma lecture : si d’autres membres confirment qu’ils veulent attendre et que l’énergie se calme, les rendements européens à court terme pourraient se stabiliser. Face à une Réserve fédérale qui continue de resserrer, cela pourrait limiter le soutien à l’euro. En revanche, une remontée de l’énergie qui passe dans les prix des services rendrait la pause moins probable. La probabilité tirée des swaps américains et les propos d’un gouverneur européen sont des signaux de nature différente : le test est de voir si les prochaines données renforcent ce contraste.",
+      "topic": "Énergie · gaz naturel liquéfié",
+      "title": "Le gaz russe doit trouver d’autres acheteurs à l’approche de l’échéance européenne",
+      "summary": "Le 28 décembre, le vice-premier ministre russe Alexandre Novak a déclaré que la Russie redirigerait son gaz naturel liquéfié vers d’autres marchés en 2027. Novatek a annoncé des ententes avec des acheteurs en Turquie, en Chine et au Vietnam. Ces déclarations précèdent l’échéance européenne du 1er janvier 2027 pour les contrats de long terme de gaz naturel liquéfié russe; le gaz par gazoduc suit un calendrier distinct. La nouvelle vérifiable est l’intention annoncée de rediriger les cargaisons, pas leur livraison effective ni le volume que l’Europe devra remplacer au prix courant.",
+      "impact": "Ma lecture : même si le volume total de gaz disponible dans le monde change peu, les itinéraires et le nombre de fournisseurs accessibles à l’Europe changent. Si les stocks européens baissent rapidement ou que la saison froide accroît les besoins, l’Europe pourrait devoir surenchérir pour des livraisons non russes, ce qui soutiendrait les prix européens et les exportateurs capables d’accroître leurs expéditions. Si les stocks tiennent et que les contrats de remplacement couvrent les besoins, l’effet sur les prix au comptant pourrait rester limité. Après le 1er janvier, le test sera le rythme des arrivées aux terminaux, avec les stocks et la température.",
       "source_label": "Reuters",
-      "source_url": "https://www.reuters.com/business/finance/ecb-likely-pause-rate-hikes-next-meeting-stournaras-says-2026-12-24/",
-      "published_date": "2026-12-24"
+      "source_url": "https://www.reuters.com/business/energy/russia-redirect-lng-supplies-away-europe-eu-ban-looms-2026-12-28/",
+      "published_date": "2026-12-28"
+    },
+    {
+      "topic": "Caraïbes · transport et tourisme",
+      "title": "Washington annonce des frappes à Cuba; le transport aérien est le premier canal à surveiller",
+      "summary": "Le président américain a annoncé des frappes à Cuba tôt lundi 28 décembre. Les autorités cubaines ont condamné l’action. L’Associated Press rapporte que le régulateur américain de l’aviation a temporairement interdit aux compagnies américaines l’accès à l’espace aérien cubain, jusqu’à lundi après-midi selon l’avis rapporté. Cette mesure vise les compagnies américaines et ne permet pas de déduire des annulations chez les transporteurs canadiens. Avant l’ouverture à New York, il n’y avait pas de réaction de clôture nord-américaine à mesurer.",
+      "impact": "Ma lecture : l’effet économique immédiat à surveiller passe par les vols, les correspondances et les réservations touristiques. Une restriction brève touche surtout les horaires. Une prolongation, un élargissement des restrictions ou des annulations annoncées par les transporteurs changeraient le coût des opérations et le nombre de voyageurs desservis. Le contrôle concret, lundi après-midi, est de distinguer l’expiration ou la prolongation de l’avis américain des décisions propres aux compagnies. Les éléments vérifiés ne suffisent pas à conclure à un choc d’offre mondial sur le pétrole.",
+      "source_label": "Associated Press, repris par ABC News",
+      "source_url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+      "published_date": "2026-12-28"
     }
   ],
   "fred_watch": [
     {
-      "series_id": "T10Y2Y",
-      "title": "Courbe américaine : dix ans et deux ans restent proches",
-      "explanation": "Le 24 décembre, le dix ans du Trésor américain rapportait 0,19 point de pourcentage de plus que le deux ans, contre 0,17 le 23. L’écart est légèrement positif. Après le compte rendu de la Fed, un mouvement du deux ans renseignerait davantage sur les attentes de taux directeurs; un mouvement surtout du dix ans pourrait aussi refléter le risque de détenir de la dette plus longtemps.",
-      "observation_date": "2026-12-24",
-      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y"
+      "series_id": "VIXCLS",
+      "title": "Volatilité : le dernier relevé précède les nouvelles du week-end",
+      "explanation": "Le 23 décembre, l’indice VIX s’établissait à 15,68 points, contre 17,35 le 22. Il mesure la volatilité attendue à court terme que reflètent les options sur le S&P 500, pas une perte prévue sur l’indice. Cette observation précède les nouvelles sur les puces et Cuba; le prochain relevé permettra de voir si la protection contre les variations de marché coûte davantage.",
+      "observation_date": "2026-12-23",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
-      "series_id": "NFCI",
-      "title": "Conditions financières : l’indice reste sous la moyenne historique",
-      "explanation": "Pour la semaine terminée le 18 décembre, l’indice des conditions financières de la Réserve fédérale de Chicago s’établissait à −0,438, contre −0,433 le 11. Zéro représente la moyenne historique; un indice négatif indique des conditions globalement plus souples que d’habitude. Le mouvement hebdomadaire est faible et ne signifie pas que chaque emprunteur obtient du crédit à meilleur coût.",
-      "observation_date": "2026-12-18",
-      "source_url": "https://fred.stlouisfed.org/series/NFCI"
-    },
-    {
-      "series_id": "INDPRO",
-      "title": "Production industrielle américaine : léger recul en novembre",
-      "explanation": "En novembre 2026, l’indice américain de production industrielle désaisonnalisé, base 100 en 2022, s’est établi à 102,29, contre 102,42 en octobre. Le recul est d’environ 0,12 % sur un mois. L’indice mesure les volumes dans les usines, les mines et les services publics; un gain des dépenses des ménages ne se répercute pas nécessairement aussitôt sur cet ensemble.",
+      "series_id": "PCEPILFE",
+      "title": "Inflation américaine : le rythme annuel de base atteint 3,4 %",
+      "explanation": "En novembre 2026, l’indice des prix des dépenses de consommation hors aliments et énergie dans SAVY a augmenté de 3,41 % sur douze mois, contre 3,32 % en octobre. Le graphique transforme l’indice mensuel désaisonnalisé en variation annuelle. L’accélération sur douze mois ne contredit pas le ralentissement entre octobre et novembre sur un seul mois, les périodes de calcul étant différentes.",
       "observation_date": "2026-11-01",
-      "source_url": "https://fred.stlouisfed.org/series/INDPRO"
+      "source_url": "https://fred.stlouisfed.org/series/PCEPILFE"
+    },
+    {
+      "series_id": "BAMLH0A0HYM2",
+      "title": "Crédit américain : le dernier écart donne un point de départ à la réouverture",
+      "explanation": "Le 23 décembre, l’écart de rendement ajusté des options des obligations américaines à haut rendement était de 3,55 points de pourcentage, contre 3,58 le 22. Il s’agit de la prime par rapport aux titres du Trésor, pas du rendement total de ces obligations. Un élargissement à la reprise serait un indice de tension sur le financement des emprunteurs plus risqués, à vérifier avant de généraliser un mouvement des actions au crédit.",
+      "observation_date": "2026-12-23",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-27",
-    "source_generated_at": "2026-12-27T10:09:25Z",
-    "intro": "Bonjour. Voici le briefing du dimanche vingt-sept décembre, préparé à cinq heures neuf, heure de Montréal. Les Bourses américaines rouvrent lundi et Toronto, mardi. Les chiffres américains du commerce et les détails de la dernière réunion de la Réserve fédérale sont encore attendus. En attendant, on a de nouveaux chiffres sur les entreprises industrielles chinoises.",
+    "edition_date": "2026-12-28",
+    "source_generated_at": "2026-12-28T10:09:46Z",
+    "intro": "Bonjour. Voici le briefing du lundi vingt-huit décembre, préparé à cinq heures neuf, heure de Montréal. New York rouvre ce matin, mais Toronto reste fermé jusqu’à demain. Les premiers chiffres américains du commerce de marchandises et des stocks sont encore attendus à huit heures trente. D’ici là, on fait le point sur les puces, le yen, le gaz européen et le transport dans les Caraïbes.",
     "stories": [
       {
-        "title": "Les bénéfices industriels chinois ralentissent malgré l’essor de l’électronique",
-        "text": "On commence avec la Chine. Le chiffre publié dimanche montre que les profits des entreprises industrielles suivies par le bureau statistique sont encore en hausse par rapport à l’an dernier, mais qu’ils montent beaucoup moins vite qu’en octobre. Le plus intéressant, c’est l’écart entre les secteurs. Sur les onze premiers mois de l’année, les profits de l’électronique ont plus que doublé. Les constructeurs automobiles, eux, ont encaissé un recul. Ma lecture : les commandes liées à l’intelligence artificielle peuvent faire une vraie différence pour les fournisseurs d’équipement. Ça ne suffit pas pour dire que les ménages chinois recommencent à dépenser dans tous les secteurs, ni que la demande de matières premières va repartir partout. Le prochain test sera le sondage des directeurs d’achat manufacturiers, mercredi soir à Montréal. Je regarderai les nouvelles commandes. Si le redressement s’étend à plus d’industries, on aura un meilleur argument pour une remontée de la demande de métaux."
+        "title": "Les restrictions américaines sur les puces avancent sans signature présidentielle",
+        "text": "On commence avec les semi-conducteurs. Dimanche, Donald Trump a dit qu’il ne signerait pas le texte adopté par le Congrès, alors qu’il comptait le faire la veille de Noël. Il a aussi dit qu’il allait le laisser devenir loi. Le texte devrait donc devenir loi le premier janvier, si le président ne met pas son veto. Il faudra encore voir comment les autorités vont les appliquer. À Séoul, le principal indice a terminé la journée avec un recul d’un peu plus de deux pour cent. À Amsterdam, le fabricant d’équipement ASML était en baisse au pointage de la matinée, avant la clôture. Ma lecture : ce ne sont pas les allers-retours autour de la signature qui vont décider des ventes. Ce seront les licences et les produits visés. Si le périmètre est plus large que prévu, des commandes pourraient être déplacées ou annulées. Si les règles sont précises et les licences prévisibles, une partie de ce risque retombe."
       },
       {
-        "title": "Les minutes de la Fed préciseront le débat au-delà de la hausse déjà anticipée en janvier",
-        "text": "Aux États-Unis, rendez-vous mercredi à deux heures de l’après-midi pour le compte rendu de la Réserve fédérale. On connaît déjà le résultat de la réunion de décembre : une hausse d’un quart de point, à l’unanimité. Ce qu’on veut comprendre, c’est dans quelles conditions les responsables seraient prêts à continuer après janvier. Le relevé des swaps du vingt-quatre décembre montrait que les investisseurs accordaient déjà beaucoup de poids à une hausse à la prochaine réunion. Ma lecture : si plusieurs responsables voulaient poursuivre au-delà, ça pourrait pousser les taux courts et le dollar vers le haut. Si le comité était plus disposé à attendre quand l’emploi faiblit, les obligations pourraient reprendre un peu de terrain. Lundi, les premiers chiffres américains du commerce de marchandises et des stocks donnent un autre repère. Des importations qui montent avec les ventes, ce n’est pas le même signal que des stocks qui s’accumulent faute d’acheteurs."
+        "title": "La Banque du Japon voit dans le yen faible un risque pour les prix",
+        "text": "Au Japon, on a maintenant le résumé de la réunion de décembre de la banque centrale. Certains responsables craignent que la faiblesse du yen renchérisse les importations et finisse par faire monter les prix. D’autres veulent voir plus de progrès dans les salaires et la consommation avant de bouger de nouveau. Le taux japonais avait été relevé à un et demi pour cent. Malgré ça, le yen touchait un creux de plusieurs mois contre le dollar pendant la séance asiatique. Ma lecture : une nouvelle hausse au Japon peut aider le yen si elle réduit l’écart avec les États-Unis. Si les taux américains restent élevés ou si la demande japonaise faiblit, on ne peut pas compter sur ce scénario. Un geste pour soutenir le yen sur le marché des changes serait aussi une chose différente d’un relèvement des taux. Je regarderai les salaires et les prix des services pour voir ce qui justifie un changement durable."
       },
       {
-        "title": "À la BCE, une voix en faveur d’une pause malgré le risque énergétique",
-        "text": "Puis, du côté de l’Europe, le gouverneur de la Banque de Grèce croit qu’une pause est probable à la prochaine réunion de la Banque centrale européenne. C’est son appréciation. La banque a relevé ses taux en décembre et ses économistes ont revu à la hausse leur prévision d’inflation pour l’an prochain, surtout à cause de l’énergie. Ma lecture : si d’autres membres privilégient aussi l’attente et que l’énergie se calme, les taux courts européens pourraient se stabiliser. Ça donnerait moins de soutien à l’euro si les taux américains remontent au même moment. En revanche, si la hausse de l’énergie continue de se transmettre aux prix des services, le cas pour une pause devient moins solide. Avant la décision du quatre février, je regarderai donc surtout si les pressions se diffusent au-delà des prix de l’énergie."
+        "title": "Le gaz russe doit trouver d’autres acheteurs à l’approche de l’échéance européenne",
+        "text": "Passons à l’énergie. L’Union européenne arrive à l’échéance du premier janvier pour le gaz naturel liquéfié russe vendu sous contrat de long terme. Le gaz acheminé par gazoduc suit un autre calendrier. Moscou dit avoir prévu d’autres acheteurs pour les cargaisons. Ce qu’on ne sait pas encore, c’est combien de livraisons auront réellement lieu, ni à quel prix les acheteurs européens vont couvrir leurs besoins. Ma lecture : le volume de gaz dans le monde peut rester à peu près le même, mais ça ne règle pas la question de qui peut acheter quelle cargaison, ni du coût du transport. Si les Européens doivent remplacer plus de gaz que prévu en pleine saison de chauffage, ils peuvent faire monter le prix des livraisons disponibles. Si les stocks tiennent et que les cargaisons de remplacement arrivent, la pression sur les prix peut rester limitée."
+      },
+      {
+        "title": "Washington annonce des frappes à Cuba; le transport aérien est le premier canal à surveiller",
+        "text": "Enfin, Washington a annoncé tôt ce matin des frappes à Cuba, que les autorités cubaines ont condamnées. D’après l’Associated Press, le régulateur américain a temporairement interdit aux compagnies américaines d’utiliser l’espace aérien cubain. L’avis rapporté court jusqu’à cet après-midi. Il ne permet pas de dire ce que les compagnies canadiennes feront de leurs propres horaires. Ma lecture : pour les compagnies aériennes et le tourisme, il faut regarder combien de temps dure la restriction et si elle s’étend. Si elle est brève, on parle d’abord d’un problème d’horaire. Si elle se prolonge, ça peut changer les réservations et le coût des opérations. Cet après-midi, la vérification utile, ce sera l’état de l’avis et les annonces distinctes des transporteurs. Pour le marché mondial du pétrole, les faits vérifiés à cette heure ne permettent pas de conclure à une baisse de l’offre."
       }
     ],
-    "watch": "Trois graphiques pour préparer la reprise. Le vingt-quatre décembre, le taux américain à dix ans dépassait celui à deux ans de dix-neuf points de base. On verra si les deux durées réagissent de la même façon après le compte rendu. Pour la semaine du dix-huit décembre, l’indice des conditions financières de Chicago était sous zéro, donc plus souple que sa moyenne historique. Ça ne dit pas que le crédit coûte moins cher à tout le monde. Enfin, en novembre, la production industrielle américaine corrigée pour la saison a légèrement reculé. Les volumes des usines, des mines et des services publics peuvent évoluer autrement que les achats des ménages.",
-    "outro": "Les liens vers les sources et les graphiques sont dans le briefing écrit. Bon dimanche."
+    "watch": "Trois graphiques en terminant. Le vingt-trois décembre, la volatilité attendue sur le principal indice américain avait baissé. Ce relevé est antérieur aux nouvelles du week-end. Ensuite, les prix des dépenses de consommation hors aliments et énergie montaient encore d’environ trois virgule quatre pour cent sur douze mois en novembre. Ce rythme annuel est différent du mouvement du seul mois. Enfin, au vingt-trois décembre, la prime du crédit américain à haut rendement s’était un peu resserrée. Si elle s’élargit à la reprise, ça nous dira que la pression se fait sentir du côté du financement aussi.",
+    "outro": "Les sources et les graphiques sont dans le briefing écrit. Bonne journée."
   }
 }
