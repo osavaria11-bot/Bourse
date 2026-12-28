@@ -1,44 +1,28 @@
 {
   "schema_version": 1,
   "kind": "savy_weekly_reports",
-  "generated_at": "2026-12-17T02:06:04Z",
+  "generated_at": "2026-12-28T07:06:48+00:00",
   "reports": {
     "real_estate": {
       "title": "Débriefing immobilier",
-      "edition_date": "2026-12-16",
+      "edition_date": "2026-12-28",
       "document_scope": "full",
-      "summary": "Priorité à la diligence du 129-129A, boulevard Saint-Jean-Baptiste à Châteauguay, demandé à 995 000 $. Les baux annoncés sont échelonnés jusqu’en 2031. Environ 62 200 $ de RNE annuel documenté soutiendraient un seuil illustratif de 6,25 %. Depuis le brief du 2 novembre, le taux directeur a monté de 25 pb à 2,75 %, tandis que le Canada 5 ans a reculé de 32 pb à 3,26 % au 14 décembre. L’enquête locative de la SCHL donne 4,2 % de vacance au Canada, 5,0 % à Montréal et 2,8 % dans la RMR de Québec. Trois inscriptions actives ont été vérifiées le 16 décembre.",
+      "summary": "Refinancement fixe à recoter. Au 24 décembre, les rendements Canada 5 et 10 ans atteignent 3,40 % et 3,70 %, +14 et +15 pb face au 14 décembre. Le taux directeur demeure à 2,75 %. Morguard a clôturé 1,103 G$ d’intérêts résidentiels avec 512 M$ de prêts repris et 225 M$ de financement vendeur. Au Québec, Canadian Net a publié une vente à 2,675 M$ et un cap de 6,75 % pour une station-service à Québec. À Châteauguay, le 129–129A reste la première diligence à 995 000 $ demandés. Vérifier le périmètre vendu et le RNE de 62 187,50 $ requis au seuil illustratif de 6,25 %. Aucune nouvelle piste ne passe le filtre au prix affiché.",
       "highlights": [
-        "Financement. Le 9 décembre, le taux directeur est passé de 2,50 % à 2,75 %. Au 14 décembre, les références Canada 5 ans et 10 ans valent 3,26 % et 3,55 %, soit −32 et −29 pb depuis le 29 octobre. Le préférentiel RBC est monté à 4,95 % le 10 décembre. Faire recoter le fixe, le variable et l’assuré.",
-        "Canada. CBRE chiffre les investissements du T3 à 16,8 G$, concentrés dans de grandes opérations, avec 15,5 % de transactions en moins. Le dernier cap national CBRE vérifié reste celui du T3, à 6,56 %.",
-        "Québec. La vacance à Montréal est passée de 2,9 % à 5,0 %, contre 4,2 % au Canada. À Québec, elle est de 2,8 %, avec une détente concentrée sur la Rive-Sud. Réviser la vacance et les concessions selon le secteur et l’âge de l’immeuble.",
-        "Montérégie. Un triplex du chemin du Lac à Longueuil s’est vendu 675 000 $ le 4 décembre, soit 225 000 $ par logement. Une publication du 10 novembre rapporte une vente de 34 M$ au 1501, rue Ampère à Boucherville, avec date de clôture non divulguée. Le RNE et les taux de capitalisation de ces ventes sont non divulgués.",
-        "Suivi du 25, route 104. Toujours demandé à 1,495 M$; la fiche donne le 17 octobre comme date de mise en marché. Les revenus bruts publiés demeurent contradictoires et le RNE reste à établir."
+        "Le 24 décembre, Canada 5 ans à 3,40 % et 10 ans à 3,70 %. Comparer des offres à même actif, quotité, amortissement et terme.",
+        "Morguard a clôturé le 23 décembre. Les hypothèques reprises affichent 3,51 % en moyenne; le financement vendeur de 225 M$ est à 3 % pendant un an, puis 5 % si prolongé de six mois.",
+        "Québec. Vente de la station-service conclue le 3 décembre et dévoilée le 18 décembre. Prix de 2,675 M$ et cap publié de 6,75 %. RNE non divulgué. Les ventes au détail d’octobre ont baissé de 0,9 % dans la province.",
+        "Montérégie. Le prix de 107 M$ de l’ancien terrain Northvolt a été divulgué le 17 décembre. Transaction en contexte judiciaire, prix indicatif de 5,94 $ par pi² de terrain.",
+        "129–129A à Châteauguay. À 995 000 $ demandés, 62 187,50 $ de RNE correspondent à 6,25 % au prix demandé. Le loyer de base requis avant autres charges atteint 76 135,50 $ si le bailleur assume toutes les taxes. Périmètre et RNE à établir."
       ],
-      "opportunities": [
-        {
-          "address": "129-129A, boulevard Saint-Jean-Baptiste, local 102",
-          "city": "Châteauguay",
-          "detail": "Commerce et services. Prix demandé de 995 000 $ + taxes, 3 488 pi² affichés et 285,26 $/pi². Fiche du 5 décembre, active le 16. Les baux annoncés se terminent en 2028, 2029 et 2031. Confirmer la portée du titre et vérifier si le RNE annuel atteint environ 62 200 $ au seuil illustratif de 6,25 %. RNE et cap sur prix demandé non divulgués."
-        },
-        {
-          "address": "419, 3e Rang",
-          "city": "Saint-Jean-sur-Richelieu",
-          "detail": "Industriel. Prix demandé de 6,75 M$ + taxes, 20 604 pi² bâtis et 327,61 $/pi². Fiche du 10 décembre, active le 16. La cour sur un terrain de 246 487 pi² peut générer un revenu d’entreposage. Confirmer le zonage et la capacité de générer 455 625 $ de RNE annuel au seuil illustratif de 6,75 %. RNE et cap sur prix demandé non divulgués."
-        },
-        {
-          "address": "101, rue Marcel",
-          "city": "Salaberry-de-Valleyfield",
-          "detail": "Quatre logements, prix demandé de 575 000 $, soit 143 750 $ par logement. Fiche du 2 décembre, active le 16. L’addenda affiche 36 900 $ bruts réels et 52 800 $ bruts potentiels. Le prix ou le revenu doit évoluer pour soutenir la dette du scénario. Vérifier les loyers, la légalité du sous-sol et le titre. RNE et cap sur prix demandé non divulgués."
-        }
-      ],
+      "opportunities": [],
       "document": {
-        "path": "reports/real-estate/2026-12-16.pdf",
-        "label": "Ouvrir le rapport immobilier complet - 16 décembre 2026",
+        "path": "reports/real-estate/2026-12-28.pdf",
+        "label": "Ouvrir le rapport immobilier complet - 28 décembre 2026",
         "mime_type": "application/pdf",
-        "pages": 7,
-        "size_bytes": 125338,
-        "sha256": "dfbe9eb5fabd5b47a50ff7c04ab239bc739dc57000ee4fa45fa0b3a62156a813"
+        "pages": 6,
+        "size_bytes": 115300,
+        "sha256": "6ef54dd3f8788f128e6d9dbb86192c9e4388130910895aad8abece3d46f89d3b"
       }
     },
     "stocks": {
