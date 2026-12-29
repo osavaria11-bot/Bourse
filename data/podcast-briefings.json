@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T12:59:40Z",
+  "checked_at": "2026-12-29T13:06:49Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -28,16 +28,17 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "US Strikes Cuba, Trump to Let China Curbs Become Law,  Winter Storm, More",
-        "published_date": "2026-12-28",
-        "url": "https://omny.fm/shows/bloomberg-news-now/us-strikes-cuba-trump-to-let-china-curbs-become-law-winter-storm-more",
+        "title": "Questions About Next Steps for Cuba, Thousands Loser Power in Nor’easter, More",
+        "published_date": "2026-12-29",
+        "url": "https://omny.fm/shows/bloomberg-news-now/questions-about-next-steps-for-cuba-thousands-loser-power-in-nor-easter-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/e88583cd-c314-40e9-a6a8-b52e00d1c3aa/transcript?format=TextWithTimestamps&t=1798462520",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2b4bdd06-0000-4c6d-a3c2-b52f00d44fc1/transcript?format=TextWithTimestamps&t=1798548873",
         "summary": [
-          "**Les États-Unis annoncent une frappe contre Cuba; les contrats boursiers reculent.** Donald Trump a annoncé l’intervention, que Bloomberg décrit comme une escalade après le resserrement des pressions sur l’approvisionnement en pétrole de l’île. Pékin a condamné la frappe et demandé l’arrêt des opérations américaines. Au moment du bulletin, les contrats à terme perdaient ==1,1 % sur le Nasdaq== et 0,6 % sur le S&P 500; le pétrole américain variait peu, autour de 81 $ US le baril.",
-          "**Trump laissera les restrictions sur les puces devenir loi sans les signer.** Bloomberg indique que le texte a été adopté à l’unanimité dans les deux chambres du Congrès. Trump juge les restrictions existantes suffisantes; le Congrès estime qu’il faut des mesures supplémentaires pour réduire le détournement de semi-conducteurs avancés vers la Chine.",
-          "**Singapour dépose deux chefs d’accusation contre Megaspeed.** Les autorités reprochent à l’entreprise son rôle présumé dans une opération concernant des serveurs équipés de puces Nvidia évaluées à environ 162 M$ US. Selon Bloomberg, les accusations portent sur le traitement de produits d’activités criminelles. L’entreprise nie avoir commis des actes répréhensibles et a obtenu un délai avant la prochaine audience en février.",
-          "**Une tempête côtière perturbe les retours des Fêtes.** Des vols étaient déjà annulés au moment du bulletin. Bloomberg prévoyait de fortes pluies sur l’axe Washington–New York–Boston, sur des sols déjà saturés, avec des vents forts et un risque d’inondations côtières. La neige devait surtout toucher les secteurs en altitude."
+          "**Trump menace de nouvelles frappes si les pourparlers avec Cuba échouent.** La Maison-Blanche justifie l’intervention par une menace qu’elle attribue à un programme d’armement cubain. Bloomberg relève des messages contradictoires sur son objectif : répondre à cette menace présumée ou accroître la pression pour un changement de régime. Hakeem Jeffries annonce que les démocrates de la Chambre présenteront une résolution visant à interdire de nouvelles hostilités contre Cuba.",
+          "**Une tempête prive plus de 650 000 foyers et entreprises d’électricité.** Le bilan cité par Bloomberg couvre la zone du Maine à la Caroline du Nord. Le service météo prévoit un dégagement progressif de Washington à Boston, puis un système plus faible pouvant encore laisser de la pluie ou de la neige avant le jour de l’An.",
+          "**Le Pentagone retire CXMT de sa liste d’entreprises liées à l’armée chinoise.** Ce retrait précède l’entrée en vigueur d’un texte distinct qui limite l’accès de la Chine aux processeurs d’IA avancés et aux équipements de fabrication de puces. Bloomberg décrit CXMT comme un acteur important de la production chinoise de mémoires.",
+          "**La Russie et l’Ukraine prévoient un échange de 700 prisonniers de guerre.** Le chiffre vient d’un responsable ukrainien. Séparément, Vladimir Poutine attribue la violation de l’espace aérien finlandais à un problème technique et promet une enquête.",
+          "**Les contrats à terme Nasdaq reculent d’environ 0,2 % au moment du bulletin.** Bloomberg cite un taux américain à 10 ans de 5,07 % et du pétrole NYMEX à 79,85 $ US. Les volumes sont faibles et le compte rendu de la Fed est attendu mercredi."
         ]
       }
     },
@@ -113,17 +114,18 @@
       "id": "wsj-whats-news",
       "name": "WSJ What’s News",
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Trump Is Weighing Strikes on Cuba",
-        "published_date": "2026-12-24",
-        "url": "https://podcasts.apple.com/ca/podcast/trump-is-weighing-strikes-on-cuba/id152016440?i=1000809263130",
-        "source_kind": "notes",
-        "source_url": "https://podcasts.apple.com/ca/podcast/trump-is-weighing-strikes-on-cuba/id152016440?i=1000809263130",
+        "title": "The U.S. Strikes Cuba. Is There More to Come?",
+        "published_date": "2026-12-28",
+        "url": "https://www.wsj.com/podcasts/whats-news/the-us-strikes-cuba-is-there-more-to-come/c8ad292f-1309-475b-a23d-066d7b7f90b8",
+        "source_kind": "transcript",
+        "source_url": "https://www.wsj.com/podcasts/whats-news/the-us-strikes-cuba-is-there-more-to-come/c8ad292f-1309-475b-a23d-066d7b7f90b8",
         "summary": [
-          "**Trump envisage une intervention militaire à Cuba, mais n’a pas arrêté de calendrier.** Selon le journaliste du Wall Street Journal Alexander Ward, des responsables américains préparent plusieurs propositions et de hauts conseillers recommandent la prudence. Le dossier reste au stade des discussions : les notes de l’épisode ne font état ni d’une décision ni d’une opération annoncée.",
-          "**Washington et Pékin prolongent leur trêve commerciale de six mois.** Le Journal distingue la prolongation de l’accord commercial des autres tensions entre les deux pays. Il s’agit d’un sursis, pas d’un règlement définitif des différends.",
-          "**Le Journal examine la politique étrangère américaine à l’approche du nouveau Congrès.** Les responsables de sa couverture internationale discutent de la façon dont Washington pourrait répondre aux conflits à l’étranger avec l’arrivée des démocrates au Congrès. Les notes ne détaillent pas leurs positions dossier par dossier. C’est l’édition du 24 décembre; le WSJ annonce une pause le jour de Noël."
+          "**Les justifications de la frappe contre Cuba sont contestées.** Trump invoque une menace pour les États-Unis. La journaliste du WSJ souligne qu’aucune preuve publique n’établissait une intention cubaine d’attaquer les États-Unis et que des conseillers de Trump se montraient sceptiques quant à une intervention plus large. Le Journal rapporte que Cuba a expulsé des diplomates américains.",
+          "**Singapour accuse Megaspeed d’avoir conspiré pour transférer illégalement plus de 160 M$ US de serveurs équipés de puces Nvidia.** Le Journal distingue ces accusations d’une enquête américaine sur de possibles violations des contrôles à l’exportation. Megaspeed avait auparavant nié tout acte répréhensible et dit disposer de mécanismes de conformité. Séparément, Trump dit qu’il laissera entrer en vigueur de nouvelles restrictions votées au Congrès, même s’il craint qu’elles accélèrent la fabrication de puces en Chine.",
+          "**L’assurance santé offerte par l’employeur coûte plus de 28 000 $ US par an pour couvrir une famille.** Selon la journaliste du WSJ, les traitements comme les GLP‑1, le recours accru aux soins et la hausse des prix contribuent à la facture. Des employeurs réduisent le choix de fournisseurs ou relèvent les franchises; certains freinent aussi l’embauche. Ce coût de couverture familiale se distingue des dépenses de soins d’environ 5 300 $ US par employé assuré au travail en 2026, selon les chiffres cités.",
+          "**Les inscriptions à l’assurance individuelle ont baissé de 21 % sur un an en septembre.** Le Journal cite KFF et relie la baisse à des aides fédérales moins généreuses. Des démocrates discutent de rétablir les subventions et d’élargir certaines prestations de Medicare. Ce sont des pistes, pas des mesures adoptées."
         ]
       }
     },
@@ -170,16 +172,17 @@
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
       "status": "new",
       "episode": {
-        "title": "Trump Strikes Cuba in Dramatic Escalation; Chips Restriction Bill Goes Ahead",
-        "published_date": "2026-12-28",
-        "url": "https://omny.fm/shows/bloomberg-daybreak/trump-strikes-cuba-in-dramatic-escalation-chips-restriction-bill-goes-ahead",
+        "title": "Cuba Strike Fallout; Power Outages From Nor'easter",
+        "published_date": "2026-12-29",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/uncertainty-after-us-cuba-strike-damage-from-holiday-noreaster",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/86b5ecc6-bd62-4441-af6a-b52e00b03c7d/transcript?format=TextWithTimestamps&t=1798454656",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ac0a811a-13b3-441f-b2c1-b52f00adb22a/transcript?format=TextWithTimestamps&t=1798540486",
         "summary": [
-          "**Cuba : Trump n’annonce pas de deuxième frappe, mais n’exclut pas une riposte.** Selon l’entretien de Bloomberg, la pression américaine s’était déjà intensifiée par les sanctions et les restrictions sur l’approvisionnement en carburant. L’administration présente l’intervention comme une réponse à une menace; des élus démocrates en contestent la légalité. La rédaction souligne que les démocrates s’apprêtent à prendre le contrôle des deux chambres du Congrès.",
-          "**Les restrictions américaines sur les puces d’IA incluent un suivi des semi-conducteurs.** Le dossier regroupe plusieurs projets de loi, dont l’AI Overwatch Act, le Chip Security Act et le Match Act. Trump dit qu’il laissera le texte devenir loi sans le signer. Pékin affirme que ces mesures contreviennent à l’entente entre les deux présidents et menace de répliquer si elles sont mises en œuvre.",
-          "**Le Brent réagit peu à l’escalade au Liban.** Bloomberg rapporte la mort d’un haut commandant du Hezbollah dans une frappe israélienne et décrit l’épisode comme la plus forte escalade depuis la trêve de juin. La correspondante relève une réaction limitée du marché pétrolier durant ce bulletin, alors que la reprise des exportations du Golfe reste, selon elle, vulnérable aux tensions autour du détroit d’Ormuz.",
-          "**Avengers: Doomsday reste premier au box-office nord-américain.** Bloomberg rapporte ==118 M$ US== de recettes aux États-Unis et au Canada pour le deuxième week-end, en baisse de 68 % sur l’ouverture. À l’échelle mondiale, le film avait franchi le milliard de dollars en quatre jours selon le bulletin."
+          "**Le Canada, le Brésil et le Mexique appellent ensemble à la désescalade.** Les trois pays demandent le dialogue après les frappes américaines à Cuba. Le Conseil de sécurité de l’ONU doit examiner la situation et António Guterres demande aux parties d’éviter une nouvelle escalade. Le ministre britannique des Affaires étrangères dit ne pas avoir vu de preuve justifiant l’intervention au regard du droit international.",
+          "**La Havane rompt ses relations diplomatiques avec Washington.** Miguel Díaz-Canel dénonce l’intervention et nie que Cuba ait développé des armes offensives. Des élus démocrates américains disent ne pas avoir reçu de preuve convaincante d’une menace imminente. Le correspondant régional de Bloomberg rappelle que la rupture des relations officielles n’empêche pas des échanges par des canaux informels.",
+          "**Les dirigeants latino-américains sont divisés.** Avant leur rendez-vous en Floride, le correspondant de Bloomberg distingue l’appui exprimé par Javier Milei de la position plus réservée de la Bolivie, qui appelle au dialogue. Le Brésil et le Mexique ont pris une autre voie en se joignant au Canada pour demander une désescalade.",
+          "**La tempête sur la côte Est a privé plus de 650 000 foyers et entreprises de courant.** Le bulletin fait état de perturbations dans l’est des États-Unis. Il décrit aussi des contrats à terme mitigés et des volumes de fin d’année faibles, à la veille de la publication du compte rendu de la Fed.",
+          "**Une fraude liée à une cryptomonnaie a coûté environ 20 M$ US aux investisseurs.** Daybreak cite le dossier de Robert Dunlap, condamné à 23 ans de prison. Selon les enquêteurs, près de 1 000 personnes avaient investi sur la foi de fausses affirmations selon lesquelles des milliards de dollars d’actifs garantissaient la cryptomonnaie."
         ]
       }
     }
