@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "rate_odds",
-  "generated_at": "2026-12-30T18:44:47.539556+00:00",
+  "generated_at": "2026-12-30T20:26:05.631018+00:00",
   "decisions": [
     {
       "id": "fed",
       "label": "Fed",
       "meeting_date": "2027-01-27",
       "as_of": "2026-12-30",
-      "hike": 88,
-      "hold": 12,
+      "hike": 87,
+      "hold": 13,
       "cut": 0,
       "source": "BlueGamma",
       "source_url": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/federal-reserve-interest-rate-forecast",
