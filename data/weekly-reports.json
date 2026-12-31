@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "savy_weekly_reports",
-  "generated_at": "2026-12-28T07:06:48+00:00",
+  "generated_at": "2026-12-31T01:49:34Z",
   "reports": {
     "real_estate": {
       "title": "Débriefing immobilier",
@@ -26,19 +26,19 @@
       }
     },
     "stocks": {
-      "title": "Finviz · Classement et suivi du 16 décembre 2026",
-      "edition_date": "2026-12-16",
-      "reference_date": "2026-12-16",
+      "title": "Finviz · Classement et suivi du 30 décembre 2026",
+      "edition_date": "2026-12-30",
+      "reference_date": "2026-12-30",
       "document_scope": "full",
-      "summary": "Broadcom mène les 40 admissibles avec une espérance de +75,89 % à 24 mois. Microsoft passe au deuxième rang et Amphenol remplace ASML. Du 7 au 16 décembre, le Top 5 gagne 4,83 %, Autres 0,02 % et SPY perd 3,47 %. Broadcom apporte 4,88 points au Top 5. A : Top 5 (rangs 1 à 5) | B : reste du Top 20 (rangs 6 à 20) | C : autres admissibles (rang 21 et suivants) | SPY : indice de référence (hors classement)",
-      "method_note": "Filtres du 2 décembre 2026, deux pages observées le 16. Depuis le 4 décembre, seule l’espérance sur 24 mois détermine le rang, avec 25 % prudent, 50 % central et 25 % favorable. La recherche inclut les dividendes bruts estimés. Les simulations suivent les cours en USD, hors dividendes, sur une base de 10 000 USD le 4, investis le 7. Clôture du 16 décembre • A +4,83 %, B +0,02 %, SPY −3,47 %. Autres regroupe tous les titres hors Top 5. Les rangs 6 à 20 sont aussi suivis séparément. Prochain rééquilibrage simulé en attente pour la clôture du 17.",
+      "summary": "Broadcom conserve la tête des 39 admissibles avec une espérance de +86,63 % à 24 mois. Top 5 inchangé. Du 16 au 30 décembre, le Top 5 gagne 4,24 %, Autres 2,91 % et SPY 4,81 %. FormFactor retire 1,64 point au Top 5. A : Top 5 (rangs 1 à 5) | B : reste du Top 20 (rangs 6 à 20) | C : autres admissibles (rang 21 et suivants) | SPY : indice de référence (hors classement)",
+      "method_note": "Filtres du 2 décembre 2026, deux pages vérifiées le 30. Méthode du 4 décembre par espérance à 24 mois, dividendes bruts estimés inclus. Prudent 25 %, central 50 %, favorable 25 %. Les faits qualitatifs ajustent les scénarios. Suivi en USD hors dividendes depuis le 4, achat simulé le 7 et rééquilibrage le 17. Au 30 décembre depuis le 4, A +9,28 %, B +2,94 %, SPY +1,17 %. Autres couvre tous les titres hors Top 5. Poche 6 à 20 distincte. Prochaine clôture visée le 31.",
       "highlights": [
-        "Top 5 · 10 483,35 USD, +4,83 % du 7 au 16 décembre, soit +8,30 points face à SPY.",
-        "Autres · 10 002,34 USD, +0,02 % sur la période, soit +3,49 points face à SPY.",
-        "SPY · 9 653,47 USD, −3,47 % du 7 au 16 décembre.",
-        "Top 6-20 · 10 229,38 USD, +2,29 % sur la période.",
-        "Les garanties de Broadcom réduisent son espérance de 0,55 point. Microsoft résiste mieux dans le scénario prudent.",
-        "Le Top 5 est exposé au même risque de report des investissements en centres de données."
+        "Top 5 · 10 927,73 USD, +4,24 % du 16 au 30 décembre, soit −0,57 point face à SPY.",
+        "Autres · 10 293,57 USD, +2,91 % sur la période, soit −1,89 point face à SPY.",
+        "SPY · 10 117,45 USD, +4,81 % du 16 au 30 décembre.",
+        "Top 6-20 · 10 461,99 USD, +2,27 % sur la période.",
+        "La projection 2029 de Broadcom élargit son avance. Le financement des clients reste à vérifier.",
+        "NBIX et NUE entrent dans le filtre. BWXT, SEIC et V en sortent."
       ],
       "stocks": [
         {
@@ -51,44 +51,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Semiconductors",
-          "price": 360.68,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +75,89 %. Les accélérateurs sur mesure et les réseaux soutiennent la croissance. Suivre les livraisons IA du T1 et le financement des clients. Le 16 décembre après la clôture, le rapport annuel distingue deux garanties sur les baies IA. Leurs pics diffèrent. Une décote de 3 % sur le multiple prudent réduit l’espérance de 0,55 point. Résultats 2027 estimés le 3 mars · après la séance.",
-          "latest_fact": "Le 16 décembre après la clôture, le rapport annuel distingue deux garanties sur les baies IA. Leurs pics diffèrent. Une décote de 3 % sur le multiple prudent réduit l’espérance de 0,55 point.",
+          "price": 393.69,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +86,63 %. Les accélérateurs sur mesure et les réseaux soutiennent la croissance. Suivre les livraisons IA du T1 et le financement des clients. Le 30 décembre, Reuters cite Broadcom comme prêteur possible. Oracle confirme la ligne de crédit sans nommer le fournisseur. Ce risque coûte 0,97 point au modèle. La hausse du BPA 2029 domine. Résultats 2027 estimés le 3 mars · après la séance.",
+          "latest_fact": "Le 30 décembre, Reuters cite Broadcom comme prêteur possible. Oracle confirme la ligne de crédit sans nommer le fournisseur. Ce risque coûte 0,97 point au modèle. La hausse du BPA 2029 domine.",
           "risk": "Garanties et clients concentrés.",
           "rating": 4,
           "decision": "BUY",
-          "model_date": "2026-12-16",
+          "model_date": "2026-12-30",
           "prior_rank": 1,
-          "central_label": "Central sur 24 mois +87,03 % · +36,76 % par an · cible 668,74 USD",
-          "target_price": 668.7421181165131,
+          "central_label": "Central sur 24 mois +99,49 % · +41,24 % par an · cible 779,54 USD",
+          "target_price": 779.5420170606276,
           "dividends_24m": 5.84,
-          "central_return_24m": 0.8703064159823475,
-          "expected_return_24m": 0.7589395402665753,
-          "low_return_24m": -0.27670991187857175,
-          "high_return_24m": 1.5718552409801778,
+          "central_return_24m": 0.9949249842785635,
+          "expected_return_24m": 0.8662601774085219,
+          "low_return_24m": -0.268949186845835,
+          "high_return_24m": 1.7441399279227956,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 19.355762738812498,
-              "exit_pe": 13.176244843724696,
-              "target_price": 255.03626898363677,
+              "valuation_eps": 21.02289245353662,
+              "exit_pe": 13.412397711392407,
+              "target_price": 281.96739463066325,
               "currency": "USD",
-              "return": -0.27670991187857175
+              "return": -0.268949186845835
             },
             "central": {
-              "valuation_eps": 36.430948125,
-              "exit_pe": 18.35642914979757,
-              "target_price": 668.7421181165131,
+              "valuation_eps": 39.568779321544554,
+              "exit_pe": 19.70093670886076,
+              "target_price": 779.5420170606276,
               "currency": "USD",
-              "return": 0.8703064159823475
+              "return": 0.9949249842785635
             },
             "favorable": {
-              "valuation_eps": 44.0486593779375,
-              "exit_pe": 20.926329230769227,
-              "target_price": 921.7767483167305,
+              "valuation_eps": 47.84261107767952,
+              "exit_pe": 22.459067848101263,
+              "target_price": 1074.5004482239256,
               "currency": "USD",
-              "return": 1.5718552409801778
+              "return": 1.7441399279227956
             }
           },
           "sources": [
@@ -110,7 +110,7 @@
             },
             {
               "label": "Contexte de l’entreprise",
-              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+              "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
             },
             {
               "label": "Résultats du 9 décembre",
@@ -129,6 +129,14 @@
               "url": "https://stockanalysis.com/stocks/avgo/forecast/"
             },
             {
+              "label": "Crédit fournisseur • Oracle",
+              "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+            },
+            {
+              "label": "Engagements • 10-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+            },
+            {
               "label": "Prochaine publication estimée",
               "url": "https://www.marketbeat.com/stocks/NASDAQ/AVGO/earnings/"
             }
@@ -144,44 +152,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Software - Infrastructure",
-          "price": 422.29,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +63,35 %. Les abonnements financent le cloud. Suivre le taux d’utilisation des serveurs et les licences Copilot réellement payées. 9 déc. · Barclays. Les très grands déploiements de Copilot progressent. Le groupe avait déjà décrit cette accélération. Ventes centrales inchangées. Vérifier le revenu par siège activé. Résultats 2027 estimés le 27 janv. · après la séance.",
+          "price": 462.17,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +63,15 %. Les abonnements financent le cloud. Suivre le taux d’utilisation des serveurs et les licences Copilot réellement payées. 9 déc. · Barclays. Les très grands déploiements de Copilot progressent. Le groupe avait déjà décrit cette accélération. Ventes centrales inchangées. Vérifier le revenu par siège activé. Résultats 2027 estimés le 27 janv. · après la séance.",
           "latest_fact": "9 déc. · Barclays. Les très grands déploiements de Copilot progressent. Le groupe avait déjà décrit cette accélération. Ventes centrales inchangées. Vérifier le revenu par siège activé.",
           "risk": "Coût des serveurs sous-utilisés.",
           "rating": 4.5,
           "decision": "BUY",
-          "model_date": "2026-12-16",
-          "prior_rank": 4,
-          "central_label": "Central sur 24 mois +66,19 % · +28,91 % par an · cible 693,99 USD",
-          "target_price": 693.9927203476266,
+          "model_date": "2026-12-30",
+          "prior_rank": 2,
+          "central_label": "Central sur 24 mois +65,99 % · +28,84 % par an · cible 759,34 USD",
+          "target_price": 759.3391713192028,
           "dividends_24m": 7.8,
-          "central_return_24m": 0.6618738789638081,
-          "expected_return_24m": 0.6335194225463753,
-          "low_return_24m": 0.08472712327723508,
-          "high_return_24m": 1.1256028089806498,
+          "central_return_24m": 0.6598636244654623,
+          "expected_return_24m": 0.6315163531316335,
+          "low_return_24m": 0.08286311907655652,
+          "high_return_24m": 1.1234750445190524,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 28.07470702380346,
-              "exit_pe": 16.0382587966805,
-              "target_price": 450.2694168887436,
+              "valuation_eps": 28.090885437488062,
+              "exit_pe": 17.538316791044778,
+              "target_price": 492.6668477436121,
               "currency": "USD",
-              "return": 0.08472712327723508
+              "return": 0.08286311907655652
             },
             "central": {
-              "valuation_eps": 35.04957181498559,
-              "exit_pe": 19.80031950207469,
-              "target_price": 693.9927203476266,
+              "valuation_eps": 35.069769584878976,
+              "exit_pe": 21.65224295190713,
+              "target_price": 759.3391713192028,
               "currency": "USD",
-              "return": 0.6618738789638081
+              "return": 0.6598636244654623
             },
             "favorable": {
-              "valuation_eps": 40.12474981379551,
-              "exit_pe": 22.176357842323654,
-              "target_price": 889.8208102044387,
+              "valuation_eps": 40.14787222076946,
+              "exit_pe": 24.25051210613599,
+              "target_price": 973.6064613253706,
               "currency": "USD",
-              "return": 1.1256028089806498
+              "return": 1.1234750445190524
             }
           },
           "sources": [
@@ -221,44 +229,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Semiconductor Equipment & Materials",
-          "price": 77.47,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
+          "price": 71.07,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
           "summary": "Espérance à 24 mois +60,95 %. Le test de mémoires empilées élargit le marché. La mise en service de l’usine texane pèsera d’abord sur les marges. 9 déc. · À Londres, FormFactor situe sa marge brute 2027 autour de 53 %, sous la cible à terme de 55 %. Marge centrale réduite de 2,5 % en relatif pendant la montée en cadence. Résultats 2027 estimés le 3 févr. · après la séance.",
           "latest_fact": "9 déc. · À Londres, FormFactor situe sa marge brute 2027 autour de 53 %, sous la cible à terme de 55 %. Marge centrale réduite de 2,5 % en relatif pendant la montée en cadence.",
           "risk": "Coûts de démarrage au Texas.",
           "rating": 3.5,
           "decision": "BUY",
-          "model_date": "2026-12-16",
+          "model_date": "2026-12-30",
           "prior_rank": 3,
-          "central_label": "Central sur 24 mois +68,84 % · +29,94 % par an · cible 130,80 USD",
-          "target_price": 130.8032471693054,
+          "central_label": "Central sur 24 mois +68,84 % · +29,94 % par an · cible 120,00 USD",
+          "target_price": 119.99724766132096,
           "dividends_24m": 0,
           "central_return_24m": 0.6884374231225687,
-          "expected_return_24m": 0.6094964796014997,
-          "low_return_24m": -0.262490533580062,
-          "high_return_24m": 1.3236016057409232,
+          "expected_return_24m": 0.6094964796014998,
+          "low_return_24m": -0.2624905335800619,
+          "high_return_24m": 1.3236016057409237,
           "scenarios_24m": {
             "prudent": {
               "valuation_eps": 3.6565876653677436,
-              "exit_pe": 15.625184897025171,
-              "target_price": 57.134858363552596,
+              "exit_pe": 14.334347368421051,
+              "target_price": 52.414797778464994,
               "currency": "USD",
-              "return": -0.262490533580062
+              "return": -0.2624905335800619
             },
             "central": {
               "valuation_eps": 6.529620831013828,
-              "exit_pe": 20.03228832951945,
-              "target_price": 130.8032471693054,
+              "exit_pe": 18.37736842105263,
+              "target_price": 119.99724766132096,
               "currency": "USD",
               "return": 0.6884374231225687
             },
             "favorable": {
               "valuation_eps": 7.882424326259771,
-              "exit_pe": 22.83680869565217,
-              "target_price": 180.00941639674932,
+              "exit_pe": 20.950199999999995,
+              "target_price": 165.13836612000742,
               "currency": "USD",
-              "return": 1.3236016057409232
+              "return": 1.3236016057409237
             }
           },
           "sources": [
@@ -298,44 +306,44 @@
           "listing": "NYSE",
           "sector": "Industrials",
           "industry": "Electrical Equipment & Parts",
-          "price": 181.13,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +56,06 %. La puissance des serveurs accroît les besoins de refroidissement. Vérifier que les commandes se transforment en installations. 10 nov. · Baird. Vertiv prévoit une coexistence des solutions à air et à liquide. Les dates des chantiers restent incertaines. Ventes centrales inchangées. Surveiller les reports de mise sous tension. Résultats 2027 estimés le 10 févr. · avant la séance.",
+          "price": 180.58,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +56,24 %. La puissance des serveurs accroît les besoins de refroidissement. Vérifier que les commandes se transforment en installations. 10 nov. · Baird. Vertiv prévoit une coexistence des solutions à air et à liquide. Les dates des chantiers restent incertaines. Ventes centrales inchangées. Surveiller les reports de mise sous tension. Résultats 2027 estimés le 10 févr. · avant la séance.",
           "latest_fact": "10 nov. · Baird. Vertiv prévoit une coexistence des solutions à air et à liquide. Les dates des chantiers restent incertaines. Ventes centrales inchangées. Surveiller les reports de mise sous tension.",
           "risk": "Reports de centres de données.",
           "rating": 3.5,
           "decision": "BUY",
-          "model_date": "2026-12-16",
-          "prior_rank": 2,
-          "central_label": "Central sur 24 mois +60,98 % · +26,88 % par an · cible 291,13 USD",
-          "target_price": 291.1271718200495,
+          "model_date": "2026-12-30",
+          "prior_rank": 4,
+          "central_label": "Central sur 24 mois +61,16 % · +26,95 % par an · cible 290,57 USD",
+          "target_price": 290.5655423560183,
           "dividends_24m": 0.46,
-          "central_return_24m": 0.6098226236407525,
-          "expected_return_24m": 0.5606293161582243,
-          "low_return_24m": -0.19510470837206018,
-          "high_return_24m": 1.2179767257234526,
+          "central_return_24m": 0.6116155850925808,
+          "expected_return_24m": 0.5623676380767458,
+          "low_return_24m": -0.19420578832581503,
+          "high_return_24m": 1.2204451704476367,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 9.678757797613738,
-              "exit_pe": 15.015427311178248,
-              "target_price": 145.33068417256874,
+              "valuation_eps": 9.697136978525485,
+              "exit_pe": 14.958056080402013,
+              "target_price": 145.05031874412433,
               "currency": "USD",
-              "return": -0.19510470837206018
+              "return": -0.19420578832581503
             },
             "central": {
-              "valuation_eps": 15.123059058771464,
-              "exit_pe": 19.250547834843907,
-              "target_price": 291.1271718200495,
+              "valuation_eps": 15.151776528946069,
+              "exit_pe": 19.176994974874376,
+              "target_price": 290.5655423560183,
               "currency": "USD",
-              "return": 0.6098226236407525
+              "return": 0.6116155850925808
             },
             "favorable": {
-              "valuation_eps": 18.285290707960577,
-              "exit_pe": 21.945624531722054,
-              "target_price": 401.282124330289,
+              "valuation_eps": 18.32001300114869,
+              "exit_pe": 21.861774271356786,
+              "target_price": 400.50798887943427,
               "currency": "USD",
-              "return": 1.2179767257234526
+              "return": 1.2204451704476367
             }
           },
           "sources": [
@@ -375,44 +383,44 @@
           "listing": "NYSE",
           "sector": "Technology",
           "industry": "Electronic Components",
-          "price": 73.61,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +47,59 %. Les connecteurs à haut débit gagnent du contenu par baie. Vérifier les commandes à périmètre comparable. 12 nov. · L’informatique et les communications de données pèsent 43 % dans la présentation du groupe. Ventes prudentes inchangées. Surveiller la dépendance aux grands acheteurs. Résultats 2027 estimés le 27 janv. · avant la séance.",
+          "price": 77.75,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +49,51 %. Les connecteurs à haut débit gagnent du contenu par baie. Vérifier les commandes à périmètre comparable. 12 nov. · L’informatique et les communications de données pèsent 43 % dans la présentation du groupe. Ventes prudentes inchangées. Surveiller la dépendance aux grands acheteurs. Résultats 2027 estimés le 27 janv. · avant la séance.",
           "latest_fact": "12 nov. · L’informatique et les communications de données pèsent 43 % dans la présentation du groupe. Ventes prudentes inchangées. Surveiller la dépendance aux grands acheteurs.",
           "risk": "Concentration informatique.",
           "rating": 3.5,
           "decision": "BUY",
-          "model_date": "2026-12-16",
-          "prior_rank": 9,
-          "central_label": "Central sur 24 mois +52,91 % · +23,66 % par an · cible 111,54 USD",
-          "target_price": 111.53990501839534,
+          "model_date": "2026-12-30",
+          "prior_rank": 5,
+          "central_label": "Central sur 24 mois +54,91 % · +24,46 % par an · cible 119,42 USD",
+          "target_price": 119.42458479464945,
           "dividends_24m": 1.02,
-          "central_return_24m": 0.5291387721558938,
-          "expected_return_24m": 0.47587206544333227,
-          "low_return_24m": -0.20182112271754404,
-          "high_return_24m": 1.0470318401790855,
+          "central_return_24m": 0.5491264925356842,
+          "expected_return_24m": 0.49513122013328803,
+          "low_return_24m": -0.1918312477634866,
+          "high_return_24m": 1.0741031432252703,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 3.2657839529866233,
-              "exit_pe": 17.67843433242507,
-              "target_price": 57.73394715676158,
+              "valuation_eps": 3.3481019092157354,
+              "exit_pe": 18.462735652173915,
+              "target_price": 61.81512048638891,
               "currency": "USD",
-              "return": -0.20182112271754404
+              "return": -0.1918312477634866
             },
             "central": {
-              "valuation_eps": 4.9213139737592275,
-              "exit_pe": 22.66465940054496,
-              "target_price": 111.53990501839534,
+              "valuation_eps": 5.0453615268471,
+              "exit_pe": 23.67017391304348,
+              "target_price": 119.42458479464945,
               "currency": "USD",
-              "return": 0.5291387721558938
+              "return": 0.5491264925356842
             },
             "favorable": {
-              "valuation_eps": 5.792386547114611,
-              "exit_pe": 25.83771171662125,
-              "target_price": 149.66201375558248,
+              "valuation_eps": 5.938390517099037,
+              "exit_pe": 26.983998260869566,
+              "target_price": 160.24151938576475,
               "currency": "USD",
-              "return": 1.0470318401790855
+              "return": 1.0741031432252703
             }
           },
           "sources": [
@@ -454,44 +462,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Semiconductors",
-          "price": 360.68,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +75,89 %. Les accélérateurs sur mesure et les réseaux soutiennent la croissance. Suivre les livraisons IA du T1 et le financement des clients. Le 16 décembre après la clôture, le rapport annuel distingue deux garanties sur les baies IA. Leurs pics diffèrent. Une décote de 3 % sur le multiple prudent réduit l’espérance de 0,55 point. Résultats 2027 estimés le 3 mars · après la séance.",
-          "latest_fact": "Le 16 décembre après la clôture, le rapport annuel distingue deux garanties sur les baies IA. Leurs pics diffèrent. Une décote de 3 % sur le multiple prudent réduit l’espérance de 0,55 point.",
+          "price": 393.69,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +86,63 %. Les accélérateurs sur mesure et les réseaux soutiennent la croissance. Suivre les livraisons IA du T1 et le financement des clients. Le 30 décembre, Reuters cite Broadcom comme prêteur possible. Oracle confirme la ligne de crédit sans nommer le fournisseur. Ce risque coûte 0,97 point au modèle. La hausse du BPA 2029 domine. Résultats 2027 estimés le 3 mars · après la séance.",
+          "latest_fact": "Le 30 décembre, Reuters cite Broadcom comme prêteur possible. Oracle confirme la ligne de crédit sans nommer le fournisseur. Ce risque coûte 0,97 point au modèle. La hausse du BPA 2029 domine.",
           "risk": "Garanties et clients concentrés.",
           "rating": 4,
           "decision": "BUY",
-          "model_date": "2026-12-16",
+          "model_date": "2026-12-30",
           "prior_rank": 1,
-          "central_label": "Central sur 24 mois +87,03 % · +36,76 % par an · cible 668,74 USD",
-          "target_price": 668.7421181165131,
+          "central_label": "Central sur 24 mois +99,49 % · +41,24 % par an · cible 779,54 USD",
+          "target_price": 779.5420170606276,
           "dividends_24m": 5.84,
-          "central_return_24m": 0.8703064159823475,
-          "expected_return_24m": 0.7589395402665753,
-          "low_return_24m": -0.27670991187857175,
-          "high_return_24m": 1.5718552409801778,
+          "central_return_24m": 0.9949249842785635,
+          "expected_return_24m": 0.8662601774085219,
+          "low_return_24m": -0.268949186845835,
+          "high_return_24m": 1.7441399279227956,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 19.355762738812498,
-              "exit_pe": 13.176244843724696,
-              "target_price": 255.03626898363677,
+              "valuation_eps": 21.02289245353662,
+              "exit_pe": 13.412397711392407,
+              "target_price": 281.96739463066325,
               "currency": "USD",
-              "return": -0.27670991187857175
+              "return": -0.268949186845835
             },
             "central": {
-              "valuation_eps": 36.430948125,
-              "exit_pe": 18.35642914979757,
-              "target_price": 668.7421181165131,
+              "valuation_eps": 39.568779321544554,
+              "exit_pe": 19.70093670886076,
+              "target_price": 779.5420170606276,
               "currency": "USD",
-              "return": 0.8703064159823475
+              "return": 0.9949249842785635
             },
             "favorable": {
-              "valuation_eps": 44.0486593779375,
-              "exit_pe": 20.926329230769227,
-              "target_price": 921.7767483167305,
+              "valuation_eps": 47.84261107767952,
+              "exit_pe": 22.459067848101263,
+              "target_price": 1074.5004482239256,
               "currency": "USD",
-              "return": 1.5718552409801778
+              "return": 1.7441399279227956
             }
           },
           "sources": [
@@ -513,7 +521,7 @@
             },
             {
               "label": "Contexte de l’entreprise",
-              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+              "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
             },
             {
               "label": "Résultats du 9 décembre",
@@ -532,6 +540,14 @@
               "url": "https://stockanalysis.com/stocks/avgo/forecast/"
             },
             {
+              "label": "Crédit fournisseur • Oracle",
+              "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+            },
+            {
+              "label": "Engagements • 10-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+            },
+            {
               "label": "Prochaine publication estimée",
               "url": "https://www.marketbeat.com/stocks/NASDAQ/AVGO/earnings/"
             }
@@ -547,44 +563,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Software - Infrastructure",
-          "price": 422.29,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +63,35 %. Les abonnements financent le cloud. Suivre le taux d’utilisation des serveurs et les licences Copilot réellement payées. 9 déc. · Barclays. Les très grands déploiements de Copilot progressent. Le groupe avait déjà décrit cette accélération. Ventes centrales inchangées. Vérifier le revenu par siège activé. Résultats 2027 estimés le 27 janv. · après la séance.",
+          "price": 462.17,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +63,15 %. Les abonnements financent le cloud. Suivre le taux d’utilisation des serveurs et les licences Copilot réellement payées. 9 déc. · Barclays. Les très grands déploiements de Copilot progressent. Le groupe avait déjà décrit cette accélération. Ventes centrales inchangées. Vérifier le revenu par siège activé. Résultats 2027 estimés le 27 janv. · après la séance.",
           "latest_fact": "9 déc. · Barclays. Les très grands déploiements de Copilot progressent. Le groupe avait déjà décrit cette accélération. Ventes centrales inchangées. Vérifier le revenu par siège activé.",
           "risk": "Coût des serveurs sous-utilisés.",
           "rating": 4.5,
           "decision": "BUY",
-          "model_date": "2026-12-16",
-          "prior_rank": 4,
-          "central_label": "Central sur 24 mois +66,19 % · +28,91 % par an · cible 693,99 USD",
-          "target_price": 693.9927203476266,
+          "model_date": "2026-12-30",
+          "prior_rank": 2,
+          "central_label": "Central sur 24 mois +65,99 % · +28,84 % par an · cible 759,34 USD",
+          "target_price": 759.3391713192028,
           "dividends_24m": 7.8,
-          "central_return_24m": 0.6618738789638081,
-          "expected_return_24m": 0.6335194225463753,
-          "low_return_24m": 0.08472712327723508,
-          "high_return_24m": 1.1256028089806498,
+          "central_return_24m": 0.6598636244654623,
+          "expected_return_24m": 0.6315163531316335,
+          "low_return_24m": 0.08286311907655652,
+          "high_return_24m": 1.1234750445190524,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 28.07470702380346,
-              "exit_pe": 16.0382587966805,
-              "target_price": 450.2694168887436,
+              "valuation_eps": 28.090885437488062,
+              "exit_pe": 17.538316791044778,
+              "target_price": 492.6668477436121,
               "currency": "USD",
-              "return": 0.08472712327723508
+              "return": 0.08286311907655652
             },
             "central": {
-              "valuation_eps": 35.04957181498559,
-              "exit_pe": 19.80031950207469,
-              "target_price": 693.9927203476266,
+              "valuation_eps": 35.069769584878976,
+              "exit_pe": 21.65224295190713,
+              "target_price": 759.3391713192028,
               "currency": "USD",
-              "return": 0.6618738789638081
+              "return": 0.6598636244654623
             },
             "favorable": {
-              "valuation_eps": 40.12474981379551,
-              "exit_pe": 22.176357842323654,
-              "target_price": 889.8208102044387,
+              "valuation_eps": 40.14787222076946,
+              "exit_pe": 24.25051210613599,
+              "target_price": 973.6064613253706,
               "currency": "USD",
-              "return": 1.1256028089806498
+              "return": 1.1234750445190524
             }
           },
           "sources": [
@@ -624,44 +640,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Semiconductor Equipment & Materials",
-          "price": 77.47,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
+          "price": 71.07,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
           "summary": "Espérance à 24 mois +60,95 %. Le test de mémoires empilées élargit le marché. La mise en service de l’usine texane pèsera d’abord sur les marges. 9 déc. · À Londres, FormFactor situe sa marge brute 2027 autour de 53 %, sous la cible à terme de 55 %. Marge centrale réduite de 2,5 % en relatif pendant la montée en cadence. Résultats 2027 estimés le 3 févr. · après la séance.",
           "latest_fact": "9 déc. · À Londres, FormFactor situe sa marge brute 2027 autour de 53 %, sous la cible à terme de 55 %. Marge centrale réduite de 2,5 % en relatif pendant la montée en cadence.",
           "risk": "Coûts de démarrage au Texas.",
           "rating": 3.5,
           "decision": "BUY",
-          "model_date": "2026-12-16",
+          "model_date": "2026-12-30",
           "prior_rank": 3,
-          "central_label": "Central sur 24 mois +68,84 % · +29,94 % par an · cible 130,80 USD",
-          "target_price": 130.8032471693054,
+          "central_label": "Central sur 24 mois +68,84 % · +29,94 % par an · cible 120,00 USD",
+          "target_price": 119.99724766132096,
           "dividends_24m": 0,
           "central_return_24m": 0.6884374231225687,
-          "expected_return_24m": 0.6094964796014997,
-          "low_return_24m": -0.262490533580062,
-          "high_return_24m": 1.3236016057409232,
+          "expected_return_24m": 0.6094964796014998,
+          "low_return_24m": -0.2624905335800619,
+          "high_return_24m": 1.3236016057409237,
           "scenarios_24m": {
             "prudent": {
               "valuation_eps": 3.6565876653677436,
-              "exit_pe": 15.625184897025171,
-              "target_price": 57.134858363552596,
+              "exit_pe": 14.334347368421051,
+              "target_price": 52.414797778464994,
               "currency": "USD",
-              "return": -0.262490533580062
+              "return": -0.2624905335800619
             },
             "central": {
               "valuation_eps": 6.529620831013828,
-              "exit_pe": 20.03228832951945,
-              "target_price": 130.8032471693054,
+              "exit_pe": 18.37736842105263,
+              "target_price": 119.99724766132096,
               "currency": "USD",
               "return": 0.6884374231225687
             },
             "favorable": {
               "valuation_eps": 7.882424326259771,
-              "exit_pe": 22.83680869565217,
-              "target_price": 180.00941639674932,
+              "exit_pe": 20.950199999999995,
+              "target_price": 165.13836612000742,
               "currency": "USD",
-              "return": 1.3236016057409232
+              "return": 1.3236016057409237
             }
           },
           "sources": [
@@ -701,44 +717,44 @@
           "listing": "NYSE",
           "sector": "Industrials",
           "industry": "Electrical Equipment & Parts",
-          "price": 181.13,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +56,06 %. La puissance des serveurs accroît les besoins de refroidissement. Vérifier que les commandes se transforment en installations. 10 nov. · Baird. Vertiv prévoit une coexistence des solutions à air et à liquide. Les dates des chantiers restent incertaines. Ventes centrales inchangées. Surveiller les reports de mise sous tension. Résultats 2027 estimés le 10 févr. · avant la séance.",
+          "price": 180.58,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +56,24 %. La puissance des serveurs accroît les besoins de refroidissement. Vérifier que les commandes se transforment en installations. 10 nov. · Baird. Vertiv prévoit une coexistence des solutions à air et à liquide. Les dates des chantiers restent incertaines. Ventes centrales inchangées. Surveiller les reports de mise sous tension. Résultats 2027 estimés le 10 févr. · avant la séance.",
           "latest_fact": "10 nov. · Baird. Vertiv prévoit une coexistence des solutions à air et à liquide. Les dates des chantiers restent incertaines. Ventes centrales inchangées. Surveiller les reports de mise sous tension.",
           "risk": "Reports de centres de données.",
           "rating": 3.5,
           "decision": "BUY",
-          "model_date": "2026-12-16",
-          "prior_rank": 2,
-          "central_label": "Central sur 24 mois +60,98 % · +26,88 % par an · cible 291,13 USD",
-          "target_price": 291.1271718200495,
+          "model_date": "2026-12-30",
+          "prior_rank": 4,
+          "central_label": "Central sur 24 mois +61,16 % · +26,95 % par an · cible 290,57 USD",
+          "target_price": 290.5655423560183,
           "dividends_24m": 0.46,
-          "central_return_24m": 0.6098226236407525,
-          "expected_return_24m": 0.5606293161582243,
-          "low_return_24m": -0.19510470837206018,
-          "high_return_24m": 1.2179767257234526,
+          "central_return_24m": 0.6116155850925808,
+          "expected_return_24m": 0.5623676380767458,
+          "low_return_24m": -0.19420578832581503,
+          "high_return_24m": 1.2204451704476367,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 9.678757797613738,
-              "exit_pe": 15.015427311178248,
-              "target_price": 145.33068417256874,
+              "valuation_eps": 9.697136978525485,
+              "exit_pe": 14.958056080402013,
+              "target_price": 145.05031874412433,
               "currency": "USD",
-              "return": -0.19510470837206018
+              "return": -0.19420578832581503
             },
             "central": {
-              "valuation_eps": 15.123059058771464,
-              "exit_pe": 19.250547834843907,
-              "target_price": 291.1271718200495,
+              "valuation_eps": 15.151776528946069,
+              "exit_pe": 19.176994974874376,
+              "target_price": 290.5655423560183,
               "currency": "USD",
-              "return": 0.6098226236407525
+              "return": 0.6116155850925808
             },
             "favorable": {
-              "valuation_eps": 18.285290707960577,
-              "exit_pe": 21.945624531722054,
-              "target_price": 401.282124330289,
+              "valuation_eps": 18.32001300114869,
+              "exit_pe": 21.861774271356786,
+              "target_price": 400.50798887943427,
               "currency": "USD",
-              "return": 1.2179767257234526
+              "return": 1.2204451704476367
             }
           },
           "sources": [
@@ -778,44 +794,44 @@
           "listing": "NYSE",
           "sector": "Technology",
           "industry": "Electronic Components",
-          "price": 73.61,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +47,59 %. Les connecteurs à haut débit gagnent du contenu par baie. Vérifier les commandes à périmètre comparable. 12 nov. · L’informatique et les communications de données pèsent 43 % dans la présentation du groupe. Ventes prudentes inchangées. Surveiller la dépendance aux grands acheteurs. Résultats 2027 estimés le 27 janv. · avant la séance.",
+          "price": 77.75,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +49,51 %. Les connecteurs à haut débit gagnent du contenu par baie. Vérifier les commandes à périmètre comparable. 12 nov. · L’informatique et les communications de données pèsent 43 % dans la présentation du groupe. Ventes prudentes inchangées. Surveiller la dépendance aux grands acheteurs. Résultats 2027 estimés le 27 janv. · avant la séance.",
           "latest_fact": "12 nov. · L’informatique et les communications de données pèsent 43 % dans la présentation du groupe. Ventes prudentes inchangées. Surveiller la dépendance aux grands acheteurs.",
           "risk": "Concentration informatique.",
           "rating": 3.5,
           "decision": "BUY",
-          "model_date": "2026-12-16",
-          "prior_rank": 9,
-          "central_label": "Central sur 24 mois +52,91 % · +23,66 % par an · cible 111,54 USD",
-          "target_price": 111.53990501839534,
+          "model_date": "2026-12-30",
+          "prior_rank": 5,
+          "central_label": "Central sur 24 mois +54,91 % · +24,46 % par an · cible 119,42 USD",
+          "target_price": 119.42458479464945,
           "dividends_24m": 1.02,
-          "central_return_24m": 0.5291387721558938,
-          "expected_return_24m": 0.47587206544333227,
-          "low_return_24m": -0.20182112271754404,
-          "high_return_24m": 1.0470318401790855,
+          "central_return_24m": 0.5491264925356842,
+          "expected_return_24m": 0.49513122013328803,
+          "low_return_24m": -0.1918312477634866,
+          "high_return_24m": 1.0741031432252703,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 3.2657839529866233,
-              "exit_pe": 17.67843433242507,
-              "target_price": 57.73394715676158,
+              "valuation_eps": 3.3481019092157354,
+              "exit_pe": 18.462735652173915,
+              "target_price": 61.81512048638891,
               "currency": "USD",
-              "return": -0.20182112271754404
+              "return": -0.1918312477634866
             },
             "central": {
-              "valuation_eps": 4.9213139737592275,
-              "exit_pe": 22.66465940054496,
-              "target_price": 111.53990501839534,
+              "valuation_eps": 5.0453615268471,
+              "exit_pe": 23.67017391304348,
+              "target_price": 119.42458479464945,
               "currency": "USD",
-              "return": 0.5291387721558938
+              "return": 0.5491264925356842
             },
             "favorable": {
-              "valuation_eps": 5.792386547114611,
-              "exit_pe": 25.83771171662125,
-              "target_price": 149.66201375558248,
+              "valuation_eps": 5.938390517099037,
+              "exit_pe": 26.983998260869566,
+              "target_price": 160.24151938576475,
               "currency": "USD",
-              "return": 1.0470318401790855
+              "return": 1.0741031432252703
             }
           },
           "sources": [
@@ -848,152 +864,6 @@
         {
           "rank": 6,
           "group": "B",
-          "ticker": "APP",
-          "company": "AppLovin",
-          "type": "stock",
-          "currency": "USD",
-          "listing": "NasdaqGS",
-          "sector": "Technology",
-          "industry": "Software - Application",
-          "price": 448.21,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +46,38 %. 8 déc. · AppLovin prépare un nouveau modèle publicitaire pour 2027. L’effet sur les conversions reste à démontrer. Aucune hausse des ventes favorables avant mesure sur plusieurs cohortes.",
-          "latest_fact": "8 déc. · AppLovin prépare un nouveau modèle publicitaire pour 2027. L’effet sur les conversions reste à démontrer. Aucune hausse des ventes favorables avant mesure sur plusieurs cohortes.",
-          "risk": "Dépendance aux plateformes.",
-          "rating": null,
-          "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": null,
-          "central_label": "Central sur 24 mois +56,65 % · +25,16 % par an · cible 702,11 USD",
-          "target_price": 702.1116819711273,
-          "dividends_24m": 0,
-          "central_return_24m": 0.5664792886618488,
-          "expected_return_24m": 0.46376524170429156,
-          "low_return_24m": -0.2863997589258266,
-          "high_return_24m": 1.008502148419295,
-          "scenarios_24m": {
-            "prudent": {
-              "valuation_eps": 16.325564348402917,
-              "exit_pe": 19.591528796561605,
-              "target_price": 319.8427640518552,
-              "currency": "USD",
-              "return": -0.2863997589258266
-            },
-            "central": {
-              "valuation_eps": 29.028386110247006,
-              "exit_pe": 24.187072588347657,
-              "target_price": 702.1116819711273,
-              "currency": "USD",
-              "return": 0.5664792886618488
-            },
-            "favorable": {
-              "valuation_eps": 33.231696419010774,
-              "exit_pe": 27.08952129894938,
-              "target_price": 900.2307479430121,
-              "currency": "USD",
-              "return": 1.008502148419295
-            }
-          },
-          "sources": [
-            {
-              "label": "Clôture régulière",
-              "url": "https://stockanalysis.com/stocks/app/history/"
-            },
-            {
-              "label": "Finviz • estimations",
-              "url": "https://finviz.com/quote.ashx?t=APP"
-            },
-            {
-              "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/APPLOVIN-CORPORATION-121407289/finances/"
-            },
-            {
-              "label": "Multiples annuels",
-              "url": "https://stockanalysis.com/stocks/app/financials/ratios/"
-            },
-            {
-              "label": "Contexte de l’entreprise",
-              "url": "https://ca.investing.com/news/stock-market-news/applovin-at-nasdaq-london-conference-growth-new-model-push-93CH-5001038"
-            }
-          ]
-        },
-        {
-          "rank": 7,
-          "group": "B",
-          "ticker": "ASML",
-          "company": "ASML Holding NV",
-          "type": "stock",
-          "currency": "USD",
-          "listing": "NasdaqGS",
-          "sector": "Technology",
-          "industry": "Semiconductor Equipment & Materials",
-          "price": 1329.46,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +46,20 %. 14 oct. · ASML a réalisé 11,7 Md€ de ventes au T3 avec une marge brute de 57,5 %. Marge centrale maintenue. Vérifier le poids des équipements EUV livrés.",
-          "latest_fact": "14 oct. · ASML a réalisé 11,7 Md€ de ventes au T3 avec une marge brute de 57,5 %. Marge centrale maintenue. Vérifier le poids des équipements EUV livrés.",
-          "risk": "Exportations et délais clients.",
-          "rating": null,
-          "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 5,
-          "central_label": "Central sur 24 mois +50,77 % · +22,79 % par an · cible 1 983,47 USD",
-          "target_price": 1983.4700894954676,
-          "dividends_24m": 20.92,
-          "central_return_24m": 0.5076723553137872,
-          "expected_return_24m": 0.46200939644767375,
-          "low_return_24m": -0.23948951553552766,
-          "high_return_24m": 1.0721823906986483,
-          "scenarios_24m": {
-            "prudent": {
-              "valuation_eps": 60.25036939372751,
-              "exit_pe": 16.43389540412044,
-              "target_price": 990.1482686761375,
-              "currency": "USD",
-              "return": -0.23948951553552766
-            },
-            "central": {
-              "valuation_eps": 94.14120217769923,
-              "exit_pe": 21.069096671949286,
-              "target_price": 1983.4700894954676,
-              "currency": "USD",
-              "return": 0.5076723553137872
-            },
-            "favorable": {
-              "valuation_eps": 113.82612755305612,
-              "exit_pe": 24.018770206022182,
-              "target_price": 2733.963601138225,
-              "currency": "USD",
-              "return": 1.0721823906986483
-            }
-          },
-          "sources": [
-            {
-              "label": "Clôture régulière",
-              "url": "https://stockanalysis.com/stocks/asml/history/"
-            },
-            {
-              "label": "Finviz • estimations",
-              "url": "https://finviz.com/quote.ashx?t=ASML"
-            },
-            {
-              "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/ASML-HOLDING-N-V-12012067/finances/"
-            },
-            {
-              "label": "Multiples annuels",
-              "url": "https://stockanalysis.com/stocks/asml/financials/ratios/"
-            },
-            {
-              "label": "Contexte de l’entreprise",
-              "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"
-            }
-          ]
-        },
-        {
-          "rank": 8,
-          "group": "B",
           "ticker": "LRCX",
           "company": "Lam Research Corp",
           "type": "stock",
@@ -1001,44 +871,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Semiconductor Equipment & Materials",
-          "price": 184.87,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +45,93 %. 21 oct. · Selon Lam, les ventes de systèmes devraient croître de plus de 40 % en 2026 au milieu de la fourchette. Ventes centrales maintenues. Surveiller les budgets mémoire 2027.",
+          "price": 175.84,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +47,03 %. 21 oct. · Selon Lam, les ventes de systèmes devraient croître de plus de 40 % en 2026 au milieu de la fourchette. Ventes centrales maintenues. Surveiller les budgets mémoire 2027.",
           "latest_fact": "21 oct. · Selon Lam, les ventes de systèmes devraient croître de plus de 40 % en 2026 au milieu de la fourchette. Ventes centrales maintenues. Surveiller les budgets mémoire 2027.",
           "risk": "Retournement des dépenses mémoire.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 12,
-          "central_label": "Central sur 24 mois +50,49 % · +22,67 % par an · cible 275,55 USD",
-          "target_price": 275.5492739672426,
+          "model_date": "2026-12-30",
+          "prior_rank": 8,
+          "central_label": "Central sur 24 mois +51,62 % · +23,13 % par an · cible 263,95 USD",
+          "target_price": 263.9502894430169,
           "dividends_24m": 2.66,
-          "central_return_24m": 0.5048914045937285,
-          "expected_return_24m": 0.4592723271139945,
-          "low_return_24m": -0.24155245543112724,
-          "high_return_24m": 1.0688589546996483,
+          "central_return_24m": 0.5162095623465477,
+          "expected_return_24m": 0.4702666907937854,
+          "low_return_24m": -0.23553239029825934,
+          "high_return_24m": 1.0841800287803056,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 10.180794426644532,
-              "exit_pe": 13.51114577114428,
-              "target_price": 137.55419756444752,
+              "valuation_eps": 10.202045216701276,
+              "exit_pe": 12.915448000000001,
+              "target_price": 131.76398448995408,
               "currency": "USD",
-              "return": -0.24155245543112724
+              "return": -0.23553239029825934
             },
             "central": {
-              "valuation_eps": 15.907491291632079,
-              "exit_pe": 17.321981757877282,
-              "target_price": 275.5492739672426,
+              "valuation_eps": 15.94069565109574,
+              "exit_pe": 16.55826666666667,
+              "target_price": 263.9502894430169,
               "currency": "USD",
-              "return": 0.5048914045937285
+              "return": 0.5162095623465477
             },
             "favorable": {
-              "valuation_eps": 19.233747720712344,
-              "exit_pe": 19.7470592039801,
-              "target_price": 379.809954955324,
+              "valuation_eps": 19.273895111739858,
+              "exit_pe": 18.876424,
+              "target_price": 363.8222162607289,
               "currency": "USD",
-              "return": 1.0688589546996483
+              "return": 1.0841800287803056
             }
           },
           "sources": [
@@ -1065,80 +935,7 @@
           ]
         },
         {
-          "rank": 9,
-          "group": "B",
-          "ticker": "ADSK",
-          "company": "Autodesk",
-          "type": "stock",
-          "currency": "USD",
-          "listing": "NasdaqGS",
-          "sector": "Technology",
-          "industry": "Software - Application",
-          "price": 216.81,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +44,75 %. 9 déc. · Autodesk évoque environ 300 employés travaillant sur l’IA. Le supplément de prix reste incertain. Aucune prime au multiple favorable avant conversion en abonnements.",
-          "latest_fact": "9 déc. · Autodesk évoque environ 300 employés travaillant sur l’IA. Le supplément de prix reste incertain. Aucune prime au multiple favorable avant conversion en abonnements.",
-          "risk": "Prix de l’IA non démontré.",
-          "rating": null,
-          "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 18,
-          "central_label": "Central sur 24 mois +47,29 % · +21,36 % par an · cible 319,34 USD",
-          "target_price": 319.3439684015518,
-          "dividends_24m": 0,
-          "central_return_24m": 0.47292084498663267,
-          "expected_return_24m": 0.447507805187656,
-          "low_return_24m": -0.04435422656422283,
-          "high_return_24m": 0.8885437573415813,
-          "scenarios_24m": {
-            "prudent": {
-              "valuation_eps": 14.825925907121201,
-              "exit_pe": 13.975084014084509,
-              "target_price": 207.19356013861085,
-              "currency": "USD",
-              "return": -0.04435422656422283
-            },
-            "central": {
-              "valuation_eps": 18.509270795407243,
-              "exit_pe": 17.25319014084507,
-              "target_price": 319.3439684015518,
-              "currency": "USD",
-              "return": 0.47292084498663267
-            },
-            "favorable": {
-              "valuation_eps": 21.189413206582216,
-              "exit_pe": 19.32357295774648,
-              "target_price": 409.45517202922827,
-              "currency": "USD",
-              "return": 0.8885437573415813
-            }
-          },
-          "sources": [
-            {
-              "label": "Clôture régulière",
-              "url": "https://stockanalysis.com/stocks/adsk/history/"
-            },
-            {
-              "label": "Finviz • estimations",
-              "url": "https://finviz.com/quote.ashx?t=ADSK"
-            },
-            {
-              "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/AUTODESK-INC-40246776/finances/"
-            },
-            {
-              "label": "Multiples annuels",
-              "url": "https://stockanalysis.com/stocks/adsk/financials/ratios/"
-            },
-            {
-              "label": "Contexte de l’entreprise",
-              "url": "https://gloom.sh/stocks/adsk/transcripts/event-2026-12-09"
-            }
-          ]
-        },
-        {
-          "rank": 10,
+          "rank": 7,
           "group": "B",
           "ticker": "ATAT",
           "company": "Atour Lifestyle Holdings Ltd ADR",
@@ -1147,44 +944,44 @@
           "listing": "NasdaqGS",
           "sector": "Consumer Cyclical",
           "industry": "Lodging",
-          "price": 38.98,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +44,67 %. 10 nov. · Atour compte 2 288 hôtels et environ 254 800 chambres à la fin du T3. Ventes centrales inchangées. Vérifier les recettes par chambre ouverte.",
+          "price": 37.21,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +46,56 %. 10 nov. · Atour compte 2 288 hôtels et environ 254 800 chambres à la fin du T3. Ventes centrales inchangées. Vérifier les recettes par chambre ouverte.",
           "latest_fact": "10 nov. · Atour compte 2 288 hôtels et environ 254 800 chambres à la fin du T3. Ventes centrales inchangées. Vérifier les recettes par chambre ouverte.",
           "risk": "Revenu par chambre en Chine.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 14,
-          "central_label": "Central sur 24 mois +46,02 % · +20,84 % par an · cible 55,14 USD",
-          "target_price": 55.14054229685964,
+          "model_date": "2026-12-30",
+          "prior_rank": 10,
+          "central_label": "Central sur 24 mois +47,92 % · +21,62 % par an · cible 53,26 USD",
+          "target_price": 53.262252411743894,
           "dividends_24m": 1.78,
-          "central_return_24m": 0.46024993065314646,
-          "expected_return_24m": 0.44673356632152794,
-          "low_return_24m": 0.007022398848512301,
-          "high_return_24m": 0.8594120051313066,
+          "central_return_24m": 0.47923279795065565,
+          "expected_return_24m": 0.46555580730851076,
+          "low_return_24m": 0.02061918269365215,
+          "high_return_24m": 0.8831384506390796,
           "scenarios_24m": {
             "prudent": {
               "valuation_eps": 3.0411317247258136,
-              "exit_pe": 12.322298571428572,
-              "target_price": 37.473733107115,
+              "exit_pe": 11.902555714285713,
+              "target_price": 36.1972397880308,
               "currency": "USD",
-              "return": 0.007022398848512301
+              "return": 0.02061918269365215
             },
             "central": {
               "valuation_eps": 3.7141325411893176,
-              "exit_pe": 14.846142857142858,
-              "target_price": 55.14054229685964,
+              "exit_pe": 14.340428571428571,
+              "target_price": 53.262252411743894,
               "currency": "USD",
-              "return": 0.46024993065314646
+              "return": 0.47923279795065565
             },
             "favorable": {
               "valuation_eps": 4.251938933153531,
-              "exit_pe": 16.62768,
-              "target_price": 70.69987996001832,
+              "exit_pe": 16.06128,
+              "target_price": 68.29158174828015,
               "currency": "USD",
-              "return": 0.8594120051313066
+              "return": 0.8831384506390796
             }
           },
           "sources": [
@@ -1211,6 +1008,225 @@
           ]
         },
         {
+          "rank": 8,
+          "group": "B",
+          "ticker": "APP",
+          "company": "AppLovin",
+          "type": "stock",
+          "currency": "USD",
+          "listing": "NasdaqGS",
+          "sector": "Technology",
+          "industry": "Software - Application",
+          "price": 495.14,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +46,35 %. 16 déc. · AppLovin propose 27,50 $ en espèces par action Criteo, soit environ 1,5 Md$ pour les fonds propres. Ventes centrales sans synergies. Attendre la clôture et les premiers taux de conversion.",
+          "latest_fact": "16 déc. · AppLovin propose 27,50 $ en espèces par action Criteo, soit environ 1,5 Md$ pour les fonds propres. Ventes centrales sans synergies. Attendre la clôture et les premiers taux de conversion.",
+          "risk": "Dépendance aux plateformes.",
+          "rating": null,
+          "decision": null,
+          "model_date": "2026-12-30",
+          "prior_rank": 6,
+          "central_label": "Central sur 24 mois +56,62 % · +25,15 % par an · cible 775,49 USD",
+          "target_price": 775.4917670417841,
+          "dividends_24m": 0,
+          "central_return_24m": 0.5662070667725978,
+          "expected_return_24m": 0.46351086940431885,
+          "low_return_24m": -0.2865237679741436,
+          "high_return_24m": 1.0081531120462235,
+          "scenarios_24m": {
+            "prudent": {
+              "valuation_eps": 16.353907295861976,
+              "exit_pe": 21.601603527168734,
+              "target_price": 353.27062152528254,
+              "currency": "USD",
+              "return": -0.2865237679741436
+            },
+            "central": {
+              "valuation_eps": 29.078782531760268,
+              "exit_pe": 26.66864632983794,
+              "target_price": 775.4917670417841,
+              "currency": "USD",
+              "return": 0.5662070667725978
+            },
+            "favorable": {
+              "valuation_eps": 33.28939024235916,
+              "exit_pe": 29.8688838894185,
+              "target_price": 994.316931898567,
+              "currency": "USD",
+              "return": 1.0081531120462235
+            }
+          },
+          "sources": [
+            {
+              "label": "Clôture régulière",
+              "url": "https://stockanalysis.com/stocks/app/history/"
+            },
+            {
+              "label": "Finviz • estimations",
+              "url": "https://finviz.com/quote.ashx?t=APP"
+            },
+            {
+              "label": "Ventes et BPA par exercice",
+              "url": "https://www.marketscreener.com/quote/stock/APPLOVIN-CORPORATION-121407289/finances/"
+            },
+            {
+              "label": "Multiples annuels",
+              "url": "https://stockanalysis.com/stocks/app/financials/ratios/"
+            },
+            {
+              "label": "Contexte de l’entreprise",
+              "url": "https://www.sec.gov/Archives/edgar/data/2144230/000119312526498574/d182469d425.htm"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "group": "B",
+          "ticker": "ASML",
+          "company": "ASML Holding NV",
+          "type": "stock",
+          "currency": "USD",
+          "listing": "NasdaqGS",
+          "sector": "Technology",
+          "industry": "Semiconductor Equipment & Materials",
+          "price": 1367.67,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +45,96 %. 30 déc. · SK hynix annonce 6,53 Md€ de machines DUV sur deux ans. Paiements à la livraison. Ventes centrales inchangées. Part déjà prévue non chiffrable. Vérifier les livraisons en 2027.",
+          "latest_fact": "30 déc. · SK hynix annonce 6,53 Md€ de machines DUV sur deux ans. Paiements à la livraison. Ventes centrales inchangées. Part déjà prévue non chiffrable. Vérifier les livraisons en 2027.",
+          "risk": "Exportations et délais clients.",
+          "rating": null,
+          "decision": null,
+          "model_date": "2026-12-30",
+          "prior_rank": 7,
+          "central_label": "Central sur 24 mois +50,52 % · +22,68 % par an · cible 2 037,68 USD",
+          "target_price": 2037.676636268741,
+          "dividends_24m": 20.88,
+          "central_return_24m": 0.5051559486343495,
+          "expected_return_24m": 0.45955565765190554,
+          "low_return_24m": -0.24098051662655784,
+          "high_return_24m": 1.068891249965481,
+          "scenarios_24m": {
+            "prudent": {
+              "valuation_eps": 59.91022889756272,
+              "exit_pe": 16.97887314976922,
+              "target_price": 1017.2081768253557,
+              "currency": "USD",
+              "return": -0.24098051662655784
+            },
+            "central": {
+              "valuation_eps": 93.60973265244174,
+              "exit_pe": 21.767786089447718,
+              "target_price": 2037.676636268741,
+              "currency": "USD",
+              "return": 0.5051559486343495
+            },
+            "favorable": {
+              "valuation_eps": 113.1835277500673,
+              "exit_pe": 24.815276141970397,
+              "target_price": 2808.6804958402895,
+              "currency": "USD",
+              "return": 1.068891249965481
+            }
+          },
+          "sources": [
+            {
+              "label": "Clôture régulière",
+              "url": "https://stockanalysis.com/stocks/asml/history/"
+            },
+            {
+              "label": "Finviz • estimations",
+              "url": "https://finviz.com/quote.ashx?t=ASML"
+            },
+            {
+              "label": "Ventes et BPA par exercice",
+              "url": "https://uk.marketscreener.com/quote/stock/ASML-HOLDING-N-V-12012067/finances/"
+            },
+            {
+              "label": "Multiples annuels",
+              "url": "https://stockanalysis.com/stocks/asml/financials/ratios/"
+            },
+            {
+              "label": "Contexte de l’entreprise",
+              "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "group": "B",
+          "ticker": "ADSK",
+          "company": "Autodesk",
+          "type": "stock",
+          "currency": "USD",
+          "listing": "NasdaqGS",
+          "sector": "Technology",
+          "industry": "Software - Application",
+          "price": 216.19,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +44,75 %. 9 déc. · Autodesk évoque environ 300 employés travaillant sur l’IA. Le supplément de prix reste incertain. Aucune prime au multiple favorable avant conversion en abonnements.",
+          "latest_fact": "9 déc. · Autodesk évoque environ 300 employés travaillant sur l’IA. Le supplément de prix reste incertain. Aucune prime au multiple favorable avant conversion en abonnements.",
+          "risk": "Prix de l’IA non démontré.",
+          "rating": null,
+          "decision": null,
+          "model_date": "2026-12-30",
+          "prior_rank": 9,
+          "central_label": "Central sur 24 mois +47,29 % · +21,36 % par an · cible 318,43 USD",
+          "target_price": 318.4307574776602,
+          "dividends_24m": 0,
+          "central_return_24m": 0.4729208449866331,
+          "expected_return_24m": 0.4475078051876563,
+          "low_return_24m": -0.04435422656422272,
+          "high_return_24m": 0.8885437573415818,
+          "scenarios_24m": {
+            "prudent": {
+              "valuation_eps": 14.825925907121201,
+              "exit_pe": 13.93512021126761,
+              "target_price": 206.6010597590807,
+              "currency": "USD",
+              "return": -0.04435422656422272
+            },
+            "central": {
+              "valuation_eps": 18.509270795407243,
+              "exit_pe": 17.20385211267606,
+              "target_price": 318.4307574776602,
+              "currency": "USD",
+              "return": 0.4729208449866331
+            },
+            "favorable": {
+              "valuation_eps": 21.189413206582216,
+              "exit_pe": 19.26831436619719,
+              "target_price": 408.2842748996766,
+              "currency": "USD",
+              "return": 0.8885437573415818
+            }
+          },
+          "sources": [
+            {
+              "label": "Clôture régulière",
+              "url": "https://stockanalysis.com/stocks/adsk/history/"
+            },
+            {
+              "label": "Finviz • estimations",
+              "url": "https://finviz.com/quote.ashx?t=ADSK"
+            },
+            {
+              "label": "Ventes et BPA par exercice",
+              "url": "https://www.marketscreener.com/quote/stock/AUTODESK-INC-40246776/finances/"
+            },
+            {
+              "label": "Multiples annuels",
+              "url": "https://stockanalysis.com/stocks/adsk/financials/ratios/"
+            },
+            {
+              "label": "Contexte de l’entreprise",
+              "url": "https://gloom.sh/stocks/adsk/transcripts/event-2026-12-09"
+            }
+          ]
+        },
+        {
           "rank": 11,
           "group": "B",
           "ticker": "FIX",
@@ -1220,44 +1236,44 @@
           "listing": "NYSE",
           "sector": "Industrials",
           "industry": "Engineering & Construction",
-          "price": 1152.99,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +44,23 %. 22 oct. · Le carnet de Comfort Systems atteint 17,81 Md$ contre 14,06 Md$ en juin. Ventes centrales maintenues. Revoir si les besoins de main-d’œuvre retardent les installations.",
+          "price": 1174.53,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +43,57 %. 22 oct. · Le carnet de Comfort Systems atteint 17,81 Md$ contre 14,06 Md$ en juin. Ventes centrales maintenues. Revoir si les besoins de main-d’œuvre retardent les installations.",
           "latest_fact": "22 oct. · Le carnet de Comfort Systems atteint 17,81 Md$ contre 14,06 Md$ en juin. Ventes centrales maintenues. Revoir si les besoins de main-d’œuvre retardent les installations.",
           "risk": "Manque de main-d’œuvre.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 10,
-          "central_label": "Central sur 24 mois +47,10 % · +21,29 % par an · cible 1 689,36 USD",
-          "target_price": 1689.3564641047817,
+          "model_date": "2026-12-30",
+          "prior_rank": 11,
+          "central_label": "Central sur 24 mois +46,43 % · +21,01 % par an · cible 1 713,17 USD",
+          "target_price": 1713.1724697792067,
           "dividends_24m": 6.72,
-          "central_return_24m": 0.4710244356887585,
-          "expected_return_24m": 0.4423051267156384,
-          "low_return_24m": -0.12771330313965956,
-          "high_return_24m": 0.954884938624696,
+          "central_return_24m": 0.46432400175321775,
+          "expected_return_24m": 0.4357339328915093,
+          "low_return_24m": -0.13171935009865077,
+          "high_return_24m": 0.9460070781582526,
           "scenarios_24m": {
             "prudent": {
               "valuation_eps": 68.58226824020095,
-              "exit_pe": 14.566707463131241,
-              "target_price": 999.0178386130038,
+              "exit_pe": 14.772064233576643,
+              "target_price": 1013.1016717286317,
               "currency": "USD",
-              "return": -0.12771330313965956
+              "return": -0.13171935009865077
             },
             "central": {
               "valuation_eps": 92.77904253273937,
-              "exit_pe": 18.20838432891405,
-              "target_price": 1689.3564641047817,
+              "exit_pe": 18.465080291970803,
+              "target_price": 1713.1724697792067,
               "currency": "USD",
-              "return": 0.4710244356887585
+              "return": 0.46432400175321775
             },
             "favorable": {
               "valuation_eps": 109.2194888695408,
-              "exit_pe": 20.575474291672876,
-              "target_price": 2247.2427853848885,
+              "exit_pe": 20.865540729927005,
+              "target_price": 2278.9236935092126,
               "currency": "USD",
-              "return": 0.954884938624696
+              "return": 0.9460070781582526
             }
           },
           "sources": [
@@ -1286,152 +1302,6 @@
         {
           "rank": 12,
           "group": "B",
-          "ticker": "ADI",
-          "company": "Analog Devices",
-          "type": "stock",
-          "currency": "USD",
-          "listing": "NasdaqGS",
-          "sector": "Technology",
-          "industry": "Semiconductors",
-          "price": 339.24,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +44,11 %. 24 nov. · Analog Devices prévoit 4,4 Md$ de ventes à 150 M$ près et 50,5 % de marge opérationnelle ajustée. Marge centrale inchangée. Vérifier que les distributeurs écoulent leurs stocks.",
-          "latest_fact": "24 nov. · Analog Devices prévoit 4,4 Md$ de ventes à 150 M$ près et 50,5 % de marge opérationnelle ajustée. Marge centrale inchangée. Vérifier que les distributeurs écoulent leurs stocks.",
-          "risk": "Stocks des distributeurs.",
-          "rating": null,
-          "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 15,
-          "central_label": "Central sur 24 mois +49,27 % · +22,17 % par an · cible 497,15 USD",
-          "target_price": 497.1513932847998,
-          "dividends_24m": 9.22,
-          "central_return_24m": 0.4926641707487318,
-          "expected_return_24m": 0.4411479494064946,
-          "low_return_24m": -0.21427444176583343,
-          "high_return_24m": 0.9935378978943481,
-          "scenarios_24m": {
-            "prudent": {
-              "valuation_eps": 17.64752401407635,
-              "exit_pe": 14.5816227913957,
-              "target_price": 257.32953837535865,
-              "currency": "USD",
-              "return": -0.21427444176583343
-            },
-            "central": {
-              "valuation_eps": 26.59361665774013,
-              "exit_pe": 18.69438819409705,
-              "target_price": 497.1513932847998,
-              "currency": "USD",
-              "return": 0.4926641707487318
-            },
-            "favorable": {
-              "valuation_eps": 31.300686806160137,
-              "exit_pe": 21.311602541270638,
-              "target_price": 667.0677964816787,
-              "currency": "USD",
-              "return": 0.9935378978943481
-            }
-          },
-          "sources": [
-            {
-              "label": "Clôture régulière",
-              "url": "https://stockanalysis.com/stocks/adi/history/"
-            },
-            {
-              "label": "Finviz • estimations",
-              "url": "https://finviz.com/quote.ashx?t=ADI"
-            },
-            {
-              "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/ANALOG-DEVICES-INC-10345717/finances/"
-            },
-            {
-              "label": "Multiples annuels",
-              "url": "https://stockanalysis.com/stocks/adi/financials/ratios/"
-            },
-            {
-              "label": "Contexte de l’entreprise",
-              "url": "https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026"
-            }
-          ]
-        },
-        {
-          "rank": 13,
-          "group": "B",
-          "ticker": "RMBS",
-          "company": "Rambus",
-          "type": "stock",
-          "currency": "USD",
-          "listing": "NasdaqGS",
-          "sector": "Technology",
-          "industry": "Semiconductors",
-          "price": 87.92,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +43,55 %. 26 oct. · Rambus annonce 218,3 M$ de revenus trimestriels, en hausse de 22 %. BPA central inchangé. Vérifier la part des composants à plus faible marge.",
-          "latest_fact": "26 oct. · Rambus annonce 218,3 M$ de revenus trimestriels, en hausse de 22 %. BPA central inchangé. Vérifier la part des composants à plus faible marge.",
-          "risk": "Mix produits moins rentable.",
-          "rating": null,
-          "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": null,
-          "central_label": "Central sur 24 mois +48,78 % · +21,97 % par an · cible 130,80 USD",
-          "target_price": 130.8049249352978,
-          "dividends_24m": 0,
-          "central_return_24m": 0.48777212164806416,
-          "expected_return_24m": 0.43547246825576985,
-          "low_return_24m": -0.2299172476579887,
-          "high_return_24m": 0.9962628773849398,
-          "scenarios_24m": {
-            "prudent": {
-              "valuation_eps": 3.825791524872863,
-              "exit_pe": 17.697168062015503,
-              "target_price": 67.70567558590963,
-              "currency": "USD",
-              "return": -0.2299172476579887
-            },
-            "central": {
-              "valuation_eps": 5.765207240616129,
-              "exit_pe": 22.68867700258398,
-              "target_price": 130.8049249352978,
-              "currency": "USD",
-              "return": 0.48777212164806416
-            },
-            "favorable": {
-              "valuation_eps": 6.785648922205185,
-              "exit_pe": 25.865091782945733,
-              "target_price": 175.5114321796839,
-              "currency": "USD",
-              "return": 0.9962628773849398
-            }
-          },
-          "sources": [
-            {
-              "label": "Clôture régulière",
-              "url": "https://stockanalysis.com/stocks/rmbs/history/"
-            },
-            {
-              "label": "Finviz • estimations",
-              "url": "https://finviz.com/quote.ashx?t=RMBS"
-            },
-            {
-              "label": "Ventes et BPA par exercice",
-              "url": "https://ca.marketscreener.com/quote/stock/RAMBUS-INC-10681/finances/"
-            },
-            {
-              "label": "Multiples annuels",
-              "url": "https://stockanalysis.com/stocks/rmbs/financials/ratios/"
-            },
-            {
-              "label": "Contexte de l’entreprise",
-              "url": "https://investor.rambus.com/press-releases/press-release-details/2026/Rambus-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
-            }
-          ]
-        },
-        {
-          "rank": 14,
-          "group": "B",
           "ticker": "TSM",
           "company": "TSMC",
           "type": "stock",
@@ -1439,44 +1309,44 @@
           "listing": "NYSE",
           "sector": "Technology",
           "industry": "Semiconductors",
-          "price": 333.4,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +43,18 %. 10 déc. · Les ventes de TSMC en novembre atteignent 561,91 Md TWD, en hausse de 63,5 % sur un an et en baisse de 4,3 % sur un mois. Ventes centrales relevées de 1,5 %. Annuler si le trimestre déçoit.",
+          "price": 341.38,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +43,04 %. 10 déc. · Les ventes de TSMC en novembre atteignent 561,91 Md TWD, en hausse de 63,5 % sur un an et en baisse de 4,3 % sur un mois. Ventes centrales relevées de 1,5 %. Annuler si le trimestre déçoit.",
           "latest_fact": "10 déc. · Les ventes de TSMC en novembre atteignent 561,91 Md TWD, en hausse de 63,5 % sur un an et en baisse de 4,3 % sur un mois. Ventes centrales relevées de 1,5 %. Annuler si le trimestre déçoit.",
           "risk": "Taïwan et coût des nouvelles usines.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 8,
-          "central_label": "Central sur 24 mois +51,77 % · +23,19 % par an · cible 497,67 USD",
-          "target_price": 497.66970209560714,
+          "model_date": "2026-12-30",
+          "prior_rank": 14,
+          "central_label": "Central sur 24 mois +51,62 % · +23,14 % par an · cible 509,29 USD",
+          "target_price": 509.2924627566261,
           "dividends_24m": 8.32,
-          "central_return_24m": 0.5176655731721871,
-          "expected_return_24m": 0.4317994201129314,
-          "low_return_24m": -0.3601953036423312,
-          "high_return_24m": 1.0520618377496826,
+          "central_return_24m": 0.5162354641649367,
+          "expected_return_24m": 0.43041802028462206,
+          "low_return_24m": -0.3611274296724645,
+          "high_return_24m": 1.0503285824810793,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 18.16959653030224,
-              "exit_pe": 11.282082429501084,
-              "target_price": 204.99088576564677,
+              "valuation_eps": 18.143533053944235,
+              "exit_pe": 11.562153712548849,
+              "target_price": 209.7783180584141,
               "currency": "USD",
-              "return": -0.3601953036423312
+              "return": -0.3611274296724645
             },
             "central": {
-              "valuation_eps": 34.40697850421039,
-              "exit_pe": 14.464208242950107,
-              "target_price": 497.66970209560714,
+              "valuation_eps": 34.357623227151855,
+              "exit_pe": 14.823273990447241,
+              "target_price": 509.2924627566261,
               "currency": "USD",
-              "return": 0.5176655731721871
+              "return": 0.5162354641649367
             },
             "favorable": {
-              "valuation_eps": 40.98667754624708,
-              "exit_pe": 16.48919739696312,
-              "target_price": 675.8374167057441,
+              "valuation_eps": 40.92788398418651,
+              "exit_pe": 16.898532349109853,
+              "target_price": 691.6211714873908,
               "currency": "USD",
-              "return": 1.0520618377496826
+              "return": 1.0503285824810793
             }
           },
           "sources": [
@@ -1503,7 +1373,226 @@
           ]
         },
         {
+          "rank": 13,
+          "group": "B",
+          "ticker": "ADI",
+          "company": "Analog Devices",
+          "type": "stock",
+          "currency": "USD",
+          "listing": "NasdaqGS",
+          "sector": "Technology",
+          "industry": "Semiconductors",
+          "price": 354.56,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +42,32 %. 24 nov. · Analog Devices prévoit 4,4 Md$ de ventes à 150 M$ près et 50,5 % de marge opérationnelle ajustée. Marge centrale inchangée. Vérifier que les distributeurs écoulent leurs stocks.",
+          "latest_fact": "24 nov. · Analog Devices prévoit 4,4 Md$ de ventes à 150 M$ près et 50,5 % de marge opérationnelle ajustée. Marge centrale inchangée. Vérifier que les distributeurs écoulent leurs stocks.",
+          "risk": "Stocks des distributeurs.",
+          "rating": null,
+          "decision": null,
+          "model_date": "2026-12-30",
+          "prior_rank": 12,
+          "central_label": "Central sur 24 mois +47,42 % · +21,41 % par an · cible 513,46 USD",
+          "target_price": 513.456113932987,
+          "dividends_24m": 9.22,
+          "central_return_24m": 0.47415420220269366,
+          "expected_return_24m": 0.4232473803020667,
+          "low_return_24m": -0.22442184053298297,
+          "high_return_24m": 0.9691029573358625,
+          "scenarios_24m": {
+            "prudent": {
+              "valuation_eps": 17.64752401407635,
+              "exit_pe": 15.059845902951478,
+              "target_price": 265.76899222062553,
+              "currency": "USD",
+              "return": -0.22442184053298297
+            },
+            "central": {
+              "valuation_eps": 26.59361665774013,
+              "exit_pe": 19.30749474737369,
+              "target_price": 513.456113932987,
+              "currency": "USD",
+              "return": 0.47415420220269366
+            },
+            "favorable": {
+              "valuation_eps": 31.300686806160137,
+              "exit_pe": 22.010544012006005,
+              "target_price": 688.9451445530034,
+              "currency": "USD",
+              "return": 0.9691029573358625
+            }
+          },
+          "sources": [
+            {
+              "label": "Clôture régulière",
+              "url": "https://stockanalysis.com/stocks/adi/history/"
+            },
+            {
+              "label": "Finviz • estimations",
+              "url": "https://finviz.com/quote.ashx?t=ADI"
+            },
+            {
+              "label": "Ventes et BPA par exercice",
+              "url": "https://www.marketscreener.com/quote/stock/ANALOG-DEVICES-INC-10345717/finances/"
+            },
+            {
+              "label": "Multiples annuels",
+              "url": "https://stockanalysis.com/stocks/adi/financials/ratios/"
+            },
+            {
+              "label": "Contexte de l’entreprise",
+              "url": "https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026"
+            }
+          ]
+        },
+        {
+          "rank": 14,
+          "group": "B",
+          "ticker": "RMBS",
+          "company": "Rambus",
+          "type": "stock",
+          "currency": "USD",
+          "listing": "NasdaqGS",
+          "sector": "Technology",
+          "industry": "Semiconductors",
+          "price": 92.63,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +42,10 %. 26 oct. · Rambus annonce 218,3 M$ de revenus trimestriels, en hausse de 22 %. BPA central inchangé. Vérifier la part des composants à plus faible marge.",
+          "latest_fact": "26 oct. · Rambus annonce 218,3 M$ de revenus trimestriels, en hausse de 22 %. BPA central inchangé. Vérifier la part des composants à plus faible marge.",
+          "risk": "Mix produits moins rentable.",
+          "rating": null,
+          "decision": null,
+          "model_date": "2026-12-30",
+          "prior_rank": 13,
+          "central_label": "Central sur 24 mois +47,27 % · +21,36 % par an · cible 136,42 USD",
+          "target_price": 136.41818097732403,
+          "dividends_24m": 0,
+          "central_return_24m": 0.47272137511955137,
+          "expected_return_24m": 0.42095080061997375,
+          "low_return_24m": -0.2377076344671194,
+          "high_return_24m": 0.9760680867079117,
+          "scenarios_24m": {
+            "prudent": {
+              "valuation_eps": 3.825791524872863,
+              "exit_pe": 18.456609922480617,
+              "target_price": 70.61114181931073,
+              "currency": "USD",
+              "return": -0.2377076344671194
+            },
+            "central": {
+              "valuation_eps": 5.765207240616129,
+              "exit_pe": 23.66232041343669,
+              "target_price": 136.41818097732403,
+              "currency": "USD",
+              "return": 0.47272137511955137
+            },
+            "favorable": {
+              "valuation_eps": 6.785648922205185,
+              "exit_pe": 26.97504527131782,
+              "target_price": 183.04318687175385,
+              "currency": "USD",
+              "return": 0.9760680867079117
+            }
+          },
+          "sources": [
+            {
+              "label": "Clôture régulière",
+              "url": "https://stockanalysis.com/stocks/rmbs/history/"
+            },
+            {
+              "label": "Finviz • estimations",
+              "url": "https://finviz.com/quote.ashx?t=RMBS"
+            },
+            {
+              "label": "Ventes et BPA par exercice",
+              "url": "https://ca.marketscreener.com/quote/stock/RAMBUS-INC-10681/finances/"
+            },
+            {
+              "label": "Multiples annuels",
+              "url": "https://stockanalysis.com/stocks/rmbs/financials/ratios/"
+            },
+            {
+              "label": "Contexte de l’entreprise",
+              "url": "https://investor.rambus.com/press-releases/press-release-details/2026/Rambus-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+            }
+          ]
+        },
+        {
           "rank": 15,
+          "group": "B",
+          "ticker": "NVT",
+          "company": "nVent Electric plc",
+          "type": "stock",
+          "currency": "USD",
+          "listing": "NYSE",
+          "sector": "Industrials",
+          "industry": "Electrical Equipment & Parts",
+          "price": 118.37,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +40,84 %. 2 déc. · Chez Goldman Sachs, nVent indique que la majeure partie du carnet porte sur moins de douze mois. Ventes favorables inchangées. Réviser si les commandes ralentissent.",
+          "latest_fact": "2 déc. · Chez Goldman Sachs, nVent indique que la majeure partie du carnet porte sur moins de douze mois. Ventes favorables inchangées. Réviser si les commandes ralentissent.",
+          "risk": "Carnet à renouveler.",
+          "rating": null,
+          "decision": null,
+          "model_date": "2026-12-30",
+          "prior_rank": 16,
+          "central_label": "Central sur 24 mois +43,63 % · +19,85 % par an · cible 168,44 USD",
+          "target_price": 168.439405947197,
+          "dividends_24m": 1.58,
+          "central_return_24m": 0.4363386495496917,
+          "expected_return_24m": 0.4084466093708372,
+          "low_return_24m": -0.14515225901043838,
+          "high_return_24m": 0.9062613973944038,
+          "scenarios_24m": {
+            "prudent": {
+              "valuation_eps": 7.289812369425787,
+              "exit_pe": 13.664045390070923,
+              "target_price": 99.60832710093442,
+              "currency": "USD",
+              "return": -0.14515225901043838
+            },
+            "central": {
+              "valuation_eps": 9.861759157772982,
+              "exit_pe": 17.080056737588652,
+              "target_price": 168.439405947197,
+              "currency": "USD",
+              "return": 0.4363386495496917
+            },
+            "favorable": {
+              "valuation_eps": 11.609262880530355,
+              "exit_pe": 19.300464113475176,
+              "target_price": 224.06416160957556,
+              "currency": "USD",
+              "return": 0.9062613973944038
+            }
+          },
+          "sources": [
+            {
+              "label": "Clôture régulière",
+              "url": "https://stockanalysis.com/stocks/nvt/history/"
+            },
+            {
+              "label": "Finviz • estimations",
+              "url": "https://finviz.com/quote.ashx?t=NVT"
+            },
+            {
+              "label": "Ventes et BPA par exercice",
+              "url": "https://uk.marketscreener.com/quote/stock/NVENT-ELECTRIC-PLC-42779053/finances/"
+            },
+            {
+              "label": "Multiples annuels",
+              "url": "https://stockanalysis.com/stocks/nvt/financials/ratios/"
+            },
+            {
+              "label": "Contexte de l’entreprise",
+              "url": "https://www.investing.com/news/transcripts/nvent-at-goldman-sachs-industrials-and-materials-conference-2026-growth-broadens-93CH-5062205"
+            }
+          ]
+        },
+        {
+          "rank": 16,
           "group": "B",
           "ticker": "CRS",
           "company": "Carpenter Technology Corp",
@@ -1512,44 +1601,44 @@
           "listing": "NYSE",
           "sector": "Industrials",
           "industry": "Metal Fabrication",
-          "price": 310.01,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +41,80 %. 22 oct. · Carpenter dégage une marge ajustée de 37,7 % dans sa division d’alliages spécialisés. Marge centrale maintenue. Surveiller les prix et les volumes aéronautiques.",
+          "price": 325.68,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +39,91 %. 22 oct. · Carpenter dégage une marge ajustée de 37,7 % dans sa division d’alliages spécialisés. Marge centrale maintenue. Surveiller les prix et les volumes aéronautiques.",
           "latest_fact": "22 oct. · Carpenter dégage une marge ajustée de 37,7 % dans sa division d’alliages spécialisés. Marge centrale maintenue. Surveiller les prix et les volumes aéronautiques.",
           "risk": "Cadence des avionneurs.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 16,
-          "central_label": "Central sur 24 mois +44,62 % · +20,26 % par an · cible 446,71 USD",
-          "target_price": 446.71023813820995,
+          "model_date": "2026-12-30",
+          "prior_rank": 15,
+          "central_label": "Central sur 24 mois +42,70 % · +19,46 % par an · cible 463,10 USD",
+          "target_price": 463.1042649352032,
           "dividends_24m": 1.64,
-          "central_return_24m": 0.44624443772204114,
-          "expected_return_24m": 0.41800029276624273,
-          "low_return_24m": -0.1425871216237805,
-          "high_return_24m": 0.922099417244669,
+          "central_return_24m": 0.42699663760502093,
+          "expected_return_24m": 0.3991247796555154,
+          "low_return_24m": -0.15407351353450693,
+          "high_return_24m": 0.8965793569465268,
           "scenarios_24m": {
             "prudent": {
               "valuation_eps": 15.505757204669154,
-              "exit_pe": 17.036676309226934,
-              "target_price": 264.1665664254118,
+              "exit_pe": 17.661913216957608,
+              "target_price": 273.8613381120818,
               "currency": "USD",
-              "return": -0.1425871216237805
+              "return": -0.15407351353450693
             },
             "central": {
               "valuation_eps": 20.976403144844635,
-              "exit_pe": 21.295845386533667,
-              "target_price": 446.71023813820995,
+              "exit_pe": 22.077391521197008,
+              "target_price": 463.1042649352032,
               "currency": "USD",
-              "return": 0.44624443772204114
+              "return": 0.42699663760502093
             },
             "favorable": {
               "valuation_eps": 24.693421782111106,
-              "exit_pe": 24.064305286783043,
-              "target_price": 594.2300403400199,
+              "exit_pe": 24.947452418952615,
+              "target_price": 616.0379649703449,
               "currency": "USD",
-              "return": 0.922099417244669
+              "return": 0.8965793569465268
             }
           },
           "sources": [
@@ -1576,80 +1665,80 @@
           ]
         },
         {
-          "rank": 16,
+          "rank": 17,
           "group": "B",
-          "ticker": "NVT",
-          "company": "nVent Electric plc",
+          "ticker": "NBIX",
+          "company": "Neurocrine Biosciences, Inc.",
           "type": "stock",
           "currency": "USD",
-          "listing": "NYSE",
-          "sector": "Industrials",
-          "industry": "Electrical Equipment & Parts",
-          "price": 115.46,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +41,60 %. 2 déc. · Chez Goldman Sachs, nVent indique que la majeure partie du carnet porte sur moins de douze mois. Ventes favorables inchangées. Réviser si les commandes ralentissent.",
-          "latest_fact": "2 déc. · Chez Goldman Sachs, nVent indique que la majeure partie du carnet porte sur moins de douze mois. Ventes favorables inchangées. Réviser si les commandes ralentissent.",
-          "risk": "Carnet à renouveler.",
+          "listing": "NasdaqGS",
+          "sector": "Healthcare",
+          "industry": "Drug Manufacturers - Specialty & Generic",
+          "price": 160.48,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +39,00 %. 2 nov. · Neurocrine relève sa prévision annuelle pour Ingrezza à 2,9–2,925 Md$. Les ventes totales progressent de 41 % au T3. BPA central inchangé. Réviser si le nombre de prescriptions ne soutient plus la croissance.",
+          "latest_fact": "2 nov. · Neurocrine relève sa prévision annuelle pour Ingrezza à 2,9–2,925 Md$. Les ventes totales progressent de 41 % au T3. BPA central inchangé. Réviser si le nombre de prescriptions ne soutient plus la croissance.",
+          "risk": "Dépendance au remboursement.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 13,
-          "central_label": "Central sur 24 mois +44,41 % · +20,17 % par an · cible 165,15 USD",
-          "target_price": 165.15050174672612,
-          "dividends_24m": 1.58,
-          "central_return_24m": 0.4440542330393742,
-          "expected_return_24m": 0.4160175538020836,
-          "low_return_24m": -0.14045209845016482,
-          "high_return_24m": 0.9164138475797508,
+          "model_date": "2026-12-30",
+          "prior_rank": null,
+          "central_label": "Central sur 24 mois +47,08 % · +21,28 % par an · cible 236,04 USD",
+          "target_price": 236.04136864378327,
+          "dividends_24m": 0,
+          "central_return_24m": 0.4708460159757184,
+          "expected_return_24m": 0.390014202321757,
+          "low_return_24m": -0.2675186840440922,
+          "high_return_24m": 0.8858834613796833,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 7.288381378235076,
-              "exit_pe": 13.399875177304967,
-              "target_price": 97.66340071294397,
+              "valuation_eps": 8.091245358838066,
+              "exit_pe": 14.527875051546392,
+              "target_price": 117.54860158460407,
               "currency": "USD",
-              "return": -0.14045209845016482
+              "return": -0.2675186840440922
             },
             "central": {
-              "valuation_eps": 9.859823293066933,
-              "exit_pe": 16.749843971631208,
-              "target_price": 165.15050174672612,
+              "valuation_eps": 13.485408931396776,
+              "exit_pe": 17.503463917525774,
+              "target_price": 236.04136864378327,
               "currency": "USD",
-              "return": 0.4440542330393742
+              "return": 0.4708460159757184
             },
             "favorable": {
-              "valuation_eps": 11.606983980598395,
-              "exit_pe": 18.927323687943264,
-              "target_price": 219.689142841558,
+              "valuation_eps": 15.43809614466303,
+              "exit_pe": 19.60387958762887,
+              "target_price": 302.64657788221155,
               "currency": "USD",
-              "return": 0.9164138475797508
+              "return": 0.8858834613796833
             }
           },
           "sources": [
             {
               "label": "Clôture régulière",
-              "url": "https://stockanalysis.com/stocks/nvt/history/"
+              "url": "https://stockanalysis.com/stocks/nbix/history/"
             },
             {
               "label": "Finviz • estimations",
-              "url": "https://finviz.com/quote.ashx?t=NVT"
+              "url": "https://finviz.com/quote.ashx?t=NBIX"
             },
             {
               "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/NVENT-ELECTRIC-PLC-42779053/finances/"
+              "url": "https://uk.marketscreener.com/quote/stock/NEUROCRINE-BIOSCIENCES-IN-10163/finances/"
             },
             {
               "label": "Multiples annuels",
-              "url": "https://stockanalysis.com/stocks/nvt/financials/ratios/"
+              "url": "https://stockanalysis.com/stocks/nbix/financials/ratios/"
             },
             {
               "label": "Contexte de l’entreprise",
-              "url": "https://www.investing.com/news/transcripts/nvent-at-goldman-sachs-industrials-and-materials-conference-2026-growth-broadens-93CH-5062205"
+              "url": "https://assets.neurocrine.com/asset/48f30f0b-ec0d-46c2-80bd-b4c80b1c744b/Q3-2026-Financial-Results-Press-Release.pdf#page=1"
             }
           ]
         },
         {
-          "rank": 17,
+          "rank": 18,
           "group": "B",
           "ticker": "HTHT",
           "company": "H World Group Limited ADR",
@@ -1658,44 +1747,44 @@
           "listing": "NasdaqGS",
           "sector": "Consumer Cyclical",
           "industry": "Lodging",
-          "price": 53.91,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +38,69 %. 16 nov. · H World compte 14 026 hôtels. Les ouvertures créent des redevances mais peuvent diluer le revenu par chambre. Ventes centrales maintenues. Contrôler le taux d’occupation à périmètre constant.",
+          "price": 53.71,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +38,82 %. 16 nov. · H World compte 14 026 hôtels. Les ouvertures créent des redevances mais peuvent diluer le revenu par chambre. Ventes centrales maintenues. Contrôler le taux d’occupation à périmètre constant.",
           "latest_fact": "16 nov. · H World compte 14 026 hôtels. Les ouvertures créent des redevances mais peuvent diluer le revenu par chambre. Ventes centrales maintenues. Contrôler le taux d’occupation à périmètre constant.",
           "risk": "Surcapacité locale.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 22,
-          "central_label": "Central sur 24 mois +39,95 % · +18,30 % par an · cible 71,27 USD",
-          "target_price": 71.26835002377831,
+          "model_date": "2026-12-30",
+          "prior_rank": 17,
+          "central_label": "Central sur 24 mois +40,08 % · +18,36 % par an · cible 71,06 USD",
+          "target_price": 71.05681894783227,
           "dividends_24m": 4.18,
-          "central_return_24m": 0.3995242074527605,
-          "expected_return_24m": 0.3868926161992417,
-          "low_return_24m": -0.024035322768320544,
-          "high_return_24m": 0.7725573726597663,
+          "central_return_24m": 0.40079722487120195,
+          "expected_return_24m": 0.3881562286871297,
+          "low_return_24m": -0.02307766925670074,
+          "high_return_24m": 0.7741081342628156,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 3.2007653580652544,
-              "exit_pe": 15.132085714285715,
-              "target_price": 48.43425574955984,
+              "valuation_eps": 3.2001810502475676,
+              "exit_pe": 15.089926984126985,
+              "target_price": 48.2904983842226,
               "currency": "USD",
-              "return": -0.024035322768320544
+              "return": -0.02307766925670074
             },
             "central": {
-              "valuation_eps": 3.9090930118041696,
-              "exit_pe": 18.231428571428573,
-              "target_price": 71.26835002377831,
+              "valuation_eps": 3.9083793969804193,
+              "exit_pe": 18.180634920634922,
+              "target_price": 71.05681894783227,
               "currency": "USD",
-              "return": 0.3995242074527605
+              "return": 0.40079722487120195
             },
             "favorable": {
-              "valuation_eps": 4.475129679913414,
-              "exit_pe": 20.419200000000004,
-              "target_price": 91.378567960088,
+              "valuation_eps": 4.474312733663185,
+              "exit_pe": 20.362311111111115,
+              "target_price": 91.10734789125581,
               "currency": "USD",
-              "return": 0.7725573726597663
+              "return": 0.7741081342628156
             }
           },
           "sources": [
@@ -1722,79 +1811,6 @@
           ]
         },
         {
-          "rank": 18,
-          "group": "B",
-          "ticker": "CLS",
-          "company": "Celestica Inc",
-          "type": "stock",
-          "currency": "USD",
-          "listing": "NYSE",
-          "sector": "Technology",
-          "industry": "Electronic Components",
-          "price": 230.11,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +36,76 %. 27 oct. · Pour 2027, Celestica vise 40 Md$ de ventes, 9 % de marge opérationnelle ajustée et 21,50 $ de BPA ajusté. BPA central inchangé. Les 22,20 $ de Finviz supposent déjà un dépassement.",
-          "latest_fact": "27 oct. · Pour 2027, Celestica vise 40 Md$ de ventes, 9 % de marge opérationnelle ajustée et 21,50 $ de BPA ajusté. BPA central inchangé. Les 22,20 $ de Finviz supposent déjà un dépassement.",
-          "risk": "Faible marge et clients dominants.",
-          "rating": null,
-          "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 6,
-          "central_label": "Central sur 24 mois +45,34 % · +20,56 % par an · cible 334,45 USD",
-          "target_price": 334.4485620869284,
-          "dividends_24m": 0,
-          "central_return_24m": 0.45342906473829214,
-          "expected_return_24m": 0.3675891808175823,
-          "low_return_24m": -0.4398702398858333,
-          "high_return_24m": 1.0033688336795783,
-          "scenarios_24m": {
-            "prudent": {
-              "valuation_eps": 16.149195681213637,
-              "exit_pe": 7.981292792792793,
-              "target_price": 128.8914590998709,
-              "currency": "USD",
-              "return": -0.4398702398858333
-            },
-            "central": {
-              "valuation_eps": 32.26612523719008,
-              "exit_pe": 10.365315315315316,
-              "target_price": 334.4485620869284,
-              "currency": "USD",
-              "return": 0.45342906473829214
-            },
-            "favorable": {
-              "valuation_eps": 39.012972024286526,
-              "exit_pe": 11.816459459459459,
-              "target_price": 460.9952023180078,
-              "currency": "USD",
-              "return": 1.0033688336795783
-            }
-          },
-          "sources": [
-            {
-              "label": "Clôture régulière",
-              "url": "https://stockanalysis.com/stocks/cls/history/"
-            },
-            {
-              "label": "Finviz • estimations",
-              "url": "https://finviz.com/quote.ashx?t=CLS"
-            },
-            {
-              "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/CELESTICA-INC-1409491/finances/"
-            },
-            {
-              "label": "Multiples annuels",
-              "url": "https://stockanalysis.com/stocks/cls/financials/ratios/"
-            },
-            {
-              "label": "Contexte de l’entreprise",
-              "url": "https://corporate.celestica.com/news-releases/news-release-details/celestica-announces-third-quarter-2026-financial-results-and"
-            }
-          ]
-        },
-        {
           "rank": 19,
           "group": "B",
           "ticker": "AMAT",
@@ -1804,44 +1820,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Semiconductor Equipment & Materials",
-          "price": 304.9,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +35,80 %. 12 nov. · Applied Materials annonce des ventes de 10,41 Md$ en hausse de 53 %. Ventes centrales inchangées. Vérifier les commandes de fonderies et les licences d’exportation.",
+          "price": 291.13,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +36,88 %. 12 nov. · Applied Materials annonce des ventes de 10,41 Md$ en hausse de 53 %. Ventes centrales inchangées. Vérifier les commandes de fonderies et les licences d’exportation.",
           "latest_fact": "12 nov. · Applied Materials annonce des ventes de 10,41 Md$ en hausse de 53 %. Ventes centrales inchangées. Vérifier les commandes de fonderies et les licences d’exportation.",
           "risk": "Restrictions d’exportation.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 11,
-          "central_label": "Central sur 24 mois +40,04 % · +18,34 % par an · cible 422,64 USD",
-          "target_price": 422.6395665729234,
+          "model_date": "2026-12-30",
+          "prior_rank": 19,
+          "central_label": "Central sur 24 mois +41,16 % · +18,81 % par an · cible 406,62 USD",
+          "target_price": 406.61650791676595,
           "dividends_24m": 4.34,
-          "central_return_24m": 0.4003921501243799,
-          "expected_return_24m": 0.3579667060630017,
-          "low_return_24m": -0.293795763748103,
-          "high_return_24m": 0.92487828775135,
+          "central_return_24m": 0.4115910689958642,
+          "expected_return_24m": 0.3688434711888553,
+          "low_return_24m": -0.2878680975782312,
+          "high_return_24m": 0.9400598443419239,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 19.619960127401644,
-              "exit_pe": 10.75342,
-              "target_price": 210.98167163320338,
+              "valuation_eps": 19.665305641699806,
+              "exit_pe": 10.321881818181819,
+              "target_price": 202.98296075204956,
               "currency": "USD",
-              "return": -0.293795763748103
+              "return": -0.2878680975782312
             },
             "central": {
-              "valuation_eps": 30.656187699065065,
-              "exit_pe": 13.786435897435897,
-              "target_price": 422.6395665729234,
+              "valuation_eps": 30.727040065155943,
+              "exit_pe": 13.23318181818182,
+              "target_price": 406.61650791676595,
               "currency": "USD",
-              "return": 0.4003921501243799
+              "return": 0.4115910689958642
             },
             "favorable": {
-              "valuation_eps": 37.066396546939565,
-              "exit_pe": 15.716536923076921,
-              "target_price": 582.5553899353865,
+              "valuation_eps": 37.152064142780056,
+              "exit_pe": 15.085827272727272,
+              "target_price": 560.4696224832643,
               "currency": "USD",
-              "return": 0.92487828775135
+              "return": 0.9400598443419239
             }
           },
           "sources": [
@@ -1870,6 +1886,79 @@
         {
           "rank": 20,
           "group": "B",
+          "ticker": "CLS",
+          "company": "Celestica Inc",
+          "type": "stock",
+          "currency": "USD",
+          "listing": "NYSE",
+          "sector": "Technology",
+          "industry": "Electronic Components",
+          "price": 225.45,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +36,76 %. 27 oct. · Pour 2027, Celestica vise 40 Md$ de ventes, 9 % de marge opérationnelle ajustée et 21,50 $ de BPA ajusté. BPA central inchangé. Les 22,20 $ de Finviz supposent déjà un dépassement.",
+          "latest_fact": "27 oct. · Pour 2027, Celestica vise 40 Md$ de ventes, 9 % de marge opérationnelle ajustée et 21,50 $ de BPA ajusté. BPA central inchangé. Les 22,20 $ de Finviz supposent déjà un dépassement.",
+          "risk": "Faible marge et clients dominants.",
+          "rating": null,
+          "decision": null,
+          "model_date": "2026-12-30",
+          "prior_rank": 18,
+          "central_label": "Central sur 24 mois +45,34 % · +20,56 % par an · cible 327,68 USD",
+          "target_price": 327.6755826452479,
+          "dividends_24m": 0,
+          "central_return_24m": 0.4534290647382919,
+          "expected_return_24m": 0.3675891808175822,
+          "low_return_24m": -0.4398702398858333,
+          "high_return_24m": 1.0033688336795783,
+          "scenarios_24m": {
+            "prudent": {
+              "valuation_eps": 16.149195681213637,
+              "exit_pe": 7.819662162162162,
+              "target_price": 126.28125441773888,
+              "currency": "USD",
+              "return": -0.4398702398858333
+            },
+            "central": {
+              "valuation_eps": 32.26612523719008,
+              "exit_pe": 10.155405405405405,
+              "target_price": 327.6755826452479,
+              "currency": "USD",
+              "return": 0.4534290647382919
+            },
+            "favorable": {
+              "valuation_eps": 39.012972024286526,
+              "exit_pe": 11.57716216216216,
+              "target_price": 451.65950355306086,
+              "currency": "USD",
+              "return": 1.0033688336795783
+            }
+          },
+          "sources": [
+            {
+              "label": "Clôture régulière",
+              "url": "https://stockanalysis.com/stocks/cls/history/"
+            },
+            {
+              "label": "Finviz • estimations",
+              "url": "https://finviz.com/quote.ashx?t=CLS"
+            },
+            {
+              "label": "Ventes et BPA par exercice",
+              "url": "https://www.marketscreener.com/quote/stock/CELESTICA-INC-1409491/finances/"
+            },
+            {
+              "label": "Multiples annuels",
+              "url": "https://stockanalysis.com/stocks/cls/financials/ratios/"
+            },
+            {
+              "label": "Contexte de l’entreprise",
+              "url": "https://corporate.celestica.com/news-releases/news-release-details/celestica-announces-third-quarter-2026-financial-results-and"
+            }
+          ]
+        },
+        {
+          "rank": 21,
+          "group": "C",
           "ticker": "ASX",
           "company": "ASE Technology Holding CoLtd ADR",
           "type": "stock",
@@ -1877,44 +1966,44 @@
           "listing": "NYSE",
           "sector": "Technology",
           "industry": "Semiconductors",
-          "price": 31.12,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +30,66 %. 29 oct. · ASE Technology réalise 244,16 Md TWD de chiffre d’affaires au T3, en hausse de 44,8 %. Marge centrale maintenue. Vérifier le rendement des nouvelles lignes d’assemblage.",
-          "latest_fact": "29 oct. · ASE Technology réalise 244,16 Md TWD de chiffre d’affaires au T3, en hausse de 44,8 %. Marge centrale maintenue. Vérifier le rendement des nouvelles lignes d’assemblage.",
+          "price": 30.63,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +31,47 %. Emballage avancé et tests.",
+          "latest_fact": "Emballage avancé et tests.",
           "risk": "Rendement des nouvelles lignes.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 19,
-          "central_label": "Central sur 24 mois +35,27 % · +16,31 % par an · cible 40,78 USD",
-          "target_price": 40.776165550909646,
+          "model_date": "2026-12-30",
+          "prior_rank": 20,
+          "central_label": "Central sur 24 mois +36,11 % · +16,66 % par an · cible 40,37 USD",
+          "target_price": 40.36924134460594,
           "dividends_24m": 1.32,
-          "central_return_24m": 0.35270454855108113,
-          "expected_return_24m": 0.3066439911085642,
-          "low_return_24m": -0.27936794670709386,
-          "high_return_24m": 0.8005348140391884,
+          "central_return_24m": 0.36105913629141173,
+          "expected_return_24m": 0.31472874318050953,
+          "low_return_24m": -0.2747162169801245,
+          "high_return_24m": 0.8115129171193391,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 1.825965079213549,
-              "exit_pe": 11.558857142857144,
-              "target_price": 21.10606949847524,
+              "valuation_eps": 1.8366620949457737,
+              "exit_pe": 11.376857142857142,
+              "target_price": 20.895442273898787,
               "currency": "USD",
-              "return": -0.27936794670709386
+              "return": -0.2747162169801245
             },
             "central": {
-              "valuation_eps": 2.7516050018287355,
-              "exit_pe": 14.81904761904762,
-              "target_price": 40.776165550909646,
+              "valuation_eps": 2.767724675927929,
+              "exit_pe": 14.585714285714285,
+              "target_price": 40.36924134460594,
               "currency": "USD",
-              "return": 0.35270454855108113
+              "return": 0.36105913629141173
             },
             "favorable": {
-              "valuation_eps": 3.238639087152422,
-              "exit_pe": 16.893714285714285,
-              "target_price": 54.712643412899546,
+              "valuation_eps": 3.257611943567173,
+              "exit_pe": 16.627714285714283,
+              "target_price": 54.166640651365356,
               "currency": "USD",
-              "return": 0.8005348140391884
+              "return": 0.8115129171193391
             }
           },
           "sources": [
@@ -1941,79 +2030,6 @@
           ]
         },
         {
-          "rank": 21,
-          "group": "C",
-          "ticker": "V",
-          "company": "Visa Inc",
-          "type": "stock",
-          "currency": "USD",
-          "listing": "NYSE",
-          "sector": "Financial",
-          "industry": "Credit Services",
-          "price": 418.96,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +27,72 %. Paiements transfrontaliers.",
-          "latest_fact": "Paiements transfrontaliers.",
-          "risk": "Pressions sur les commissions.",
-          "rating": null,
-          "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": null,
-          "central_label": "Central sur 24 mois +28,93 % · +13,55 % par an · cible 533,92 USD",
-          "target_price": 533.9165461794813,
-          "dividends_24m": 6.26,
-          "central_return_24m": 0.28932725362679323,
-          "expected_return_24m": 0.27715050024044396,
-          "low_return_24m": -0.1189807608130603,
-          "high_return_24m": 0.6489282545212496,
-          "scenarios_24m": {
-            "prudent": {
-              "valuation_eps": 17.8422999160948,
-              "exit_pe": 20.336605827505828,
-              "target_price": 362.8518204497602,
-              "currency": "USD",
-              "return": -0.1189807608130603
-            },
-            "central": {
-              "valuation_eps": 21.790791299578405,
-              "exit_pe": 24.501934731934732,
-              "target_price": 533.9165461794813,
-              "currency": "USD",
-              "return": 0.28932725362679323
-            },
-            "favorable": {
-              "valuation_eps": 24.94609787975736,
-              "exit_pe": 27.442166899766903,
-              "target_price": 684.5749815142227,
-              "currency": "USD",
-              "return": 0.6489282545212496
-            }
-          },
-          "sources": [
-            {
-              "label": "Clôture régulière",
-              "url": "https://stockanalysis.com/stocks/v/history/"
-            },
-            {
-              "label": "Finviz • estimations",
-              "url": "https://finviz.com/quote.ashx?t=V"
-            },
-            {
-              "label": "Ventes et BPA par exercice",
-              "url": "https://ca.marketscreener.com/quote/stock/VISA-INC-2277468/finances/"
-            },
-            {
-              "label": "Multiples annuels",
-              "url": "https://stockanalysis.com/stocks/v/financials/ratios/"
-            },
-            {
-              "label": "Contexte de l’entreprise",
-              "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22876.html"
-            }
-          ]
-        },
-        {
           "rank": 22,
           "group": "C",
           "ticker": "MLI",
@@ -2023,44 +2039,44 @@
           "listing": "NYSE",
           "sector": "Industrials",
           "industry": "Metal Fabrication",
-          "price": 50.84,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +27,56 %. Composants cuivre et distribution.",
+          "price": 51.3,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +27,25 %. Composants cuivre et distribution.",
           "latest_fact": "Composants cuivre et distribution.",
           "risk": "Prix du métal et construction.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 33,
-          "central_label": "Central sur 24 mois +30,05 % · +14,04 % par an · cible 64,72 USD",
-          "target_price": 64.71783084622955,
+          "model_date": "2026-12-30",
+          "prior_rank": 22,
+          "central_label": "Central sur 24 mois +29,74 % · +13,91 % par an · cible 65,16 USD",
+          "target_price": 65.15878497426631,
           "dividends_24m": 1.4,
-          "central_return_24m": 0.30050808116108474,
-          "expected_return_24m": 0.2755565822937176,
-          "low_return_24m": -0.2196786693700571,
-          "high_return_24m": 0.7208888362227579,
+          "central_return_24m": 0.2974422022274137,
+          "expected_return_24m": 0.27254595769952683,
+          "low_return_24m": -0.22159261047988055,
+          "high_return_24m": 0.7168920368231604,
           "scenarios_24m": {
             "prudent": {
               "valuation_eps": 4.021271584672009,
-              "exit_pe": 9.517272246696036,
-              "target_price": 38.2715364492263,
+              "exit_pe": 9.58211806167401,
+              "target_price": 38.532299082382124,
               "currency": "USD",
-              "return": -0.2196786693700571
+              "return": -0.22159261047988055
             },
             "central": {
               "valuation_eps": 5.440031905671008,
-              "exit_pe": 11.896590308370046,
-              "target_price": 64.71783084622955,
+              "exit_pe": 11.977647577092512,
+              "target_price": 65.15878497426631,
               "currency": "USD",
-              "return": 0.30050808116108474
+              "return": 0.2974422022274137
             },
             "favorable": {
               "valuation_eps": 6.4040055593559115,
-              "exit_pe": 13.443147048458151,
-              "target_price": 86.08998843356501,
+              "exit_pe": 13.534741762114537,
+              "target_price": 86.67656148902812,
               "currency": "USD",
-              "return": 0.7208888362227579
+              "return": 0.7168920368231604
             }
           },
           "sources": [
@@ -2089,79 +2105,6 @@
         {
           "rank": 23,
           "group": "C",
-          "ticker": "SEIC",
-          "company": "SEI Investments Co",
-          "type": "stock",
-          "currency": "USD",
-          "listing": "NasdaqGS",
-          "sector": "Financial",
-          "industry": "Asset Management",
-          "price": 97.84,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +26,88 %. Administration d’actifs récurrente.",
-          "latest_fact": "Administration d’actifs récurrente.",
-          "risk": "Repli des marchés.",
-          "rating": null,
-          "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 29,
-          "central_label": "Central sur 24 mois +28,08 % · +13,17 % par an · cible 123,18 USD",
-          "target_price": 123.17520696877024,
-          "dividends_24m": 2.14,
-          "central_return_24m": 0.28081773271433197,
-          "expected_return_24m": 0.2687885104883856,
-          "low_return_24m": -0.12254330174975336,
-          "high_return_24m": 0.6360618782746317,
-          "scenarios_24m": {
-            "prudent": {
-              "valuation_eps": 6.958933963797248,
-              "exit_pe": 12.029193521923622,
-              "target_price": 83.71036335680414,
-              "currency": "USD",
-              "return": -0.12254330174975336
-            },
-            "central": {
-              "valuation_eps": 8.498942310450962,
-              "exit_pe": 14.493004243281472,
-              "target_price": 123.17520696877024,
-              "currency": "USD",
-              "return": 0.28081773271433197
-            },
-            "favorable": {
-              "valuation_eps": 9.729589157004263,
-              "exit_pe": 16.23216475247525,
-              "target_price": 157.93229417038998,
-              "currency": "USD",
-              "return": 0.6360618782746317
-            }
-          },
-          "sources": [
-            {
-              "label": "Clôture régulière",
-              "url": "https://stockanalysis.com/stocks/seic/history/"
-            },
-            {
-              "label": "Finviz • estimations",
-              "url": "https://finviz.com/quote.ashx?t=SEIC"
-            },
-            {
-              "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/SEI-INVESTMENTS-COMPANY-46321413/finances/"
-            },
-            {
-              "label": "Multiples annuels",
-              "url": "https://stockanalysis.com/stocks/seic/financials/ratios/"
-            },
-            {
-              "label": "Contexte de l’entreprise",
-              "url": "https://ir.seic.com/press-releases/detail/1051/sei-reports-third-quarter-2026-financial-results"
-            }
-          ]
-        },
-        {
-          "rank": 24,
-          "group": "C",
           "ticker": "ARIS",
           "company": "Aris Mining Corp",
           "type": "stock",
@@ -2169,44 +2112,44 @@
           "listing": "NYSE",
           "sector": "Basic Materials",
           "industry": "Gold",
-          "price": 13.3,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +26,04 %. Réserves de Segovia en hausse.",
+          "price": 12.65,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +26,80 %. Réserves de Segovia en hausse.",
           "latest_fact": "Réserves de Segovia en hausse.",
           "risk": "Coûts miniers et teneurs.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 21,
-          "central_label": "Central sur 24 mois +28,83 % · +13,50 % par an · cible 17,13 USD",
-          "target_price": 17.134609058674283,
+          "model_date": "2026-12-30",
+          "prior_rank": 24,
+          "central_label": "Central sur 24 mois +29,61 % · +13,85 % par an · cible 16,40 USD",
+          "target_price": 16.3955434164184,
           "dividends_24m": 0,
-          "central_return_24m": 0.2883164705770136,
-          "expected_return_24m": 0.2603799720707862,
-          "low_return_24m": -0.5112230375948457,
-          "high_return_24m": 0.9761099847239634,
+          "central_return_24m": 0.29609038864967574,
+          "expected_return_24m": 0.26798531661700165,
+          "low_return_24m": -0.5082736752694221,
+          "high_return_24m": 0.9880341644380772,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 1.745632008589837,
-              "exit_pe": 3.724,
-              "target_price": 6.500733599988553,
+              "valuation_eps": 1.7563637925914302,
+              "exit_pe": 3.5416000000000003,
+              "target_price": 6.22033800784181,
               "currency": "USD",
-              "return": -0.5112230375948457
+              "return": -0.5082736752694221
             },
             "central": {
-              "valuation_eps": 3.49685899156618,
-              "exit_pe": 4.9,
-              "target_price": 17.134609058674283,
+              "valuation_eps": 3.5183569563129606,
+              "exit_pe": 4.66,
+              "target_price": 16.3955434164184,
               "currency": "USD",
-              "return": 0.2883164705770136
+              "return": 0.29609038864967574
             },
             "favorable": {
-              "valuation_eps": 4.584382137943261,
-              "exit_pe": 5.733,
-              "target_price": 26.282262796828714,
+              "valuation_eps": 4.61256596972629,
+              "exit_pe": 5.4521999999999995,
+              "target_price": 25.14863218014168,
               "currency": "USD",
-              "return": 0.9761099847239634
+              "return": 0.9880341644380772
             }
           },
           "sources": [
@@ -2233,7 +2176,7 @@
           ]
         },
         {
-          "rank": 25,
+          "rank": 24,
           "group": "C",
           "ticker": "PUK",
           "company": "Prudential plc ADR",
@@ -2242,44 +2185,44 @@
           "listing": "NYSE",
           "sector": "Financial",
           "industry": "Insurance - Life",
-          "price": 23.24,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +25,99 %. Affaires nouvelles en Asie.",
+          "price": 24.36,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +25,77 %. Affaires nouvelles en Asie.",
           "latest_fact": "Affaires nouvelles en Asie.",
           "risk": "Taux, change et rachats.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 30,
-          "central_label": "Central sur 24 mois +27,15 % · +12,76 % par an · cible 28,31 USD",
-          "target_price": 28.30986235893576,
+          "model_date": "2026-12-30",
+          "prior_rank": 25,
+          "central_label": "Central sur 24 mois +26,94 % · +12,67 % par an · cible 29,68 USD",
+          "target_price": 29.68165487506271,
           "dividends_24m": 1.24,
-          "central_return_24m": 0.27150870735523935,
-          "expected_return_24m": 0.2598692609335685,
-          "low_return_24m": -0.11878245703174795,
-          "high_return_24m": 0.6152420860555432,
+          "central_return_24m": 0.26936185858221307,
+          "expected_return_24m": 0.25771948533380495,
+          "low_return_24m": -0.12102744746666183,
+          "high_return_24m": 0.6131816716374554,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 2.789424223766137,
-              "exit_pe": 6.8973,
-              "target_price": 19.23949569858218,
+              "valuation_eps": 2.7870801618923564,
+              "exit_pe": 7.2376000000000005,
+              "target_price": 20.17177137971212,
               "currency": "USD",
-              "return": -0.11878245703174795
+              "return": -0.12102744746666183
             },
             "central": {
-              "valuation_eps": 3.4067223055277687,
-              "exit_pe": 8.31,
-              "target_price": 28.30986235893576,
+              "valuation_eps": 3.4038595040209527,
+              "exit_pe": 8.72,
+              "target_price": 29.68165487506271,
               "currency": "USD",
-              "return": 0.27150870735523935
+              "return": 0.26936185858221307
             },
             "favorable": {
-              "valuation_eps": 3.90001569536819,
-              "exit_pe": 9.307200000000002,
-              "target_price": 36.29822607993082,
+              "valuation_eps": 3.8967383602031873,
+              "exit_pe": 9.7664,
+              "target_price": 38.05710552108841,
               "currency": "USD",
-              "return": 0.6152420860555432
+              "return": 0.6131816716374554
             }
           },
           "sources": [
@@ -2306,80 +2249,7 @@
           ]
         },
         {
-          "rank": 26,
-          "group": "C",
-          "ticker": "BWXT",
-          "company": "BWX Technologies",
-          "type": "stock",
-          "currency": "USD",
-          "listing": "NYSE",
-          "sector": "Industrials",
-          "industry": "Aerospace & Defense",
-          "price": 128.6,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +23,77 %. Contrats nucléaires pluriannuels.",
-          "latest_fact": "Contrats nucléaires pluriannuels.",
-          "risk": "Coûts des contrats à prix fixe.",
-          "rating": null,
-          "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": null,
-          "central_label": "Central sur 24 mois +26,22 % · +12,35 % par an · cible 160,13 USD",
-          "target_price": 160.1333496122319,
-          "dividends_24m": 2.18,
-          "central_return_24m": 0.2621566843874956,
-          "expected_return_24m": 0.2377494232230371,
-          "low_return_24m": -0.24668384427146606,
-          "high_return_24m": 0.6733681683886232,
-          "scenarios_24m": {
-            "prudent": {
-              "valuation_eps": 4.799106313962756,
-              "exit_pe": 19.732102485659656,
-              "target_price": 94.69645762668945,
-              "currency": "USD",
-              "return": -0.24668384427146606
-            },
-            "central": {
-              "valuation_eps": 6.492297502655244,
-              "exit_pe": 24.66512810707457,
-              "target_price": 160.1333496122319,
-              "currency": "USD",
-              "return": 0.2621566843874956
-            },
-            "favorable": {
-              "valuation_eps": 7.642732620125755,
-              "exit_pe": 27.87159476099426,
-              "target_price": 213.01514645477693,
-              "currency": "USD",
-              "return": 0.6733681683886232
-            }
-          },
-          "sources": [
-            {
-              "label": "Clôture régulière",
-              "url": "https://stockanalysis.com/stocks/bwxt/history/"
-            },
-            {
-              "label": "Finviz • estimations",
-              "url": "https://finviz.com/quote.ashx?t=BWXT"
-            },
-            {
-              "label": "Ventes et BPA par exercice",
-              "url": "https://ca.marketscreener.com/quote/stock/BWX-TECHNOLOGIES-INC-22837338/finances/"
-            },
-            {
-              "label": "Multiples annuels",
-              "url": "https://stockanalysis.com/stocks/bwxt/financials/ratios/"
-            },
-            {
-              "label": "Contexte de l’entreprise",
-              "url": "https://bwxt.gcs-web.com/news-releases/news-release-details/bwx-technologies-reports-third-quarter-2026-results"
-            }
-          ]
-        },
-        {
-          "rank": 27,
+          "rank": 25,
           "group": "C",
           "ticker": "WSE",
           "company": "Wise Group",
@@ -2388,44 +2258,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Information Technology Services",
-          "price": 11.88,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +22,56 %. Hausse des transferts internationaux.",
+          "price": 12.11,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +21,58 %. Hausse des transferts internationaux.",
           "latest_fact": "Hausse des transferts internationaux.",
           "risk": "Baisse de la commission moyenne.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 26,
-          "central_label": "Central sur 24 mois +23,75 % · +11,24 % par an · cible 14,70 USD",
-          "target_price": 14.700989830607595,
+          "model_date": "2026-12-30",
+          "prior_rank": 27,
+          "central_label": "Central sur 24 mois +22,75 % · +10,79 % par an · cible 14,86 USD",
+          "target_price": 14.864948291448071,
           "dividends_24m": 0,
-          "central_return_24m": 0.2374570564484506,
-          "expected_return_24m": 0.22563315427408578,
-          "low_return_24m": -0.15901923460940715,
-          "high_return_24m": 0.5866377388088491,
+          "central_return_24m": 0.22749366568522467,
+          "expected_return_24m": 0.2157649637096025,
+          "low_return_24m": -0.1657903948256586,
+          "high_return_24m": 0.5738629182936192,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 0.7059924031261876,
-              "exit_pe": 14.1515,
-              "target_price": 9.990851492840244,
+              "valuation_eps": 0.6971030733698557,
+              "exit_pe": 14.4918,
+              "target_price": 10.102278318661273,
               "currency": "USD",
-              "return": -0.15901923460940715
+              "return": -0.1657903948256586
             },
             "central": {
-              "valuation_eps": 0.8622281425576301,
-              "exit_pe": 17.05,
-              "target_price": 14.700989830607595,
+              "valuation_eps": 0.8513716089030968,
+              "exit_pe": 17.46,
+              "target_price": 14.864948291448071,
               "currency": "USD",
-              "return": 0.2374570564484506
+              "return": 0.22749366568522467
             },
             "favorable": {
-              "valuation_eps": 0.9870787775999751,
-              "exit_pe": 19.096000000000004,
-              "target_price": 18.849256337049127,
+              "valuation_eps": 0.9746502178722654,
+              "exit_pe": 19.555200000000003,
+              "target_price": 19.059479940535727,
               "currency": "USD",
-              "return": 0.5866377388088491
+              "return": 0.5738629182936192
             }
           },
           "sources": [
@@ -2439,7 +2309,7 @@
             },
             {
               "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/WISE-GROUP-PLC-124599101/finances/"
+              "url": "https://uk.marketscreener.com/quote/stock/WISE-GROUP-PLC-124599101/finances/"
             },
             {
               "label": "Multiples annuels",
@@ -2452,7 +2322,7 @@
           ]
         },
         {
-          "rank": 28,
+          "rank": 26,
           "group": "C",
           "ticker": "BTG",
           "company": "B2gold Corp",
@@ -2461,44 +2331,44 @@
           "listing": "NYSE American",
           "sector": "Basic Materials",
           "industry": "Gold",
-          "price": 4.8,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +20,63 %. Coût de production prévu en baisse.",
+          "price": 4.68,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +20,71 %. Coût de production prévu en baisse.",
           "latest_fact": "Coût de production prévu en baisse.",
           "risk": "Montée en cadence de Goose.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 23,
-          "central_label": "Central sur 24 mois +23,23 % · +11,01 % par an · cible 5,75 USD",
-          "target_price": 5.754977954439757,
+          "model_date": "2026-12-30",
+          "prior_rank": 28,
+          "central_label": "Central sur 24 mois +23,31 % · +11,05 % par an · cible 5,61 USD",
+          "target_price": 5.611103505578763,
           "dividends_24m": 0.16,
-          "central_return_24m": 0.23228707384161607,
-          "expected_return_24m": 0.20628836145556406,
-          "low_return_24m": -0.5117932091477482,
-          "high_return_24m": 0.8723725072867723,
+          "central_return_24m": 0.23314177469631692,
+          "expected_return_24m": 0.20714306231026497,
+          "low_return_24m": -0.5109385082930473,
+          "high_return_24m": 0.8732272081414734,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 0.49676969702723983,
-              "exit_pe": 4.395180722891566,
-              "target_price": 2.1833925960908083,
+              "valuation_eps": 0.4847993428820052,
+              "exit_pe": 4.39111111111111,
+              "target_price": 2.128807781188538,
               "currency": "USD",
-              "return": -0.5117932091477482
+              "return": -0.5109385082930473
             },
             "central": {
-              "valuation_eps": 0.9951316046218746,
-              "exit_pe": 5.783132530120482,
-              "target_price": 5.754977954439757,
+              "valuation_eps": 0.9711525298117091,
+              "exit_pe": 5.777777777777777,
+              "target_price": 5.611103505578763,
               "currency": "USD",
-              "return": 0.23228707384161607
+              "return": 0.23314177469631692
             },
             "favorable": {
-              "valuation_eps": 1.3046175336592774,
-              "exit_pe": 6.766265060240963,
-              "target_price": 8.827388034976506,
+              "valuation_eps": 1.2731809665831504,
+              "exit_pe": 6.759999999999998,
+              "target_price": 8.606703334102095,
               "currency": "USD",
-              "return": 0.8723725072867723
+              "return": 0.8732272081414734
             }
           },
           "sources": [
@@ -2525,7 +2395,7 @@
           ]
         },
         {
-          "rank": 29,
+          "rank": 27,
           "group": "C",
           "ticker": "STX",
           "company": "Seagate Technology Holdings Plc",
@@ -2534,44 +2404,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Computer Hardware",
-          "price": 567.56,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +18,61 %. Capacité par disque HAMR.",
+          "price": 606.58,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +20,33 %. Capacité par disque HAMR.",
           "latest_fact": "Capacité par disque HAMR.",
           "risk": "Retournement des prix clients.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 7,
-          "central_label": "Central sur 24 mois +18,56 % · +8,88 % par an · cible 666,75 USD",
-          "target_price": 666.7487022780329,
+          "model_date": "2026-12-30",
+          "prior_rank": 29,
+          "central_label": "Central sur 24 mois +20,28 % · +9,67 % par an · cible 723,46 USD",
+          "target_price": 723.464979587664,
           "dividends_24m": 6.14,
-          "central_return_24m": 0.1855816165304689,
-          "expected_return_24m": 0.18606561904181304,
-          "low_return_24m": -0.6505115760759576,
-          "high_return_24m": 1.023610819182272,
+          "central_return_24m": 0.20281740180629737,
+          "expected_return_24m": 0.20330879217787265,
+          "low_return_24m": -0.6460379965785742,
+          "high_return_24m": 1.05363836167747,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 27.864089425027597,
-              "exit_pe": 6.898328775448192,
-              "target_price": 192.21564988232953,
+              "valuation_eps": 28.289409528355595,
+              "exit_pe": 7.372591917350352,
+              "target_price": 208.56627203536848,
               "currency": "USD",
-              "return": -0.6505115760759576
+              "return": -0.6460379965785742
             },
             "central": {
-              "valuation_eps": 77.32292547737705,
-              "exit_pe": 8.62291096931024,
-              "target_price": 666.7487022780329,
+              "valuation_eps": 78.50318994437671,
+              "exit_pe": 9.21573989668794,
+              "target_price": 723.464979587664,
               "currency": "USD",
-              "return": 0.1855816165304689
+              "return": 0.20281740180629737
             },
             "favorable": {
-              "valuation_eps": 110.40167299659895,
-              "exit_pe": 10.347493163172288,
-              "target_price": 1142.3805565350901,
+              "valuation_eps": 112.08685460258107,
+              "exit_pe": 11.058887876025526,
+              "target_price": 1239.5559574263198,
               "currency": "USD",
-              "return": 1.023610819182272
+              "return": 1.05363836167747
             }
           },
           "sources": [
@@ -2598,7 +2468,7 @@
           ]
         },
         {
-          "rank": 30,
+          "rank": 28,
           "group": "C",
           "ticker": "JBL",
           "company": "Jabil Inc",
@@ -2607,44 +2477,44 @@
           "listing": "NYSE",
           "sector": "Technology",
           "industry": "Electronic Components",
-          "price": 287.42,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +16,21 %. Relèvement des objectifs 2027.",
+          "price": 293.89,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +12,47 %. Relèvement des objectifs 2027.",
           "latest_fact": "Relèvement des objectifs 2027.",
           "risk": "Assemblage à faible marge.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 27,
-          "central_label": "Central sur 24 mois +24,85 % · +11,74 % par an · cible 358,20 USD",
-          "target_price": 358.20133136416604,
+          "model_date": "2026-12-30",
+          "prior_rank": 30,
+          "central_label": "Central sur 24 mois +20,83 % · +9,92 % par an · cible 354,48 USD",
+          "target_price": 354.4815340268528,
           "dividends_24m": 0.64,
-          "central_return_24m": 0.24849116750457867,
-          "expected_return_24m": 0.16205821168725332,
-          "low_return_24m": -0.45274030251921027,
-          "high_return_24m": 0.6039908142590662,
+          "central_return_24m": 0.20834847741281703,
+          "expected_return_24m": 0.12469616281161788,
+          "low_return_24m": -0.4703236214873696,
+          "high_return_24m": 0.5524113179082071,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 16.11041345355337,
-              "exit_pe": 9.723734446764094,
-              "target_price": 156.6533822499286,
+              "valuation_eps": 17.462175028438445,
+              "exit_pe": 8.877851162790698,
+              "target_price": 155.02659088107694,
               "currency": "USD",
-              "return": -0.45274030251921027
+              "return": -0.4703236214873696
             },
             "central": {
-              "valuation_eps": 29.470268512597634,
-              "exit_pe": 12.154668058455117,
-              "target_price": 358.20133136416604,
+              "valuation_eps": 31.943003100802034,
+              "exit_pe": 11.097313953488372,
+              "target_price": 354.4815340268528,
               "currency": "USD",
-              "return": 0.24849116750457867
+              "return": 0.20834847741281703
             },
             "favorable": {
-              "valuation_eps": 33.5192271430241,
-              "exit_pe": 13.73477490605428,
-              "target_price": 460.37903983434086,
+              "valuation_eps": 36.33169396160788,
+              "exit_pe": 12.539964767441859,
+              "target_price": 455.598162220043,
               "currency": "USD",
-              "return": 0.6039908142590662
+              "return": 0.5524113179082071
             }
           },
           "sources": [
@@ -2658,7 +2528,7 @@
             },
             {
               "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/JABIL-INC-13153/finances/"
+              "url": "https://uk.marketscreener.com/quote/stock/JABIL-INC-13153/finances/"
             },
             {
               "label": "Multiples annuels",
@@ -2671,7 +2541,7 @@
           ]
         },
         {
-          "rank": 31,
+          "rank": 29,
           "group": "C",
           "ticker": "VST",
           "company": "Vistra Corp",
@@ -2680,44 +2550,44 @@
           "listing": "NYSE",
           "sector": "Utilities",
           "industry": "Utilities - Independent Power Producers",
-          "price": 130.27,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +9,56 %. Électricité sous contrats.",
+          "price": 142.48,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +11,23 %. Électricité sous contrats.",
           "latest_fact": "Électricité sous contrats.",
           "risk": "Couvertures et gaz naturel.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 32,
-          "central_label": "Central sur 24 mois +11,85 % · +5,76 % par an · cible 143,71 USD",
-          "target_price": 143.71337434356937,
+          "model_date": "2026-12-30",
+          "prior_rank": 31,
+          "central_label": "Central sur 24 mois +13,57 % · +6,57 % par an · cible 159,82 USD",
+          "target_price": 159.81566344058086,
           "dividends_24m": 2.0,
-          "central_return_24m": 0.1185489701663418,
-          "expected_return_24m": 0.09555560250873951,
-          "low_return_24m": -0.5045362668740201,
-          "high_return_24m": 0.6496607365762945,
+          "central_return_24m": 0.1357079129743184,
+          "expected_return_24m": 0.1123294881760287,
+          "low_return_24m": -0.4978117860096799,
+          "high_return_24m": 0.6757139127651579,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 5.887361188737746,
-              "exit_pe": 10.623445463812438,
-              "target_price": 62.54406051432141,
+              "valuation_eps": 5.894425210603525,
+              "exit_pe": 11.799585921325052,
+              "target_price": 69.5517767293408,
               "currency": "USD",
-              "return": -0.5045362668740201
+              "return": -0.4978117860096799
             },
             "central": {
-              "valuation_eps": 10.822355126356149,
-              "exit_pe": 13.279306829765545,
-              "target_price": 143.71337434356937,
+              "valuation_eps": 10.835340460668244,
+              "exit_pe": 14.749482401656314,
+              "target_price": 159.81566344058086,
               "currency": "USD",
-              "return": 0.1185489701663418
+              "return": 0.1357079129743184
             },
             "favorable": {
-              "valuation_eps": 13.941357873771988,
-              "exit_pe": 15.271202854230376,
-              "target_price": 212.90130415379392,
+              "valuation_eps": 13.95808558143283,
+              "exit_pe": 16.96190476190476,
+              "target_price": 236.75571829077967,
               "currency": "USD",
-              "return": 0.6496607365762945
+              "return": 0.6757139127651579
             }
           },
           "sources": [
@@ -2744,7 +2614,7 @@
           ]
         },
         {
-          "rank": 32,
+          "rank": 30,
           "group": "C",
           "ticker": "CCLD",
           "company": "CareCloud Inc",
@@ -2753,44 +2623,44 @@
           "listing": "NasdaqGM",
           "sector": "Healthcare",
           "industry": "Health Information Services",
-          "price": 2.18,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
+          "price": 2.22,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
           "summary": "Espérance à 24 mois +7,20 %. Facturation médicale récurrente.",
           "latest_fact": "Facturation médicale récurrente.",
           "risk": "Petite base de bénéfices.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 28,
-          "central_label": "Central sur 24 mois +17,90 % · +8,58 % par an · cible 2,57 USD",
-          "target_price": 2.570240928579555,
+          "model_date": "2026-12-30",
+          "prior_rank": 32,
+          "central_label": "Central sur 24 mois +17,90 % · +8,58 % par an · cible 2,62 USD",
+          "target_price": 2.617401312590189,
           "dividends_24m": 0,
           "central_return_24m": 0.17900960026585078,
-          "expected_return_24m": 0.07201477379412496,
+          "expected_return_24m": 0.07201477379412485,
           "low_return_24m": -0.5816579185856696,
-          "high_return_24m": 0.5116978132304679,
+          "high_return_24m": 0.5116978132304675,
           "scenarios_24m": {
             "prudent": {
               "valuation_eps": 0.1764093114397779,
-              "exit_pe": 5.169714285714286,
-              "target_price": 0.9119857374832404,
+              "exit_pe": 5.264571428571429,
+              "target_price": 0.9287194207398136,
               "currency": "USD",
               "return": -0.5816579185856696
             },
             "central": {
               "valuation_eps": 0.41265336009304776,
-              "exit_pe": 6.2285714285714295,
-              "target_price": 2.570240928579555,
+              "exit_pe": 6.342857142857143,
+              "target_price": 2.617401312590189,
               "currency": "USD",
               "return": 0.17900960026585078
             },
             "favorable": {
               "valuation_eps": 0.4724055666345211,
-              "exit_pe": 6.976000000000002,
-              "target_price": 3.2955012328424202,
+              "exit_pe": 7.104000000000001,
+              "target_price": 3.3559691453716383,
               "currency": "USD",
-              "return": 0.5116978132304679
+              "return": 0.5116978132304675
             }
           },
           "sources": [
@@ -2804,7 +2674,7 @@
             },
             {
               "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/CARECLOUD-INC-54785962/finances/"
+              "url": "https://uk.marketscreener.com/quote/stock/CARECLOUD-INC-54785962/finances/"
             },
             {
               "label": "Multiples annuels",
@@ -2817,7 +2687,7 @@
           ]
         },
         {
-          "rank": 33,
+          "rank": 31,
           "group": "C",
           "ticker": "SKHY",
           "company": "SK Hynix Inc ADR",
@@ -2826,44 +2696,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Semiconductors",
-          "price": 128.35,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +6,91 %. Volumes de mémoire réservés.",
+          "price": 116.08,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +7,13 %. Volumes de mémoire réservés.",
           "latest_fact": "Volumes de mémoire réservés.",
           "risk": "Prix non garantis et capacité.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 25,
-          "central_label": "Central sur 24 mois +7,15 % · +3,51 % par an · cible 131,69 USD",
-          "target_price": 131.68871742690706,
+          "model_date": "2026-12-30",
+          "prior_rank": 33,
+          "central_label": "Central sur 24 mois +7,37 % · +3,62 % par an · cible 118,79 USD",
+          "target_price": 118.79332818749712,
           "dividends_24m": 5.84,
-          "central_return_24m": 0.07151318602966161,
-          "expected_return_24m": 0.06909179628967321,
-          "low_return_24m": -0.6700887224718455,
-          "high_return_24m": 0.8034295355712151,
+          "central_return_24m": 0.07368477073998214,
+          "expected_return_24m": 0.07126960659006404,
+          "low_return_24m": -0.6660104189044262,
+          "high_return_24m": 0.8037193037847181,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 14.51205561994109,
-              "exit_pe": 2.5154336109750126,
-              "target_price": 36.50411247073864,
+              "valuation_eps": 14.428646033325448,
+              "exit_pe": 2.2822315065126566,
+              "target_price": 32.929510573574206,
               "currency": "USD",
-              "return": -0.6700887224718455
+              "return": -0.6660104189044262
             },
             "central": {
-              "valuation_eps": 41.88183440098439,
-              "exit_pe": 3.1442920137187653,
-              "target_price": 131.68871742690706,
+              "valuation_eps": 41.641114093291336,
+              "exit_pe": 2.852789383140821,
+              "target_price": 118.79332818749712,
               "currency": "USD",
-              "return": 0.07151318602966161
+              "return": 0.07368477073998214
             },
             "favorable": {
-              "valuation_eps": 59.798883157725506,
-              "exit_pe": 3.773150416462518,
-              "target_price": 225.63018089056544,
+              "valuation_eps": 59.45518270240136,
+              "exit_pe": 3.423347259768985,
+              "target_price": 203.53573678333007,
               "currency": "USD",
-              "return": 0.8034295355712151
+              "return": 0.8037193037847181
             }
           },
           "sources": [
@@ -2877,7 +2747,7 @@
             },
             {
               "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/SK-HYNIX-INC-212399165/finances/"
+              "url": "https://uk.marketscreener.com/quote/stock/SK-HYNIX-INC-212399165/finances/"
             },
             {
               "label": "Multiples annuels",
@@ -2890,7 +2760,7 @@
           ]
         },
         {
-          "rank": 34,
+          "rank": 32,
           "group": "C",
           "ticker": "HBM",
           "company": "Hudbay Minerals Inc",
@@ -2899,44 +2769,44 @@
           "listing": "NYSE",
           "sector": "Basic Materials",
           "industry": "Copper",
-          "price": 17.68,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
+          "price": 18.08,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
           "summary": "Espérance à 24 mois +5,64 %. Baisse du coût du cuivre.",
           "latest_fact": "Baisse du coût du cuivre.",
           "risk": "Cours des métaux et chantiers.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
+          "model_date": "2026-12-30",
           "prior_rank": 34,
-          "central_label": "Central sur 24 mois +7,98 % · +3,91 % par an · cible 19,05 USD",
-          "target_price": 19.05048876035548,
+          "central_label": "Central sur 24 mois +7,97 % · +3,91 % par an · cible 19,48 USD",
+          "target_price": 19.4814952933952,
           "dividends_24m": 0.04,
-          "central_return_24m": 0.07977877603820582,
-          "expected_return_24m": 0.05641337312395647,
-          "low_return_24m": -0.5889364801035754,
-          "high_return_24m": 0.6550324205229896,
+          "central_return_24m": 0.07972872197982306,
+          "expected_return_24m": 0.056363319065573625,
+          "low_return_24m": -0.5889865341619585,
+          "high_return_24m": 0.6549823664646068,
           "scenarios_24m": {
             "prudent": {
               "valuation_eps": 0.9897289219497626,
-              "exit_pe": 7.302608695652173,
-              "target_price": 7.227603031768788,
+              "exit_pe": 7.467826086956522,
+              "target_price": 7.391123462351792,
               "currency": "USD",
-              "return": -0.5889364801035754
+              "return": -0.5889865341619585
             },
             "central": {
               "valuation_eps": 1.9826300519826974,
-              "exit_pe": 9.608695652173912,
-              "target_price": 19.05048876035548,
+              "exit_pe": 9.826086956521738,
+              "target_price": 19.4814952933952,
               "currency": "USD",
-              "return": 0.07977877603820582
+              "return": 0.07972872197982306
             },
             "favorable": {
               "valuation_eps": 2.599227998149316,
-              "exit_pe": 11.242173913043477,
-              "target_price": 29.220973194846458,
+              "exit_pe": 11.496521739130433,
+              "target_price": 29.88208118568009,
               "currency": "USD",
-              "return": 0.6550324205229896
+              "return": 0.6549823664646068
             }
           },
           "sources": [
@@ -2963,7 +2833,7 @@
           ]
         },
         {
-          "rank": 35,
+          "rank": 33,
           "group": "C",
           "ticker": "GAU",
           "company": "Galiano Gold Inc",
@@ -2972,44 +2842,44 @@
           "listing": "NYSE American",
           "sector": "Basic Materials",
           "industry": "Gold",
-          "price": 1.93,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
+          "price": 1.91,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
           "summary": "Espérance à 24 mois +1,98 %. Production d’Asanko en reprise.",
           "latest_fact": "Production d’Asanko en reprise.",
           "risk": "Teneurs et coûts fixes.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 31,
-          "central_label": "Central sur 24 mois +4,24 % · +2,10 % par an · cible 2,01 USD",
-          "target_price": 2.0117861624999995,
+          "model_date": "2026-12-30",
+          "prior_rank": 35,
+          "central_label": "Central sur 24 mois +4,24 % · +2,10 % par an · cible 1,99 USD",
+          "target_price": 1.9909386374999996,
           "dividends_24m": 0,
           "central_return_24m": 0.04237624999999978,
-          "expected_return_24m": 0.019772842206874697,
+          "expected_return_24m": 0.019772842206874752,
           "low_return_24m": -0.6045307897600001,
-          "high_return_24m": 0.5988696585874993,
+          "high_return_24m": 0.5988696585874995,
           "scenarios_24m": {
             "prudent": {
               "valuation_eps": 0.36945149903999996,
-              "exit_pe": 2.0659154929577466,
-              "target_price": 0.7632555757631999,
+              "exit_pe": 2.044507042253521,
+              "target_price": 0.7553461915583999,
               "currency": "USD",
               "return": -0.6045307897600001
             },
             "central": {
               "valuation_eps": 0.7400871374999999,
-              "exit_pe": 2.7183098591549295,
-              "target_price": 2.0117861624999995,
+              "exit_pe": 2.6901408450704225,
+              "target_price": 1.9909386374999996,
               "currency": "USD",
               "return": 0.04237624999999978
             },
             "favorable": {
               "valuation_eps": 0.9702542372624996,
-              "exit_pe": 3.1804225352112674,
-              "target_price": 3.0858184410738736,
+              "exit_pe": 3.1474647887323943,
+              "target_price": 3.053841047902124,
               "currency": "USD",
-              "return": 0.5988696585874993
+              "return": 0.5988696585874995
             }
           },
           "sources": [
@@ -3036,7 +2906,7 @@
           ]
         },
         {
-          "rank": 36,
+          "rank": 34,
           "group": "C",
           "ticker": "PR",
           "company": "Permian Resources Holdings Inc",
@@ -3045,44 +2915,44 @@
           "listing": "NYSE",
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
-          "price": 19.12,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois +0,25 %. Productivité des puits du Permien.",
+          "price": 20.53,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois +0,10 %. Productivité des puits du Permien.",
           "latest_fact": "Productivité des puits du Permien.",
           "risk": "Pétrole et déclin des puits.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 37,
-          "central_label": "Central sur 24 mois +2,24 % · +1,12 % par an · cible 18,27 USD",
-          "target_price": 18.268968510954558,
+          "model_date": "2026-12-30",
+          "prior_rank": 36,
+          "central_label": "Central sur 24 mois +2,10 % · +1,05 % par an · cible 19,68 USD",
+          "target_price": 19.681385284173412,
           "dividends_24m": 1.28,
-          "central_return_24m": 0.022435591577121272,
-          "expected_return_24m": 0.0025207915672063597,
-          "low_return_24m": -0.517225151884549,
-          "high_return_24m": 0.4824371349991319,
+          "central_return_24m": 0.021012434689401394,
+          "expected_return_24m": 0.0010314667018034296,
+          "low_return_24m": -0.520441360171833,
+          "high_return_24m": 0.4825423576002439,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 1.3233886058279274,
-              "exit_pe": 6.007800778210118,
-              "target_price": 7.950655095967425,
+              "valuation_eps": 1.359590879810053,
+              "exit_pe": 6.299938461538463,
+              "target_price": 8.565338875672271,
               "currency": "USD",
-              "return": -0.517225151884549
+              "return": -0.520441360171833
             },
             "central": {
-              "valuation_eps": 2.4326996430660426,
-              "exit_pe": 7.509750972762647,
-              "target_price": 18.268968510954558,
+              "valuation_eps": 2.499247940827303,
+              "exit_pe": 7.874923076923078,
+              "target_price": 19.681385284173412,
               "currency": "USD",
-              "return": 0.022435591577121272
+              "return": 0.021012434689401394
             },
             "favorable": {
-              "valuation_eps": 3.1338036801976754,
-              "exit_pe": 8.636213618677044,
-              "target_price": 27.0641980211834,
+              "valuation_eps": 3.2195311973737315,
+              "exit_pe": 9.056161538461538,
+              "target_price": 29.15659460153301,
               "currency": "USD",
-              "return": 0.4824371349991319
+              "return": 0.4825423576002439
             }
           },
           "sources": [
@@ -3109,7 +2979,7 @@
           ]
         },
         {
-          "rank": 37,
+          "rank": 35,
           "group": "C",
           "ticker": "NLST",
           "company": "Netlist",
@@ -3118,50 +2988,50 @@
           "listing": "Nasdaq",
           "sector": "Technology",
           "industry": "Semiconductors",
-          "price": 4.89,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
+          "price": 6.68,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
           "summary": "Espérance à 24 mois −0,52 %. Licences mémoire et composants.",
           "latest_fact": "Licences mémoire et composants.",
           "risk": "Revenus ponctuels de brevets.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": null,
-          "central_label": "Central sur 24 mois +0,43 % · +0,21 % par an · cible 4,91 USD",
-          "target_price": 4.911027,
+          "model_date": "2026-12-30",
+          "prior_rank": 37,
+          "central_label": "Central sur 24 mois +0,43 % · +0,21 % par an · cible 6,71 USD",
+          "target_price": 6.708724,
           "dividends_24m": 0,
           "central_return_24m": 0.0042999999999999705,
-          "expected_return_24m": -0.005151969450000016,
+          "expected_return_24m": -0.00515196944999996,
           "low_return_24m": -0.822600448,
-          "high_return_24m": 0.7933925702,
+          "high_return_24m": 0.7933925702000002,
           "scenarios_24m": {
             "prudent": {
               "valuation_eps": 0.18848702400000003,
-              "exit_pe": 4.60235294117647,
-              "target_price": 0.86748380928,
+              "exit_pe": 6.287058823529411,
+              "target_price": 1.18502900736,
               "currency": "USD",
               "return": -0.822600448
             },
             "central": {
               "valuation_eps": 0.6829240000000001,
-              "exit_pe": 7.191176470588235,
-              "target_price": 4.911027,
+              "exit_pe": 9.823529411764705,
+              "target_price": 6.708724,
               "currency": "USD",
               "return": 0.0042999999999999705
             },
             "favorable": {
               "valuation_eps": 0.9914690632000001,
-              "exit_pe": 8.845147058823528,
-              "target_price": 8.769689668278,
+              "exit_pe": 12.082941176470587,
+              "target_price": 11.979862368936,
               "currency": "USD",
-              "return": 0.7933925702
+              "return": 0.7933925702000002
             }
           },
           "sources": [
             {
               "label": "Clôture régulière",
-              "url": "https://www.stocktitan.net/overview/NLST/"
+              "url": "https://stockanalysis.com/stocks/nlst/history/"
             },
             {
               "label": "Finviz • estimations",
@@ -3182,7 +3052,7 @@
           ]
         },
         {
-          "rank": 38,
+          "rank": 36,
           "group": "C",
           "ticker": "EXTR",
           "company": "Extreme Networks Inc",
@@ -3191,44 +3061,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Communication Equipment",
-          "price": 29.97,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois −12,77 %. Logiciels de gestion réseau.",
+          "price": 35.48,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois −15,55 %. Logiciels de gestion réseau.",
           "latest_fact": "Logiciels de gestion réseau.",
           "risk": "Écart BPA ajusté et publié.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
+          "model_date": "2026-12-30",
           "prior_rank": 38,
-          "central_label": "Central sur 24 mois −11,03 % · −5,67 % par an · cible 26,67 USD",
-          "target_price": 26.665614718961827,
+          "central_label": "Central sur 24 mois −13,87 % · −7,19 % par an · cible 30,56 USD",
+          "target_price": 30.560432906964362,
           "dividends_24m": 0,
-          "central_return_24m": -0.11025643246707284,
-          "expected_return_24m": -0.12769629613428568,
-          "low_return_24m": -0.47384124390372806,
-          "high_return_24m": 0.18356892430073102,
+          "central_return_24m": -0.13865747161881725,
+          "expected_return_24m": -0.15554064651761673,
+          "low_return_24m": -0.4906364824165037,
+          "high_return_24m": 0.14578883958367128,
           "scenarios_24m": {
             "prudent": {
               "valuation_eps": 1.0319642412030254,
-              "exit_pe": 15.28054683544304,
-              "target_price": 15.768977920205268,
+              "exit_pe": 17.51244556962025,
+              "target_price": 18.07221760386245,
               "currency": "USD",
-              "return": -0.47384124390372806
+              "return": -0.4906364824165037
             },
             "central": {
               "valuation_eps": 1.3960555211079888,
-              "exit_pe": 19.1006835443038,
-              "target_price": 26.665614718961827,
+              "exit_pe": 21.890556962025315,
+              "target_price": 30.560432906964362,
               "currency": "USD",
-              "return": -0.11025643246707284
+              "return": -0.13865747161881725
             },
             "favorable": {
               "valuation_eps": 1.6434365594483247,
-              "exit_pe": 21.58377240506329,
-              "target_price": 35.471560661292905,
+              "exit_pe": 24.736329367088604,
+              "target_price": 40.65258802842865,
               "currency": "USD",
-              "return": 0.18356892430073102
+              "return": 0.14578883958367128
             }
           },
           "sources": [
@@ -3255,7 +3125,80 @@
           ]
         },
         {
-          "rank": 39,
+          "rank": 37,
+          "group": "C",
+          "ticker": "NUE",
+          "company": "Nucor Corporation",
+          "type": "stock",
+          "currency": "USD",
+          "listing": "NYSE",
+          "sector": "Basic Materials",
+          "industry": "Steel",
+          "price": 278.15,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois −21,42 %. Prix de vente de l’acier en hausse.",
+          "latest_fact": "Prix de vente de l’acier en hausse.",
+          "risk": "Repli des volumes et des prix.",
+          "rating": null,
+          "decision": null,
+          "model_date": "2026-12-30",
+          "prior_rank": null,
+          "central_label": "Central sur 24 mois −16,43 % · −8,58 % par an · cible 227,95 USD",
+          "target_price": 227.94879935436836,
+          "dividends_24m": 4.5,
+          "central_return_24m": -0.16430415475689963,
+          "expected_return_24m": -0.21416442044634465,
+          "low_return_24m": -0.6343794066341806,
+          "high_return_24m": 0.10633003436260124,
+          "scenarios_24m": {
+            "prudent": {
+              "valuation_eps": 10.655318103067533,
+              "exit_pe": 9.121958359621452,
+              "target_price": 97.19736804470267,
+              "currency": "USD",
+              "return": -0.6343794066341806
+            },
+            "central": {
+              "valuation_eps": 19.991215953222387,
+              "exit_pe": 11.402447949526815,
+              "target_price": 227.94879935436836,
+              "currency": "USD",
+              "return": -0.16430415475689963
+            },
+            "favorable": {
+              "valuation_eps": 23.533659420133397,
+              "exit_pe": 12.884766182965299,
+              "target_price": 303.2256990579575,
+              "currency": "USD",
+              "return": 0.10633003436260124
+            }
+          },
+          "sources": [
+            {
+              "label": "Clôture régulière",
+              "url": "https://stockanalysis.com/stocks/nue/history/"
+            },
+            {
+              "label": "Finviz • estimations",
+              "url": "https://finviz.com/quote.ashx?t=NUE"
+            },
+            {
+              "label": "Ventes et BPA par exercice",
+              "url": "https://www.marketscreener.com/quote/stock/NUCOR-CORPORATION-13823/finances/"
+            },
+            {
+              "label": "Multiples annuels",
+              "url": "https://stockanalysis.com/stocks/nue/financials/ratios/"
+            },
+            {
+              "label": "Contexte de l’entreprise",
+              "url": "https://investors.nucor.com/news/news-details/2026/Nucor-Announces-Guidance-for-the-Fourth-Quarter-of-2026-Earnings/"
+            }
+          ]
+        },
+        {
+          "rank": 38,
           "group": "C",
           "ticker": "MU",
           "company": "Micron Technology Inc",
@@ -3264,44 +3207,44 @@
           "listing": "NasdaqGS",
           "sector": "Technology",
           "industry": "Semiconductors",
-          "price": 801.79,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois −20,56 %. Demande de mémoire à haut débit.",
+          "price": 698.22,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois −22,00 %. Demande de mémoire à haut débit.",
           "latest_fact": "Demande de mémoire à haut débit.",
           "risk": "Prix de crête et stocks.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
-          "prior_rank": 36,
-          "central_label": "Central sur 24 mois −20,37 % · −10,77 % par an · cible 636,94 USD",
-          "target_price": 636.9389082454661,
+          "model_date": "2026-12-30",
+          "prior_rank": 39,
+          "central_label": "Central sur 24 mois −21,82 % · −11,58 % par an · cible 544,40 USD",
+          "target_price": 544.3960735519812,
           "dividends_24m": 1.5,
-          "central_return_24m": -0.20373301207864136,
-          "expected_return_24m": -0.2056077870489694,
-          "low_return_24m": -0.7779225665502897,
-          "high_return_24m": 0.3629574425116948,
+          "central_return_24m": -0.21816035984076487,
+          "expected_return_24m": -0.2200004313563082,
+          "low_return_24m": -0.7817212460419221,
+          "high_return_24m": 0.338040240298219,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 56.920658531163646,
-              "exit_pe": 3.101852120508729,
-              "target_price": 176.55946536564323,
+              "valuation_eps": 55.96967750030822,
+              "exit_pe": 2.696220495245451,
+              "target_price": 150.90659158860922,
               "currency": "USD",
-              "return": -0.7779225665502897
+              "return": -0.7817212460419221
             },
             "central": {
-              "valuation_eps": 164.27318479412307,
-              "exit_pe": 3.8773151506359107,
-              "target_price": 636.9389082454661,
+              "valuation_eps": 161.5286507945403,
+              "exit_pe": 3.3702756190568137,
+              "target_price": 544.3960735519812,
               "currency": "USD",
-              "return": -0.20373301207864136
+              "return": -0.21816035984076487
             },
             "favorable": {
-              "valuation_eps": 234.54925324904892,
-              "exit_pe": 4.652778180763093,
-              "target_price": 1091.3056478314518,
+              "valuation_eps": 230.63060760444463,
+              "exit_pe": 4.044330742868176,
+              "target_price": 932.7464565810225,
               "currency": "USD",
-              "return": 0.3629574425116948
+              "return": 0.338040240298219
             }
           },
           "sources": [
@@ -3323,12 +3266,12 @@
             },
             {
               "label": "Contexte de l’entreprise",
-              "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
             }
           ]
         },
         {
-          "rank": 40,
+          "rank": 39,
           "group": "C",
           "ticker": "SCZM",
           "company": "Santacruz Silver Mining Ltd",
@@ -3337,44 +3280,44 @@
           "listing": "NasdaqCM",
           "sector": "Basic Materials",
           "industry": "Other Industrial Metals & Mining",
-          "price": 7.29,
-          "price_date": "2026-12-16",
-          "price_at": "2026-12-16T16:00:00-05:00",
-          "summary": "Espérance à 24 mois −27,66 %. Levier aux cours de l’argent.",
+          "price": 8.08,
+          "price_date": "2026-12-30",
+          "price_at": "2026-12-30T16:00:00-05:00",
+          "summary": "Espérance à 24 mois −28,13 %. Levier aux cours de l’argent.",
           "latest_fact": "Levier aux cours de l’argent.",
           "risk": "Baisse du bénéfice et coûts.",
           "rating": null,
           "decision": null,
-          "model_date": "2026-12-16",
+          "model_date": "2026-12-30",
           "prior_rank": 40,
-          "central_label": "Central sur 24 mois −26,06 % · −14,01 % par an · cible 5,39 USD",
-          "target_price": 5.390567690673385,
+          "central_label": "Central sur 24 mois −26,54 % · −14,29 % par an · cible 5,94 USD",
+          "target_price": 5.935674517710962,
           "dividends_24m": 0,
-          "central_return_24m": -0.2605531288513875,
-          "expected_return_24m": -0.2765876645288096,
-          "low_return_24m": -0.7194597726611855,
-          "high_return_24m": 0.13421537224872204,
+          "central_return_24m": -0.26538681711498,
+          "expected_return_24m": -0.2813165366792504,
+          "low_return_24m": -0.7212936353188866,
+          "high_return_24m": 0.12680112283184508,
           "scenarios_24m": {
             "prudent": {
-              "valuation_eps": 0.553697817116081,
-              "exit_pe": 3.6936000000000004,
-              "target_price": 2.045138257299957,
+              "valuation_eps": 0.5500783513443029,
+              "exit_pe": 4.093866666666667,
+              "target_price": 2.251947426623397,
               "currency": "USD",
-              "return": -0.7194597726611855
+              "return": -0.7212936353188866
             },
             "central": {
-              "valuation_eps": 1.1091703067229186,
-              "exit_pe": 4.86,
-              "target_price": 5.390567690673385,
+              "valuation_eps": 1.10191977432753,
+              "exit_pe": 5.386666666666667,
+              "target_price": 5.935674517710962,
               "currency": "USD",
-              "return": -0.2605531288513875
+              "return": -0.26538681711498
             },
             "favorable": {
-              "valuation_eps": 1.4541222721137461,
-              "exit_pe": 5.6862,
-              "target_price": 8.268430063693184,
+              "valuation_eps": 1.4446168241433914,
+              "exit_pe": 6.3024,
+              "target_price": 9.104553072481309,
               "currency": "USD",
-              "return": 0.13421537224872204
+              "return": 0.12680112283184508
             }
           },
           "sources": [
@@ -3388,7 +3331,7 @@
             },
             {
               "label": "Ventes et BPA par exercice",
-              "url": "https://www.marketscreener.com/quote/stock/SANTACRUZ-SILVER-MINING-L-49478706/finances/"
+              "url": "https://uk.marketscreener.com/quote/stock/SANTACRUZ-SILVER-MINING-L-49478706/finances/"
             },
             {
               "label": "Multiples annuels",
@@ -3403,9 +3346,9 @@
       ],
       "universe_snapshot": {
         "complete": true,
-        "total_count": 40,
-        "as_of": "2026-12-16T20:35:00-05:00",
-        "observed_through": "2026-12-16T20:36:59-05:00",
+        "total_count": 39,
+        "as_of": "2026-12-30T20:32:00-05:00",
+        "observed_through": "2026-12-30T20:34:00-05:00",
         "source_url": "https://finviz.com/screener/stocks?v=111&f=an_recom_strongbuy%2Cfa_epsyoy_o10%2Cfa_epsyoy1_o10%2Cfa_fpe_u25%2Cfa_pfcf_u60%2Cfa_roe_o5%2Cfa_roi_o10%2Cfa_salesyoyttm_o10%2Csh_avgvol_o400%2Csh_short_u5&ft=4&preset=s154498622",
         "pages": 2,
         "rows_per_page": 20,
@@ -3433,7 +3376,6 @@
           "ATAT",
           "AVGO",
           "BTG",
-          "BWXT",
           "CCLD",
           "CLS",
           "CRS",
@@ -3448,17 +3390,17 @@
           "MLI",
           "MSFT",
           "MU",
+          "NBIX",
           "NLST",
+          "NUE",
           "NVT",
           "PR",
           "PUK",
           "RMBS",
           "SCZM",
-          "SEIC",
           "SKHY",
           "STX",
           "TSM",
-          "V",
           "VRT",
           "VST",
           "WSE"
@@ -3472,29 +3414,27 @@
             "APH"
           ],
           "B": [
+            "LRCX",
+            "ATAT",
             "APP",
             "ASML",
-            "LRCX",
             "ADSK",
-            "ATAT",
             "FIX",
+            "TSM",
             "ADI",
             "RMBS",
-            "TSM",
-            "CRS",
             "NVT",
+            "CRS",
+            "NBIX",
             "HTHT",
-            "CLS",
             "AMAT",
-            "ASX"
+            "CLS"
           ],
           "C": [
-            "V",
+            "ASX",
             "MLI",
-            "SEIC",
             "ARIS",
             "PUK",
-            "BWXT",
             "WSE",
             "BTG",
             "STX",
@@ -3507,6 +3447,7 @@
             "PR",
             "NLST",
             "EXTR",
+            "NUE",
             "MU",
             "SCZM"
           ]
@@ -3519,18 +3460,18 @@
       },
       "benchmark_quote": {
         "ticker": "SPY",
-        "price": 696.15,
+        "price": 729.61,
         "currency": "USD",
-        "date": "2026-12-16",
+        "date": "2026-12-30",
         "source_url": "https://stockanalysis.com/etf/spy/history/"
       },
       "document": {
-        "path": "reports/stocks/2026-12-16.pdf",
-        "label": "Ouvrir le rapport complet du 16 décembre",
+        "path": "reports/stocks/2026-12-30.pdf",
+        "label": "Ouvrir le rapport complet du 30 décembre",
         "mime_type": "application/pdf",
-        "pages": 23,
-        "size_bytes": 261247,
-        "sha256": "bffab62489a3f73e3523803a92b3beaccbcdd2385a78341b842512ffd1cb59fc"
+        "pages": 24,
+        "size_bytes": 265690,
+        "sha256": "ad8c61be966b34e5fa25da370daa2d9caac6215925d09b7dd7ce1e1c9d9db660"
       }
     }
   }

@@ -885,6 +885,13 @@
       "type": "stock",
       "symbol": "NLST",
       "financial": false
+    },
+    {
+      "id": "NUE",
+      "title": "Nucor Corporation",
+      "type": "stock",
+      "symbol": "NUE",
+      "financial": false
     }
   ],
   "research_editions": [
@@ -1158,6 +1165,52 @@
       ],
       "source": "reports/stocks/2026-12-16.pdf",
       "note": "40 titres classés le 16 décembre 2026. Cours en USD à la clôture et rendements attendus à 24 mois."
+    },
+    {
+      "date": "2026-12-30",
+      "tickers": [
+        "AVGO",
+        "MSFT",
+        "FORM",
+        "VRT",
+        "APH",
+        "LRCX",
+        "ATAT",
+        "APP",
+        "ASML",
+        "ADSK",
+        "FIX",
+        "TSM",
+        "ADI",
+        "RMBS",
+        "NVT",
+        "CRS",
+        "NBIX",
+        "HTHT",
+        "AMAT",
+        "CLS",
+        "ASX",
+        "MLI",
+        "ARIS",
+        "PUK",
+        "WSE",
+        "BTG",
+        "STX",
+        "JBL",
+        "VST",
+        "CCLD",
+        "SKHY",
+        "HBM",
+        "GAU",
+        "PR",
+        "NLST",
+        "EXTR",
+        "NUE",
+        "MU",
+        "SCZM"
+      ],
+      "source": "reports/stocks/2026-12-30.pdf",
+      "note": "39 titres classés le 30 décembre 2026. Cours en USD à la clôture et rendements attendus à 24 mois."
     }
   ]
 }
