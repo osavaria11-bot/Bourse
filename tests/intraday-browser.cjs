@@ -264,6 +264,14 @@ async function main() {
       assert.equal((await relative.boundingBox()).height, 128);
       await relative.focus(); await relative.press('End');
       assert.ok((await direct.locator('#portfolioRelativeChart .chart-tooltip').innerText()).includes('écart ' + await direct.locator('#portfolioRelativeValue').innerText()));
+      await relative.press('Home');
+      const relativeDate = await relative.getAttribute("data-selected-date");
+      assert.ok(relativeDate);
+      await direct.evaluate(() => window.SavyLiveQuotes.refresh());
+      assert.equal(await direct.evaluate(() => document.activeElement === document.querySelector("#portfolioRelativeChart svg")), true);
+      assert.equal(await relative.getAttribute("data-selected-date"), relativeDate);
+      await relative.press('End');
+      assert.ok((await direct.locator('#portfolioRelativeChart .chart-tooltip').innerText()).includes('écart ' + await direct.locator('#portfolioRelativeValue').innerText()));
       assert.equal(await direct.locator('#portfolioRows .position-day-change').count(), profiles[id].length);
       await direct.locator('#portfolioHeatmap').scrollIntoViewIfNeeded();
       await direct.waitForFunction(expected => document.querySelectorAll('#portfolioHeatmapTiles button').length === expected, profiles[id].length);
@@ -272,6 +280,16 @@ async function main() {
       const value = await direct.locator("#portfolioValue").innerText();
       await direct.locator("#portfolioChart svg").focus(); await direct.keyboard.press("End");
       assert.ok((await direct.locator("#portfolioChart .chart-tooltip").innerText()).includes(value), "Chart and headline value agree in portfolio " + id);
+      // A live quote redraw must not lose the focused chart or reset the inspected date.
+      await direct.keyboard.press("Home");
+      const inspected = await direct.locator("#portfolioChart svg").getAttribute("data-selected-date");
+      assert.ok(inspected);
+      await direct.evaluate(() => window.SavyLiveQuotes.refresh());
+      assert.equal(await direct.evaluate(() => document.activeElement === document.querySelector("#portfolioChart svg")), true,
+        "Live redraw must preserve chart keyboard focus");
+      assert.equal(await direct.locator("#portfolioChart svg").getAttribute("data-selected-date"), inspected);
+      await direct.keyboard.press("End");
+      assert.ok((await direct.locator("#portfolioChart .chart-tooltip").innerText()).includes(value));
       if (process.env.MACRO_SCREENSHOT_LOGS && id === "3") console.log("SCREENSHOT_INTRADAY_PORTFOLIO3 " + (await direct.locator("#portfolioChart").screenshot()).toString("base64"));
       await direct.locator('#portfolioRanges [data-range="YTD"]').click();
       const rects = await direct.locator("[data-portfolio-id]").evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect().top));

@@ -14,14 +14,22 @@ async function componentPage(parent, options) {
       Promise.reject(new Error("Direct index provider disabled in component fixtures")) : originalFetch(input, init);
   });
   async function reveal(locator) {
-    await locator.first().waitFor({state: "attached"});
-    const target = await locator.first().evaluate(node => ({
-      panel: node.closest(".portal-panel")?.id,
-      page: node.closest(".portal-page")?.dataset.page,
-      market: node.closest(".market-card")?.dataset.id,
-      macro: node.closest(".indicator-card")?.dataset.id,
-      portfolio: Boolean(node.closest("#portfolio")),
-    }));
+    // A quote or resize may replace a chart/control between resolving the locator and
+    // evaluating its ancestry. A disconnected former node has no panel or page; using
+    // that snapshot skips navigation and leaves the real replacement hidden. Re-resolve
+    // only when disconnected, without revealing anything or skipping visible assertions.
+    let target = null;
+    for (let attempt = 0; attempt < 5 && !target; attempt++) {
+      await locator.first().waitFor({state: "attached"});
+      target = await locator.first().evaluate(node => node.isConnected ? ({
+        panel: node.closest(".portal-panel")?.id,
+        page: node.closest(".portal-page")?.dataset.page,
+        market: node.closest(".market-card")?.dataset.id,
+        macro: node.closest(".indicator-card")?.dataset.id,
+        portfolio: Boolean(node.closest("#portfolio")),
+      }) : null);
+    }
+    if (!target) throw new Error("Component kept detaching before its route could be determined");
     if (target.page && await locate("#page-" + target.page).isHidden()) await locate('.portal-nav [data-page="' + target.page + '"]').click();
     if (target.panel) {
       const match = /^panel-([^-]+)-(.+)$/.exec(target.panel), [, section, tab] = match;
@@ -44,9 +52,20 @@ async function componentPage(parent, options) {
   }
   const actions = new Set(["click", "fill", "selectOption", "focus", "press", "hover", "scrollIntoViewIfNeeded", "boundingBox", "screenshot", "setInputFiles"]);
   const chains = new Set(["locator", "first", "last", "nth", "filter", "getByRole", "getByText", "getByLabel"]);
+  const safeReattach = new Set(["scrollIntoViewIfNeeded", "focus", "boundingBox", "screenshot"]);
   function wrap(locator) {
     return new Proxy(locator, {get(object, name) {
-      if (actions.has(name)) return async (...args) => {await reveal(object); return object[name](...args);};
+      if (actions.has(name)) return async (...args) => {
+        await reveal(object);
+        try {return await object[name](...args);}
+        catch (error) {
+          // Only idempotent inspection/focus/scroll may retry a refresh-detached handle.
+          // Never replay a click, keystroke, form edit or other potentially executed action.
+          if (!safeReattach.has(name) || !/element is not attached to the DOM/i.test(error.message)) throw error;
+          await reveal(object);
+          return object[name](...args);
+        }
+      };
       if (name === "getByRole") return (role, options) => wrap(object.getByRole(role, {...options, includeHidden: true}));
       if (chains.has(name)) return (...args) => wrap(object[name](...args));
       if (name === "all") return async () => (await object.all()).map(wrap);

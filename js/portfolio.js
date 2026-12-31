@@ -645,6 +645,20 @@
     if (intraday && !intraday.available) $("#portfolioChart").replaceChildren(el("p", "chart-placeholder", "Courbe de séance à jour indisponible. Les positions sont conservées."));
   }
   function svgEl(tag, attrs, text) {const node = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const [k, v] of Object.entries(attrs || {})) node.setAttribute(k, String(v)); if (text !== undefined) node.textContent = text; return node;}
+  // Live quotes and responsive redraws replace SVGs. Keep keyboard navigation
+  // on the same chart/date rather than dropping focus to the document body.
+  // When the user was at the newest point, continue following the newest point.
+  function replaceInteractiveChart(host, svg, tooltip, valid, select) {
+    const previous = host.querySelector("svg[tabindex='0']");
+    const wasFocused = previous && document.activeElement === previous;
+    const date = wasFocused ? previous.dataset.selectedDate : null;
+    const atLatest = wasFocused && previous.dataset.selectedLatest === "true";
+    host.replaceChildren(svg, tooltip);
+    if (wasFocused && svg.getClientRects().length) {
+      if (date && !atLatest && Number.isFinite(Date.parse(date))) select(U.nearestPoint(valid, Date.parse(date)));
+      svg.focus({preventScroll: true});
+    }
+  }
   function drawRelativeChart(comparison) {
     relativeComparison = comparison;
     const host = $("#portfolioRelativeChart"), relative = P.relativePerformance(comparison), metric = $("#portfolioRelativeValue");
@@ -688,6 +702,7 @@
     function select(row) {
       if (!row) return;
       index = valid.findIndex(item => item[0] === row[0]); const detail = details.get(row[0]);
+      svg.dataset.selectedDate = row[0]; svg.dataset.selectedLatest = String(index === valid.length - 1);
       guide.setAttribute("x1", x(row[0])); guide.setAttribute("x2", x(row[0])); guide.setAttribute("visibility", "visible");
       dot.setAttribute("cx", x(row[0])); dot.setAttribute("cy", y(row[1])); dot.setAttribute("visibility", "visible"); dot.style.fill = row[1] < 0 ? "var(--down)" : "var(--up)";
       tooltip.textContent = (range === "INTRADAY" ? window.IntradayUtils.clock(row[0]) : row[0]) + " · portefeuille " + delta(detail.portfolio, true) + " · " + benchmarkId + " " + delta(detail.benchmark, true) + " · écart " + points(Math.abs(row[1]) < .005 ? 0 : row[1]);
@@ -696,7 +711,7 @@
     svg.addEventListener("keydown", event => {if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return; event.preventDefault(); index = event.key === "Home" ? 0 : event.key === "End" ? valid.length - 1 : Math.min(valid.length - 1, Math.max(0, index + (event.key === "ArrowLeft" ? -1 : 1))); select(valid[index]);});
     svg.addEventListener("pointermove", event => {const rect = svg.getBoundingClientRect(); if (!rect.width) return; const position = Math.max(left, Math.min(width - right, (event.clientX - rect.left) * width / rect.width)); select(U.nearestPoint(data, first + (position - left) / (width - left - right) * (last - first)));});
     svg.addEventListener("pointerleave", () => {if (document.activeElement === svg) return; guide.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); tooltip.textContent = hint;});
-    host.replaceChildren(svg, tooltip);
+    replaceInteractiveChart(host, svg, tooltip, valid, select);
   }
   function drawChart(original, comparison) {
     const intraday = range === "INTRADAY";
@@ -728,6 +743,7 @@
     function select(row) {
       if (!row) return;
       const detail = details.get(row[0]); index = valid.findIndex(item => item[0] === row[0]);
+      svg.dataset.selectedDate = row[0]; svg.dataset.selectedLatest = String(index === valid.length - 1);
       guide.setAttribute("x1", x(row[0])); guide.setAttribute("x2", x(row[0])); guide.setAttribute("visibility", "visible");
       dot.setAttribute("cx", x(row[0])); dot.setAttribute("cy", y(row[1])); dot.setAttribute("visibility", "visible");
       tooltip.textContent = (intraday ? U.timestampLabel(row[0]) : row[0]) + " · " + money(detail.value) + " CAD · " +
@@ -742,7 +758,7 @@
     svg.addEventListener("keydown", event => {if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return; event.preventDefault(); index = event.key === "Home" ? 0 : event.key === "End" ? valid.length - 1 : Math.min(valid.length - 1, Math.max(0, index + (event.key === "ArrowLeft" ? -1 : 1))); select(valid[index]);});
     svg.addEventListener("pointermove", event => {const rect = svg.getBoundingClientRect(); if (!rect.width) return; const coordinate = Math.max(left, Math.min(width - right, (event.clientX - rect.left) * width / rect.width)); select(U.nearestPoint(data, firstTime + (coordinate - left) / (width - left - right) * (lastTime - firstTime)));});
     svg.addEventListener("pointerleave", () => {if (document.activeElement === svg) return; guide.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); benchmarkDot.setAttribute("visibility", "hidden"); tooltip.textContent = hint;});
-    $("#portfolioChart").replaceChildren(svg, tooltip);
+    replaceInteractiveChart($("#portfolioChart"), svg, tooltip, valid, select);
   }
   async function refresh() {
     try {
