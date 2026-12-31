@@ -2,6 +2,14 @@
   "schema_version": 2,
   "editions": [
     {
+      "date": "2026-12-31",
+      "visibility": "public",
+      "path": "data/committee/2026-12-31.json",
+      "pdf_path": "reports/committee/2026-12-31-comite-investissement.pdf",
+      "sha256": "pG7HNrjwmj4noME0GQj3x1iw_JU7oE-0Nr9oCCOUXVU",
+      "pdf_sha256": "5VqZnjFxCY9n3kDyijrOF-IpMpb78lJKx1PGtioiVes"
+    },
+    {
       "date": "2026-12-17",
       "visibility": "public",
       "path": "data/committee/2026-12-17.json",

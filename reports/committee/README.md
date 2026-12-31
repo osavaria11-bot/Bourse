@@ -1,27 +1,25 @@
-# Comité d’investissement · 2026-12-17
+# Comité d’investissement · 2026-12-31
 
-### Décisions de la semaine · plan 2027 du 18 décembre
+### Décisions de la semaine
 
-**Je garde ZEB.** Dans la reconstitution, remplacer 1 000 $ de ZEB par XBB aurait coûté environ 170 $ sur un an dans chacun des paniers JMC et MCL. Le Sharpe et le ratio d’information auraient baissé dans les deux cas.
+**Maintien des trois portefeuilles. Aucun transfert proposé.** Les dernières positions vérifiables remontent à octobre. Les chiffres ci-dessous décrivent des paniers reconstitués, hors fiscalité personnelle.
 
-- **OS / FEQT · Privilégier FEQT pour la base.** Micron et Sandisk ont fourni 2,21 des 2,95 points d’avance. Pour diversifier, je préfère Visa à un autre pari sur les puces. Je réévaluerais LULU si les ventes comparables des Amériques chutent encore de 10 % ou plus et que la marge se contracte.
+- **OS · Garder FEQT en base.** Micron explique 16,6 des 67,4 pb de retard hebdomadaire. Je privilégierais Microsoft si les prix de la mémoire et les bénéfices attendus de Micron baissent ensemble. L’échange simulé ajouterait seulement **+4,8 pb** en deux ans au scénario central.
 
-- **JMC / VBAL · Garder XIG et les banques.** Retard de 0,08 point. FCIN, VDY et ZEB ont ajouté 1,49 point. Je financerais XBB uniquement avec XIG si le gain attendu résiste aux frais et à la couverture de change.
+- **JMC · Garder XIG et ZEB.** XBB aurait gagné sur un an. Sur deux ans, l’écart de revenu obligataire coûterait au test **1,4 pb**. Je réexamine XBB si un élargissement de 19 pb de la prime de XIG devient probable à taux stables.
 
-- **MCL / VGRO · Garder ZEB, réévaluer LULU.** Les FNB ont ajouté 0,43 point face à VGRO. LULU en a coûté 0,55. Si la demande reste faible, je préfère FEQT pour conserver l’exposition aux actions.
+- **MCL · Garder XSP.** ZLH aurait amélioré le Sharpe, mais accru le risque face à VGRO. À rendement identique avant transaction, le coût est de **0,2 pb**. Revoir si les bénéfices défensifs prennent l’avantage.
 
-### Tests sur un panier de 100 000 $
+### Effet simulé sur un an
 
-| Transfert testé | Sharpe | Ratio d’information | Gain sur maintien |
-| --- | --- | --- | --- |
-| OS · LULU → V | 0,538 → 0,548 | 0,378 → 0,397 | +206 $ |
-| JMC · XIG → XBB | 0,426 → 0,431 | −0,059 → −0,032 | +55 $ |
-| MCL · LULU → FEQT | 0,510 → 0,523 | −0,151 → −0,101 | +153 $ |
+| Test isolé | Gain vs maintien, pb | Après vs indice, pb | Sharpe | Ratio d’information |
+| --- | --- | --- | --- | --- |
+| OS · MU → MSFT | −37,8 | +186,4 | 0,622 → 0,610 | 0,311 → 0,282 |
+| JMC · XIG → XBB | +5,6 | +35,1 | 0,565 → 0,570 | 0,111 → 0,136 |
+| MCL · XSP → ZLH | +10,0 | +84,0 | 0,730 → 0,744 | 0,198 → 0,220 |
 
-**Avant → après, en CAD.** Du 16 décembre 2025 au 16 décembre 2026. Tests distincts de 250 $ pour OS et MCL, 1 000 $ pour JMC, distributions réinvesties, frais simulés et hors impôt. Seul OS aurait battu son indice.
-
-**Aucun transfert proposé cette semaine.** Les simulations partent des positions connues en octobre. MDA, CCO, VNP et NXE restent intacts. Avant d’agir, il faut vérifier les poids, l’encaisse et les propositions en attente sous le plafond cumulé de 5 % par compte.
+Du 30 décembre 2025 au 30 décembre 2026, en CAD. Pour 100 000 $ fictifs, tests après frais sur 250 $ en OS et 1 000 $ en JMC et MCL. Un point de base (pb) vaut 10 $. Les ratios vont du maintien au test. Les trois décisions laissent ces ratios inchangés.
 
 ---
 
-[Synthèse et historique dans SAVY](https://osavaria11-bot.github.io/Bourse/#view=portefeuilles&tab=analysis) · [Rapport complet en PDF](./2026-12-17-comite-investissement.pdf)
+[Synthèse et historique dans SAVY](https://osavaria11-bot.github.io/Bourse/#view=portefeuilles&tab=analysis) · [Rapport complet en PDF](./2026-12-31-comite-investissement.pdf)
