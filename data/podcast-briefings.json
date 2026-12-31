@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-30T13:05:56Z",
+  "checked_at": "2026-12-31T13:05:47Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -28,18 +28,18 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Google AI Hack Stokes Fears, Trump Says Iran May Be Source of Cuban Weapons, More",
-        "published_date": "2026-12-30",
-        "url": "https://omny.fm/shows/bloomberg-news-now/google-ai-hack-stokes-fears-trump-says-iran-may-be-source-of-cuban-weapons-more",
+        "title": "Fresh Iran Strike Risk, Copper Jumps on Tariffs, More",
+        "published_date": "2026-12-31",
+        "url": "https://omny.fm/shows/bloomberg-news-now/fresh-iran-strike-risk-copper-jumps-on-tariffs-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/3236052d-ce1c-40a0-9f3b-b53000d45633/transcript?format=TextWithTimestamps&t=1798635286",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/925d2a8d-aa87-42cb-9dab-b53100d2278d/transcript?format=TextWithTimestamps&t=1798721296",
         "summary": [
-          "**Google enquête sur le vol de code de deux modèles Gemini 4.** L’incident touche un environnement infonuagique de test. Selon Bloomberg, l’impact économique dépendra notamment d’un éventuel vol des paramètres des modèles, qui pourrait épargner des milliards de dollars de développement à des concurrents ou à des États. L’étendue exacte du vol demeure inconnue.",
-          "**Cinq dirigeants de l’IA doivent témoigner au Congrès.** La date prévue est le ==9 février==. Elon Musk, Mark Zuckerberg, Sundar Pichai, Sam Altman et Dario Amodei sont attendus devant un comité de la Chambre. Plusieurs demandent eux-mêmes un encadrement de l’IA en raison de ses risques. Le responsable de l’IA chez Meta, Alexandr Wang, s’est aussi excusé pour des propos dénigrant l’intelligence humaine, tout en disant qu’ils avaient été sortis de leur contexte.",
-          "**Les versions de Washington et de La Havane divergent sur les négociations.** Donald Trump affirme que les échanges progressent, présente l’intervention américaine comme défensive et évoque l’Iran comme fournisseur possible à Cuba, sans preuve présentée dans le bulletin. Selon des sources de Bloomberg, Marco Rubio a transmis des conditions de négociation à un proche de Raúl Castro; l’ambassadeur cubain à l’ONU dément toute conversation. Au Conseil de sécurité, seule la Colombie parmi 31 pays intervenus a pleinement approuvé l’intervention.",
-          "**Panama et Ukraine.** José Raúl Mulino réaffirme la souveraineté panaméenne sur le canal malgré les revendications américaines. Il propose néanmoins d’accueillir des négociations entre Washington et La Havane. En Ukraine, des perturbations de l’eau et de l’électricité sont signalées à Kyiv et Odessa avant un échange prévu de 1 400 prisonniers.",
-          "**La Californie se prépare à de nouvelles tempêtes.** Les prévisions atteignent 15 cm de pluie dans plusieurs zones côtières d’ici samedi; les autorités craignent des inondations soudaines et des glissements de terrain. SpaceX demande par ailleurs l’autorisation de lancer Lunar Link, un réseau de plus de 600 satellites pour les communications lunaires.",
-          "**Les contrats à terme montent avant les minutes de la Fed.** Au moment du bulletin, les contrats à terme sur le S&P 500 avancent de 0,2 % et ceux du Nasdaq de 0,6 %. Le rendement américain à dix ans est de 5,07 %; le pétrole WTI recule de 2,7 %, à 76,81 $ US."
+          "**Le Brent bondit de 5,5 % sur de nouvelles tensions avec l’Iran.** Selon le New York Times, Donald Trump envisage de reprendre les frappes, sans décision finale confirmée. Téhéran affirme être prêt si le conflit reprend. Le pétrole avoisine 88,90 $ US. Les contrats à terme sur le S&P 500 et le Dow reculent de 0,5 %, ceux du Nasdaq de 0,6 %. Le rendement américain à dix ans atteint 5,12 % au moment du bulletin.",
+          "**Le cuivre raffiné sera taxé à 15 % dès le 1er janvier.** Washington annonce ce prélèvement sur les importations de cuivre raffiné et de ses alliages, appelé à doubler en 2028. La demande des réseaux électriques et des centres de données sollicite déjà les approvisionnements. Le cuivre dépasse ==12 190 $ US la tonne==, en hausse de plus de 1,5 %.",
+          "**Les restrictions visant les véhicules chinois sont inscrites dans la loi.** Trump a signé une interdiction d’importation, de vente et de production aux États-Unis durant quinze ans. Elle reprend des restrictions largement déjà en place. Pékin prépare également une réponse au durcissement américain des contrôles à l’exportation de semi-conducteurs.",
+          "**La Fed demeure préoccupée par l’inflation.** Le procès-verbal de décembre indique que tous les responsables ont appuyé la hausse de taux et que presque tous anticipent de poursuivre le resserrement. La prévision médiane équivaut à 50 points de base de hausse en 2027. Eric Rosengren, ancien président de la Fed de Boston, souligne que certains envisagent des relèvements de 50 points de base à la fois.",
+          "**Anthropic désactive une collecte de données dans Claude.** L’entreprise promet de supprimer les informations recueillies sur les ordinateurs des utilisateurs, sauf obligation légale. Elon Musk affirme que SpaceX a retrouvé l’accès aux modèles d’Anthropic après un différend relatif au développement de produits concurrents.",
+          "**Une trêve de 48 heures débute entre Moscou et Kyiv.** Le bulletin rapporte aussi l’échange de 700 prisonniers. À Cuba, le président Miguel Díaz-Canel rejette les pressions américaines et l’ambassadeur à l’ONU conteste l’existence de négociations. En Californie, le défilé du Nouvel An de Pasadena est reporté en raison des intempéries, sans nouvelle date confirmée."
         ]
       }
     },
@@ -117,18 +117,18 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "The Strait of Hormuz Is Getting Deadlier",
-        "published_date": "2026-12-29",
-        "url": "https://podcasts.apple.com/ca/podcast/the-strait-of-hormuz-is-getting-deadlier/id152016440?i=1000809989762",
+        "title": "Investors Hunt for Clues About 2027’s Rate Hikes",
+        "published_date": "2026-12-30",
+        "url": "https://podcasts.apple.com/us/podcast/investors-hunt-for-clues-about-2027s-rate-hikes/id152016440?i=1000810148885",
         "source_kind": "transcript",
-        "source_url": "https://www.wsj.com/podcasts/whats-news/the-strait-of-hormuz-is-getting-deadlier/70dc755c-a10b-4c29-bf40-3872606d971e",
+        "source_url": "https://www.wsj.com/podcasts/whats-news/investors-hunt-for-clues-about-2027s-rate-hikes/59c8ee76-c92a-4266-bf26-389d9821b667",
         "summary": [
-          "**L’Iran rejette la proposition américaine de reprendre les discussions.** Selon le correspondant du WSJ, les conditions américaines maintiennent les sanctions et le blocus portuaire iranien, que Téhéran juge inacceptables. L’Organisation maritime internationale signale une forte dégradation de la sécurité maritime dans le golfe Persique. Les exportations iraniennes de pétrole sont presque interrompues.",
-          "**Cuba : des élus veulent davantage de contrôle du Congrès sur les interventions militaires.** Le sénateur républicain Jerry Moran demande à la Maison-Blanche des preuves d’une menace imminente. Les démocrates annoncent des auditions et une résolution destinée à restreindre les pouvoirs présidentiels concernant Cuba. Le président cubain Miguel Díaz-Canel rejette les accusations américaines et affirme que son pays riposterait en cas de nouvelle attaque.",
-          "**Les Américains proches de la retraite détiennent davantage d’actions.** D’après Vanguard, les investisseurs de 60 à 64 ans détenaient plus de 60 % de leurs actifs de retraite en actions en 2025, contre 53 % en 2012. Le WSJ raconte qu’un retraité de 61 ans a reporté l’achat d’un véhicule récréatif électrique de 189 000 $ US après une baisse de 10 % de ses placements en actions. La vague de départs à la retraite de 2024 à 2027 coïncide avec cette volatilité.",
-          "**L’ordre des rendements peut changer radicalement le capital à la retraite.** Une simulation citée par le WSJ compare deux retraités de 65 ans disposant de 3 M$ US et retirant 120 000 $ par an, indexés. À 94 ans, celui qui subit la baisse boursière au début ne conserve qu’environ ==33 600 $==, contre 6,4 M$ pour celui qui la traverse tardivement, malgré les mêmes rendements. Les retraits durant la baisse réduisent le capital disponible pour le rebond. Résultats hypothétiques, pas des prévisions.",
-          "**Starbucks cherche à accroître les ventes de l’après-midi.** La chaîne veut étoffer son activité alimentaire américaine de 6 G$ US, laquelle a doublé depuis 2020. De nouvelles collations, dont de petits morceaux de pizza, doivent arriver dès janvier, sans transformer les cafés en restaurants.",
-          "**Les émissions de titres ont atteint un record en 2026.** Selon le WSJ, les entreprises ont levé 3 200 G$ US en obligations, actions et convertibles; le Trésor américain a émis 4 700 G$ US d’obligations et de notes. Les investissements en IA et le déficit budgétaire contribuent à la concurrence pour les capitaux. Le Journal rapporte que cette offre de titres a pesé sur les cours des actions et poussé les taux à la hausse."
+          "**Fed : le nombre et le calendrier des hausses de 2027 restent incertains.** Avant la publication du compte rendu de décembre, Kathleen Brooks (XTB) estimait que l’équilibre entre une inflation encore supérieure à la cible et les signes de ralentissement du secteur de l’IA était déterminant. Tom Lee (Fundstrat) envisageait moins de hausses si la baisse du pétrole et l’atténuation de l’effet des tarifs douaniers freinaient l’inflation.",
+          "**Snap règle des poursuites concernant les mineurs.** Snap a accepté de verser jusqu’à ==500 M$ US==. L’accord prévoit de limiter le temps d’utilisation par les adolescents, la lecture automatique et certaines recommandations. Entrée en vigueur attendue le 1er février, sans admission de faute.",
+          "**SpaceX propose un réseau de communications lunaires.** L’entreprise a présenté à la FCC un projet de plus de 600 satellites pour les communications Terre-Lune. Il s’agit d’une demande, non d’un réseau en service.",
+          "**Pékin soutient l’achat de véhicules électriques et hybrides.** Les nouvelles aides augmentent lorsque l’ancien véhicule est repris ou mis au rebut. Les titres automobiles chinois ont progressé, BYD gagnant près de 5 % pendant la séance.",
+          "**Robotique : la Chine mise sur sa chaîne de fournisseurs.** Dan Wang (Eurasia Group) estime que la proximité entre R&D et usines compense en partie les contraintes de calcul. Ed Mehr (Machina Labs) voit dans la robotique une occasion de rendre les productions de volume intermédiaire plus compétitives aux États-Unis.",
+          "**Emplois : Galbot veut étendre ses activités en Europe en 2027.** Yuli Zhao évoque le travail dans des environnements pénibles, dont les entrepôts sans fenêtres. Dan Wang souligne que le remplacement de tâches rémunérées ne se limite pas aux travaux difficiles et que la supervision et la maintenance pourraient occuper davantage de travailleurs."
         ]
       }
     },
@@ -155,17 +155,21 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "unchanged",
+      "status": "new",
       "episode": {
-        "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
-        "published_date": "2026-12-23",
-        "url": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
+        "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+        "published_date": "2026-12-30",
+        "url": "https://allinchamathjason.libsyn.com/all-ins-2026-bestie-awards-and-reactions-to-the-us-bombing-cuba",
         "source_kind": "transcript",
-        "source_url": "https://allin.podspun.com/episodes/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-sour",
+        "source_url": "https://podcasts.whipscribe.com/all-in-with-chamath-jason-sacks-friedberg/all-ins-2026-bestie-awards-and-reactions-to-the-us-bombing-cuba",
         "summary": [
-          "**Clément Delangue dit que Nvidia s’est engagé à garder Hugging Face neutre (22:22).** Pour le PDG, cela signifie que la plateforme doit continuer d’accueillir des modèles et des poids de différents fournisseurs et rester utilisable avec des puces concurrentes. Il dit avoir approché Jensen Huang l’été précédent pour demander plus de soutien aux modèles ouverts. L’engagement décrit est celui de Nvidia; l’entrevue ne démontre pas comment il sera appliqué après l’acquisition.",
-          "**Le PDG de Hugging Face présente les modèles ouverts comme une source de concurrence par les prix (24:39).** Il cite OpenRouter, dont la part de jetons traités par des modèles ouverts serait passée d’environ 20 % à 80 % entre le début et la fin de l’année. Il s’agit d’un chiffre cité pour cette plateforme, pas d’une estimation de l’ensemble du marché. Selon Delangue, les entreprises qui peuvent héberger et adapter leurs modèles sont moins dépendantes du prix d’un seul fournisseur.",
-          "**Hugging Face dit avoir utilisé un modèle ouvert pour défendre ses systèmes lors d’un incident (10:43).** Delangue explique que certains services hébergés ont refusé des demandes de son équipe de sécurité et qu’un modèle ouvert a permis de poursuivre le travail de défense. Il plaide pour plus de transparence sur ces incidents afin que les équipes puissent mieux s’y préparer. Il s’agit de son récit, pas d’une attribution indépendante de l’incident."
+          "**Anthropic et OpenAI : la monétisation auprès des entreprises change la concurrence.** Les participants désignent Anthropic comme un gagnant de l’année. Ils mettent en avant son entrée en Bourse et un rythme annualisé de revenus de ==80 G$ US== au 31 octobre, selon les chiffres cités. Chamath estime que le développement des ventes aux développeurs et entreprises a davantage pesé que l’avance d’OpenAI dans la distribution grand public. Sacks souligne l’importance de préserver plusieurs concurrents.",
+          "**Crédit privé : les prêts aux éditeurs de logiciels sont sous pression.** Chamath explique que ces financements reposaient sur des abonnements stables et des clients fidèles, deux hypothèses fragilisées par l’IA. Dans un échantillon de prêts étudié par Morgan Stanley, il rapporte que 14 % avaient déjà perdu au moins 20 % de leur valeur au deuxième trimestre. Il distingue ce risque de celui des actionnaires.",
+          "**Mémoire : Micron affiche une expansion spectaculaire de ses revenus.** Friedberg cite SK Hynix, Samsung et Micron, qui profitent de la demande de mémoire des acteurs de l’IA. Chamath souligne que les ventes trimestrielles de Micron sont passées de 13,6 à 63,6 G$ US sur un an et que sa marge brute ajustée atteint 87 %, chiffres concordants avec le communiqué du 17 décembre. Les participants reviennent aussi sur l’éviction puis le retour de Jensen Huang à la direction de Nvidia après onze jours.",
+          "**Les permis de centres de données suscitent une résistance locale.** Chamath rapporte que 53 des 56 mesures locales soumises au vote imposaient des restrictions. Selon lui, les municipalités disposent ainsi d’un important pouvoir de négociation et peuvent demander des contreparties aux exploitants.",
+          "**IA et emploi : les participants contestent les scénarios de pertes massives immédiates.** Calacanis rapporte que ses employés ont créé des logiciels sans engager une équipe spécialisée. Friedberg souligne que les modèles ouverts rejoignent rapidement les performances des modèles de pointe. Il envisage une progression plus continue des produits plutôt qu’une succession de ruptures.",
+          "**Merck et Moderna : résultats de phase 3 évoqués dans l’ARN messager.** Chamath retient les résultats rapportés pour les traitements anticancéreux personnalisés. Friedberg distingue ces avancées des développements mathématiques de l’IA, dont les applications pourraient être plus éloignées. Leurs propos sur les résultats cliniques ne signifient ni une autorisation ni une guérison.",
+          "**Cuba : les participants débattent de l’intervention américaine et des motifs invoqués.** Ils soulignent le manque de renseignements permettant de distinguer une opération isolée d’une escalade régionale. Calacanis privilégie une piste diplomatique et commerciale."
         ]
       }
     },
@@ -175,20 +179,18 @@
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
       "status": "new",
       "episode": {
-        "title": "Google AI Hack Stokes Cyberweapon Fears, Trump Hints at Cuba-Iran Links",
-        "published_date": "2026-12-30",
-        "url": "https://omny.fm/shows/bloomberg-daybreak/google-ai-hack-stokes-cyberweapon-fears-trump-hints-at-cuba-iran-links",
+        "title": "Trump Reportedly Weighs New Iran Strikes, Copper Spikes on New Tariffs",
+        "published_date": "2026-12-31",
+        "url": "https://omny.fm/shows/bloomberg-daybreak/trump-reportedly-weighs-new-iran-strikes-copper-spikes-on-new-tariffs",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/7b89e78a-11c2-4b31-94f5-b53000ae1f13/transcript?format=TextWithTimestamps&t=1798627798",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/e66bbc94-b6b0-491c-9689-b53100ad513c/transcript?format=TextWithTimestamps&t=1798713310",
         "summary": [
-          "**Le vol de propriété intellectuelle de l’IA soulève un risque économique.** Neil Campling estime que l’incident chez Google diffère des fuites habituelles : les modèles avancés ont nécessité des milliards de dollars de développement. Le dommage dépend du contenu dérobé, que Google ne précise pas. Il voit les laboratoires d’IA de pointe devenir des cibles stratégiques et prévoit que la sécurité pèsera davantage dans la concurrence en 2027.",
-          "**Les valeurs de cybersécurité ont surpassé les semi-conducteurs, selon Campling.** Il affirme que le FNB HACK a enregistré une progression à trois chiffres en 2026, contre moins de 40 % pour l’indice SOX. Il y voit un déplacement de l’intérêt des investisseurs vers la protection des systèmes d’IA. Ces chiffres sont ceux cités par l’intervenant, non un calcul indépendant. Cinq dirigeants du secteur sont attendus au Congrès en février; la réglementation sera une priorité des démocrates.",
-          "**Le Congrès pourrait limiter le financement de nouvelles opérations à Cuba.** Les démocrates envisagent cette mesure alors que Trump affirme que la négociation avance, ce que l’ambassadeur cubain à l’ONU dément. Panama propose d’accueillir des négociations tout en réaffirmant sa souveraineté sur le canal.",
-          "**Les marchés misent sur un relèvement de la Fed en janvier.** Selon Bloomberg, ils attribuent une probabilité de près de ==90 %== à une hausse de 25 points de base le mois prochain. Le compte rendu de décembre devrait préciser la position des responsables face à l’inflation persistante. Cette estimation du marché à l’heure du balado n’est pas une décision de la Fed.",
-          "**Gucci tente de reconquérir sa clientèle dans un marché du luxe affaibli.** Le PDG de Kering, Luca de Meo, fait l’objet de critiques pour des propos sur les clients les plus dépensiers, diffusés dans une vidéo interne. Le groupe sous-performe ses concurrents et la demande chinoise faiblit. Kering affirme au Financial Times que la vidéo ne reflète pas l’esprit de la réunion.",
-          "**Trois dossiers judiciaires et de transport.** Les procureurs contestent les démarches d’Elizabeth Holmes pour faire annuler sa condamnation; ses avocats invoquent plus de 28 millions de fichiers Theranos retrouvés. Un juge fédéral estime qu’un service payant d’accès anticipé aux messages de Trump risque de violer l’égalité d’accès à l’information gouvernementale. Les autorités n’ont trouvé aucun explosif à bord d’un vol Frontier après une menace.",
-          "**La Californie est menacée par des inondations.** Les prévisions atteignent 15 cm de pluie sur plusieurs secteurs côtiers, avec un risque de glissements de terrain, notamment près des zones incendiées.",
-          "**Sports : Anthony Davis quitte Washington pour Golden State.** Les Warriors cèdent Draymond Green, Kristaps Porziņģis, Moses Moody et leur choix de première ronde de 2032. Le quart-arrière J. J. McCarthy, des Giants, devrait manquer quelques semaines avec une fracture au pouce."
+          "**Iran : les discussions diplomatiques sont dans l’impasse.** Selon le New York Times, Trump envisage de reprendre les frappes mais n’a pas arrêté sa décision. Onur Ant, responsable de la couverture du Moyen-Orient à Bloomberg, explique que malgré une trêve fragile, Washington et Téhéran ne disposent pas d’un canal diplomatique actif clairement établi. Il rapporte qu’une récente lettre américaine à Téhéran est restée sans réponse. Le Brent grimpe de 5,4 % vers 88,83 $ US.",
+          "**Commerce américain : nouvelles restrictions sur l’automobile et le cuivre.** L’interdiction légale des véhicules chinois aux États-Unis s’étend sur quinze ans. Le prélèvement de 15 % sur les importations de cuivre raffiné et de ses alliages entre en vigueur le 1er janvier et doit doubler en 2028. Au moment du bulletin, le cuivre progresse de 2,9 %, à 12 349 $ US la tonne.",
+          "**Pékin dispose encore de leviers commerciaux.** Rosalind Mathieson (Bloomberg) souligne que les modalités d’application des restrictions sur les semi-conducteurs peuvent différer du texte annoncé. Selon elle, Pékin pourrait attendre de les connaître avant de répondre. Les terres rares et autres minéraux critiques restent des leviers dans cette négociation.",
+          "**Le S&P 500 termine presque l’année sur un gain de 7,1 %.** À la veille de sa dernière séance de 2026, l’indice restait positif depuis janvier malgré les récents replis. Le dix ans américain s’apprête à terminer l’année au-dessus de 5 %, une première depuis 2001. Selon le stratégiste David Savage, l’optimisme lié à l’IA a laissé place à davantage d’incertitude au second semestre. La médiane des projections de la Fed prévoit ==50 points de base== de resserrement en 2027.",
+          "**Les partenariats d’Anthropic sont importants pour SpaceX.** Elon Musk affirme que SpaceX a retrouvé l’accès aux modèles et que Tesla a conclu un accord de long terme. Bloomberg rapporte qu’Anthropic est le principal client de SpaceX, représentant plus du tiers de ses revenus au troisième trimestre. Le dispositif de détection de comptes frauduleux dans Claude, aujourd’hui désactivé, collectait des informations matérielles et de sécurité au-delà du nécessaire, reconnaît Anthropic.",
+          "**Le défilé de Pasadena est reporté.** La tempête californienne a entraîné un report inédit pour raisons météorologiques. Au Nouveau-Mexique, une commission a publié ses conclusions sur les défaillances présumées des autorités dans le dossier Epstein et recommande de combler les lacunes réglementaires; une enquête distincte se poursuit."
         ]
       }
     }
