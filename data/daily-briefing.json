@@ -3,93 +3,93 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2026-12-30",
-  "generated_at": "2026-12-30T10:10:02Z",
-  "editorial_note": "Préparé à 5 h 10, heure de Montréal. Les variations boursières sont celles de la clôture du 29 décembre; le Brent est une cotation du 30 avant l’ouverture de Toronto. À venir aujourd’hui : stocks officiels américains de pétrole à 10 h 30, compte rendu de la Fed à 14 h et indice manufacturier chinois à 20 h 30.",
+  "edition_date": "2027-01-01",
+  "generated_at": "2027-01-01T10:07:39Z",
+  "editorial_note": "Préparé le 1er janvier à 5 h 07, heure de Montréal. Toronto et New York sont fermées pour le jour de l’An; les mouvements boursiers cités datent du 31 décembre. Prochaine séance régulière le lundi 4 janvier.",
   "stories": [
     {
-      "topic": "Taux américains",
-      "title": "L’adjudication à sept ans déçoit avant le compte rendu de la Fed",
-      "summary": "Le 29 décembre, le Trésor américain a placé 44 G$ US de titres à sept ans à un rendement de 4,985 %, soit 1,4 point de base au-dessus du rendement indicatif de négociation avant émission, selon Dow Jones Newswires. Le ratio soumissions sur montant adjugé est passé de 2,43 à 2,30. Le taux de référence à dix ans du Trésor est passé de 5,04 % à 5,07 %. À la clôture américaine, le Nasdaq Composite a reculé de 0,61 % et le S&P 500 de 0,34 %. Le compte rendu de la réunion de décembre de la Fed est attendu le 30 à 14 h, heure de Montréal. Au 30 décembre, les swaps sur le taux au jour le jour sécurisé suivis par BlueGamma impliquaient une probabilité de 83 % de hausse le 27 janvier.",
-      "impact": "Ma lecture : la demande décevante au sept ans s’ajoute à celle du deux et du cinq ans lundi. Si elle persiste en janvier, le Trésor pourrait devoir offrir un rendement plus élevé pour placer des échéances intermédiaires, ce qui maintiendrait la pression sur les refinancements et sur les actions dont la valeur dépend surtout de profits lointains. Le compte rendu dira autre chose : à quel point les membres s’entendent sur la nécessité d’autres hausses. Un large appui conforterait les attentes actuelles; davantage de désaccord pourrait détendre les taux courts, même si les taux longs restent élevés. Je ne tirerais pas de conclusion durable d’adjudications tenues pendant une semaine peu liquide.",
-      "source_label": "Dow Jones Newswires · The Wall Street Journal",
-      "source_url": "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32",
-      "published_date": "2026-12-29"
+      "topic": "Commerce Canada–États-Unis",
+      "title": "Washington annonce des droits de 35 % sur l’automobile canadienne",
+      "summary": "Le 31 décembre, la Maison-Blanche a annoncé que les droits sur les véhicules de tourisme canadiens passeraient de 25 % à 35 %, et que certaines pièces automobiles essentielles seraient elles aussi assujetties à un taux de 35 %. Pour les véhicules et les pièces admissibles au régime préférentiel de l’Accord Canada–États-Unis–Mexique, le droit vise seulement la valeur du contenu non américain. L’entrée en vigueur dépend d’un avis du département du Commerce dans le registre fédéral; la Maison-Blanche prévoit l’application dans la semaine qui suit sa publication. Ottawa conteste la mesure et dit examiner sa réponse.",
+      "impact": "Ma lecture : les dix points de hausse ne s’appliquent pas uniformément au prix de vente de chaque véhicule. Les marques qui assemblent au Canada pour le marché américain et les fournisseurs dont les pièces sont visées devront décider combien absorber dans leurs marges et combien répercuter aux acheteurs. Le contenu américain peut atténuer la facture pour un véhicule admissible, sans éliminer le risque pour les volumes. Le premier test est l’avis d’application : les catégories effectivement visées et la date de perception comptent plus que la date de l’annonce. Un accord réduisant la portée ou reportant la mesure changerait l’impact.",
+      "source_label": "Maison-Blanche · fiche sur l’automobile canadienne",
+      "source_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+      "published_date": "2026-12-31"
     },
     {
-      "topic": "Canada et énergie",
-      "title": "L’énergie soutient Toronto, puis le Brent rend du terrain",
-      "summary": "À sa réouverture le 29 décembre, le S&P/TSX a terminé à 35 533,16 points, en hausse de 0,21 %. L’énergie a gagné 1,9 % et les financières 0,5 %, tandis que les matériaux ont perdu 1,8 %. Le Brent avait d’abord gagné plus de 1 % mardi, puis réglé la séance en baisse à 89,37 $ US le baril. Le 30 décembre à 2 h 20, heure de Montréal, son contrat reculait de 1,4 % de plus, à 88,15 $ US. Reuters rapporte que les estimations de l’American Petroleum Institute font état d’une hausse de 8,5 millions de barils des stocks américains de brut pour la semaine terminée le 25 décembre. Le chiffre officiel américain est attendu à 10 h 30.",
-      "impact": "Ma lecture : la hausse du TSX masquait deux mouvements opposés dans les ressources. Les producteurs de pétrole avaient soutenu l’indice, tandis que les minières le freinaient. Si les chiffres officiels confirment l’accumulation de brut et que les flux à l’exportation restent suffisants, le rebond des pétrolières canadiennes sera plus difficile à prolonger. Une hausse des stocks démentie par le rapport, ou une interruption durable des livraisons, changerait la lecture. Les écarts entre les prix de référence et le brut canadien restent déterminants pour les recettes des producteurs.",
-      "source_label": "Reuters · clôture de Toronto",
-      "source_url": "https://www.reuters.com/markets/europe/tsx-futures-slip-investors-weigh-cuba-tensions-2026-12-29/",
-      "published_date": "2026-12-29"
+      "topic": "Énergie et métaux",
+      "title": "Le pétrole rebondit et les États-Unis taxent le cuivre raffiné",
+      "summary": "Le 31 décembre, le contrat de Brent a gagné 7,1 %, à 90,33 $ US le baril, et le West Texas Intermediate a gagné 5,9 %, à 80,87 $ US, dans une séance où Reuters a signalé une remontée du risque de perturbations au Moyen-Orient. La dernière séance a été contrastée à Toronto : énergie +0,9 %, matériaux +2,1 %, mais S&P/TSX −0,41 %. Sur un autre front, les douanes américaines appliquent depuis 0 h 01, heure de Montréal, le 1er janvier, un droit supplémentaire de 15 % sur les importations de cuivre raffiné et de certains alliages visés, quelle que soit leur origine.",
+      "impact": "Ma lecture : il faut suivre deux écarts plutôt que le seul prix des matières premières. Pour le pétrole, le rebond sera plus durable si les flux d’exportation diminuent réellement; une séance peu liquide peut amplifier une prime de risque qui se résorbe ensuite. Pour le cuivre, le droit peut creuser l’écart entre les prix américains et internationaux, ce qui favorise les producteurs qui vendent du métal admissible produit aux États-Unis et renchérit certains intrants des fabricants américains. La réaction dépendra des stocks disponibles et des substitutions possibles. Un prix américain plus élevé ne prouve donc pas que la demande mondiale de cuivre s’accélère.",
+      "source_label": "Reuters · règlement des contrats de pétrole",
+      "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+      "published_date": "2026-12-31"
     },
     {
-      "topic": "Immobilier américain",
-      "title": "Le logement américain ralentit, avec des écarts d’une ville à l’autre",
-      "summary": "Publié le 29 décembre, l’indice national Case-Shiller progresse de 1,9 % sur douze mois en octobre, après 2,1 % en septembre. L’indice des vingt grandes villes avance de 2,4 % sur un an, conforme à la prévision publiée par Investing.com. Chicago affiche une hausse de 6,5 % sur un an; Seattle, une baisse de 2,8 %. Sur un mois après correction saisonnière, l’indice national Case-Shiller gagne 0,1 %, alors que celui de l’agence fédérale du financement du logement, établi sur un autre échantillon, recule de 0,6 %. Le taux hypothécaire fixe à trente ans atteignait 7,2 % à la fin d’octobre, selon S&P Dow Jones Indices.",
-      "impact": "Ma lecture : la hausse annuelle des prix ne suffit pas à dire que le marché résiste bien. Des mensualités élevées peuvent ralentir les ventes même là où les prix bougent peu. Pour les constructeurs, le signal à surveiller est la part des ventes qui exige de subventionner le taux hypothécaire ou d’offrir un rabais : elle peut grimper avant que le prix affiché baisse. Pour les prêteurs, il faut suivre les volumes de nouveaux prêts et les retards de paiement séparément. Je reverrais cette lecture si une baisse durable des taux hypothécaires s’accompagnait d’une reprise des transactions.",
-      "source_label": "S&P Dow Jones Indices · Case-Shiller",
-      "source_url": "https://press.spglobal.com/2026-12-29-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-October-2026",
-      "published_date": "2026-12-29"
+      "topic": "Emploi et taux américains",
+      "title": "Les demandes de chômage remontent légèrement, sous le consensus",
+      "summary": "Les nouvelles demandes américaines d’assurance-chômage ont atteint 188 000 pour la semaine terminée le 26 décembre, après 182 000 révisées et contre 190 000 attendues selon le sondage Reuters. Les demandes continues, mesurées une semaine plus tôt, sont revenues à 1,637 million, en baisse de 1 000. En clôture le 31 décembre, le S&P 500 a perdu 0,90 % et le Nasdaq Composite 0,96 %. Au 31 décembre, les swaps sur le taux au jour le jour sécurisé suivis par BlueGamma incorporaient une probabilité de 95 % d’une hausse de la Fed le 27 janvier. La séance ne permet pas d’attribuer la baisse des actions à cette seule publication.",
+      "impact": "Ma lecture : une hausse de six mille demandes pendant les Fêtes ne suffit pas à établir une détérioration du marché du travail, d’autant que le résultat reste sous les attentes. Avec une hausse de janvier déjà largement intégrée aux prix, c’est surtout le rythme des hausses suivantes qui pourrait changer. Le rapport d’emploi du 8 janvier sera un meilleur test : une embauche et des salaires robustes pourraient maintenir les rendements courts et le dollar américain élevés; un affaiblissement marqué pourrait détendre les taux, tout en pesant sur les perspectives de bénéfices des secteurs cycliques.",
+      "source_label": "Reuters · republié par Investing.com",
+      "source_url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-edged-up-last-week-5108778",
+      "published_date": "2026-12-31"
     },
     {
-      "topic": "Chine et métaux",
-      "title": "En Chine, les nouvelles commandes seront le vrai test du PMI",
-      "summary": "Le sondage Reuters publié dans la nuit situe à 49,5 le consensus pour l’indice manufacturier officiel des directeurs d’achat en Chine, après 49,4 en novembre. Les deux chiffres se trouvent sous le seuil de 50. En novembre, la production était déjà repassée au-dessus de 50, tandis que les nouvelles commandes demeuraient à 49,4. Le Bureau national de la statistique doit publier l’enquête de décembre et l’indice non manufacturier le 31 à 9 h 30 à Pékin, soit le 30 à 20 h 30 à Montréal. À l’heure de préparation du briefing, il s’agit d’attentes.",
-      "impact": "Ma lecture : une surprise au-dessus de 50, accompagnée d’un redressement des commandes, donnerait un signal plus solide pour la demande industrielle et les producteurs de métaux. Un résultat sous 49,5, surtout si les commandes se détériorent, pèserait davantage sur les secteurs liés à la demande intérieure chinoise. Si seule la production accélère, je n’y verrais pas encore un redémarrage de la demande : les usines peuvent produire sans recevoir plus de commandes. Un seul sondage ne fixe pas la trajectoire des exportations ni du prix des métaux.",
-      "source_label": "Reuters · sondage auprès des économistes",
-      "source_url": "https://www.reuters.com/markets/asia/chinas-factory-sector-expected-extend-declines-december-2026-12-30/",
-      "published_date": "2026-12-30"
+      "topic": "Électricité et intelligence artificielle",
+      "title": "Xcel lie 8 G$ US d’investissements à un contrat électrique de 20 ans",
+      "summary": "Dans un dépôt réglementaire publié le 31 décembre, Xcel Energy a révélé un accord de fourniture d’électricité sur vingt ans avec un grand acteur infonuagique dont le nom n’a pas été dévoilé. L’investissement supplémentaire est estimé à environ 8 G$ US. Le projet s’appuie sur environ 4,4 gigawatts de nouvelles capacités, dont 3,0 détenus par Xcel et 1,4 achetés par contrat. Le client doit assumer les coûts supplémentaires liés à sa demande, avec des protections de crédit; les demandes d’approbation sont prévues en 2027. Xcel a terminé le 31 décembre au Nasdaq à 78,56 $ US, en baisse de 0,36 %; la séance n’isole pas l’effet de l’annonce.",
+      "impact": "Ma lecture : le contrat donne à Xcel une demande identifiée avant de construire et réduit le risque de faire porter les coûts aux autres abonnés. L’enjeu pour l’actionnaire reste ce que les autorités accepteront, le coût de financement avant la mise en service et la solidité des garanties si le client retarde ses besoins. Le projet soutiendrait les fournisseurs d’équipement de production si les autorisations et le financement suivent. Un décalage des mises en service ou une répartition moins favorable des coûts réduirait l’intérêt économique du contrat.",
+      "source_label": "Xcel Energy · formulaire 8-K à la SEC",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+      "published_date": "2026-12-31"
     }
   ],
   "fred_watch": [
     {
       "series_id": "DFII10",
-      "title": "Le rendement réel à dix ans monte à 2,89 %",
-      "explanation": "Le 29 décembre, le rendement réel des obligations américaines indexées sur l’inflation à échéance constante de dix ans atteint 2,89 %, contre 2,87 % le 28, selon la courbe du Trésor utilisée dans SAVY. Ce repère du coût du financement à long terme monte même après prise en compte de l’inflation intégrée aux prix.",
-      "observation_date": "2026-12-29",
+      "title": "Le rendement réel américain à dix ans franchit 3 %",
+      "explanation": "Le 31 décembre, le rendement des obligations du Trésor indexées sur l’inflation à dix ans est de 3,01 %, contre 2,90 % le 30, selon la courbe réelle du Trésor utilisée dans SAVY. Cette hausse de 11 points de base relève le taux de référence réel pour actualiser des flux à long terme.",
+      "observation_date": "2026-12-31",
       "source_url": "https://fred.stlouisfed.org/series/DFII10"
     },
     {
-      "series_id": "HOUST",
-      "title": "Les chantiers résidentiels ralentissent en novembre",
-      "explanation": "En novembre 2026, les mises en chantier américaines se chiffrent à 1,191 million d’unités à un rythme annuel désaisonnalisé, contre 1,282 million en octobre, soit un recul d’environ 7,1 %. La mesure porte sur le début des travaux; elle complète les indices de prix, sans mesurer les transactions ou les livraisons.",
-      "observation_date": "2026-11-01",
-      "source_url": "https://fred.stlouisfed.org/series/HOUST"
+      "series_id": "BAMLH0A0HYM2",
+      "title": "Le crédit à haut rendement demande une prime un peu plus forte",
+      "explanation": "Le 30 décembre, l’écart de rendement américain à haut rendement ajusté des options est de 3,56 points de pourcentage, contre 3,51 le 29. Cinq points de base de plus signalent un léger renchérissement du risque de crédit; l’observation précède la dernière séance et ne suffit pas à établir un changement durable.",
+      "observation_date": "2026-12-30",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     {
       "series_id": "NASDAQXAU",
-      "title": "Les minières d’or et d’argent reculent",
-      "explanation": "Le 29 décembre, l’indice boursier PHLX des minières d’or et d’argent s’établit à 304,66 points, contre 310,22 le 28, en baisse de 1,79 %. Il mesure des actions : les coûts d’extraction, le financement et les marges peuvent faire évoluer les minières différemment du métal au comptant.",
-      "observation_date": "2026-12-29",
+      "title": "Les minières d’or et d’argent effacent une partie de leur recul",
+      "explanation": "Le 31 décembre, l’indice boursier PHLX des minières d’or et d’argent monte à 305,89 points, contre 299,10 le 30, soit +2,27 %. Les coûts, le financement et les marges comptent pour ces actions; l’indice ne mesure pas le cours des métaux au comptant.",
+      "observation_date": "2026-12-31",
       "source_url": "https://fred.stlouisfed.org/series/NASDAQXAU"
     }
   ],
   "audio_script": {
-    "edition_date": "2026-12-30",
-    "source_generated_at": "2026-12-30T10:10:02Z",
-    "intro": "Bonjour. Voici les nouvelles qui comptent, ce mercredi trente décembre. Il est cinq heures 10 à Montréal. Les chiffres officiels des stocks américains de pétrole sont attendus ce matin. Le compte rendu de la Réserve fédérale sort cet après-midi, et on aura la lecture des usines chinoises ce soir. Commençons par le marché obligataire, où le dernier test de l’année a réservé une surprise.",
+    "edition_date": "2027-01-01",
+    "source_generated_at": "2027-01-01T10:07:39Z",
+    "intro": "Bonjour et bonne année. Voici les nouvelles qui comptent, préparées à cinq heures 7 à Montréal. Toronto et New York sont fermées aujourd’hui. On revient donc sur la dernière séance de l’année et sur deux changements commerciaux qui n’entrent pas en vigueur en même temps.",
     "stories": [
       {
-        "title": "L’adjudication à sept ans déçoit avant le compte rendu de la Fed",
-        "text": "On revient d’abord sur ce qui s’est passé sur le marché obligataire. Mardi, le Trésor américain vendait quarante-quatre milliards de dollars de titres à sept ans. Il a reçu moins de soumissions par dollar offert qu’à la vente précédente, et le rendement retenu était un peu au-dessus de celui auquel les titres s’échangeaient juste avant. Le taux américain à dix ans a fini la journée au-dessus de cinq pour cent, et le Nasdaq a reculé davantage que le S et P cinq cents. Ma lecture : après les ventes plutôt faibles à deux et cinq ans lundi, je surveillerais si le phénomène continue une fois les congés derrière nous. Ce n’est pas le même test que celui de cet après-midi. Les swaps suivis par BlueGamma donnent déjà plus de huit chances sur dix à une hausse des taux en janvier. Si le compte rendu de la Fed montre qu’une bonne partie du comité hésite à remonter les taux, les anticipations à court terme pourraient redescendre, même si le Trésor continue d’emprunter à des taux longs élevés."
+        "title": "Washington annonce des droits de 35 % sur l’automobile canadienne",
+        "text": "On commence avec l’automobile. Washington a annoncé hier que le tarif sur les voitures de tourisme canadiennes va passer de vingt-cinq à trente-cinq pour cent. Certaines pièces essentielles seront aussi visées à trente-cinq pour cent. Il y a deux détails qui comptent. D’abord, pour un véhicule ou une pièce admissible à l’accord de libre-échange, le calcul vise la valeur de la portion qui ne vient pas des États-Unis. Ensuite, l’annonce ne fixe pas la date où le nouveau droit commencera à être perçu. Il faut attendre l’avis du département du Commerce. Ottawa conteste la mesure et examine sa réponse. Ma lecture : deux véhicules de même prix peuvent subir une facture différente, selon ce qui est fabriqué aux États-Unis et selon leur admissibilité. Si les constructeurs absorbent le coût, ça rogne leurs marges. S’ils le refilent aux clients, ça peut ralentir les ventes. Le prochain document à surveiller, c’est l’avis qui précisera l’application concrète."
       },
       {
-        "title": "L’énergie soutient Toronto, puis le Brent rend du terrain",
-        "text": "À Toronto, l’indice a monté un peu à la réouverture. Sous le capot, l’énergie et les financières ont avancé, mais les matériaux ont reculé. Le Brent avait pourtant déjà perdu son élan avant le règlement de mardi. Il a continué de descendre par la suite. Un peu après deux heures ce matin, il se négociait près de quatre-vingt-huit dollars américains le baril. Pour l’instant, l’augmentation des stocks américains vient d’une estimation de l’industrie; le chiffre officiel est prévu à dix heures et demie. Ma lecture : le gain de mardi chez les pétrolières canadiennes n’est pas acquis. Si les données montrent qu’il y a plus de brut disponible et que les livraisons se poursuivent, il pourrait être plus difficile à prolonger. Un chiffre officiel qui ne confirme pas la hausse des stocks, ou une interruption des livraisons qui dure, pourrait changer ce scénario. Et il faudra regarder le prix du brut canadien, pas juste celui du Brent."
+        "title": "Le pétrole rebondit et les États-Unis taxent le cuivre raffiné",
+        "text": "Du côté des ressources, le pétrole a fait un bond à la dernière séance de l’année. Le Brent a repris environ sept pour cent, pour terminer un peu au-dessus de quatre-vingt-dix dollars américains le baril. À Toronto, l’énergie et les matériaux ont monté, mais l’indice a tout de même fini en baisse. Il y a aussi du nouveau pour le cuivre. Depuis ce matin, les États-Unis prélèvent un droit supplémentaire de quinze pour cent sur les importations de cuivre raffiné et de certains alliages. Ma lecture : ce sont deux mécanismes différents. Pour le pétrole, la question est de savoir si les livraisons vont réellement diminuer. Sinon, la hausse peut se résorber. Pour le cuivre, le droit peut faire monter le prix aux États-Unis par rapport à celui payé ailleurs. Ça peut aider les producteurs américains et coûter plus cher aux fabricants qui achètent le métal. Ça ne nous dit pas que les usines du monde entier en consomment davantage."
       },
       {
-        "title": "Le logement américain ralentit, avec des écarts d’une ville à l’autre",
-        "text": "Autre indice de ce que des taux élevés changent : les prix des maisons aux États-Unis. Le baromètre national Case-Shiller monte encore d’un peu moins de deux pour cent sur un an, plus lentement qu’en septembre. Le résultat pour les vingt grandes villes correspond aux attentes. Mais la situation varie : Chicago monte, Seattle recule, et deux indices nationaux donnent des résultats opposés d’un mois à l’autre, même après correction des effets saisonniers. Ma lecture : du côté des constructeurs, le prix de vente ne raconte pas tout. Avec un taux hypothécaire autour de sept pour cent à la fin d’octobre, offrir un rabais ou payer une partie du coût du prêt peut aider à conclure une vente. Ça réduit toutefois ce que le constructeur dégage sur la transaction. Je surveillerais si les taux baissent assez longtemps pour que davantage d’acheteurs reviennent et que les constructeurs aient moins besoin de ces incitatifs."
+        "title": "Les demandes de chômage remontent légèrement, sous le consensus",
+        "text": "Aux États-Unis, les nouvelles demandes d’assurance-chômage ont remonté à cent quatre-vingt-huit mille pour la semaine de Noël. C’est un peu moins que prévu. Et les demandes qui se poursuivent après la première semaine ont légèrement reculé dans la période précédente. Entre-temps, le Nasdaq et le S et P cinq cents ont tous deux perdu près d’un pour cent à la dernière séance de l’année. On ne peut pas expliquer cette baisse par les demandes de chômage à elles seules. Ma lecture : les contrats de taux suivis par BlueGamma intègrent déjà presque entièrement une hausse de la Réserve fédérale en janvier. Le test plus utile, c’est le rapport d’emploi de vendredi prochain. Si les embauches et les salaires tiennent, ça peut garder les taux courts et le dollar américain élevés. Si l’emploi faiblit nettement, les taux pourraient se détendre, mais la demande et les bénéfices des entreprises deviendraient plus difficiles à défendre."
       },
       {
-        "title": "En Chine, les nouvelles commandes seront le vrai test du PMI",
-        "text": "On termine en Chine. Le sondage Reuters donne quarante-neuf virgule cinq pour l’indice des directeurs d’achat du secteur manufacturier. C’est un peu mieux que le chiffre publié en novembre, mais encore sous cinquante, le seuil qui sépare l’amélioration du recul des conditions d’affaires. En novembre, les usines produisaient davantage, alors que les nouvelles commandes restaient sous ce seuil. On aura le chiffre officiel à huit heures et demie ce soir, heure de Montréal. Ma lecture : ce qui ferait vraiment bouger les perspectives pour les métaux, ce serait de voir les commandes reprendre en même temps que le baromètre repasse au-dessus de cinquante. Si le résultat déçoit ou que seule la production augmente, je garderais ma réserve sur la demande chinoise. Ce soir, on aura un premier test, pas encore une mesure des ventes ou des exportations."
+        "title": "Xcel lie 8 G$ US d’investissements à un contrat électrique de 20 ans",
+        "text": "Enfin, un exemple de ce que la demande d’intelligence artificielle change pour les réseaux électriques. Xcel Energy a annoncé un contrat de vingt ans avec un gros fournisseur de services infonuagiques. On ne connaît pas le nom du client. Pour fournir le courant, le projet prévoit environ quatre virgule quatre gigawatts de capacité et huit milliards de dollars américains d’investissement supplémentaire. Le client doit assumer les coûts liés à sa nouvelle consommation, avec des protections prévues au contrat. Le titre a fini légèrement en baisse jeudi au Nasdaq. Ma lecture : un contrat de cette durée peut rendre l’investissement plus défendable. Mais Xcel doit encore obtenir les autorisations et financer les installations avant de les mettre en service. Le point à suivre, ce sera de savoir qui paie si les travaux coûtent plus cher ou si le client décale son projet."
       }
     ],
-    "watch": "Trois graphiques à regarder. D’abord, le taux réel des obligations américaines à dix ans, qui tient compte de l’inflation intégrée dans les prix : il est monté à deux virgule quatre-vingt-neuf pour cent le vingt-neuf décembre. Ensuite, en novembre, les mises en chantier aux États-Unis ont reculé à un rythme annualisé d’environ un million cent quatre-vingt-onze mille logements, après correction des effets saisonniers. On parle de chantiers amorcés. Enfin, le vingt-neuf décembre, l’indice des sociétés minières d’or et d’argent a perdu un peu moins de deux pour cent. Ce sont des actions; le cours du métal au comptant peut évoluer différemment.",
-    "outro": "C’est tout pour ce matin. Les sources, les dates et les graphiques sont dans le briefing écrit sur SAVY. Bonne journée."
+    "watch": "Trois graphiques pour mettre ces nouvelles en contexte. À la fin de décembre, le taux réel des obligations américaines à dix ans est passé un peu au-dessus de trois pour cent. C’est le rendement une fois prise en compte l’inflation intégrée dans les prix. Du côté du crédit à haut rendement, le supplément demandé pour le risque avait légèrement monté le trente décembre. Il manque encore la dernière séance dans cette série. Et jeudi, l’indice des sociétés minières d’or et d’argent a remonté d’un peu plus de deux pour cent. Ce sont les cours des sociétés minières, qui peuvent bouger autrement que le prix des métaux.",
+    "outro": "Les sources et les graphiques sont dans le briefing écrit de SAVY. Bonne journée et à la prochaine."
   }
 }
