@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "status": "retrying",
-  "checked_at": "2026-12-31T15:14:50-05:00",
-  "expected_session": "2026-12-30",
+  "checked_at": "2026-12-31T20:58:23-05:00",
+  "expected_session": "2026-12-31",
   "message": "Clôtures incomplètes : dernier historique validé conservé. Reprise automatique.",
   "error": "Unconfirmed historical close revision: FCMO; Window exceeds recent minute data"
 }
