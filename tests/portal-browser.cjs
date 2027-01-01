@@ -309,7 +309,18 @@ async function check(browser, engine) {
   assert.equal(await page.locator('[data-rsi-threshold="70"]').count(),4);
   await page.locator('#breadthSmaChoice').selectOption('200');assert.equal(await page.locator('[data-breadth-sma]').count(),4);
   await page.locator('#breadthMarketChoice').selectOption('emerging');assert.equal(await page.locator('.breadth-card').count(),1);
-  await page.locator('[data-breadth-period="10Y"]').click();assert.ok((await page.locator('.breadth-card svg text.breadth-axis').allTextContents()).some(s=>/\b16$/.test(s)));
+  await page.locator('[data-breadth-period="10Y"]').click();
+  // Derive the calendar window from the dated snapshot, not a fixed year.
+  // The first traded date can advance at year-end or after a holiday.
+  const emerging=JSON.parse(fs.readFileSync(path.join(root,"data/market-breadth.json"),"utf8")).markets.find(m=>m.id==="emerging");
+  const breadthDates=[...new Set([...emerging.history,...(emerging.preliminary||[])].map(p=>p.date))].sort();
+  const endDate=breadthDates.at(-1), [endYear,endMonth,endDay]=endDate.split("-").map(Number);
+  const cutoffDate=new Date(Date.UTC(endYear-10,endMonth-1,Math.min(endDay,new Date(Date.UTC(endYear-10,endMonth,0)).getUTCDate()))).toISOString().slice(0,10);
+  const startDate=breadthDates.find(d=>d>=cutoffDate);
+  assert.ok(startDate&&startDate<endDate,"The ten-year window contains dated history");
+  const [firstLabel,lastLabel]=await page.evaluate(dates=>dates.map(d=>new Date(d+"T12:00:00Z").toLocaleDateString("fr-CA",{month:"short",year:"2-digit",timeZone:"America/Toronto"})),[startDate,endDate]);
+  assert.equal(await page.locator('.breadth-card svg text.breadth-axis[text-anchor="start"]').textContent(),firstLabel,"Ten-year axis starts at the first observed session within its rolling window");
+  assert.ok((await page.locator('.breadth-card svg text.breadth-axis[text-anchor="end"]').allTextContents()).includes(lastLabel),"Ten-year axis ends at the latest dated observation");
   await page.locator('#breadthMarketChoice').selectOption('ALL');await page.locator('#breadthSmaChoice').selectOption('ALL');
   await shot("market-breadth");
   await go("marches", "rates");
