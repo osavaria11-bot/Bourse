@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T13:05:47Z",
+  "checked_at": "2027-01-01T13:03:11Z",
   "shows": [
     {
       "id": "bloomberg-tech",
@@ -28,18 +28,18 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/bloomberg-news-now/id1701403307",
       "status": "new",
       "episode": {
-        "title": "Fresh Iran Strike Risk, Copper Jumps on Tariffs, More",
-        "published_date": "2026-12-31",
-        "url": "https://omny.fm/shows/bloomberg-news-now/fresh-iran-strike-risk-copper-jumps-on-tariffs-more",
+        "title": "New Year Storms Lash CA, Trump Won't Rule Out Iran Strikes, More",
+        "published_date": "2027-01-01",
+        "url": "https://omny.fm/shows/bloomberg-news-now/new-year-storms-lash-ca-trump-wont-rule-out-iran-strikes-more",
         "source_kind": "transcript",
-        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/925d2a8d-aa87-42cb-9dab-b53100d2278d/transcript?format=TextWithTimestamps&t=1798721296",
+        "source_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/0f8b31ca-64ef-4388-b3ab-b53200c64bf2/transcript?format=TextWithTimestamps&t=1798804994",
         "summary": [
-          "**Le Brent bondit de 5,5 % sur de nouvelles tensions avec l’Iran.** Selon le New York Times, Donald Trump envisage de reprendre les frappes, sans décision finale confirmée. Téhéran affirme être prêt si le conflit reprend. Le pétrole avoisine 88,90 $ US. Les contrats à terme sur le S&P 500 et le Dow reculent de 0,5 %, ceux du Nasdaq de 0,6 %. Le rendement américain à dix ans atteint 5,12 % au moment du bulletin.",
-          "**Le cuivre raffiné sera taxé à 15 % dès le 1er janvier.** Washington annonce ce prélèvement sur les importations de cuivre raffiné et de ses alliages, appelé à doubler en 2028. La demande des réseaux électriques et des centres de données sollicite déjà les approvisionnements. Le cuivre dépasse ==12 190 $ US la tonne==, en hausse de plus de 1,5 %.",
-          "**Les restrictions visant les véhicules chinois sont inscrites dans la loi.** Trump a signé une interdiction d’importation, de vente et de production aux États-Unis durant quinze ans. Elle reprend des restrictions largement déjà en place. Pékin prépare également une réponse au durcissement américain des contrôles à l’exportation de semi-conducteurs.",
-          "**La Fed demeure préoccupée par l’inflation.** Le procès-verbal de décembre indique que tous les responsables ont appuyé la hausse de taux et que presque tous anticipent de poursuivre le resserrement. La prévision médiane équivaut à 50 points de base de hausse en 2027. Eric Rosengren, ancien président de la Fed de Boston, souligne que certains envisagent des relèvements de 50 points de base à la fois.",
-          "**Anthropic désactive une collecte de données dans Claude.** L’entreprise promet de supprimer les informations recueillies sur les ordinateurs des utilisateurs, sauf obligation légale. Elon Musk affirme que SpaceX a retrouvé l’accès aux modèles d’Anthropic après un différend relatif au développement de produits concurrents.",
-          "**Une trêve de 48 heures débute entre Moscou et Kyiv.** Le bulletin rapporte aussi l’échange de 700 prisonniers. À Cuba, le président Miguel Díaz-Canel rejette les pressions américaines et l’ambassadeur à l’ONU conteste l’existence de négociations. En Californie, le défilé du Nouvel An de Pasadena est reporté en raison des intempéries, sans nouvelle date confirmée."
+          "**Washington envisage de hausser à 35 % les droits sur les véhicules et pièces automobiles du Canada.** Donald Trump annonce son intention de relever ces tarifs, ce qui toucherait une chaîne de production intégrée entre les deux pays. Bloomberg distingue cette intention de deux mesures prévues dès le 1er janvier : droits de ==50 %== sur les armoires de cuisine et meubles-lavabos et de 15 % sur le cuivre raffiné.",
+          "**Pékin présente son premier projet de loi complet sur l’IA.** Le texte vise à maintenir le contrôle humain sur la technologie et prévoit une réponse aux restrictions étrangères jugées discriminatoires. Cela intervient après l’adoption au Congrès américain d’un texte limitant l’accès chinois aux puces d’IA. Trump dit qu’il ne le signera pas, mais ne lui opposera pas son veto.",
+          "**Wall Street termine 2026 sur sa plus mauvaise séance de fin d’année en trente ans.** Bloomberg décrit aussi l’année comme la plus faible en quatre ans. La consommation américaine demeure néanmoins résiliente selon les données récentes; l’inflation élevée laisse entrevoir d’autres hausses de taux de la Fed, susceptibles de mettre à l’épreuve les investissements en IA.",
+          "**Dan Ives prévoit 1 500 G$ US de dépenses d’investissement des grandes entreprises technologiques.** L’analyste affirme que 75 % des projets de centres de données ont déjà obtenu des permis et s’attend à ce que les résultats de janvier réaffirment les dépenses. Ce sont ses estimations, non des engagements définitifs des entreprises.",
+          "**L’Iran avertit qu’il ripostera à toute nouvelle attaque américaine.** Trump ne ferme pas la porte à une reprise des frappes, sans annoncer de décision. Washington recommande par ailleurs à ses ressortissants dans les Caraïbes de rester prudents dans le contexte des tensions avec Cuba.",
+          "**La Californie reporte la Rose Parade au 2 janvier.** Les intempéries provoquent des inondations et des glissements de terrain; c’est la première fois que la météo entraîne un tel report en 138 ans. Le litige familial impliquant Jeanie Buss est par ailleurs réglé, ouvrant la voie à la vente des Lakers à Josh Kushner et Bob Iger, selon Bloomberg; les modalités restent confidentielles."
         ]
       }
     },
@@ -117,18 +117,17 @@
       "show_url": "https://podcasts.apple.com/ca/podcast/wsj-whats-news/id152016440",
       "status": "new",
       "episode": {
-        "title": "Investors Hunt for Clues About 2027’s Rate Hikes",
-        "published_date": "2026-12-30",
-        "url": "https://podcasts.apple.com/us/podcast/investors-hunt-for-clues-about-2027s-rate-hikes/id152016440?i=1000810148885",
+        "title": "Is Trump About to Dial Up the Iran War?",
+        "published_date": "2026-12-31",
+        "url": "https://podcasts.apple.com/us/podcast/is-trump-about-to-dial-up-the-iran-war/id152016440?i=1000810313792",
         "source_kind": "transcript",
-        "source_url": "https://www.wsj.com/podcasts/whats-news/investors-hunt-for-clues-about-2027s-rate-hikes/59c8ee76-c92a-4266-bf26-389d9821b667",
+        "source_url": "https://www.wsj.com/podcasts/whats-news/is-trump-about-to-dial-up-the-iran-war/9e3d3b03-462e-47b2-a524-0ab09080ec24",
         "summary": [
-          "**Fed : le nombre et le calendrier des hausses de 2027 restent incertains.** Avant la publication du compte rendu de décembre, Kathleen Brooks (XTB) estimait que l’équilibre entre une inflation encore supérieure à la cible et les signes de ralentissement du secteur de l’IA était déterminant. Tom Lee (Fundstrat) envisageait moins de hausses si la baisse du pétrole et l’atténuation de l’effet des tarifs douaniers freinaient l’inflation.",
-          "**Snap règle des poursuites concernant les mineurs.** Snap a accepté de verser jusqu’à ==500 M$ US==. L’accord prévoit de limiter le temps d’utilisation par les adolescents, la lecture automatique et certaines recommandations. Entrée en vigueur attendue le 1er février, sans admission de faute.",
-          "**SpaceX propose un réseau de communications lunaires.** L’entreprise a présenté à la FCC un projet de plus de 600 satellites pour les communications Terre-Lune. Il s’agit d’une demande, non d’un réseau en service.",
-          "**Pékin soutient l’achat de véhicules électriques et hybrides.** Les nouvelles aides augmentent lorsque l’ancien véhicule est repris ou mis au rebut. Les titres automobiles chinois ont progressé, BYD gagnant près de 5 % pendant la séance.",
-          "**Robotique : la Chine mise sur sa chaîne de fournisseurs.** Dan Wang (Eurasia Group) estime que la proximité entre R&D et usines compense en partie les contraintes de calcul. Ed Mehr (Machina Labs) voit dans la robotique une occasion de rendre les productions de volume intermédiaire plus compétitives aux États-Unis.",
-          "**Emplois : Galbot veut étendre ses activités en Europe en 2027.** Yuli Zhao évoque le travail dans des environnements pénibles, dont les entrepôts sans fenêtres. Dan Wang souligne que le remplacement de tâches rémunérées ne se limite pas aux travaux difficiles et que la supervision et la maintenance pourraient occuper davantage de travailleurs."
+          "**L’administration Trump est divisée sur l’ampleur d’une éventuelle reprise des combats en Iran.** Selon Lara Seligman, l’impasse diplomatique et l’insécurité maritime alimentent ces discussions. Le président n’a pas encore arrêté sa décision. Les contrats pétroliers progressaient d’environ 6 % au moment de l’émission.",
+          "**Cuivre : les tarifs de 15 % passeront à 30 % en 2028.** Les négociants ont déjà accumulé d’importants stocks aux États-Unis en anticipation des droits. Selon le WSJ, la concurrence pour ces stocks entre les États-Unis, l’Europe et la Chine pourrait entretenir la pression sur les prix.",
+          "**L’IA stimule les besoins électriques et pourrait accélérer la commercialisation des technologies propres.** Mike Schroepfer, ancien directeur technologique de Meta devenu investisseur, estime que la demande additionnelle des centres de données, de l’électrification et de la relocalisation manufacturière rend les clients plus disposés à financer de nouvelles solutions énergétiques. Il cite les batteries et le solaire.",
+          "**L’IA améliore aussi la rentabilité des hydrocarbures.** Holly Alpine, ancienne responsable du développement durable chez Microsoft, juge que les gains de productivité de l’industrie pétrolière et gazière pourraient freiner la transition énergétique. Goldman Sachs estime que l’adoption généralisée de l’IA pourrait réduire le prix du baril de 11 $ US; une estimation, pas un résultat observé.",
+          "**L’effet climatique net demeure contesté.** Une étude coécrite par Alpine modélise une hausse nette de ==0,47 à 1,8 gigatonne== de CO₂ par année. Rystad Energy estime toutefois que les gains potentiels pour les technologies bas carbone peuvent être sous-estimés. Alpine réclame davantage de transparence sur les usages de l’IA; des actionnaires d’Alphabet, Amazon et Microsoft demandent aussi des données plus détaillées sur les émissions."
         ]
       }
     },
@@ -155,7 +154,7 @@
       "id": "all-in",
       "name": "All-In",
       "show_url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
         "published_date": "2026-12-30",
@@ -177,7 +176,7 @@
       "id": "bloomberg-daybreak-us",
       "name": "Bloomberg Daybreak: US Edition",
       "show_url": "https://omny.fm/shows/bloomberg-daybreak",
-      "status": "new",
+      "status": "unchanged",
       "episode": {
         "title": "Trump Reportedly Weighs New Iran Strikes, Copper Spikes on New Tariffs",
         "published_date": "2026-12-31",
