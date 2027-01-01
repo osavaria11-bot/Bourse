@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "portfolio_exposures",
-  "generated_at": "2027-01-01T19:05:08.825910+00:00",
+  "generated_at": "2027-01-01T23:40:58.735097+00:00",
   "benchmark": "FEQT",
   "methodology": "Pondérations par valeur de marché en CAD; FNB décomposés; secteurs GICS; pays de risque ou pays publié par l’émetteur. Aucun calcul selon les devises ou le chiffre d’affaires géographique. Solde non détaillé conservé explicitement. Arrondis de collecte harmonisés à 100 %.",
   "labels": {
@@ -3473,55 +3473,55 @@
     {
       "id": "XBB",
       "title": "iShares Core Canadian Universe Bond Index ETF",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-31",
       "sectors": [
         {
           "id": "bonds",
-          "weight": 99.86263846
+          "weight": 99.94147226
         },
         {
           "id": "other_assets",
-          "weight": 0.13736154
+          "weight": 0.05852774
         }
       ],
       "geography": [
         {
           "id": "canada",
-          "weight": 95.80322628
+          "weight": 95.79446244
         },
         {
           "id": "france",
-          "weight": 0.14039407
+          "weight": 0.141004
         },
         {
           "id": "germany",
-          "weight": 0.23839713
+          "weight": 0.23989301
         },
         {
           "id": "luxembourg",
-          "weight": 0.01813421
+          "weight": 0.01854006
         },
         {
           "id": "supranational",
-          "weight": 0.49956232
+          "weight": 0.50058825
         },
         {
           "id": "switzerland",
-          "weight": 0.04896999
+          "weight": 0.04919386
         },
         {
           "id": "united_kingdom",
-          "weight": 0.09845261
+          "weight": 0.09850565
         },
         {
           "id": "united_states",
-          "weight": 3.15286339
+          "weight": 3.1578127299999936
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239493/ishares-canadian-universe-bond-index-etf",
       "note": "Secteurs GICS et pays de risque; pondérations des placements sous-jacents, obligations et liquidités incluses.",
-      "checked_at": "2026-12-25T06:03:54.875627+00:00",
-      "fetch_status": "cached",
+      "checked_at": "2027-01-01T23:40:58.735097+00:00",
+      "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
         "download_url": "https://www.blackrock.com/ca/investors/en/products/239493/ishares-canadian-universe-bond-index-etf/1464253357814.ajax?fileType=csv&fileName=XBB_holdings&dataType=fund"
@@ -5078,87 +5078,87 @@
     {
       "id": "XIG",
       "title": "iShares U.S. IG Corporate Bond Index ETF (CAD Hedged)",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-31",
       "sectors": [
         {
           "id": "bonds",
-          "weight": 99.99607712
+          "weight": 98.93455617
         },
         {
           "id": "other_assets",
-          "weight": 0.00392288
+          "weight": 1.06544383
         }
       ],
       "geography": [
         {
           "id": "australia",
-          "weight": 0.84849323
+          "weight": 0.84098978
         },
         {
           "id": "belgium",
-          "weight": 0.73194268
+          "weight": 0.75917519
         },
         {
           "id": "brazil",
-          "weight": 0.13723294
+          "weight": 0.14795089
         },
         {
           "id": "canada",
-          "weight": 1.41460655
+          "weight": 1.09717905
         },
         {
           "id": "france",
-          "weight": 0.46948431
+          "weight": 0.47005969
         },
         {
           "id": "germany",
-          "weight": 0.32233431
+          "weight": 0.33322632
         },
         {
           "id": "ireland",
-          "weight": 0.62731885
+          "weight": 0.6254256
         },
         {
           "id": "israel",
-          "weight": 0.13166849
+          "weight": 0.13733236
         },
         {
           "id": "japan",
-          "weight": 1.94112556
+          "weight": 1.94702374
         },
         {
           "id": "luxembourg",
-          "weight": 0.04000145
+          "weight": 0.04147615
         },
         {
           "id": "netherlands",
-          "weight": 0.3172748
+          "weight": 0.31987332
         },
         {
           "id": "norway",
-          "weight": 0.07710454
+          "weight": 0.0747389
         },
         {
           "id": "spain",
-          "weight": 0.69040622
+          "weight": 0.67841846
         },
         {
           "id": "switzerland",
-          "weight": 0.16428769
+          "weight": 0.16335974
         },
         {
           "id": "united_kingdom",
-          "weight": 4.50058204
+          "weight": 4.46112104
         },
         {
           "id": "united_states",
-          "weight": 87.58613634
+          "weight": 87.90264977
         }
       ],
       "source_url": "https://www.blackrock.com/ca/investors/en/products/239859/ishares-us-ig-corporate-bond-index-etf-cadhedged-fund",
       "note": "Secteurs GICS et pays des placements sous-jacents publiés par iShares.",
-      "checked_at": "2026-12-16T20:26:21.811874+00:00",
-      "fetch_status": "cached",
+      "checked_at": "2027-01-01T23:40:58.735097+00:00",
+      "fetch_status": "fresh",
       "refresh": {
         "kind": "ishares",
         "download_url": "https://www.blackrock.com/ca/investors/en/products/239859/ishares-us-ig-corporate-bond-index-etf-cadhedged-fund/1464253357814.ajax?fileType=csv&fileName=XIG_holdings&dataType=fund"

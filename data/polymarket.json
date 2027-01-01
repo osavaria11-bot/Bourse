@@ -2,11 +2,11 @@
   "schema_version": 1,
   "kind": "polymarket_events",
   "provider": "polymarket",
-  "generated_at": "2027-01-01T19:05:02.434503Z",
+  "generated_at": "2027-01-01T23:40:54.067802Z",
   "groups": {
     "finance": {
       "fetch_status": "fresh",
-      "fetched_at": "2027-01-01T19:05:02.434503Z",
+      "fetched_at": "2027-01-01T23:40:54.067802Z",
       "ranking": "volume",
       "events": [
         {
@@ -14,8 +14,8 @@
           "slug": "fed-decision-in-january-20260729233815502",
           "title": "Fed Decision in January?",
           "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
-          "volume": 34409965.659827,
-          "volume_24h": 865171.760187,
+          "volume": 34529614.404246,
+          "volume_24h": 765974.225325,
           "ends_at": "2027-01-28T04:59:00Z",
           "outcomes": [
             {
@@ -37,19 +37,19 @@
           "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
           "title": "Jensen Huang out as NVIDIA CEO again by...?",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-          "volume": 9062126.928292,
-          "volume_24h": 131538.064944,
+          "volume": 9102943.435684,
+          "volume_24h": 127241.295895,
           "ends_at": "2028-01-01T04:59:00Z",
           "outcomes": [
             {
               "label": "December 31, 2027",
-              "probability": 0.375,
+              "probability": 0.405,
               "market_id": "7287079",
               "ends_at": "2028-01-01T04:59:00Z"
             },
             {
               "label": "June 30, 2027",
-              "probability": 0.225,
+              "probability": 0.235,
               "market_id": "7390308",
               "ends_at": "2027-07-01T03:59:00Z"
             }
@@ -60,19 +60,19 @@
           "slug": "crude-oil-all-time-high-by",
           "title": "Crude Oil all time high by...?",
           "url": "https://polymarket.com/event/crude-oil-all-time-high-by",
-          "volume": 8339713.272379001,
-          "volume_24h": 83709.603194,
+          "volume": 8447624.551716,
+          "volume_24h": 178876.055905,
           "ends_at": "2027-04-01T03:59:00Z",
           "outcomes": [
             {
               "label": "December 31, 2027",
-              "probability": 0.225,
+              "probability": 0.24,
               "market_id": "7547642",
               "ends_at": "2028-01-01T04:59:00Z"
             },
             {
               "label": "September 30, 2027",
-              "probability": 0.175,
+              "probability": 0.24,
               "market_id": "7547832",
               "ends_at": "2027-10-01T03:59:00Z"
             }
@@ -82,27 +82,50 @@
     },
     "popular": {
       "fetch_status": "fresh",
-      "fetched_at": "2027-01-01T19:05:02.434503Z",
+      "fetched_at": "2027-01-01T23:40:54.067802Z",
       "ranking": "volume24hr",
       "events": [
+        {
+          "id": "255195",
+          "slug": "iran-leadership-change-by",
+          "title": "Iran leadership change by...?",
+          "url": "https://polymarket.com/event/iran-leadership-change-by",
+          "volume": 34482563.62221702,
+          "volume_24h": 1820082.099993,
+          "ends_at": "2028-01-01T04:59:00Z",
+          "outcomes": [
+            {
+              "label": "December 31, 2027",
+              "probability": 0.695,
+              "market_id": "7390030",
+              "ends_at": "2028-01-01T04:59:00Z"
+            },
+            {
+              "label": "June 30, 2027",
+              "probability": 0.625,
+              "market_id": "2737233",
+              "ends_at": "2027-07-01T03:59:00Z"
+            }
+          ]
+        },
         {
           "id": "31552",
           "slug": "presidential-election-winner-2028",
           "title": "Presidential Election Winner 2028",
           "url": "https://polymarket.com/event/presidential-election-winner-2028",
-          "volume": 765518060.955228,
-          "volume_24h": 761947.448772,
+          "volume": 765758300.999888,
+          "volume_24h": 976021.773265,
           "ends_at": "2028-11-08T04:59:00Z",
           "outcomes": [
             {
               "label": "Jon Ossoff",
-              "probability": 0.193,
+              "probability": 0.1965,
               "market_id": "561261",
               "ends_at": "2028-11-08T04:59:00Z"
             },
             {
               "label": "JD Vance",
-              "probability": 0.1205,
+              "probability": 0.1095,
               "market_id": "561229",
               "ends_at": "2028-11-08T04:59:00Z"
             }
@@ -113,90 +136,67 @@
           "slug": "will-china-invade-taiwan-by-december-31-2027",
           "title": "Will China invade Taiwan by December 31, 2027?",
           "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
-          "volume": 6095052.144364,
-          "volume_24h": 603373.638454,
+          "volume": 6466715.287315,
+          "volume_24h": 971721.576367,
           "ends_at": "2028-01-01T04:59:00Z",
           "outcomes": [
             {
               "label": "No",
-              "probability": 0.925,
+              "probability": 0.915,
               "market_id": "1633611",
               "ends_at": "2028-01-01T04:59:00Z"
             },
             {
               "label": "Yes",
-              "probability": 0.075,
+              "probability": 0.085,
               "market_id": "1633611",
               "ends_at": "2028-01-01T04:59:00Z"
             }
           ]
         },
         {
-          "id": "1619157",
-          "slug": "elon-musk-of-tweets-december-29-january-5-2027",
-          "title": "Elon Musk # tweets December 29 - January 5, 2027?",
-          "url": "https://polymarket.com/event/elon-musk-of-tweets-december-29-january-5-2027",
-          "volume": 901504.252327,
-          "volume_24h": 478373.516647,
-          "ends_at": "2027-01-05T17:00:00Z",
-          "outcomes": [
-            {
-              "label": "380-399",
-              "probability": 0.149,
-              "market_id": "8046473",
-              "ends_at": "2027-01-05T17:00:00Z"
-            },
-            {
-              "label": "400-419",
-              "probability": 0.1425,
-              "market_id": "8046474",
-              "ends_at": "2027-01-05T17:00:00Z"
-            }
-          ]
-        },
-        {
-          "id": "31875",
-          "slug": "republican-presidential-nominee-2028",
-          "title": "Republican Presidential Nominee 2028",
-          "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
-          "volume": 758899683.817449,
-          "volume_24h": 441668.873894,
+          "id": "30829",
+          "slug": "democratic-presidential-nominee-2028",
+          "title": "Democratic Presidential Nominee 2028",
+          "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+          "volume": 1353101523.087857,
+          "volume_24h": 958572.066124,
           "ends_at": "2028-11-08T04:59:00Z",
           "outcomes": [
             {
-              "label": "J.D. Vance",
-              "probability": 0.3585,
-              "market_id": "561974",
+              "label": "Jon Ossoff",
+              "probability": 0.2725,
+              "market_id": "559661",
               "ends_at": "2028-11-08T04:59:00Z"
             },
             {
-              "label": "Marco Rubio",
-              "probability": 0.2375,
-              "market_id": "561975",
+              "label": "Gavin Newsom",
+              "probability": 0.1065,
+              "market_id": "559652",
               "ends_at": "2028-11-08T04:59:00Z"
             }
           ]
         },
         {
-          "id": "255195",
-          "slug": "iran-leadership-change-by",
-          "title": "Iran leadership change by...?",
-          "url": "https://polymarket.com/event/iran-leadership-change-by",
-          "volume": 33012986.834203023,
-          "volume_24h": 409079.553178,
-          "ends_at": "2028-01-01T04:59:00Z",
+          "id": "1648333",
+          "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261231",
+          "title": "US-Iran effective ceasefire continues through...?",
+          "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231",
+          "volume": 930463.80797,
+          "volume_24h": 908189.110158,
+          "ends_at": "2027-04-01T03:59:00Z",
           "outcomes": [
             {
-              "label": "December 31, 2027",
-              "probability": 0.39,
-              "market_id": "7390030",
-              "ends_at": "2028-01-01T04:59:00Z"
+              "label": "March 31, 2027",
+              "probability": 0.0015,
+              "market_id": "8165531",
+              "ends_at": "2027-04-01T03:59:00Z"
             },
             {
-              "label": "June 30, 2027",
-              "probability": 0.265,
-              "market_id": "2737233",
-              "ends_at": "2027-07-01T03:59:00Z"
+              "label": "January 31, 2027",
+              "probability": 0.001,
+              "market_id": "8165529",
+              "ends_at": "2027-02-01T04:59:00Z"
             }
           ]
         }
@@ -204,7 +204,7 @@
     },
     "trending": {
       "fetch_status": "fresh",
-      "fetched_at": "2027-01-01T19:05:02.434503Z",
+      "fetched_at": "2027-01-01T23:40:54.067802Z",
       "ranking": "volume24hr",
       "events": [
         {
@@ -212,44 +212,44 @@
           "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
           "title": "Israel x Iran ceasefire continues through...?",
           "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-          "volume": 5727878.237736,
-          "volume_24h": 3526565.441599,
+          "volume": 15185154.56015,
+          "volume_24h": 12531538.556542,
           "ends_at": "2028-01-01T04:59:00Z",
           "outcomes": [
             {
               "label": "January 1, 2027",
-              "probability": 0.947,
+              "probability": 0.9625,
               "market_id": "8139999",
               "ends_at": "2027-01-02T04:59:00Z"
             },
             {
-              "label": "January 2, 2027",
-              "probability": 0.62,
-              "market_id": "8139997",
-              "ends_at": "2027-01-03T04:59:00Z"
+              "label": "January 8, 2027",
+              "probability": 0.0025,
+              "market_id": "8113832",
+              "ends_at": "2027-01-09T04:59:00Z"
             }
           ]
         },
         {
-          "id": "1613169",
-          "slug": "epl-lee-eve-2027-01-01",
-          "title": "Leeds United FC vs. Everton FC",
-          "url": "https://polymarket.com/event/epl-lee-eve-2027-01-01",
-          "volume": 702478.550041,
-          "volume_24h": 686382.17687,
-          "ends_at": "2027-01-01T20:00:00Z",
+          "id": "90177",
+          "slug": "will-the-us-confirm-that-aliens-exist-before-2027",
+          "title": "Will the US confirm that aliens exist by...?",
+          "url": "https://polymarket.com/event/will-the-us-confirm-that-aliens-exist-before-2027",
+          "volume": 85103431.30235505,
+          "volume_24h": 721315.419371,
+          "ends_at": "2028-01-01T04:59:00Z",
           "outcomes": [
             {
-              "label": "Leeds United FC",
-              "probability": 0.525,
-              "market_id": "8028155",
-              "ends_at": "2027-01-01T20:00:00Z"
+              "label": "December 31, 2027",
+              "probability": 0.105,
+              "market_id": "7733391",
+              "ends_at": "2028-01-01T04:59:00Z"
             },
             {
-              "label": "Draw (Leeds United FC vs. Everton FC)",
-              "probability": 0.275,
-              "market_id": "8028156",
-              "ends_at": "2027-01-01T20:00:00Z"
+              "label": "September 30, 2027",
+              "probability": 0.075,
+              "market_id": "7733394",
+              "ends_at": "2027-10-01T03:59:00Z"
             }
           ]
         }
