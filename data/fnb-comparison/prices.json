@@ -1413,7 +1413,469 @@
         "price_source": "Yahoo Finance",
         "corporate_actions_source": "Yahoo Finance"
       }
+    },
+    "XMW": {
+      "2026-10-19": {
+        "close": 63.13999938964844,
+        "adjusted_close": 62.462345123291016,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-10-20": {
+        "close": 63.470001220703125,
+        "adjusted_close": 62.78880310058594,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-10-21": {
+        "close": 63.4900016784668,
+        "adjusted_close": 62.808589935302734,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-10-22": {
+        "close": 63.880001068115234,
+        "adjusted_close": 63.19440460205078,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-10-23": {
+        "close": 63.54999923706055,
+        "adjusted_close": 62.867942810058594,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-10-26": {
+        "close": 63.75,
+        "adjusted_close": 63.0657958984375,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-10-27": {
+        "close": 63.56999969482422,
+        "adjusted_close": 62.88772964477539,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-10-28": {
+        "close": 63.130001068115234,
+        "adjusted_close": 62.45245361328125,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-10-29": {
+        "close": 63.40999984741211,
+        "adjusted_close": 62.72944641113281,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-10-30": {
+        "close": 63.56999969482422,
+        "adjusted_close": 62.88772964477539,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-02": {
+        "close": 63.779998779296875,
+        "adjusted_close": 63.09547424316406,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-03": {
+        "close": 63.58000183105469,
+        "adjusted_close": 62.89762496948242,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-04": {
+        "close": 64.58999633789062,
+        "adjusted_close": 63.89677810668945,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-05": {
+        "close": 63.540000915527344,
+        "adjusted_close": 62.85805130004883,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-06": {
+        "close": 63.810001373291016,
+        "adjusted_close": 63.12515640258789,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-09": {
+        "close": 64.66999816894531,
+        "adjusted_close": 63.975921630859375,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-10": {
+        "close": 64.91000366210938,
+        "adjusted_close": 64.21334838867188,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-11": {
+        "close": 65.48999786376953,
+        "adjusted_close": 64.78711700439453,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-12": {
+        "close": 65.44000244140625,
+        "adjusted_close": 64.73766326904297,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-13": {
+        "close": 65.77999877929688,
+        "adjusted_close": 65.07401275634766,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-16": {
+        "close": 65.66999816894531,
+        "adjusted_close": 64.9651870727539,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-17": {
+        "close": 64.98999786376953,
+        "adjusted_close": 64.29248809814453,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-18": {
+        "close": 64.61000061035156,
+        "adjusted_close": 63.916568756103516,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-19": {
+        "close": 64.0,
+        "adjusted_close": 63.313114166259766,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-20": {
+        "close": 63.279998779296875,
+        "adjusted_close": 62.6008415222168,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-23": {
+        "close": 64.41000366210938,
+        "adjusted_close": 63.71871566772461,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-24": {
+        "close": 64.41999816894531,
+        "adjusted_close": 63.72860336303711,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-25": {
+        "close": 64.5,
+        "adjusted_close": 63.80774688720703,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-26": {
+        "close": 64.80000305175781,
+        "adjusted_close": 64.10453033447266,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-27": {
+        "close": 66.25,
+        "adjusted_close": 65.5389633178711,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-11-30": {
+        "close": 65.12000274658203,
+        "adjusted_close": 64.42109680175781,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-01": {
+        "close": 64.88999938964844,
+        "adjusted_close": 64.19356536865234,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-02": {
+        "close": 65.25,
+        "adjusted_close": 64.54969787597656,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-03": {
+        "close": 65.25,
+        "adjusted_close": 64.54969787597656,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-04": {
+        "close": 65.3499984741211,
+        "adjusted_close": 64.64862060546875,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-07": {
+        "close": 65.4000015258789,
+        "adjusted_close": 64.69808959960938,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-08": {
+        "close": 65.36000061035156,
+        "adjusted_close": 64.65851593017578,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-09": {
+        "close": 65.58000183105469,
+        "adjusted_close": 64.87615966796875,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-10": {
+        "close": 64.86000061035156,
+        "adjusted_close": 64.16388702392578,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-11": {
+        "close": 64.7300033569336,
+        "adjusted_close": 64.03528594970703,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-14": {
+        "close": 64.69999694824219,
+        "adjusted_close": 64.00559997558594,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-15": {
+        "close": 63.720001220703125,
+        "adjusted_close": 63.0361213684082,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-16": {
+        "close": 63.939998626708984,
+        "adjusted_close": 63.25375747680664,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-17": {
+        "close": 64.44000244140625,
+        "adjusted_close": 63.74839401245117,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-18": {
+        "close": 65.20999908447266,
+        "adjusted_close": 64.51012420654297,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      },
+      "2026-12-21": {
+        "close": 65.04000091552734,
+        "adjusted_close": 64.34194946289062,
+        "distribution": 0.0,
+        "split": 1.0,
+        "symbol": "XMW.TO",
+        "source_url": "https://finance.yahoo.com/quote/XMW.TO/history/",
+        "price_source": "Yahoo Finance",
+        "corporate_actions_source": "Yahoo Finance"
+      }
     }
   },
-  "sha256": "9108b0216c33e90bf8b5a229a5dce790d7dcb9f5c7d910e5e4ad8e0b59f319e8"
+  "sha256": "dbad4df31942ad75d67e878f526fcdc12ff2b11bd084ddb7f1fa930ce96c45d7"
 }

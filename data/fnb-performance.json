@@ -7275,6 +7275,80 @@
           "units": 10.713031519355637
         }
       ]
+    },
+    {
+      "id": "proposal-2027-01",
+      "name": "SAVY Actions · 2027-01",
+      "color": "#9ce3cb",
+      "kind": "portfolio",
+      "launch_date": "2027-01-04",
+      "capital": 10000.0,
+      "currency": "CAD",
+      "weights": {
+        "FCIV": 0.088,
+        "FINN": 0.142,
+        "VDY": 0.21,
+        "XMI": 0.132,
+        "XMV": 0.079,
+        "XMW": 0.264,
+        "ZUQ": 0.085
+      },
+      "definition_source": "data/fnb-history/2027-01.json",
+      "published_at": "2027-01-01T15:23:48-05:00",
+      "method": "buy_hold_fractional_ex_date_close_v1",
+      "definition_sha256": "fa365cf292c8abd9beabbed6e40b77c5b94c2b87e6f6131e993823acb12df97d",
+      "history": [],
+      "initial_positions": [
+        {
+          "ticker": "FCIV",
+          "name": "Fidelity International Value ETF",
+          "weight": 0.088,
+          "close": null,
+          "units": null
+        },
+        {
+          "ticker": "FINN",
+          "name": "Fidelity Global Innovators ETF",
+          "weight": 0.142,
+          "close": null,
+          "units": null
+        },
+        {
+          "ticker": "VDY",
+          "name": "Vanguard FTSE Canadian High Dividend Yield Index ETF",
+          "weight": 0.21,
+          "close": null,
+          "units": null
+        },
+        {
+          "ticker": "XMI",
+          "name": "iShares MSCI Min Vol EAFE Index ETF",
+          "weight": 0.132,
+          "close": null,
+          "units": null
+        },
+        {
+          "ticker": "XMV",
+          "name": "iShares MSCI Min Vol Canada Index ETF",
+          "weight": 0.079,
+          "close": null,
+          "units": null
+        },
+        {
+          "ticker": "XMW",
+          "name": "iShares MSCI Min Vol Global Index ETF",
+          "weight": 0.264,
+          "close": null,
+          "units": null
+        },
+        {
+          "ticker": "ZUQ",
+          "name": "BMO MSCI USA High Quality Index ETF",
+          "weight": 0.085,
+          "close": null,
+          "units": null
+        }
+      ]
     }
   ],
   "methodology": {

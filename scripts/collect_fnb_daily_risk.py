@@ -177,6 +177,36 @@ def quarantine_market_conflicts(data, ledger_dir):
     return validate(out)
 
 
+def verify_issuer_close_quarantine(evidence, prices, cutoff):
+    """Do not restore suspect sessions until the same-listing daily bars reconcile.
+
+    Dated issuer nominal closes and cash distributions are independent controls,
+    not replacement observations. The risk series still uses adjusted market
+    closes from one source, and no issuer NAV is substituted.
+    """
+    for ticker, item in evidence.items():
+        if ticker not in prices:
+            continue
+        expected = item['closes']
+        ordered = sorted(day for day in expected if day <= cutoff)
+        for i, day in enumerate(ordered):
+            row = prices[ticker].get(day)
+            cash = item['cash'].get(day, 0.)
+            if (not row or row.get('symbol') != item['symbol']
+                    or not math.isclose(row['close'], expected[day], rel_tol=0., abs_tol=.0001)
+                    or not math.isclose(row['distribution'], cash, rel_tol=0., abs_tol=.0001)
+                    or row['split'] != 1.):
+                raise ValueError(f'Clôture ou distribution {ticker} non rapprochée avec l’émetteur le {day}')
+            if i:
+                previous = prices[ticker][ordered[i-1]]
+                price_ratio = row['close'] / previous['close']
+                cash_ratio = cash / previous['close']
+                gross = row['adjusted_close'] / previous['adjusted_close']
+                low, high = price_ratio + cash_ratio, price_ratio / (1. - cash_ratio)
+                if not min(low, high)-.0002 <= gross <= max(low, high)+.0002:
+                    raise ValueError(f'Rendement ajusté {ticker} non rapproché le {day}')
+
+
 def reweight(analysis, retained, generated_at):
     """Recompute target risk on an unchanged, validated common source sample."""
     validate(retained)
@@ -250,6 +280,7 @@ def main(argv=None):
         print('Validated actual one-session VaR:',data['observations'],'sessions,',len(data['results']),'series');return 0
     analysis=json.loads((ROOT/'data/fnb-analysis.json').read_text());cutoff=F.completed_session(datetime.now(ZoneInfo('America/Toronto'))).isoformat()
     old=json.loads(args.output.read_text()) if args.output.exists() else None
+    issuer_close_quarantine=deepcopy((old or {}).get('issuer_close_quarantine',{}))
     if old:
         try:
             repaired=quarantine_market_conflicts(old,ledger)
@@ -276,6 +307,7 @@ def main(argv=None):
             payload=client.json('https://query1.finance.yahoo.com/v8/finance/chart/'+quote(symbol)+'?'+urlencode(params))
             return ticker,F.parse_prices(payload,symbol,first,cutoff)
         with ThreadPoolExecutor(max_workers=4) as executor:prices=dict(executor.map(collect_one,sorted(tickers)))
+        verify_issuer_close_quarantine(issuer_close_quarantine, prices, cutoff)
         # The quote feed has a documented gap in FEQT in spring 2024. Use
         # its issuer's complete daily total-return series for the whole fund
         # sample, rather than manufacturing closing prices or a splice.
@@ -293,6 +325,8 @@ def main(argv=None):
             data=extend_retained(analysis,old,prices,cutoff,generated_at,{'FEQT':feqt})
         else:
             data=build(analysis,prices,cutoff,generated_at,{'FEQT':feqt})
+        if issuer_close_quarantine:
+            data['issuer_close_quarantine']=issuer_close_quarantine
         data=quarantine_market_conflicts(validate(data),ledger)
         verify_market_zeros(data,ledger);F.write(args.output,data)
         print('Daily VaR:',data['as_of'],data['status'],data['observations'],'common sessions;',len(data['results']),'series',flush=True)

@@ -5,7 +5,7 @@
   "capital": 10000.0,
   "inception": "2026-10-19",
   "as_of": "2026-12-21",
-  "updated_at": "2026-12-21T16:16:58-05:00",
+  "updated_at": "2027-01-01T16:26:05-05:00",
   "benchmarks": [
     "FEQT",
     "VEQT",
@@ -7831,11 +7831,274 @@
           "units": 10.686755088156394
         }
       ]
+    },
+    {
+      "id": "proposal-2027-01",
+      "name": "SAVY Actions · 2027-01",
+      "color": "#9ce3cb",
+      "kind": "portfolio",
+      "launch_date": "2026-10-19",
+      "capital": 10000.0,
+      "currency": "CAD",
+      "weights": {
+        "FCIV": 0.088,
+        "FINN": 0.142,
+        "VDY": 0.21,
+        "XMI": 0.132,
+        "XMV": 0.079,
+        "XMW": 0.264,
+        "ZUQ": 0.085
+      },
+      "definition_source": "data/fnb-history/2027-01.json",
+      "published_at": "2027-01-01T15:23:48-05:00",
+      "method": "buy_hold_fractional_ex_date_close_v1",
+      "source_definition_sha256": "fa365cf292c8abd9beabbed6e40b77c5b94c2b87e6f6131e993823acb12df97d",
+      "actual_launch_date": "2027-01-04",
+      "series_type": "simulation",
+      "status": "complete",
+      "unavailable_reason": null,
+      "history": [
+        {
+          "date": "2026-10-19",
+          "value": 10000.0
+        },
+        {
+          "date": "2026-10-20",
+          "value": 10052.386565783001
+        },
+        {
+          "date": "2026-10-21",
+          "value": 10093.878271592012
+        },
+        {
+          "date": "2026-10-22",
+          "value": 10065.688904336952
+        },
+        {
+          "date": "2026-10-23",
+          "value": 10035.281867599564
+        },
+        {
+          "date": "2026-10-26",
+          "value": 10080.139518277609
+        },
+        {
+          "date": "2026-10-27",
+          "value": 10096.001794812431
+        },
+        {
+          "date": "2026-10-28",
+          "value": 10062.728942376209
+        },
+        {
+          "date": "2026-10-29",
+          "value": 10103.777457859258
+        },
+        {
+          "date": "2026-10-30",
+          "value": 10032.247453468775
+        },
+        {
+          "date": "2026-11-02",
+          "value": 10053.235894862042
+        },
+        {
+          "date": "2026-11-03",
+          "value": 10020.700255406415
+        },
+        {
+          "date": "2026-11-04",
+          "value": 10182.884980034221
+        },
+        {
+          "date": "2026-11-05",
+          "value": 9989.167442617641
+        },
+        {
+          "date": "2026-11-06",
+          "value": 9994.019893383807
+        },
+        {
+          "date": "2026-11-09",
+          "value": 10123.676643887662
+        },
+        {
+          "date": "2026-11-10",
+          "value": 10161.256757079525
+        },
+        {
+          "date": "2026-11-11",
+          "value": 10239.744033747329
+        },
+        {
+          "date": "2026-11-12",
+          "value": 10222.843363818854
+        },
+        {
+          "date": "2026-11-13",
+          "value": 10260.974720792434
+        },
+        {
+          "date": "2026-11-16",
+          "value": 10182.919836400668
+        },
+        {
+          "date": "2026-11-17",
+          "value": 10078.28195347952
+        },
+        {
+          "date": "2026-11-18",
+          "value": 9990.027181770865
+        },
+        {
+          "date": "2026-11-19",
+          "value": 9870.457850442095
+        },
+        {
+          "date": "2026-11-20",
+          "value": 9706.331671264063
+        },
+        {
+          "date": "2026-11-23",
+          "value": 9890.586296577103
+        },
+        {
+          "date": "2026-11-24",
+          "value": 9877.016971764322
+        },
+        {
+          "date": "2026-11-25",
+          "value": 9895.451148559381
+        },
+        {
+          "date": "2026-11-26",
+          "value": 9961.815445808548
+        },
+        {
+          "date": "2026-11-27",
+          "value": 10052.27266487839
+        },
+        {
+          "date": "2026-11-30",
+          "value": 10021.771593608022
+        },
+        {
+          "date": "2026-12-01",
+          "value": 10017.09521454543
+        },
+        {
+          "date": "2026-12-02",
+          "value": 10075.914452081903
+        },
+        {
+          "date": "2026-12-03",
+          "value": 10071.83761070045
+        },
+        {
+          "date": "2026-12-04",
+          "value": 10065.940234048618
+        },
+        {
+          "date": "2026-12-07",
+          "value": 10054.201049011914
+        },
+        {
+          "date": "2026-12-08",
+          "value": 10086.311624473972
+        },
+        {
+          "date": "2026-12-09",
+          "value": 10098.9443414902
+        },
+        {
+          "date": "2026-12-10",
+          "value": 9938.377837423222
+        },
+        {
+          "date": "2026-12-11",
+          "value": 9883.546855818862
+        },
+        {
+          "date": "2026-12-14",
+          "value": 9839.604061371196
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9731.957616538746
+        },
+        {
+          "date": "2026-12-16",
+          "value": 9752.112035551922
+        },
+        {
+          "date": "2026-12-17",
+          "value": 9884.092762078048
+        },
+        {
+          "date": "2026-12-18",
+          "value": 9995.668650332733
+        },
+        {
+          "date": "2026-12-21",
+          "value": 10008.7730698443
+        }
+      ],
+      "initial_positions": [
+        {
+          "ticker": "FCIV",
+          "name": "Fidelity International Value ETF",
+          "weight": 0.088,
+          "close": 53.20000076293945,
+          "units": 16.541353146239643
+        },
+        {
+          "ticker": "FINN",
+          "name": "Fidelity Global Innovators ETF",
+          "weight": 0.142,
+          "close": 33.130001068115234,
+          "units": 42.8614534928774
+        },
+        {
+          "ticker": "VDY",
+          "name": "Vanguard FTSE Canadian High Dividend Yield Index ETF",
+          "weight": 0.21,
+          "close": 77.13999938964844,
+          "units": 27.223230705415368
+        },
+        {
+          "ticker": "XMI",
+          "name": "iShares MSCI Min Vol EAFE Index ETF",
+          "weight": 0.132,
+          "close": 50.43000030517578,
+          "units": 26.174895736903743
+        },
+        {
+          "ticker": "XMV",
+          "name": "iShares MSCI Min Vol Canada Index ETF",
+          "weight": 0.079,
+          "close": 60.9900016784668,
+          "units": 12.952942748957463
+        },
+        {
+          "ticker": "XMW",
+          "name": "iShares MSCI Min Vol Global Index ETF",
+          "weight": 0.264,
+          "close": 63.13999938964844,
+          "units": 41.81184709407549
+        },
+        {
+          "ticker": "ZUQ",
+          "name": "BMO MSCI USA High Quality Index ETF",
+          "weight": 0.085,
+          "close": 114.16000366210938,
+          "units": 7.4456900204368335
+        }
+      ]
     }
   ],
   "source_ledger_sha256": "8730bcf5163cbbf1c10f34df5d4e1ca4db7e4e3592bb7a166430ba88dfebec7b",
-  "source_registry_sha256": "c0d628f36c6c89b51a27aef588b54658e1ecf24856a8203c40c66b228ef963e3",
-  "supplemental_sha256": "9108b0216c33e90bf8b5a229a5dce790d7dcb9f5c7d910e5e4ad8e0b59f319e8",
+  "source_registry_sha256": "731b53dea85fa1a47c4df4a02934b86a0cfa3afc79558059fa7fe24f93d7a13b",
+  "supplemental_sha256": "dbad4df31942ad75d67e878f526fcdc12ff2b11bd084ddb7f1fa930ce96c45d7",
   "price_revisions": [
     {
       "ticker": "FBAL",

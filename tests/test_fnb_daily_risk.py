@@ -94,6 +94,24 @@ class DailyRiskTests(unittest.TestCase):
         self.assertEqual(got,{d:r for d,r in zip(raw['daily_series']['dates'],raw['daily_series']['returns']['X']) if d not in omitted})
         self.assertAlmostEqual(repaired['results']['p']['var95'],R.historical_var(list(got.values())))
 
+    def test_issuer_close_quarantine_requires_each_date_and_cash_reconciliation(self):
+        dates=['2026-12-29','2026-12-30','2026-12-31']
+        evidence={'X':{'symbol':'X.TO','closes':dict(zip(dates,[100.,97.,98.])),
+                       'cash':{dates[1]:2.}}}
+        rows={d:{'symbol':'X.TO','close':p,'adjusted_close':a,'distribution':c,'split':1.}
+              for d,p,a,c in zip(dates,[100.,97.,98.],[98.,97.,98.],[0.,2.,0.])}
+        prices={'X':rows}
+        R.verify_issuer_close_quarantine(evidence,prices,dates[-1])
+        bad=deepcopy(prices);bad['X'][dates[1]]['close']=100.
+        with self.assertRaisesRegex(ValueError,'2026-12-30'):
+            R.verify_issuer_close_quarantine(evidence,bad,dates[-1])
+        bad=deepcopy(prices);bad['X'][dates[1]]['distribution']=5.
+        with self.assertRaisesRegex(ValueError,'distribution'):
+            R.verify_issuer_close_quarantine(evidence,bad,dates[-1])
+        bad=deepcopy(prices);bad['X'][dates[1]]['adjusted_close']=100.
+        with self.assertRaisesRegex(ValueError,'Rendement ajusté'):
+            R.verify_issuer_close_quarantine(evidence,bad,dates[-1])
+
     def test_new_weights_reuse_the_whole_sample_without_changing_its_provenance(self):
         analysis,prices,dates=self.sample()
         prices['Y']={d:{'adjusted_close':100*1.002**i,'source_url':'https://finance.yahoo.com/quote/Y/history/'} for i,d in enumerate(dates)}
