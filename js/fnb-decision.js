@@ -98,10 +98,46 @@ window.SavyFnbDecision=(()=>{
           '<p><b>Quand réévaluer ?</b> Si les expositions s’éloignent de tes limites, si les sources deviennent incomplètes, ou si la protection et la performance après publication se dégradent durablement. '+(tracked.available?'Suivi enregistré depuis le '+esc(tracked.start)+' : '+pct(tracked.total,2)+'; '+tracked.observations+' séances'+(tracked.short?', encore trop court pour conclure.':'.'):esc(tracked.reason))+' Une alerte demande une revue, sans ordre automatique de vente.</p><div class="decision-actions"><button type="button" data-decision-risk="'+esc(id)+'">Examiner les risques et sources</button><button type="button" data-tab="performance">Voir le suivi au départ commun</button></div>';
       }
     }
+    function monthlyChoices(){
+      const host=$('monthlyChoices');
+      if(!host)return;
+      const ids=U.suggestions(D,reference());
+      host.hidden=!ids.includes('proposal');
+      if(host.hidden)return;
+      const buttons=$('monthlyShortcuts');
+      if(buttons.dataset.ids!==ids.join('|')){
+        buttons.dataset.ids=ids.join('|');
+        buttons.replaceChildren(...ids.map(id=>{
+          const b=document.createElement('button');
+          b.type='button';b.dataset.monthlyChoice=id;
+          b.textContent=id==='proposal'?'Proposition '+D.optimization.month:label(id);
+          return b;
+        }));
+      }
+      for(const b of buttons.children)b.setAttribute('aria-pressed',String(b.dataset.monthlyChoice===selected[0]));
+      const list=$('monthlyAccount'),info=$('monthlyAccountInfo'),accounts=U.monthlyAccounts(recorded);
+      const key=accounts.map(a=>a.id).join('|');
+      if(list.dataset.ids!==key){
+        const prior=list.value;
+        list.replaceChildren(...accounts.map(a=>new Option('SAVY Actions · '+a.id.slice(9),a.id)));
+        if(accounts.some(a=>a.id===prior))list.value=prior;
+        list.dataset.ids=key;
+      }
+      const account=accounts.find(a=>a.id===list.value);
+      if(!account){info.textContent='Registre mensuel indisponible.';return;}
+      const id=account.id,month=id.slice(9);
+      const snap=month===D.optimization.month?D.results.proposal:account;
+      const row=U.recorded({...D,results:{...D.results,[id]:snap}},id,reference(),recorded);
+      const weights=Object.entries(account.weights).map(([t,w])=>t+' '+pct(w,1)).join(' · ');
+      const result=row.available?row.start+' → '+row.end+' · '+pct(row.total,2)+' · '+reference()+' '+pct(row.benchmark,2):row.reason;
+      const link=document.createElement('a');link.href=new URL('reports/fnb-history/'+month+'.html',root);
+      link.textContent='Fiche figée '+month;
+      info.replaceChildren(weights,document.createElement('br'),result+' · ',link);
+    }
     function render(){
       $('decisionLossMoney').textContent=limit()===null?'':money(limit()*capital());
       const invalid=$('decisionLoss').value.trim()!==''&&limit()===null;$('decisionLossError').hidden=!invalid;$('decisionLoss').setAttribute('aria-invalid',String(invalid));
-      const a=model();
+      const a=model();monthlyChoices();
       if($('decisionMode').value==='forward'){forward.render();renderCards();persist();return;}
       forward.pause();$('decisionHead').innerHTML=historicalHead;
       if(!a.available){$('decisionPeriod').textContent=a.reason;for(const id of ['decisionBody','decisionReading','decisionDataStatus','decisionProtection','decisionSensitivity','decisionSources'])$(id).textContent='';renderCards();$('decisionPanel').dataset.ready='true';return;}
@@ -121,6 +157,7 @@ window.SavyFnbDecision=(()=>{
     }
     document.addEventListener('change',e=>{
       const el=e.target;
+      if(el.id==='monthlyAccount'){monthlyChoices();return;}
       if(el.hasAttribute('data-decision-choice')){selected[Number(el.dataset.decisionChoice)]=el.value;signature='';render();}
       else if(['decisionMode','decisionGoal','decisionHorizon','referenceSelect'].includes(el.id))render();
       else if(['ficheFocus','sectorFocus','summaryFocus'].includes(el.id))renderCards();
@@ -138,6 +175,12 @@ window.SavyFnbDecision=(()=>{
       // deferred toggle event (which may be throttled in an embedded report).
       if($('decisionMode').value!=='forward'&&e.target.closest('#decisionDetails>summary')){const a=model();if(a.available){protection(a);diagnostics(a);}}
       const b=e.target.closest('button');if(!b)return;
+      const shortcut=b.dataset.monthlyChoice;
+      if(shortcut&&U.suggestions(D,reference()).includes(shortcut)){
+        selected=[shortcut,...selected.filter(id=>id!==shortcut)].slice(0,3);
+        if(shortcut==='proposal')$('monthlyAccount').value='proposal-'+D.optimization.month;
+        signature='';render();return;
+      }
       if(['recommendedCharts','robustCharts'].includes(b.id)){selected=(b.id==='robustCharts'?D.robust_order:D.recommended_order).slice(0,3);signature='';render();}
       if(b.dataset.decisionOpen)actions.open(b.dataset.decisionOpen,reference(),'portfolios');
       if(b.dataset.decisionRisk)actions.open(b.dataset.decisionRisk,reference(),'exposures');
