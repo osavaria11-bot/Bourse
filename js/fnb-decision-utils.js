@@ -12,6 +12,16 @@
     const order=(D.preference_ranking?.entries||[]).map(e=>e.id);
     return group.filter(k=>D.results[k]).sort((a,b)=>(order.indexOf(a)<0?999:order.indexOf(a))-(order.indexOf(b)<0?999:order.indexOf(b)));
   }
+  // Editorial shortcuts are separate from the scored order and the saved selection.
+  function suggestions(D,benchmark){
+    const ids=candidates(D,benchmark);
+    if(!ids.includes('proposal'))return ids.slice(0,5);
+    return ['proposal',...ids.filter(id=>id!=='proposal')].slice(0,5);
+  }
+  function monthlyAccounts(data){
+    return (data?.accounts||[]).filter(a=>/^proposal-\d{4}-(0[1-9]|1[0-2])$/.test(a.id))
+      .sort((a,b)=>b.id.localeCompare(a.id));
+  }
   function choices(D,benchmark,selected=[]){
     const allowed=candidates(D,benchmark),out=[];
     // Keep the user's candidates when possible. A change of objective never
@@ -115,5 +125,5 @@
       sharedTop:(holdings?.top10||[]).filter(p=>Object.keys(p.contributions||{}).length>1).map(p=>({name:p.name,weight:p.weight,funds:Object.keys(p.contributions)})),
       maxGeoGap:q.max_geo_gap??null,maxSectorGap:q.max_sector_gap??null};
   }
-  return {GOALS,own,candidates,choices,metrics,analyse,ranks,horizon,tolerance,sensitivity,recorded,overlap,sameWeights};
+  return {GOALS,own,candidates,suggestions,monthlyAccounts,choices,metrics,analyse,ranks,horizon,tolerance,sensitivity,recorded,overlap,sameWeights};
 });

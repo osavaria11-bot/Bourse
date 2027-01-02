@@ -107,3 +107,14 @@ test('daily horizon anniversaries use the prior common session, handle leap year
   a.dates=['2022-02-25','2022-02-28','2022-03-01','2024-02-27'];assert.equal(U.horizon(a,2).start,'2022-02-25','Closed anniversary uses the previous common close');
   a.rows[0].returns.pop();assert.equal(U.horizon(a,2).available,false);a.rows[0].returns.push(NaN);assert.equal(U.horizon(a,2).available,false);
 });
+
+test('monthly shortcuts preserve ranks, balanced mandates and dated accounts',()=>{
+ const before=JSON.stringify(D.preference_ranking),ids=U.suggestions(D,'FEQT');
+ assert.equal(ids.length,5);assert.equal(ids[0],'proposal');
+ assert.deepEqual(ids.slice(1),U.candidates(D,'FEQT').filter(id=>id!=='proposal').slice(0,4));
+ assert.deepEqual(U.suggestions(D,'VBAL'),['10']);assert.deepEqual(U.suggestions(D,'VGRO'),['11']);
+ assert.equal(JSON.stringify(D.preference_ranking),before);
+ const months=U.monthlyAccounts(P),ledger=require('../data/fnb-history/index.json').entries;
+ assert.deepEqual(months.map(a=>a.id),ledger.map(e=>'proposal-'+e.month));
+ for(const [i,a] of months.entries())assert.ok(U.sameWeights(ledger[i].weights,a.weights));
+});

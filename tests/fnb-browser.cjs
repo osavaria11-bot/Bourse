@@ -53,6 +53,22 @@ async function check(browser,engine){
  assert.equal(await page.locator('#decisionBody tr').count(),4);
  const initialChoices=await page.locator('[data-decision-choice]').evaluateAll(nodes=>nodes.map(n=>n.value));
  assert.deepEqual(initialChoices,D.preference_ranking.entries.slice(0,3).map(e=>e.id));
+ // The pinned monthly shortcut must not change the calculated ranking.
+ const shortcuts=page.locator('[data-monthly-choice]');
+ assert.equal(await shortcuts.count(),5);
+ assert.equal(await shortcuts.first().getAttribute('data-monthly-choice'),'proposal');
+ await shortcuts.first().click();
+ assert.equal(await page.locator('[data-decision-choice="0"]').inputValue(),'proposal');
+ const monthlyHistory=require('../data/fnb-history/index.json').entries;
+ assert.equal(await page.locator('#monthlyAccount option').count(),monthlyHistory.length);
+ for(const entry of monthlyHistory){
+  await page.locator('#monthlyAccount').selectOption('proposal-'+entry.month);
+  assert.ok((await page.locator('#monthlyAccountInfo a').getAttribute('href')).endsWith(entry.report));
+  for(const symbol of Object.keys(entry.weights))assert.ok((await page.locator('#monthlyAccountInfo').innerText()).includes(symbol+' '));
+ }
+ await page.locator('#monthlyAccount').selectOption('proposal-'+D.optimization.month);
+ for(const k of [...initialChoices].reverse())await page.locator('[data-monthly-choice="'+k+'"]').click();
+ assert.deepEqual(await page.locator('[data-decision-choice]').evaluateAll(nodes=>nodes.map(n=>n.value)),initialChoices);
  const decision=require('../js/fnb-decision-utils'),daily=require('../data/fnb-daily-risk.json');
  const expectedDecision=decision.analyse(D,initialChoices,'VEQT',daily,require('../data/fnb-stress-history.json'));
  for(const row of expectedDecision.rows){
