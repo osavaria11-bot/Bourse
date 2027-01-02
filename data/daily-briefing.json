@@ -3,93 +3,93 @@
   "kind": "news_digest",
   "language": "fr",
   "timezone": "America/Toronto",
-  "edition_date": "2027-01-01",
-  "generated_at": "2027-01-01T10:07:39Z",
-  "editorial_note": "Préparé le 1er janvier à 5 h 07, heure de Montréal. Toronto et New York sont fermées pour le jour de l’An; les mouvements boursiers cités datent du 31 décembre. Prochaine séance régulière le lundi 4 janvier.",
+  "edition_date": "2027-01-02",
+  "generated_at": "2027-01-02T10:06:22Z",
+  "editorial_note": "Préparé à 5 h 06, heure de Montréal. Toronto et New York rouvrent pour la séance régulière du lundi 4 janvier. Les clôtures citées sont celles du 31 décembre; les indications de prix hors séance sont identifiées.",
   "stories": [
     {
-      "topic": "Commerce Canada–États-Unis",
-      "title": "Washington annonce des droits de 35 % sur l’automobile canadienne",
-      "summary": "Le 31 décembre, la Maison-Blanche a annoncé que les droits sur les véhicules de tourisme canadiens passeraient de 25 % à 35 %, et que certaines pièces automobiles essentielles seraient elles aussi assujetties à un taux de 35 %. Pour les véhicules et les pièces admissibles au régime préférentiel de l’Accord Canada–États-Unis–Mexique, le droit vise seulement la valeur du contenu non américain. L’entrée en vigueur dépend d’un avis du département du Commerce dans le registre fédéral; la Maison-Blanche prévoit l’application dans la semaine qui suit sa publication. Ottawa conteste la mesure et dit examiner sa réponse.",
-      "impact": "Ma lecture : les dix points de hausse ne s’appliquent pas uniformément au prix de vente de chaque véhicule. Les marques qui assemblent au Canada pour le marché américain et les fournisseurs dont les pièces sont visées devront décider combien absorber dans leurs marges et combien répercuter aux acheteurs. Le contenu américain peut atténuer la facture pour un véhicule admissible, sans éliminer le risque pour les volumes. Le premier test est l’avis d’application : les catégories effectivement visées et la date de perception comptent plus que la date de l’annonce. Un accord réduisant la portée ou reportant la mesure changerait l’impact.",
-      "source_label": "Maison-Blanche · fiche sur l’automobile canadienne",
-      "source_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
-      "published_date": "2026-12-31"
+      "topic": "Énergie",
+      "title": "Le risque pétrolier remonte après la reprise des frappes en Iran",
+      "summary": "Les États-Unis et Israël ont repris leurs frappes en Iran, ce qui ravive le risque de perturbation des exportations du Golfe. Reuters a relevé une hausse de près de 8 % d’une cotation liée au brut américain West Texas Intermediate sur la plateforme de fin de semaine d’IG. Il s’agit d’une indication hors séance régulière, distincte d’un règlement en bourse. Le contrat de référence avait réglé à 80,87 $ US le baril le jeudi 31 décembre. À l’heure de rédaction, ce mouvement ne permet pas d’établir une baisse des volumes exportés.",
+      "impact": "Ma lecture : une hausse durable dépendra surtout des volumes réellement retirés du marché et des coûts de transport, davantage que des premières cotations d’une fin de semaine fériée. Une baisse confirmée des exportations pourrait soutenir les producteurs canadiens, selon le prix qu’ils obtiennent pour leur propre brut, tout en pesant sur les transporteurs et les entreprises qui consomment beaucoup de carburant. Si les livraisons se maintiennent et que les prix reviennent vers le règlement précédent à la reprise, la hausse indicative aura surtout mesuré une prime de risque. Un choc qui dure compliquerait la lutte contre l’inflation, tout en freinant la demande.",
+      "source_label": "Reuters · marchés de l’énergie",
+      "source_url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+      "published_date": "2027-01-02"
     },
     {
-      "topic": "Énergie et métaux",
-      "title": "Le pétrole rebondit et les États-Unis taxent le cuivre raffiné",
-      "summary": "Le 31 décembre, le contrat de Brent a gagné 7,1 %, à 90,33 $ US le baril, et le West Texas Intermediate a gagné 5,9 %, à 80,87 $ US, dans une séance où Reuters a signalé une remontée du risque de perturbations au Moyen-Orient. La dernière séance a été contrastée à Toronto : énergie +0,9 %, matériaux +2,1 %, mais S&P/TSX −0,41 %. Sur un autre front, les douanes américaines appliquent depuis 0 h 01, heure de Montréal, le 1er janvier, un droit supplémentaire de 15 % sur les importations de cuivre raffiné et de certains alliages visés, quelle que soit leur origine.",
-      "impact": "Ma lecture : il faut suivre deux écarts plutôt que le seul prix des matières premières. Pour le pétrole, le rebond sera plus durable si les flux d’exportation diminuent réellement; une séance peu liquide peut amplifier une prime de risque qui se résorbe ensuite. Pour le cuivre, le droit peut creuser l’écart entre les prix américains et internationaux, ce qui favorise les producteurs qui vendent du métal admissible produit aux États-Unis et renchérit certains intrants des fabricants américains. La réaction dépendra des stocks disponibles et des substitutions possibles. Un prix américain plus élevé ne prouve donc pas que la demande mondiale de cuivre s’accélère.",
-      "source_label": "Reuters · règlement des contrats de pétrole",
-      "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
-      "published_date": "2026-12-31"
+      "topic": "Canada et États-Unis",
+      "title": "Ottawa poursuit les discussions sur l’auto; la facture dépend des pièces visées",
+      "summary": "Dominic LeBlanc a indiqué à CBC que les responsables canadiens et américains devaient poursuivre leurs discussions cette fin de semaine, après l’annonce de droits américains de 35 % sur les véhicules de tourisme canadiens et certaines pièces essentielles. Bloomberg rapporte une estimation de la Banque Scotia : la mesure viserait environ 8 G$ CA d’exportations canadiennes de pièces, comparativement à quelque 26 G$ CA d’exportations d’un ensemble plus large de pièces et moteurs sur les douze mois terminés en octobre. Les 8 G$ représentent une estimation des exportations visées, pas des droits à payer. La date de perception reste liée à l’avis d’application américain.",
+      "impact": "Ma lecture : les fabricants canadiens les plus touchés seront ceux dont les pièces entrent dans les catégories retenues et dont les contrats leur laissent peu de marge pour partager le coût avec les assembleurs. Pour les produits admissibles à l’accord nord-américain, la valeur du contenu américain est soustraite de l’assiette. Un compromis qui réduit le nombre de catégories ou reporte l’application limiterait le choc; l’échec des discussions rendrait les consignes des douanes et les annonces des entreprises plus importantes que le taux de 35 % pris seul.",
+      "source_label": "Bloomberg · republié par Moneycontrol",
+      "source_url": "https://www.moneycontrol.com/world/trump-s-higher-auto-tariffs-create-new-trade-dilemma-for-carney-article-14115174.html",
+      "published_date": "2027-01-02"
     },
     {
-      "topic": "Emploi et taux américains",
-      "title": "Les demandes de chômage remontent légèrement, sous le consensus",
-      "summary": "Les nouvelles demandes américaines d’assurance-chômage ont atteint 188 000 pour la semaine terminée le 26 décembre, après 182 000 révisées et contre 190 000 attendues selon le sondage Reuters. Les demandes continues, mesurées une semaine plus tôt, sont revenues à 1,637 million, en baisse de 1 000. En clôture le 31 décembre, le S&P 500 a perdu 0,90 % et le Nasdaq Composite 0,96 %. Au 31 décembre, les swaps sur le taux au jour le jour sécurisé suivis par BlueGamma incorporaient une probabilité de 95 % d’une hausse de la Fed le 27 janvier. La séance ne permet pas d’attribuer la baisse des actions à cette seule publication.",
-      "impact": "Ma lecture : une hausse de six mille demandes pendant les Fêtes ne suffit pas à établir une détérioration du marché du travail, d’autant que le résultat reste sous les attentes. Avec une hausse de janvier déjà largement intégrée aux prix, c’est surtout le rythme des hausses suivantes qui pourrait changer. Le rapport d’emploi du 8 janvier sera un meilleur test : une embauche et des salaires robustes pourraient maintenir les rendements courts et le dollar américain élevés; un affaiblissement marqué pourrait détendre les taux, tout en pesant sur les perspectives de bénéfices des secteurs cycliques.",
-      "source_label": "Reuters · republié par Investing.com",
-      "source_url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-edged-up-last-week-5108778",
-      "published_date": "2026-12-31"
+      "topic": "Commerce asiatique",
+      "title": "Les puces propulsent les exportations de la Corée du Sud au-delà des attentes",
+      "summary": "La Corée du Sud a annoncé le 1er janvier des exportations de 141,3 G$ US en décembre, soit +103,3 % sur un an, après +100,3 % en novembre et contre +87,9 % au sondage Reuters. Les exportations de semi-conducteurs ont atteint 74,45 G$ US, en hausse de 258,5 % sur un an. Le ministère du Commerce relève la demande en infrastructure d’intelligence artificielle et la concentration des livraisons en fin d’année. Les expéditions d’écrans et de matériel de communication sans fil ont en revanche diminué.",
+      "impact": "Ma lecture : l’écart de 15,4 points par rapport à l’attente confirme la vigueur des expéditions, surtout dans les composants des centres de données. Il ne faut pas le lire comme une accélération uniforme de l’électronique : le prix des puces peut soutenir les recettes des fabricants de mémoire tout en renchérissant les appareils de leurs clients. Le test sera la tenue des commandes après le pic d’expéditions de décembre. Si les livraisons ralentissent après la reconstitution des stocks, le chiffre record surestimera la cadence qui se prolongera en 2027.",
+      "source_label": "Ministère du Commerce, de l’Industrie et des Ressources de la Corée du Sud",
+      "source_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3",
+      "published_date": "2027-01-01"
     },
     {
-      "topic": "Électricité et intelligence artificielle",
-      "title": "Xcel lie 8 G$ US d’investissements à un contrat électrique de 20 ans",
-      "summary": "Dans un dépôt réglementaire publié le 31 décembre, Xcel Energy a révélé un accord de fourniture d’électricité sur vingt ans avec un grand acteur infonuagique dont le nom n’a pas été dévoilé. L’investissement supplémentaire est estimé à environ 8 G$ US. Le projet s’appuie sur environ 4,4 gigawatts de nouvelles capacités, dont 3,0 détenus par Xcel et 1,4 achetés par contrat. Le client doit assumer les coûts supplémentaires liés à sa demande, avec des protections de crédit; les demandes d’approbation sont prévues en 2027. Xcel a terminé le 31 décembre au Nasdaq à 78,56 $ US, en baisse de 0,36 %; la séance n’isole pas l’effet de l’annonce.",
-      "impact": "Ma lecture : le contrat donne à Xcel une demande identifiée avant de construire et réduit le risque de faire porter les coûts aux autres abonnés. L’enjeu pour l’actionnaire reste ce que les autorités accepteront, le coût de financement avant la mise en service et la solidité des garanties si le client retarde ses besoins. Le projet soutiendrait les fournisseurs d’équipement de production si les autorisations et le financement suivent. Un décalage des mises en service ou une répartition moins favorable des coûts réduirait l’intérêt économique du contrat.",
-      "source_label": "Xcel Energy · formulaire 8-K à la SEC",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
-      "published_date": "2026-12-31"
+      "topic": "Technologie et commerce",
+      "title": "Les restrictions américaines sur les puces destinées à la Chine deviennent loi",
+      "summary": "Selon Reuters, le texte américain qui resserre l’accès de la Chine aux technologies avancées des semi-conducteurs est devenu loi après l’expiration du délai du 1er janvier, sans signature ni veto présidentiels. Le texte prévoit notamment des obligations de traçabilité et des restrictions renforcées sur certains équipements de fabrication. Pékin a prévenu qu’il envisageait des contre-mesures. La loi est distincte de la prolongation de la trêve commerciale annoncée en décembre. Les Bourses nord-américaines n’ont pas encore réagi en séance régulière depuis que le texte est devenu loi.",
+      "impact": "Ma lecture : les chiffres coréens documentent la demande mondiale, mais ils ne disent pas qui pourra y répondre sur le marché chinois. Pour les fabricants de puces et d’équipement, les prochaines décisions sur les licences et le périmètre des produits détermineront quels revenus sont exposés et si les volumes se redéploient ailleurs. Des règles d’application plus ciblées rendraient l’impact moins large; des restrictions durables ou des contre-mesures qui entravent les chaînes d’approvisionnement augmenteraient le risque sur les livraisons et les marges.",
+      "source_label": "Reuters · republié par MarketScreener",
+      "source_url": "https://uk.marketscreener.com/news/us-restricts-china-s-access-to-ai-chips-following-nvidia-scandal-ce7959d9df81f425",
+      "published_date": "2027-01-02"
     }
   ],
   "fred_watch": [
     {
-      "series_id": "DFII10",
-      "title": "Le rendement réel américain à dix ans franchit 3 %",
-      "explanation": "Le 31 décembre, le rendement des obligations du Trésor indexées sur l’inflation à dix ans est de 3,01 %, contre 2,90 % le 30, selon la courbe réelle du Trésor utilisée dans SAVY. Cette hausse de 11 points de base relève le taux de référence réel pour actualiser des flux à long terme.",
+      "series_id": "T10Y3M",
+      "title": "L’écart entre le dix ans et le trois mois s’élargit",
+      "explanation": "Le 31 décembre, le rendement du Trésor américain à dix ans dépasse celui à trois mois de 0,75 point de pourcentage, contre 0,60 le 30. Cet écart indique le surcroît de rendement au taux long; il ne permet pas d’isoler ce qui vient de l’inflation, de la croissance ou de la prime demandée pour prêter plus longtemps.",
       "observation_date": "2026-12-31",
-      "source_url": "https://fred.stlouisfed.org/series/DFII10"
+      "source_url": "https://fred.stlouisfed.org/series/T10Y3M"
+    },
+    {
+      "series_id": "VIXCLS",
+      "title": "La protection sur les actions coûtait plus cher avant le congé",
+      "explanation": "Le 30 décembre, le VIX vaut 16,82 points, contre 15,55 le 29. Il mesure la volatilité attendue du S&P 500 à environ trente jours à partir des options. Cette observation précède les nouvelles du week-end : elle ne mesure pas leur effet ni le sens de la prochaine séance.",
+      "observation_date": "2026-12-30",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
       "series_id": "BAMLH0A0HYM2",
-      "title": "Le crédit à haut rendement demande une prime un peu plus forte",
-      "explanation": "Le 30 décembre, l’écart de rendement américain à haut rendement ajusté des options est de 3,56 points de pourcentage, contre 3,51 le 29. Cinq points de base de plus signalent un léger renchérissement du risque de crédit; l’observation précède la dernière séance et ne suffit pas à établir un changement durable.",
+      "title": "Le crédit à haut rendement donne un point de comparaison avant la reprise",
+      "explanation": "Le 30 décembre, l’écart des obligations américaines à haut rendement ajusté des options est de 3,56 points de pourcentage, contre 3,51 le 29. Le comparer aux prochaines observations aidera à voir si l’incertitude se propage au crédit; ce niveau ne dit pas si tous les emprunteurs subissent la même hausse du coût de financement.",
       "observation_date": "2026-12-30",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-    },
-    {
-      "series_id": "NASDAQXAU",
-      "title": "Les minières d’or et d’argent effacent une partie de leur recul",
-      "explanation": "Le 31 décembre, l’indice boursier PHLX des minières d’or et d’argent monte à 305,89 points, contre 299,10 le 30, soit +2,27 %. Les coûts, le financement et les marges comptent pour ces actions; l’indice ne mesure pas le cours des métaux au comptant.",
-      "observation_date": "2026-12-31",
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQXAU"
     }
   ],
   "audio_script": {
-    "edition_date": "2027-01-01",
-    "source_generated_at": "2027-01-01T10:07:39Z",
-    "intro": "Bonjour et bonne année. Voici les nouvelles qui comptent, préparées à cinq heures 7 à Montréal. Toronto et New York sont fermées aujourd’hui. On revient donc sur la dernière séance de l’année et sur deux changements commerciaux qui n’entrent pas en vigueur en même temps.",
+    "edition_date": "2027-01-02",
+    "source_generated_at": "2027-01-02T10:06:22Z",
+    "intro": "Bonjour. Voici les nouvelles qui comptent ce samedi deux janvier. Il est cinq heures 6 à Montréal. Les marchés d’actions sont fermés pour la fin de semaine. On fait le point sur le pétrole, puis sur l’automobile canadienne et les puces, en distinguant les faits nouveaux de ce qu’on pourra vérifier à la reprise.",
     "stories": [
       {
-        "title": "Washington annonce des droits de 35 % sur l’automobile canadienne",
-        "text": "On commence avec l’automobile. Washington a annoncé hier que le tarif sur les voitures de tourisme canadiennes va passer de vingt-cinq à trente-cinq pour cent. Certaines pièces essentielles seront aussi visées à trente-cinq pour cent. Il y a deux détails qui comptent. D’abord, pour un véhicule ou une pièce admissible à l’accord de libre-échange, le calcul vise la valeur de la portion qui ne vient pas des États-Unis. Ensuite, l’annonce ne fixe pas la date où le nouveau droit commencera à être perçu. Il faut attendre l’avis du département du Commerce. Ottawa conteste la mesure et examine sa réponse. Ma lecture : deux véhicules de même prix peuvent subir une facture différente, selon ce qui est fabriqué aux États-Unis et selon leur admissibilité. Si les constructeurs absorbent le coût, ça rogne leurs marges. S’ils le refilent aux clients, ça peut ralentir les ventes. Le prochain document à surveiller, c’est l’avis qui précisera l’application concrète."
+        "title": "Le risque pétrolier remonte après la reprise des frappes en Iran",
+        "text": "On commence avec le pétrole. La reprise des frappes en Iran ranime la crainte d’une baisse des livraisons du Golfe. Sur la plateforme de fin de semaine d’un courtier, Reuters a relevé une hausse de près de huit pour cent d’un prix lié au brut américain. À la dernière séance régulière, jeudi, le contrat de référence valait un peu moins de quatre-vingt-un dollars américains le baril. Les deux chiffres ne se lisent pas de la même façon. Le premier nous donne une indication dans un marché de fin de semaine. Le deuxième est un prix de règlement en bourse. Ma lecture : le vrai test, ce sera le volume de brut qui sort de la région, et le prix auquel on peut le transporter. Les producteurs canadiens pourraient profiter d’un brut durablement plus cher. Pour les entreprises qui consomment beaucoup de carburant, c’est plutôt une pression sur les marges. Si les livraisons continuent normalement, la flambée de fin de semaine peut aussi s’atténuer."
       },
       {
-        "title": "Le pétrole rebondit et les États-Unis taxent le cuivre raffiné",
-        "text": "Du côté des ressources, le pétrole a fait un bond à la dernière séance de l’année. Le Brent a repris environ sept pour cent, pour terminer un peu au-dessus de quatre-vingt-dix dollars américains le baril. À Toronto, l’énergie et les matériaux ont monté, mais l’indice a tout de même fini en baisse. Il y a aussi du nouveau pour le cuivre. Depuis ce matin, les États-Unis prélèvent un droit supplémentaire de quinze pour cent sur les importations de cuivre raffiné et de certains alliages. Ma lecture : ce sont deux mécanismes différents. Pour le pétrole, la question est de savoir si les livraisons vont réellement diminuer. Sinon, la hausse peut se résorber. Pour le cuivre, le droit peut faire monter le prix aux États-Unis par rapport à celui payé ailleurs. Ça peut aider les producteurs américains et coûter plus cher aux fabricants qui achètent le métal. Ça ne nous dit pas que les usines du monde entier en consomment davantage."
+        "title": "Ottawa poursuit les discussions sur l’auto; la facture dépend des pièces visées",
+        "text": "Au Canada, les négociations sur l’automobile se poursuivent. Dominic LeBlanc dit que les deux équipes doivent reprendre leurs discussions cette fin de semaine. Le chiffre qui retient l’attention, c’est trente-cinq pour cent. Mais avant de multiplier ce taux par la valeur de toutes les pièces exportées, il faut savoir quelles pièces sont visées. Des économistes de la Banque Scotia estiment qu’environ huit milliards de dollars canadiens d’exportations de pièces pourraient être concernés. C’est la valeur des exportations visées selon leur estimation, pas le montant d’une facture. Ma lecture : pour un fournisseur, les catégories retenues et le contrat signé avec l’assembleur peuvent faire une grande différence. Le contenu américain des produits qui se qualifient est exclu du calcul. D’ici l’avis d’application, je regarderais surtout si les discussions changent le périmètre ou la date de perception."
       },
       {
-        "title": "Les demandes de chômage remontent légèrement, sous le consensus",
-        "text": "Aux États-Unis, les nouvelles demandes d’assurance-chômage ont remonté à cent quatre-vingt-huit mille pour la semaine de Noël. C’est un peu moins que prévu. Et les demandes qui se poursuivent après la première semaine ont légèrement reculé dans la période précédente. Entre-temps, le Nasdaq et le S et P cinq cents ont tous deux perdu près d’un pour cent à la dernière séance de l’année. On ne peut pas expliquer cette baisse par les demandes de chômage à elles seules. Ma lecture : les contrats de taux suivis par BlueGamma intègrent déjà presque entièrement une hausse de la Réserve fédérale en janvier. Le test plus utile, c’est le rapport d’emploi de vendredi prochain. Si les embauches et les salaires tiennent, ça peut garder les taux courts et le dollar américain élevés. Si l’emploi faiblit nettement, les taux pourraient se détendre, mais la demande et les bénéfices des entreprises deviendraient plus difficiles à défendre."
+        "title": "Les puces propulsent les exportations de la Corée du Sud au-delà des attentes",
+        "text": "Du côté de l’Asie, la Corée du Sud a publié des chiffres d’exportation de décembre qui dépassent le consensus. Les ventes à l’étranger ont plus que doublé par rapport au même mois l’an dernier. Les puces représentent environ la moitié des ventes du mois. Les données officielles pointent vers les besoins des centres de données, mais aussi vers des livraisons concentrées en décembre. Ma lecture : ça nous donne un indice solide sur les expéditions de puces, sans garantir que cette vitesse se maintiendra. Les fabricants de mémoire peuvent tirer des revenus plus élevés de cette demande et des prix. À l’autre bout de la chaîne, des composants plus chers peuvent peser sur les fabricants d’appareils. Les ventes coréennes d’écrans et de matériel de communication sans fil ont d’ailleurs reculé. Ce que je vais surveiller, c’est la tenue des commandes une fois passée la vague de livraisons de fin d’année."
       },
       {
-        "title": "Xcel lie 8 G$ US d’investissements à un contrat électrique de 20 ans",
-        "text": "Enfin, un exemple de ce que la demande d’intelligence artificielle change pour les réseaux électriques. Xcel Energy a annoncé un contrat de vingt ans avec un gros fournisseur de services infonuagiques. On ne connaît pas le nom du client. Pour fournir le courant, le projet prévoit environ quatre virgule quatre gigawatts de capacité et huit milliards de dollars américains d’investissement supplémentaire. Le client doit assumer les coûts liés à sa nouvelle consommation, avec des protections prévues au contrat. Le titre a fini légèrement en baisse jeudi au Nasdaq. Ma lecture : un contrat de cette durée peut rendre l’investissement plus défendable. Mais Xcel doit encore obtenir les autorisations et financer les installations avant de les mettre en service. Le point à suivre, ce sera de savoir qui paie si les travaux coûtent plus cher ou si le client décale son projet."
+        "title": "Les restrictions américaines sur les puces destinées à la Chine deviennent loi",
+        "text": "Ces chiffres de demande arrivent au moment où l’accès au marché chinois change. Selon Reuters, le texte américain qui durcit les restrictions a franchi la dernière étape, sans signature du président. Il prévoit une traçabilité accrue et un resserrement des règles pour certains équipements de fabrication. Pékin a signalé qu’il envisageait une réponse. Les marchés nord-américains n’ont pas encore eu de séance régulière depuis que le texte est devenu loi. Ma lecture : la croissance du marché des puces et les ventes qu’une entreprise peut réellement faire sont deux choses différentes. Il faut attendre les règles d’application et les décisions sur les licences pour savoir quels produits et quels clients seront touchés. Si les règles restent ciblées, l’effet pourrait se concentrer sur quelques gammes. Si les restrictions s’élargissent des deux côtés, les délais, les livraisons et les marges pourraient être plus touchés."
       }
     ],
-    "watch": "Trois graphiques pour mettre ces nouvelles en contexte. À la fin de décembre, le taux réel des obligations américaines à dix ans est passé un peu au-dessus de trois pour cent. C’est le rendement une fois prise en compte l’inflation intégrée dans les prix. Du côté du crédit à haut rendement, le supplément demandé pour le risque avait légèrement monté le trente décembre. Il manque encore la dernière séance dans cette série. Et jeudi, l’indice des sociétés minières d’or et d’argent a remonté d’un peu plus de deux pour cent. Ce sont les cours des sociétés minières, qui peuvent bouger autrement que le prix des métaux.",
-    "outro": "Les sources et les graphiques sont dans le briefing écrit de SAVY. Bonne journée et à la prochaine."
+    "watch": "Trois repères pour lundi. D’abord, le trente et un décembre, le rendement américain à dix ans dépassait celui à trois mois de trois quarts de point de pourcentage. C’est un écart de taux, pas une prévision de croissance. Ensuite, au trente décembre, le prix de la protection sur les actions américaines avait monté, d’après la volatilité attendue dans les options. Enfin, les obligations à haut rendement exigeaient une prime un peu plus forte ce même jour. Ces deux observations datent d’avant les nouvelles de la fin de semaine. Elles serviront de point de comparaison quand les marchés reprendront.",
+    "outro": "Vous retrouverez les sources, les dates et les graphiques dans le briefing écrit de SAVY. Bonne journée."
   }
 }
